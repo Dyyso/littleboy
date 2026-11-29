@@ -45,6 +45,11 @@ def _num(text: str):
 
 def parse(sport: str, market: str, sel: str, home: str, away: str):
     """Retourne (condition, libellé lisible) ou (None, None) si le pari n'est pas géré."""
+    # Betclic ajoute souvent « (t. rég) » / « (prolongations incluses) » au nom du pari
+    market = re.sub(r"\(.*?\)", " ", market or "")
+    sel = re.sub(r"(\d),(\d)", r"\1.\2", sel or "")          # 2,5 -> 2.5
+    sel = re.sub(r"^\s*\+\s*de\b", "Plus de", sel)              # « + de 1,5 »
+    sel = re.sub(r"^\s*-\s*de\b", "Moins de", sel)               # « - de 2,5 »
     m, s = norm(market), norm(sel)
     other = {"home": "away", "away": "home"}
     name = {"home": home, "away": away}
