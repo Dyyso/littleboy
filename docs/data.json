@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T03:49:51.766973+00:00",
+ "generated": "2026-11-29T03:51:56.321306+00:00",
  "today": "2026-11-29",
  "coupons": [
   {
@@ -63,7 +63,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-11-29T03:49:51.766973+00:00",
+   "created": "2026-11-29T03:51:56.321306+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -208,7 +208,7 @@
    "id": "2026-11-29-semi",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:49:51.766973+00:00",
+   "created": "2026-11-29T03:51:56.321306+00:00",
    "name": "Semi-safe"
   },
   {
@@ -322,7 +322,7 @@
    "id": "2026-11-29-safe",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:49:51.766973+00:00",
+   "created": "2026-11-29T03:51:56.321306+00:00",
    "name": "Safe"
   },
   {
@@ -467,7 +467,7 @@
    "id": "2026-11-29-hard",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:49:51.766973+00:00",
+   "created": "2026-11-29T03:51:56.321306+00:00",
    "name": "Hard"
   },
   {
@@ -653,7 +653,7 @@
     "2026-12-06"
    ],
    "status": "pending",
-   "created": "2026-11-29T03:49:51.766973+00:00",
+   "created": "2026-11-29T03:51:56.321306+00:00",
    "name": "Long safe"
   }
  ],
@@ -710,10 +710,10 @@
   "events_upcoming": 78,
   "analysed": 58,
   "with_stats": 45,
-  "stats_calls": 14,
+  "stats_calls": 4,
   "stats_errors": 4,
   "settled": 0,
-  "last_odds": "2026-11-29T03:49:41.231Z"
+  "last_odds": "2026-11-29T03:51:47.089Z"
  },
  "log": [
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
