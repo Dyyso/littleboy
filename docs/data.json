@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T21:55:47.777866+00:00",
+ "generated": "2026-11-29T22:11:37.726886+00:00",
  "today": "2026-11-29",
  "coupons": [
   {
@@ -27,7 +27,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
-     "lg": "tur.1"
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888239",
+      "swap": false,
+      "day": "20261130"
+     }
     }
    ],
    "odds": 1.16,
@@ -36,7 +42,7 @@
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T21:55:47.777866+00:00",
+   "created": "2026-11-29T22:11:37.726886+00:00",
    "name": "Semi-safe"
   },
   {
@@ -64,7 +70,13 @@
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 87 %) · historique compatible : Trabzonspor 15/15, Goztepe 13/15",
      "result": null,
      "score": "",
-     "lg": "tur.1"
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888239",
+      "swap": false,
+      "day": "20261130"
+     }
     }
    ],
    "odds": 1.08,
@@ -72,7 +84,7 @@
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T21:55:47.777866+00:00",
+   "created": "2026-11-29T22:11:37.726886+00:00",
    "name": "Safe"
   },
   {
@@ -121,8 +133,8 @@
      },
      "kind": "other",
      "why": "Fenerbahçe 6e vs BB Erzurumspor 12e · forme 7/15 vs 6/15 · BB Erzurumspor : 3 défaites de suite · écart moyen en défaite 2.33 · proba 55 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-0",
      "surprise": false,
      "warned": true,
      "lg": "tur.1"
@@ -151,7 +163,7 @@
      "lg": "eng.1"
     }
    ],
-   "status": "pending",
+   "status": "done",
    "created": "2026-11-29T07:37:36.746037+00:00",
    "single": true,
    "name": "Gros coup"
@@ -254,11 +266,10 @@
      },
      "kind": "small_cap",
      "why": "Arsenal 1e vs Manchester City 3e · forme 13/15 vs 4/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 74 %) · historique compatible : Manchester City 14/15, Arsenal 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-3",
      "evo": "modifié",
      "prev": "Manchester City ne perd pas ou perd de 2 buts ou moins",
-     "live": "1-1 · 42'",
      "espn": {
       "lg": "eng.1",
       "id": "401878753",
@@ -313,8 +324,8 @@
      },
      "kind": "small_cap",
      "why": "Celta Vigo 15e vs Villarreal 10e · forme 5/15 vs 7/15 · Villarreal : 1 défaites de suite · écart moyen en défaite 1.29 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 84 %) · historique compatible : Villarreal 15/15, Celta Vigo 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "evo": "repris",
      "espn": {
       "lg": "esp.1",
@@ -344,8 +355,8 @@
      },
      "kind": "vn",
      "why": "Twente 3e vs NEC Nimègue 13e · forme 10/15 vs 5/15 · NEC Nimègue : 1 défaites de suite · écart moyen en défaite 1.71 · 3 confrontations · proba 78 % · historique compatible : FC Twente 12/15, NEC Nijmegen 11/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Twente ne perd pas ou perd de 1 but ou moins",
      "espn": {
@@ -437,9 +448,8 @@
      },
      "kind": "small_cap",
      "why": "Arsenal 1e vs Manchester City 3e · forme 13/15 vs 4/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 93 % · cote sous-estimée (Betclic 88 %) · historique compatible : Manchester City 15/15, Arsenal 14/15",
-     "result": null,
-     "score": "",
-     "live": "1-1 · 42'",
+     "result": true,
+     "score": "2-3",
      "espn": {
       "lg": "eng.1",
       "id": "401878753",
@@ -492,8 +502,8 @@
      },
      "kind": "small_cap",
      "why": "Celta Vigo 15e vs Villarreal 10e · forme 5/15 vs 7/15 · Villarreal : 1 défaites de suite · écart moyen en défaite 1.29 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 84 %) · historique compatible : Villarreal 15/15, Celta Vigo 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "espn": {
       "lg": "esp.1",
       "id": "401882795",
@@ -522,8 +532,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Twente 3e vs NEC Nimègue 13e · forme 10/15 vs 5/15 · NEC Nimègue : 1 défaites de suite · écart moyen en défaite 1.71 · 3 confrontations · proba 93 % · historique compatible : FC Twente 15/15, NEC Nijmegen 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "espn": {
       "lg": "ned.1",
       "id": "401875533",
@@ -537,7 +547,7 @@
    "p": 0.6506,
    "id": "2026-11-29-safe",
    "date": "2026-11-29",
-   "status": "pending",
+   "status": "won",
    "created": "2026-11-29T03:51:56.321306+00:00",
    "name": "Safe"
   },
@@ -638,10 +648,9 @@
      },
      "kind": "small_cap",
      "why": "Arsenal 1e vs Manchester City 3e · forme 13/15 vs 4/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 74 %) · historique compatible : Manchester City 14/15, Arsenal 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-3",
      "evo": "repris",
-     "live": "1-1 · 42'",
      "espn": {
       "lg": "eng.1",
       "id": "401878753",
@@ -692,8 +701,8 @@
      },
      "kind": "other",
      "why": "Celta Vigo 15e vs Villarreal 10e · forme 5/15 vs 7/15 · Villarreal : 1 défaites de suite · écart moyen en défaite 1.29 · 2 confrontations · proba 56 % · cote sous-estimée (Betclic 45 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-2",
      "evo": "modifié",
      "prev": "Villarreal ne perd pas ou perd de 1 but ou moins",
      "espn": {
@@ -722,8 +731,8 @@
      },
      "kind": "other",
      "why": "Twente 3e vs NEC Nimègue 13e · forme 10/15 vs 5/15 · NEC Nimègue : 1 défaites de suite · écart moyen en défaite 1.71 · 3 confrontations · proba 74 % · cote sous-estimée (Betclic 69 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Twente ou nul (VN)",
      "espn": {
@@ -839,9 +848,8 @@
      },
      "kind": "small_cap",
      "why": "Arsenal 1e vs Manchester City 3e · forme 13/15 vs 4/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 93 % · cote sous-estimée (Betclic 88 %) · historique compatible : Manchester City 15/15, Arsenal 14/15",
-     "result": null,
-     "score": "",
-     "live": "1-1 · 42'",
+     "result": true,
+     "score": "2-3",
      "espn": {
       "lg": "eng.1",
       "id": "401878753",
@@ -894,9 +902,8 @@
      },
      "kind": "small_cap",
      "why": "Roma 3e vs Monza 14e · forme 13/15 vs 3/15 · écart moyen en défaite 1.8 · 2 confrontations · proba 92 % · historique compatible : Monza 15/15, AS Roma 15/15",
-     "result": null,
-     "score": "",
-     "live": "0-0 · 12'",
+     "result": true,
+     "score": "4-0",
      "espn": {
       "lg": "ita.1",
       "id": "401874769",
@@ -925,8 +932,8 @@
      },
      "kind": "small_cap",
      "why": "Celta Vigo 15e vs Villarreal 10e · forme 5/15 vs 7/15 · Villarreal : 1 défaites de suite · écart moyen en défaite 1.29 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 84 %) · historique compatible : Villarreal 15/15, Celta Vigo 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "espn": {
       "lg": "esp.1",
       "id": "401882795",
@@ -955,8 +962,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Twente 3e vs NEC Nimègue 13e · forme 10/15 vs 5/15 · NEC Nimègue : 1 défaites de suite · écart moyen en défaite 1.71 · 3 confrontations · proba 93 % · historique compatible : FC Twente 15/15, NEC Nijmegen 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "espn": {
       "lg": "ned.1",
       "id": "401875533",
@@ -1035,22 +1042,22 @@
  ],
  "stats": {
   "safe": {
-   "played": 0,
-   "won": 0,
-   "rate": null,
-   "legs": 3,
-   "legs_won": 3,
+   "played": 1,
+   "won": 1,
+   "rate": 100,
+   "legs": 6,
+   "legs_won": 6,
    "legs_rate": 100,
-   "roi": null,
-   "pending": 2
+   "roi": 54,
+   "pending": 1
   },
   "semi": {
    "played": 1,
    "won": 0,
    "rate": 0,
-   "legs": 4,
-   "legs_won": 2,
-   "legs_rate": 50,
+   "legs": 7,
+   "legs_won": 5,
+   "legs_rate": 71,
    "roi": -100,
    "pending": 1
   },
@@ -1058,9 +1065,9 @@
    "played": 1,
    "won": 0,
    "rate": 0,
-   "legs": 4,
-   "legs_won": 2,
-   "legs_rate": 50,
+   "legs": 7,
+   "legs_won": 3,
+   "legs_rate": 43,
    "roi": -100,
    "pending": 0
   },
@@ -1068,17 +1075,17 @@
    "played": 0,
    "won": 0,
    "rate": null,
-   "legs": 4,
-   "legs_won": 4,
+   "legs": 8,
+   "legs_won": 8,
    "legs_rate": 100,
    "roi": null,
    "pending": 1
   },
   "shot": {
-   "played": 2,
-   "won": 1,
-   "rate": 50,
-   "pending": 1
+   "played": 3,
+   "won": 2,
+   "rate": 67,
+   "pending": 0
   }
  },
  "diag": {
@@ -1086,9 +1093,9 @@
   "events_upcoming": 33,
   "analysed": 33,
   "with_stats": 33,
-  "stats_calls": 0,
+  "stats_calls": 101,
   "stats_errors": 0,
-  "settled": 0,
+  "settled": 14,
   "last_odds": "2026-11-29T03:51:47.089Z"
  },
  "log": [
