@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T17:12:24.744708+00:00",
+ "generated": "2026-11-29T18:12:11.329515+00:00",
  "today": "2026-11-29",
  "coupons": [
   {
@@ -31,7 +31,7 @@
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T17:12:24.744708+00:00",
+   "created": "2026-11-29T18:12:11.329515+00:00",
    "name": "Semi-safe"
   },
   {
@@ -60,7 +60,7 @@
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T17:12:24.744708+00:00",
+   "created": "2026-11-29T18:12:11.329515+00:00",
    "name": "Safe"
   },
   {
@@ -92,7 +92,7 @@
    "id": "2026-11-30-hard",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T17:12:24.744708+00:00",
+   "created": "2026-11-29T18:12:11.329515+00:00",
    "name": "Hard"
   },
   {
@@ -805,12 +805,12 @@
  },
  "diag": {
   "events_received": 83,
-  "events_upcoming": 42,
-  "analysed": 42,
-  "with_stats": 38,
-  "stats_calls": 7,
+  "events_upcoming": 40,
+  "analysed": 40,
+  "with_stats": 37,
+  "stats_calls": 0,
   "stats_errors": 0,
-  "settled": 7,
+  "settled": 0,
   "last_odds": "2026-11-29T03:51:47.089Z"
  },
  "log": [
