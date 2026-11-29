@@ -8,12 +8,14 @@ Applique la logique d'Emmanuel :
   - tennis : « gagne au moins un set » du gros joueur (classement, écart, forme, face-à-face,
              défaite récente en 2 sets contre un joueur loin au classement).
 """
+import math
+
 from . import football as F
 from . import tennis as T
 from .markets import parse
 from .stats_espn import league_code
 
-LEAGUE_SIZE = {"eng.1": 20, "eng.2": 24, "esp.1": 20, "ita.1": 20, "ger.1": 18, "fra.1": 18, "ned.1": 18,
+LEAGUE_SIZE = {"fra.2": 18, "bel.1": 16, "swe.1": 16, "mar.1": 16, "eng.1": 20, "eng.2": 24, "esp.1": 20, "ita.1": 20, "ger.1": 18, "fra.1": 18, "ned.1": 18,
                "por.1": 18, "tur.1": 19, "ksa.1": 18, "jpn.1": 20, "kor.1": 12, "chn.1": 16}
 
 THRESH = {"safe": 0.86, "semi": 0.65, "hard": 0.55}
@@ -167,8 +169,46 @@ def analyse_football(ev, stats):
         return ok_n / tot, tot, "historique compatible : " + ", ".join(notes)
 
     out = []
+    xgv = (info["xg"][0], info["xg"][1])
+    avgv = (th.gf / th.played if th and th.played else None, ta.gf / ta.played if ta and ta.played else None)
     for s in sels:
         c = s["cond"]
+        if c["k"] in ("player", "players_any", "players_all", "players_sum", "scorer_assist"):
+            # pari joueur(s) : prix Betclic (marge retirée) ajusté par la forme des joueurs
+            p_mk = min(0.97, (1 / s["odds"]) / 1.08)
+            names = c.get("players") or [c["player"]]
+            models = []
+            if stats and hasattr(stats, "player_model"):
+                for nm in names:
+                    try:
+                        models.append(stats.player_model(ev.get("competition", ""), home, away, nm, c["stat"], c["min"], xgv, avgv))
+                    except Exception:
+                        models.append(None)
+            r = None
+            if c["k"] == "scorer_assist":
+                models = []                       # pas de modèle fiable : prix Betclic seul
+            if models and all(models):
+                ps = [x["p"] for x in models]
+                if c["k"] == "players_any":
+                    pm = 1 - math.prod(1 - x for x in ps)
+                elif c["k"] == "players_all":
+                    pm = math.prod(ps)
+                elif c["k"] == "players_sum":
+                    lam = sum(x["lam"] for x in models)
+                    pm = 1 - sum(math.exp(-lam) * lam ** j / math.factorial(j) for j in range(c["min"]))
+                else:
+                    pm = ps[0]
+                    if c.get("sub"):          # le remplaçant peut aussi marquer
+                        pm = 1 - (1 - pm) * (1 - 0.25 * pm)
+                r = {"p": pm, "n": min(x["n"] for x in models), "note": " · ".join(x["note"] for x in models)}
+            w = 0.0 if not r else (0.40 if r["n"] >= 6 else 0.25)
+            p = w * (r["p"] if r else 0) + (1 - w) * p_mk
+            if p - 1 / s["odds"] > 0.30:
+                continue
+            cats = (["semi"] if p >= 0.80 else []) + ["hard"]
+            out.append({**s, "p": round(p, 4), "kind": "player", "cats": cats,
+                        "note": r["note"] if r else "", "p_market": round(p_mk, 4)})
+            continue
         p = F.prob(c, mat)
         pe, n_e, note = empirical(c)
         if pe is not None:            # mélange modèle / historique (plus de matchs = plus de poids)

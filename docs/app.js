@@ -160,12 +160,71 @@ function render() {
 }
 document.querySelectorAll("nav button").forEach((b) => b.onclick = () => { VIEW = b.dataset.v; render(); scrollTo(0, 0); });
 
+// ---- scores en direct lus directement chez ESPN (plus rapide que le moteur) ----
+function evalCond(c, h, a) {
+  if (!c) return null;
+  if (c.k === "diff") {
+    const d = c.side === "home" ? h - a : a - h;
+    return (c.min == null || d >= c.min) && (c.max == null || d <= c.max);
+  }
+  if (c.k === "total") return c.over != null ? h + a > c.over : h + a < c.under;
+  if (c.k === "btts") return (h > 0 && a > 0) === c.yes;
+  return null;                                  // paris joueurs : réglés par le moteur
+}
+async function liveScores() {
+  if (!DATA) return;
+  const now = Date.now(), legs = [];
+  for (const c of DATA.coupons) for (const l of c.legs)
+    if (l.espn && l.result == null && Date.parse(l.start) <= now + 5 * 60e3 && Date.parse(l.start) > now - 6 * 3600e3) legs.push([c, l]);
+  if (!legs.length) return;
+  const boards = {};
+  for (const [, l] of legs) boards[l.espn.lg + "|" + l.espn.day] = 1;
+  const events = {};
+  await Promise.all(Object.keys(boards).map(async (k) => {
+    const [lg, day] = k.split("|");
+    try {
+      const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/scoreboard?dates=${day}`, { cache: "no-store" });
+      for (const ev of (await r.json()).events || []) events[String(ev.id)] = ev;
+    } catch (e) {}
+  }));
+  let changed = false;
+  for (const [c, l] of legs) {
+    const ev = events[l.espn.id];
+    if (!ev) continue;
+    const comp = (ev.competitions || [{}])[0], st = ((comp.status || ev.status || {}).type) || {};
+    const cs = comp.competitors || [];
+    const hc = cs.find((x) => x.homeAway === "home"), ac = cs.find((x) => x.homeAway === "away");
+    if (!hc || !ac || st.state === "pre") continue;
+    let h = +hc.score || 0, a = +ac.score || 0;
+    if (l.espn.swap) [h, a] = [a, h];
+    if (st.completed) {
+      const r = evalCond(l.cond, h, a);
+      if (r === null) { l.live = `${h}-${a} · terminé`; }
+      else { l.result = r; l.score = `${h}-${a}`; delete l.live; }
+    } else {
+      l.live = `${h}-${a} · ${st.shortDetail || st.detail || "en cours"}`;
+    }
+    changed = true;
+  }
+  if (!changed) return;
+  for (const c of DATA.coupons) {
+    if (c.single) continue;
+    const rs = c.legs.map((l) => l.result);
+    if (rs.includes(false)) c.status = "lost";
+    else if (rs.every((r) => r != null)) c.status = rs.includes(true) ? "won" : "void";
+  }
+  $("#upd").innerHTML = "Scores en direct<br>" + new Date().toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+  render();
+}
+setInterval(() => { if (!document.hidden) liveScores(); }, 60000);
+
 async function load() {
   try {
     const r = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
     DATA = await r.json();
     $("#upd").innerHTML = "Mis à jour<br>" + new Date(DATA.generated).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
     render();
+    liveScores();
   } catch (e) {
     view.innerHTML = `<div class="empty" style="margin-top:20px">Impossible de charger les coupons (connexion ?).</div>`;
   }

@@ -12,8 +12,8 @@ import sys
 
 from . import analyse as A
 from . import coupons as C
-from .markets import settle
-from .stats_espn import ESPN, league_code, tennis_tour
+from .markets import PLAYER_KINDS, settle
+from .stats_espn import ESPN, followed, league_code, tennis_tour
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -72,7 +72,7 @@ def load_events(now):
 
 def sport_ok(ev):
     if ev.get("sport") == "football":
-        return league_code(ev.get("competition", "")) is not None
+        return followed(ev.get("competition", ""))
     if ev.get("sport") == "tennis":
         return tennis_tour(ev.get("competition", "")) is not None
     return False
@@ -218,11 +218,21 @@ def run(stats=None, offline=False):
             res = None
             if stats:
                 try:
-                    res = (stats.football_result(l["competition"], l["home"], l["away"], l["start"])
+                    kk = l["cond"]["k"]
+                    if kk in PLAYER_KINDS:
+                        who = l["cond"].get("players") or l["cond"]["player"]
+                        res = stats.player_result(l["competition"], l["home"], l["away"], l["start"], who) \
+                            if hasattr(stats, "player_result") else None
+                    else:
+                        res = None
+                    res = res if kk in PLAYER_KINDS else (stats.football_result(l["competition"], l["home"], l["away"], l["start"])
                            if l["sport"] == "football" else
                            stats.tennis_result(l["competition"], l["home"], l["away"], l["start"]))
                 except Exception as e:
                     log.append(f"résultat {l['home']}-{l['away']} : {e}")
+            if res and res.get("void"):
+                l["result"] = "void"; l["score"] = res.get("why", "annulé"); l.pop("live", None)
+                continue
             if res and res.get("pending"):
                 if res.get("live"):
                     l["live"] = (res.get("score", "") + (" · " + res["clock"] if res.get("clock") else "")).strip()
@@ -230,9 +240,15 @@ def run(stats=None, offline=False):
             l.pop("live", None)
             if res and not res.get("pending"):
                 r = settle(l["cond"], res)
+                if r == "void":
+                    l["result"] = "void"; l["score"] = "joueur absent (remboursé)"
+                    continue
                 if r is not None:
                     l["result"] = r; settled_now += 1
-                    l["score"] = (f"{res['home']}-{res['away']}" if "home" in res else
+                    pls = res.get("players")
+                    fmtp = lambda pl: (f"{pl['goals']} but(s), {pl['assists']} passe(s)" + (f", {pl['shots']} tirs ({pl['sot']} cadrés)" if pl.get('shots') is not None else "")) if pl else "absent"
+                    l["score"] = (" | ".join(fmtp(x) for x in pls)
+                                  if pls is not None else f"{res['home']}-{res['away']}" if "home" in res else
                                   " ".join(f"{a}-{b}" for a, b in res.get("sets", [])))
                 elif res.get("retired"):
                     l["result"] = "void"; l["score"] = "abandon"
@@ -246,6 +262,35 @@ def run(stats=None, offline=False):
             c["status"] = "lost"
         elif all(r is not None for r in rs):
             c["status"] = "won" if any(r is True for r in rs) else "void"
+
+    # identifiants ESPN des matchs de foot : l'appli lit les scores en direct sans attendre le moteur
+    if stats and hasattr(stats, "_find_event"):
+        memo = {}
+        for c in coupons.values():
+            for l in c["legs"]:
+                if l.get("espn") or l["sport"] != "football" or l["result"] is not None:
+                    continue
+                if ts(l["start"]) - now > dt.timedelta(hours=36):
+                    continue
+                lg = league_code(l["competition"])
+                if not lg:
+                    continue
+                key = (lg, l["home"], l["away"], l["start"][:10])
+                if key not in memo:
+                    try:
+                        ev, _ = stats._find_event(lg, l["home"], l["away"], l["start"])
+                        memo[key] = None
+                        if ev:
+                            comp = (ev.get("competitions") or [{}])[0]
+                            cs = {c_.get("team", {}).get("displayName"): c_ for c_ in comp.get("competitors") or []}
+                            from .stats_espn import best_match
+                            ch = best_match(l["home"], cs)
+                            memo[key] = {"lg": lg, "id": str(ev.get("id")), "swap": bool(ch and ch.get("homeAway") == "away"),
+                                         "day": (ev.get("date") or l["start"])[:10].replace("-", "")}
+                    except Exception:
+                        memo[key] = None
+                if memo[key]:
+                    l["espn"] = memo[key]
 
     state["coupons"] = coupons
     state["last_run"] = now.isoformat()
@@ -288,7 +333,7 @@ def build_site(state, now, diag):
     public = []
     for c in cs[:400]:
         c2 = {k: v for k, v in c.items()}
-        c2["legs"] = [{k: v for k, v in l.items() if k != "cond"} for l in c["legs"]]
+        c2["legs"] = [dict(l) for l in c["legs"]]
         c2["name"] = CAT_NAMES.get(c["cat"], c["cat"])
         public.append(c2)
     data = {"generated": now.isoformat(), "today": now.date().isoformat(), "coupons": public,

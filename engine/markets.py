@@ -72,6 +72,77 @@ def market_ok(sport, raw_market, home, away):
     return any(m == x or m.startswith(x + " ") for x in ok)
 
 
+PLAYER_KINDS = ("player", "players_any", "players_all", "players_sum", "scorer_assist")
+
+
+def _players(sel):
+    sel = re.sub(r"\((?:b|p|buteur|passeur)\)", "", sel or "", flags=re.I)
+    return [x.strip() for x in re.split(r"\s*(?:/|&|\bet\b|,)\s*", sel) if x.strip()]
+
+
+def _okname(x):
+    return x and len(x) >= 3 and not re.search(r"\d", x) and norm(x) not in ("oui", "non", "aucun", "pas de buteur", "nul")
+
+
+def parse_player(market, sel):
+    """Paris joueurs : buteur, buteur ou son remplaçant, double chance buteur / décisif,
+    duos et trios de buteurs, joueur décisif, tirs et tirs cadrés du joueur."""
+    raw = market or ""
+    m = norm(re.sub(r"\(.*?\)", " ", raw))
+    if any(x in m for x in ("premier", "dernier", "interieur", "exterieur", "tete", "mi-temps", "mi temps",
+                            "coup franc", "penalty", "hors de la surface")):
+        return None, None
+    combo = any(x in m for x in ("double chance", "triple chance", "duo", "trio", "multichance",
+                                 "deux joueurs", "2 joueurs", "trois joueurs", "3 joueurs", "son passeur"))
+    if not combo and ("&" in raw or " et " in f" {m} "):
+        return None, None           # combinés « vainqueur & buteur », etc.
+    parts = re.split(r"\s+[–—]\s+", sel or "")
+    who, rest = parts[0].strip(), norm(" ".join(parts[1:]))
+    decisive = "decisif" in m or "passeur" in m
+
+    if combo:                         # plusieurs joueurs dans la sélection
+        names = _players(who)
+        if len(names) < 2 or not all(_okname(x) for x in names):
+            return None, None
+        stat = "ga" if decisive else "goals"
+        verb = "buteur ou passeur décisif" if decisive else "marque"
+        if "son passeur" in m:            # « Buteur et son passeur décisif » : X marque sur une passe de Y
+            if len(names) != 2:
+                return None, None
+            return {"k": "scorer_assist", "stat": "goals", "players": names, "min": 1}, \
+                   f"{names[0]} marque sur une passe décisive de {names[1]}"
+        x = re.search(r"\+\s*de\s*(\d+(?:[.,]\d)?)", raw)
+        if x and ("duo" in m or "trio" in m) and "marque" in m:       # « Le duo marque + de 1,5 buts »
+            k = int(float(x.group(1).replace(",", "."))) + 1
+            return {"k": "players_sum", "stat": "goals", "players": names, "min": k}, \
+                   f"{' et '.join(names)} marquent {k} buts ou + à eux {'deux' if len(names) == 2 else 'trois'}"
+        if any(w in m for w in ("double chance", "triple chance", "multichance")):
+            return {"k": "players_any", "stat": stat, "players": names, "min": 1}, \
+                   f"{' ou '.join(names)} {verb} (au moins un)"
+        return {"k": "players_all", "stat": stat, "players": names, "min": 1}, \
+               f"{' et '.join(names)} {'sont tous décisifs' if decisive else 'marquent tous'}"
+
+    if not _okname(who) or "/" in who:
+        return None, None
+    n = int(re.search(r"(\d+)", rest).group(1)) if re.search(r"(\d+)", rest) else 1
+    if m.startswith("buteur"):
+        sub = "remplacant" in m
+        return {"k": "player", "stat": "goals", "player": who, "min": n, "sub": sub}, \
+               f"{who} marque" + (f" {n} buts ou +" if n > 1 else "") + (" (ou son remplaçant)" if sub else "")
+    if "joueur decisif" in m:
+        return {"k": "player", "stat": "ga", "player": who, "min": n}, \
+               f"{who} buteur ou passeur décisif" + (f" ({n} fois ou +)" if n > 1 else "")
+    if "tirs" in m and "joueur" in m:
+        x = re.search(r"(\d+(?:\.\d)?)", rest.replace(",", "."))
+        if not x or not ("plus" in rest or "+ de" in " ".join(parts[1:]) or rest.startswith("+")):
+            return None, None
+        k = int(float(x.group(1))) + 1
+        stat = "sot" if "cadre" in m else "shots"
+        return {"k": "player", "stat": stat, "player": who, "min": k}, \
+               f"{who} : {k} tir{'s' if k > 1 else ''}{' cadré' + ('s' if k > 1 else '') if stat == 'sot' else ''} ou +"
+    return None, None
+
+
 def parse(sport: str, market: str, sel: str, home: str, away: str):
     """Retourne (condition, libellé lisible) ou (None, None) si le pari n'est pas géré."""
     # Betclic ajoute souvent « (t. rég) » / « (prolongations incluses) » au nom du pari
@@ -79,6 +150,10 @@ def parse(sport: str, market: str, sel: str, home: str, away: str):
     sel = re.sub(r"(\d),(\d)", r"\1.\2", sel or "")          # 2,5 -> 2.5
     sel = re.sub(r"^\s*\+\s*de\b", "Plus de", sel)              # « + de 1,5 »
     sel = re.sub(r"^\s*-\s*de\b", "Moins de", sel)               # « - de 2,5 »
+    if sport == "football":
+        c, l = parse_player(market, sel)
+        if c:
+            return c, l
     if not market_ok(sport, market, home, away):
         return None, None
     m, s = norm(market), norm(sel)
@@ -260,6 +335,44 @@ def settle(cond: dict, result: dict):
             return t > cond["over"] if "over" in cond else t < cond["under"]
         if k == "btts":
             return (h > 0 and a > 0) == cond["yes"]
+    if k in PLAYER_KINDS:
+        # result : {"players": [stats ou None si n'a pas joué], "replacements": [stats ou None]}
+        pls = result.get("players")
+        if pls is None:
+            return None
+        def val(pl):
+            return {"goals": pl["goals"], "ga": pl["goals"] + pl["assists"]}.get(cond["stat"], pl.get(cond["stat"]))
+        def ok(pl):
+            v = val(pl)
+            return None if v is None else v >= cond["min"]
+        if k == "player":
+            pl = pls[0]
+            if pl is None:
+                return "void"
+            r = ok(pl)
+            if r or not cond.get("sub"):
+                return r
+            if not pl.get("subbed_out"):
+                return False                       # a joué tout le match sans marquer
+            rep = (result.get("replacements") or [None])[0]
+            return None if rep is None else (rep["goals"] >= 1)
+        played = [pl for pl in pls if pl is not None]
+        if k in ("players_sum", "scorer_assist"):
+            if len(played) < len(pls):
+                return "void"
+            if k == "scorer_assist":
+                return bool(result.get("pair_hit"))
+            vs = [val(pl) for pl in played]
+            return None if None in vs else sum(vs) >= cond["min"]
+        if k == "players_all":
+            if len(played) < len(pls):
+                return "void"                      # un des joueurs n'a pas joué
+            rs = [ok(pl) for pl in played]
+            return None if None in rs else all(rs)
+        if not played:
+            return "void"
+        rs = [ok(pl) for pl in played]
+        return True if True in rs else (None if None in rs else False)
     if k in ("both_sets", "sets_hcp", "sets_exact"):
         sets = result.get("sets")
         if result.get("retired") or not sets:

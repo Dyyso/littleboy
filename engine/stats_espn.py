@@ -6,6 +6,7 @@ Toutes les réponses sont mises en cache dans data/cache pour limiter les appels
 import datetime as dt
 import difflib
 import json
+import math
 import os
 import time
 import urllib.request
@@ -18,33 +19,58 @@ BASE = "https://site.api.espn.com/apis"
 UA = {"User-Agent": "Mozilla/5.0 LittleBoy/1.0"}
 
 # Championnat Betclic -> code ESPN
+# Ordre important : les noms les plus précis d'abord (ex. « Saudi Pro League » avant « Pro League »)
 LEAGUES = {
-    "eng.1": ["premier league", "angleterre premier league"],
-    "eng.2": ["championship", "angleterre championship"],
-    "esp.1": ["laliga", "la liga", "liga", "espagne liga"],
-    "ita.1": ["serie a", "italie serie a"],
-    "ger.1": ["bundesliga", "allemagne bundesliga"],
-    "fra.1": ["ligue 1", "france ligue 1"],
-    "ned.1": ["eredivisie", "pays-bas eredivisie", "pays bas"],
-    "por.1": ["liga portugal", "primeira liga", "portugal"],
-    "tur.1": ["super lig", "turquie"],
     "ksa.1": ["saudi", "arabie saoudite", "roshn"],
-    "jpn.1": ["j1", "j-league", "j league", "japon"],
-    "kor.1": ["k league 1", "k-league 1", "k league", "coree"],
-    "chn.1": ["super league chinoise", "chinese super league", "chine", "csl"],
+    "afc.champions": ["afc"],
+    "uefa.champions": ["ligue des champions", "champions league"],
+    "uefa.europa.conf": ["ligue conference", "conference league"],
+    "uefa.europa": ["ligue europa", "europa league"],
+    "eng.2": ["championship"],
+    "eng.1": ["premier league"],
+    "fra.2": ["ligue 2"],
+    "fra.1": ["ligue 1"],
+    "esp.1": ["laliga", "la liga", "espagne liga"],
+    "ita.1": ["serie a"],
+    "ger.1": ["bundesliga"],
+    "ned.1": ["eredivisie"],
+    "por.1": ["liga portugal", "primeira liga"],
+    "tur.1": ["super lig"],
+    "jpn.1": ["j1", "j-league", "j league"],
+    "kor.1": ["k league 1", "k-league 1"],
+    "chn.1": ["chine", "chinese super league", "csl"],
+    "bel.1": ["pro league", "jupiler", "belgique"],
+    "swe.1": ["allsvenskan"],
+    "mar.1": ["botola"],
 }
+
+# Compétitions analysées (avec ou sans statistiques ESPN)
+FOLLOWED = [n for v in LEAGUES.values() for n in v] + [
+    "coupe de france", "coupe de la ligue", "trophee des champions", "coupe d italie", "super coupe",
+    "supercoupe", "coupe d asie", "coupe du monde", "championnat du monde", "euro", "ligue des nations",
+    "finalissima", "intercontinental", "jeux olympiques"]
+EXCLUDED = ("feminin", "women", "u17", "u19", "u20", "u21", "u23", "reserve", "2. bundesliga", "bundesliga 2",
+            "serie b", "laliga 2", "segunda", "league one", "league two", "k league 2", "j2", "1. lig", "national")
+
+
+def _excluded(c):
+    return any(x in c for x in EXCLUDED)
 
 
 def league_code(competition: str):
+    """Code ESPN (statistiques) – None si ESPN ne couvre pas la compétition."""
     c = norm(competition)
-    if any(x in c for x in ("2. bundesliga", "bundesliga 2", "serie b", "ligue 2", "laliga 2", "liga 2", "segunda",
-                            "feminin", "women", "u19", "u21", "u23", "coupe", "cup", "copa", "league one", "league two",
-                            "k league 2", "j2", "1. lig")):
+    if _excluded(c):
         return None
     for code, names in LEAGUES.items():
         if any(n in c for n in names):
             return code
     return None
+
+
+def followed(competition: str) -> bool:
+    c = norm(competition)
+    return not _excluded(c) and any(n in c for n in FOLLOWED)
 
 
 def tennis_tour(competition: str):
@@ -93,9 +119,12 @@ class ESPN:
         self.log = log if log is not None else []
         self.calls = 0
         self.errors = 0
+        self.budget = 250          # nouvelles fiches de match (joueurs) téléchargées au maximum par passage
+        self.last_ids = {}         # (domicile, extérieur) -> (code ligue, id dom., id ext.)
+        self._games = {}
 
     # --- HTTP + cache -------------------------------------------------------------
-    def get(self, path, ttl_hours=6):
+    def get(self, path, ttl_hours=6, store=True):
         fn = os.path.join(self.cache_dir, path.replace("/", "_").replace("?", "_").replace("&", "_") + ".json")
         if os.path.exists(fn) and time.time() - os.path.getmtime(fn) < ttl_hours * 3600:
             with open(fn, encoding="utf-8") as f:
@@ -105,8 +134,9 @@ class ESPN:
             req = urllib.request.Request(BASE + path, headers=UA)
             with urllib.request.urlopen(req, timeout=20) as r:
                 data = json.loads(r.read().decode("utf-8"))
-            with open(fn, "w", encoding="utf-8") as f:
-                json.dump(data, f)
+            if store:
+                with open(fn, "w", encoding="utf-8") as f:
+                    json.dump(data, f)
             time.sleep(0.15)
             return data
         except Exception as e:
@@ -170,7 +200,7 @@ class ESPN:
                 gf, ga = self._score(me), self._score(op)
                 if gf is None or ga is None:
                     continue
-                out.append({"date": ev.get("date", ""), "opp_id": str(op.get("team", {}).get("id")),
+                out.append({"id": str(ev.get("id", "")), "date": ev.get("date", ""), "opp_id": str(op.get("team", {}).get("id")),
                             "opp": op.get("team", {}).get("displayName"), "gf": gf, "ga": ga,
                             "home": me.get("homeAway") == "home"})
         seen, uniq = set(), []
@@ -194,9 +224,173 @@ class ESPN:
             ms = self.team_matches(lg, t["id"]) if t.get("id") else []
             res[side] = ms
         h2h = [m["gf"] - m["ga"] for m in res["home"] if m["opp_id"] == str(ta["id"])]
+        self.last_ids[(home, away)] = (lg, str(th["id"]), str(ta["id"]))
         mk = lambda t, ms: TeamInfo(t["name"], t["rank"], t["n"], t["played"], t["gf"], t["ga"], t["points"],
                                     [(m["gf"], m["ga"]) for m in ms[:20]])
         return mk(th, res["home"]), mk(ta, res["away"]), h2h, lg
+
+    def _find_event(self, lg, home, away, date_iso):
+        day = dt.datetime.fromisoformat(date_iso.replace("Z", "+00:00"))
+        for delta in (0, 1, -1):
+            d = (day + dt.timedelta(days=delta)).strftime("%Y%m%d")
+            data = self.get(f"/site/v2/sports/soccer/{lg}/scoreboard?dates={d}", ttl_hours=0.1)
+            for ev in (data or {}).get("events", []):
+                comp = (ev.get("competitions") or [{}])[0]
+                st = ((comp.get("status") or ev.get("status") or {}).get("type") or {})
+                cs = comp.get("competitors") or []
+                names = {c.get("team", {}).get("displayName"): c for c in cs}
+                ch, ca = best_match(home, names), best_match(away, names)
+                if ch and ca and ch is not ca:
+                    return ev, st
+        return None, None
+
+    # --- JOUEURS ------------------------------------------------------------------
+    def match_players(self, lg, event_id):
+        """Stats des joueurs d'un match terminé (buts, passes, tirs, tirs cadrés), en cache compact."""
+        if not event_id:
+            return None
+        pdir = os.path.join(self.cache_dir, "players")
+        os.makedirs(pdir, exist_ok=True)
+        fn = os.path.join(pdir, f"{lg}_{event_id}.json")
+        if os.path.exists(fn):
+            with open(fn, encoding="utf-8") as f:
+                return json.load(f)
+        if self.budget <= 0:
+            return None
+        self.budget -= 1
+        d = self.get(f"/site/v2/sports/soccer/{lg}/summary?event={event_id}", ttl_hours=0, store=False)
+        if not d:
+            return None
+        comp = ((d.get("header") or {}).get("competitions") or [{}])[0]
+        completed = bool(((comp.get("status") or {}).get("type") or {}).get("completed"))
+        players, has_stats = {}, False
+        num = lambda v: None if v is None else int(float(v))
+        for r in d.get("rosters", []) or []:
+            tid = str((r.get("team") or {}).get("id"))
+            for e in r.get("roster", []) or []:
+                a = e.get("athlete") or {}
+                name = a.get("displayName") or a.get("fullName")
+                if not name:
+                    continue
+                st = {x.get("name"): x.get("value") for x in e.get("stats", []) or []}
+                has_stats = has_stats or bool(st)
+                sub = e.get("subbedIn")
+                sub = sub.get("didSub") if isinstance(sub, dict) else bool(sub)
+                played = bool(e.get("starter")) or bool(sub) or (num(st.get("appearances")) or 0) > 0
+                out_for = e.get("subbedOutFor") or {}
+                rep_name = ((out_for.get("athlete") or {}).get("displayName")) if isinstance(out_for, dict) else None
+                so = e.get("subbedOut")
+                so = so.get("didSub") if isinstance(so, dict) else bool(so)
+                players[name] = {"team": tid, "played": played, "subbed_out": bool(so or rep_name), "replaced_by": rep_name, "goals": num(st.get("totalGoals")) or 0,
+                                 "assists": num(st.get("goalAssists")) or 0,
+                                 "shots": num(st.get("totalShots")), "sot": num(st.get("shotsOnTarget"))}
+        if not has_stats:       # repli : buteurs et passeurs depuis les faits de match
+            for ke in d.get("keyEvents", []) or []:
+                if not ke.get("scoringPlay"):
+                    continue
+                parts = ke.get("participants") or []
+                for i, key in ((0, "goals"), (1, "assists")):
+                    if len(parts) > i:
+                        nm = (parts[i].get("athlete") or {}).get("displayName")
+                        if nm:
+                            pl = players.setdefault(nm, {"team": "", "played": True, "goals": 0, "assists": 0, "shots": None, "sot": None})
+                            pl[key] += 1
+        pairs = []                # buts avec leur passeur décisif (faits de match)
+        for ke in d.get("keyEvents", []) or []:
+            if ke.get("scoringPlay") and "own" not in str((ke.get("type") or {}).get("text", "")).lower():
+                pp = [(x.get("athlete") or {}).get("displayName") for x in ke.get("participants") or []]
+                if pp and pp[0]:
+                    pairs.append([pp[0], pp[1] if len(pp) > 1 else None])
+        out = {"completed": completed, "players": players, "pairs": pairs}
+        if completed and players:
+            with open(fn, "w", encoding="utf-8") as f:
+                json.dump(out, f, ensure_ascii=False)
+        return out
+
+    def team_games(self, lg, team_id, opp_id, n=10):
+        """Derniers matchs de l'équipe (+ jusqu'à 3 anciennes confrontations) avec les stats joueurs."""
+        key = (lg, team_id, opp_id)
+        if key in self._games:
+            return self._games[key]
+        ms = self.team_matches(lg, team_id)
+        pick = ms[:n] + [m for m in ms[n:] if m["opp_id"] == str(opp_id)][:3]
+        games = []
+        for i, m in enumerate(pick):
+            pl = self.match_players(lg, m.get("id"))
+            if pl and pl.get("completed"):
+                games.append({"recent": i < n, "opp": m["opp_id"], "players": pl["players"]})
+        self._games[key] = games
+        return games
+
+    def player_model(self, competition, home, away, player, stat, kmin, xg=None, avg=None):
+        """Probabilité qu'un joueur atteigne kmin (buts / buts+passes / tirs / tirs cadrés), selon sa forme."""
+        ids = self.last_ids.get((home, away))
+        if not ids:
+            return None
+        lg, hid, aid = ids
+        for side, tid, oid in (("home", hid, aid), ("away", aid, hid)):
+            games = self.team_games(lg, tid, oid)
+            names = {nm: nm for g in games for nm, pl in g["players"].items() if not pl["team"] or pl["team"] == tid}
+            hit = best_match(player, names, cutoff=0.8)
+            if hit:
+                break
+        else:
+            return None
+        def val(pl):
+            if stat == "goals": return pl["goals"]
+            if stat == "ga": return pl["goals"] + pl["assists"]
+            return pl.get(stat)
+        rec = [val(g["players"][hit]) for g in games if g["recent"] and hit in g["players"] and g["players"][hit]["played"]]
+        rec = [v for v in rec if v is not None]
+        if len(rec) < 3:
+            return None
+        r5 = rec[:5]
+        rate = 0.6 * sum(r5) / len(r5) + 0.4 * sum(rec) / len(rec)
+        h = [val(g["players"][hit]) for g in games if g["opp"] == oid and hit in g["players"] and g["players"][hit]["played"]]
+        h = [v for v in h if v is not None]
+        if len(h) >= 2:
+            rate = 0.8 * rate + 0.2 * sum(h) / len(h)
+        if xg and avg:          # le match du jour est-il plus ou moins offensif que d'habitude pour son équipe ?
+            i = 0 if side == "home" else 1
+            if avg[i]:
+                rate *= max(0.6, min(1.6, xg[i] / avg[i]))
+        lam = max(0.01, rate)
+        p = 1 - sum(math.exp(-lam) * lam ** j / math.factorial(j) for j in range(kmin))
+        unit = {"goals": "but(s)", "ga": "but(s)/passe(s) déc.", "shots": "tirs", "sot": "tirs cadrés"}[stat]
+        note = f"{hit} : {sum(rec)} {unit} sur {len(rec)} matchs joués (5 derniers : {sum(r5)})"
+        if len(h) >= 2:
+            note += f" · contre cet adversaire : {sum(h)} en {len(h)}"
+        return {"p": p, "lam": lam, "n": len(rec), "note": note, "side": side, "name": hit}
+
+    def player_result(self, competition, home, away, date_iso, players):
+        """Stats des joueurs demandés (None s'il n'a pas joué / introuvable) + leurs remplaçants."""
+        lg = league_code(competition)
+        if not lg:
+            return None
+        ev, st = self._find_event(lg, home, away, date_iso)
+        if not ev:
+            return None
+        if not st.get("completed"):
+            return {"pending": True}
+        pl = self.match_players(lg, str(ev.get("id")))
+        if not pl:
+            return None
+        allp = pl["players"]
+        names = {n: n for n in allp}
+        out, reps, hits = [], [], []
+        for want in ([players] if isinstance(players, str) else players):
+            hit = best_match(want, names, cutoff=0.8)
+            hits.append(hit)
+            p = allp[hit] if hit and allp[hit]["played"] else None
+            out.append(p)
+            r = p and p.get("replaced_by") and best_match(p["replaced_by"], names, cutoff=0.8)
+            reps.append(allp[r] if r else None)
+        pair_hit = False
+        if len(hits) == 2 and all(hits):
+            for sc, asst in pl.get("pairs", []):
+                if sc and asst and best_match(sc, {hits[0]: 1}, cutoff=0.8) and best_match(asst, {hits[1]: 1}, cutoff=0.8):
+                    pair_hit = True
+        return {"players": out, "replacements": reps, "pair_hit": pair_hit}
 
     def football_result(self, competition, home, away, date_iso):
         lg = league_code(competition)
