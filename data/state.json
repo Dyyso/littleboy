@@ -26,7 +26,8 @@
      "result": false,
      "score": "1-2",
      "evo": "modifié",
-     "prev": "Gamba Osaka ne perd pas ou perd de 2 buts ou moins"
+     "prev": "Gamba Osaka ne perd pas ou perd de 2 buts ou moins",
+     "lg": "jpn.1"
     },
     {
      "event_id": "bc-1275216741281792",
@@ -49,7 +50,8 @@
      "result": false,
      "score": "0-0",
      "evo": "modifié",
-     "prev": "Naples ne perd pas ou perd de 1 but ou moins"
+     "prev": "Naples ne perd pas ou perd de 1 but ou moins",
+     "lg": "ita.1"
     },
     {
      "event_id": "bc-1274385995403264",
@@ -73,7 +75,8 @@
      "why": "Hull 12e vs Crystal Palace 20e · forme 5/15 vs 0/15 · Crystal Palace : 5 défaites de suite · écart moyen en défaite 2.6 · proba 86 % · cote sous-estimée (Betclic 73 %) · historique compatible : Hull City 11/11, Crystal Palace 12/15",
      "result": true,
      "score": "2-3",
-     "evo": "ajouté"
+     "evo": "ajouté",
+     "lg": "eng.1"
     },
     {
      "event_id": "bc-1274385966051330",
@@ -105,7 +108,8 @@
       "id": "401878753",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "eng.1"
     },
     {
      "event_id": "bc-1275137188966400",
@@ -130,7 +134,8 @@
      "result": true,
      "score": "0-4",
      "evo": "modifié",
-     "prev": "Augsbourg ne perd pas ou perd de 3 buts ou moins"
+     "prev": "Augsbourg ne perd pas ou perd de 3 buts ou moins",
+     "lg": "ger.1"
     },
     {
      "event_id": "bc-1275596779827202",
@@ -160,7 +165,8 @@
       "id": "401882795",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "esp.1"
     },
     {
      "event_id": "bc-1275399142117376",
@@ -191,7 +197,8 @@
       "id": "401875533",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "ned.1"
     }
    ],
    "odds": 3.74,
@@ -226,7 +233,8 @@
      "result": true,
      "score": "1-2",
      "evo": "modifié",
-     "prev": "Kawasaki Frontale ou nul (VN)"
+     "prev": "Kawasaki Frontale ou nul (VN)",
+     "lg": "jpn.1"
     },
     {
      "event_id": "bc-1275216741281792",
@@ -249,7 +257,8 @@
      "result": false,
      "score": "0-0",
      "evo": "modifié",
-     "prev": "Plus de 1.5 buts"
+     "prev": "Plus de 1.5 buts",
+     "lg": "ita.1"
     },
     {
      "event_id": "bc-1274385995403264",
@@ -274,7 +283,8 @@
      "result": true,
      "score": "2-3",
      "evo": "modifié",
-     "prev": "Hull ne perd pas ou perd de 1 but ou moins"
+     "prev": "Hull ne perd pas ou perd de 1 but ou moins",
+     "lg": "eng.1"
     },
     {
      "event_id": "bc-1274385966051330",
@@ -305,7 +315,8 @@
       "id": "401878753",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "eng.1"
     },
     {
      "event_id": "bc-1275137188966400",
@@ -328,7 +339,8 @@
      "result": false,
      "score": "0-4",
      "evo": "modifié",
-     "prev": "Augsbourg ne perd pas ou perd de 2 buts ou moins"
+     "prev": "Augsbourg ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ger.1"
     },
     {
      "event_id": "bc-1275596779827202",
@@ -357,7 +369,8 @@
       "id": "401882795",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "esp.1"
     },
     {
      "event_id": "bc-1275399142117376",
@@ -386,7 +399,8 @@
       "id": "401875533",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "ned.1"
     }
    ],
    "odds": 19.32,
@@ -422,7 +436,8 @@
      "why": "Istanbul Basaksehir 7e vs Eyupspor 18e · forme 12/15 vs 0/15 · Eyupspor : 9 défaites de suite · écart moyen en défaite 2.56 · 2 confrontations · proba 58 % · cote sous-estimée (Betclic 46 %)",
      "result": false,
      "score": "1-5",
-     "surprise": true
+     "surprise": true,
+     "lg": "tur.1"
     },
     {
      "event_id": "bc-1287987187978241",
@@ -444,7 +459,9 @@
      "why": "Fenerbahçe 6e vs BB Erzurumspor 12e · forme 7/15 vs 6/15 · BB Erzurumspor : 3 défaites de suite · écart moyen en défaite 2.33 · proba 55 %",
      "result": null,
      "score": "",
-     "surprise": false
+     "surprise": false,
+     "warned": true,
+     "lg": "tur.1"
     },
     {
      "event_id": "bc-1274386178912256",
@@ -466,7 +483,8 @@
      "why": "Tottenham 10e vs Sunderland 18e · forme 12/15 vs 5/15 · écart moyen en défaite 1.83 · proba 56 % · cote sous-estimée (Betclic 48 %)",
      "result": true,
      "score": "0-2",
-     "surprise": true
+     "surprise": true,
+     "lg": "eng.1"
     }
    ],
    "status": "pending",
@@ -497,7 +515,8 @@
      "kind": "small_cap",
      "why": "Kawasaki Frontale 6e vs Gamba Osaka 19e · forme 9/15 vs 5/15 · Gamba Osaka : 2 défaites de suite · écart moyen en défaite 1.44 · 2 confrontations · proba 94 % · cote sous-estimée (Betclic 87 %) · historique compatible : Gamba Osaka 15/15, Kawasaki Frontale 15/15",
      "result": true,
-     "score": "1-2"
+     "score": "1-2",
+     "lg": "jpn.1"
     },
     {
      "event_id": "bc-1275216741281792",
@@ -520,7 +539,8 @@
      "kind": "big_not_lose_by",
      "why": "Naples 9e vs Sassuolo 17e · forme 8/15 vs 0/15 · Sassuolo : 6 défaites de suite · écart moyen en défaite 2.12 · proba 95 % · historique compatible : Napoli 14/15, Sassuolo 12/12",
      "result": true,
-     "score": "0-0"
+     "score": "0-0",
+     "lg": "ita.1"
     },
     {
      "event_id": "bc-1274385966051330",
@@ -550,7 +570,8 @@
       "id": "401878753",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "eng.1"
     },
     {
      "event_id": "bc-1275137188966400",
@@ -573,7 +594,8 @@
      "kind": "small_cap",
      "why": "Hoffenheim 15e vs Augsbourg 14e · forme 7/15 vs 7/15 · proba 92 %",
      "result": true,
-     "score": "0-4"
+     "score": "0-4",
+     "lg": "ger.1"
     },
     {
      "event_id": "bc-1275596779827202",
@@ -602,7 +624,8 @@
       "id": "401882795",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "esp.1"
     },
     {
      "event_id": "bc-1275399142117376",
@@ -631,7 +654,8 @@
       "id": "401875533",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "ned.1"
     }
    ],
    "odds": 1.54,
@@ -665,7 +689,8 @@
      "kind": "small_cap",
      "why": "Kawasaki Frontale 6e vs Gamba Osaka 19e · forme 9/15 vs 5/15 · Gamba Osaka : 2 défaites de suite · écart moyen en défaite 1.44 · 2 confrontations · proba 94 % · cote sous-estimée (Betclic 87 %) · historique compatible : Gamba Osaka 15/15, Kawasaki Frontale 15/15",
      "result": true,
-     "score": "1-2"
+     "score": "1-2",
+     "lg": "jpn.1"
     },
     {
      "event_id": "bc-1289421352615936",
@@ -688,7 +713,8 @@
      "kind": "small_cap",
      "why": "Nagoya Grampus 12e vs Avispa Fukuoka 20e · forme 5/15 vs 1/15 · Avispa Fukuoka : 2 défaites de suite · écart moyen en défaite 1.38 · 4 confrontations · proba 91 % · historique compatible : Avispa Fukuoka 13/15, Nagoya Grampus 15/15",
      "result": true,
-     "score": "1-0"
+     "score": "1-0",
+     "lg": "jpn.1"
     },
     {
      "event_id": "bc-1275216741281792",
@@ -711,7 +737,8 @@
      "kind": "big_not_lose_by",
      "why": "Naples 9e vs Sassuolo 17e · forme 8/15 vs 0/15 · Sassuolo : 6 défaites de suite · écart moyen en défaite 2.12 · proba 95 % · historique compatible : Napoli 14/15, Sassuolo 12/12",
      "result": true,
-     "score": "0-0"
+     "score": "0-0",
+     "lg": "ita.1"
     },
     {
      "event_id": "bc-1274385966051330",
@@ -741,7 +768,8 @@
       "id": "401878753",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "eng.1"
     },
     {
      "event_id": "bc-1275137188966400",
@@ -764,7 +792,8 @@
      "kind": "small_cap",
      "why": "Hoffenheim 15e vs Augsbourg 14e · forme 7/15 vs 7/15 · proba 92 %",
      "result": true,
-     "score": "0-4"
+     "score": "0-4",
+     "lg": "ger.1"
     },
     {
      "event_id": "bc-1275216688857088",
@@ -794,7 +823,8 @@
       "id": "401874769",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "ita.1"
     },
     {
      "event_id": "bc-1275596779827202",
@@ -823,7 +853,8 @@
       "id": "401882795",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "esp.1"
     },
     {
      "event_id": "bc-1275399142117376",
@@ -852,7 +883,8 @@
       "id": "401875533",
       "swap": false,
       "day": "20261129"
-     }
+     },
+     "lg": "ned.1"
     },
     {
      "event_id": "bc-1288735135113216",
@@ -881,7 +913,8 @@
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "lg": "tur.1"
     },
     {
      "event_id": "bc-1293215187632128",
@@ -904,7 +937,8 @@
      "kind": "small_cap",
      "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : Gaziantep FK 14/15, Konyaspor 15/15",
      "result": null,
-     "score": ""
+     "score": "",
+     "lg": "tur.1"
     }
    ],
    "odds": 2.06,
@@ -943,12 +977,7 @@
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 87 %) · historique compatible : Trabzonspor 15/15, Goztepe 13/15",
      "result": null,
      "score": "",
-     "espn": {
-      "lg": "tur.1",
-      "id": "401888239",
-      "swap": false,
-      "day": "20261130"
-     }
+     "lg": "tur.1"
     }
    ],
    "odds": 1.08,
@@ -956,7 +985,7 @@
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T19:28:27.689218+00:00"
+   "created": "2026-11-29T19:34:50.019921+00:00"
   },
   "2026-11-30-semi": {
    "cat": "semi",
@@ -983,12 +1012,7 @@
      "score": "",
      "evo": "modifié",
      "prev": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
-     "espn": {
-      "lg": "tur.1",
-      "id": "401888239",
-      "swap": false,
-      "day": "20261130"
-     }
+     "lg": "tur.1"
     }
    ],
    "odds": 1.16,
@@ -997,10 +1021,11 @@
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T19:28:27.689218+00:00"
+   "created": "2026-11-29T19:34:50.019921+00:00"
   }
  },
  "log": [
+  "Résultat introuvable chez ESPN : Fenerbahçe – BB Erzurumspor (Turquie Super Lig • J13)",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
@@ -1026,5 +1051,5 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-11-29T19:28:27.689218+00:00"
+ "last_run": "2026-11-29T19:34:50.019921+00:00"
 }
