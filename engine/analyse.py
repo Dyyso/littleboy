@@ -1,0 +1,217 @@
+"""
+Analyse d'un match : probabilité de chaque pari proposé par Betclic.
+Applique la logique d'Emmanuel :
+  - foot : priorité aux grosses équipes face à une équipe inférieure sur le papier ;
+           VN seulement si la grosse équipe est en bonne dynamique ET l'adversaire est
+           dans le bas du classement avec une série de défaites ;
+           sinon « ne perd pas par plus de N buts » / écarts selon la forme et l'écart moyen.
+  - tennis : « gagne au moins un set » du gros joueur (classement, écart, forme, face-à-face,
+             défaite récente en 2 sets contre un joueur loin au classement).
+"""
+from . import football as F
+from . import tennis as T
+from .markets import parse
+
+THRESH = {"safe": 0.86, "semi": 0.72, "hard": 0.55}
+MIN_ODDS = {"safe": 1.08, "semi": 1.15, "hard": 1.30}
+
+
+def fit_lambdas(p1, px, p2, pover=None):
+    """Buts attendus qui reproduisent les probabilités du marché 1N2 (+ plus/moins 2,5)."""
+    def err(lh, la):
+        m = F.score_matrix(lh, la)
+        q1 = F.prob({"k": "diff", "side": "home", "min": 1}, m)
+        qx = F.prob({"k": "diff", "side": "home", "min": 0, "max": 0}, m)
+        e = (q1 - p1) ** 2 + (qx - px) ** 2 + ((1 - q1 - qx) - p2) ** 2
+        if pover is not None:
+            e += (F.prob({"k": "total", "over": 2.5}, m) - pover) ** 2
+        return e
+    best = (9, 1.3, 1.1)
+    for lh in [x / 10 for x in range(2, 41, 2)]:
+        for la in [x / 10 for x in range(2, 41, 2)]:
+            e = err(lh, la)
+            if e < best[0]:
+                best = (e, lh, la)
+    _, bh, ba = best
+    for lh in [bh + x / 50 for x in range(-10, 11)]:
+        for la in [ba + x / 50 for x in range(-10, 11)]:
+            if lh > 0.05 and la > 0.05:
+                e = err(lh, la)
+                if e < best[0]:
+                    best = (e, lh, la)
+    return best[1], best[2]
+
+
+def _devig(odds_list):
+    s = sum(1 / o for o in odds_list)
+    return [(1 / o) / s for o in odds_list]
+
+
+def analyse_football(ev, stats):
+    home, away = ev["home"], ev["away"]
+    sels = []
+    for mk in ev.get("markets", []):
+        for s in mk.get("selections", []):
+            try:
+                odds = float(s["odds"])
+            except (TypeError, ValueError, KeyError):
+                continue
+            if odds <= 1.0:
+                continue
+            cond, label = parse("football", mk["name"], s["name"], home, away)
+            if cond:
+                sels.append({"cond": cond, "label": label, "odds": odds, "market": mk["name"]})
+    if not sels:
+        return None
+
+    # marché 1N2 -> score attendu implicite
+    def find(c):
+        return next((x["odds"] for x in sels if x["cond"] == c), None)
+    o1 = find({"k": "diff", "side": "home", "min": 1, "max": None})
+    ox = find({"k": "diff", "side": "home", "min": 0, "max": 0})
+    o2 = find({"k": "diff", "side": "away", "min": 1, "max": None})
+    oo = find({"k": "total", "over": 2.5}); ou = find({"k": "total", "under": 2.5})
+    if not (o1 and ox and o2):
+        return None
+    p1, px, p2 = _devig([o1, ox, o2])
+    pover = _devig([oo, ou])[0] if oo and ou else None
+    mlh, mla = fit_lambdas(p1, px, p2, pover)
+    market_m = F.score_matrix(mlh, mla)
+
+    # modèle statistique
+    th = ta = None; h2h = None; status = "cotes seules"
+    if stats:
+        try:
+            th, ta, h2h, status = stats.football_context(ev.get("competition", ""), home, away)
+        except Exception as e:     # une source en panne ne bloque pas l'analyse
+            status = f"stats indisponibles ({e})"
+    xg = F.expected_goals(th, ta, h2h=h2h) if th and ta else None
+    if xg:
+        w = 0.45 if (len(th.recent) >= 5 and len(ta.recent) >= 5) else 0.30
+        model_m = F.score_matrix(*xg)
+        mat = [[w * model_m[i][j] + (1 - w) * market_m[i][j] for j in range(F.MAXG + 1)] for i in range(F.MAXG + 1)]
+        status = "stats + cotes"
+    else:
+        w = 0.0
+        mat = market_m
+
+    pw = {"home": F.prob({"k": "diff", "side": "home", "min": 1}, mat),
+          "away": F.prob({"k": "diff", "side": "away", "min": 1}, mat)}
+    big = "home" if pw["home"] >= pw["away"] else "away"
+    small = "away" if big == "home" else "home"
+    tb, ts = (th, ta) if big == "home" else (ta, th)
+
+    # --- critères « grosse équipe » -------------------------------------------------
+    info = {"big": ev[big], "small": ev[small], "status": status, "weight_stats": w,
+            "xg": [round(mlh, 2), round(mla, 2)] if not xg else [round(x, 2) for x in xg]}
+    big_ok, vn_ok = pw[big] >= 0.55, False
+    if tb and ts and tb.relative_rank is not None and ts.relative_rank is not None:
+        big_ok = big_ok and tb.relative_rank <= 0.35 and (ts.rank - tb.rank) >= 5
+        good_form = F.form_points(tb.recent[:5]) >= 10
+        opp_low = ts.relative_rank >= 0.6
+        opp_bad = F.losing_streak(ts.recent) >= 2 or sum(1 for gf, ga in ts.recent[:4] if gf < ga) >= 3
+        vn_ok = big_ok and good_form and opp_low and opp_bad
+        info.update({"rank_big": tb.rank, "rank_small": ts.rank, "teams": tb.n_teams,
+                     "form_big": F.form_points(tb.recent[:5]), "form_small": F.form_points(ts.recent[:5]),
+                     "streak_small": F.losing_streak(ts.recent),
+                     "avg_defeat_small": round(F.avg_defeat_margin(ts.recent), 2),
+                     "h2h": h2h[:6] if h2h else []})
+    else:
+        vn_ok = big_ok and pw[big] >= 0.68     # pas de classement : on se fie au marché
+    info.update({"big_ok": big_ok, "vn_ok": vn_ok})
+
+    out = []
+    for s in sels:
+        c = s["cond"]
+        p = F.prob(c, mat)
+        kind = "other"
+        if c["k"] == "diff":
+            if c["side"] == big and c.get("min") == 0 and c.get("max") is None:
+                kind = "vn"
+            elif c["side"] == big and c.get("min") is not None and c["min"] < 0 and c.get("max") is None:
+                kind = "big_not_lose_by"
+            elif c["side"] == small:
+                kind = "small_margin"
+            elif c["side"] == big and c.get("min", 0) >= 1:
+                kind = "big_win"
+        cats = []
+        if big_ok and (kind in ("big_not_lose_by", "small_margin") or (kind == "vn" and vn_ok)):
+            cats.append("safe")
+        if kind != "other" or c["k"] in ("total", "btts"):
+            cats += ["semi", "hard"]
+        out.append({**s, "p": round(p, 4), "kind": kind, "cats": cats,
+                    "p_market": round(F.prob(c, market_m), 4)})
+    return {"selections": out, "info": info}
+
+
+def analyse_tennis(ev, stats, today):
+    home, away = ev["home"], ev["away"]
+    sels = []
+    for mk in ev.get("markets", []):
+        for s in mk.get("selections", []):
+            try:
+                odds = float(s["odds"])
+            except (TypeError, ValueError, KeyError):
+                continue
+            cond, label = parse("tennis", mk["name"], s["name"], home, away)
+            if cond and odds > 1.0:
+                sels.append({"cond": cond, "label": label, "odds": odds, "market": mk["name"]})
+    wh = next((x["odds"] for x in sels if x["cond"] == {"k": "win", "side": "home"}), None)
+    wa = next((x["odds"] for x in sels if x["cond"] == {"k": "win", "side": "away"}), None)
+    if not (wh and wa):
+        return None
+    pm = _devig([wh, wa])[0]
+    a = b = h2h = None; status = "cotes seules"
+    if stats:
+        try:
+            a, b, h2h, status = stats.tennis_context(ev.get("competition", ""), home, away, today)
+        except Exception as e:
+            status = f"stats indisponibles ({e})"
+    pmod = T.model_win_prob(a, b, h2h) if a and b else None
+    w = 0.4 if pmod is not None else 0.0
+    p_home = w * (pmod or 0) + (1 - w) * pm
+    tour = "atp" if "atp" in (ev.get("competition", "").lower()) else "wta"
+    bo = T.best_of(ev.get("competition", ""), tour)
+    pwin = {"home": p_home, "away": 1 - p_home}
+    big = "home" if p_home >= 0.5 else "away"
+    pb, ps = (a, b) if big == "home" else (b, a)
+    info = {"big": ev[big], "small": ev["away" if big == "home" else "home"], "status": status if pmod is None else "stats + cotes",
+            "best_of": bo, "weight_stats": w}
+    big_ok = pwin[big] >= 0.62
+    if pb and ps and pb.rank and ps.rank:
+        info.update({"rank_big": pb.rank, "rank_small": ps.rank,
+                     "form_big": pb.form(), "form_small": ps.form(), "bad_loss_big": pb.bad_loss(),
+                     "h2h": h2h[:5] if h2h else []})
+        big_ok = big_ok and (ps.rank >= pb.rank * 1.8 or ps.rank - pb.rank >= 25) and not pb.bad_loss()
+    info["big_ok"] = big_ok
+    out = []
+    for s in sels:
+        c = s["cond"]
+        if c["k"] == "win":
+            p = pwin[c["side"]]; pmk = pm if c["side"] == "home" else 1 - pm
+        else:
+            p = T.p_at_least_one_set(pwin[c["side"]], bo)
+            pmk = T.p_at_least_one_set(pm if c["side"] == "home" else 1 - pm, bo)
+        kind = "set" if c["k"] == "sets_min" else "win"
+        cats = []
+        if c["side"] == big and big_ok and kind == "set":
+            cats.append("safe")
+        if c["side"] == big:
+            cats += ["semi", "hard"]
+        else:
+            cats += ["hard"]
+        out.append({**s, "p": round(p, 4), "kind": kind, "cats": cats, "p_market": round(pmk, 4)})
+    return {"selections": out, "info": info}
+
+
+def best_pick(analysis, cat):
+    """Pari le plus éloigné de 1,01 qui reste au-dessus du seuil de sûreté de la catégorie."""
+    ok = [s for s in analysis["selections"]
+          if cat in s["cats"] and s["p"] >= THRESH[cat] and s["odds"] >= MIN_ODDS[cat]]
+    if not ok:
+        return None
+    if cat == "safe":
+        return max(ok, key=lambda s: (s["odds"], s["p"]))
+    if cat == "semi":
+        return max(ok, key=lambda s: s["odds"] * s["p"] ** 2)
+    return max(ok, key=lambda s: s["odds"] * s["p"])

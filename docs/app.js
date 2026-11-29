@@ -1,0 +1,139 @@
+// LittleBoy – appli mobile (lit data.json produit chaque jour par le moteur)
+const $ = (s) => document.querySelector(s);
+const view = $("#view");
+let DATA = null, VIEW = "today", DAY = null, FILTER = "all";
+
+const CAT = { safe: "Safe", semi: "Semi-safe", hard: "Hard", long: "Long safe", shot: "Gros coups" };
+const COL = { safe: "var(--safe)", semi: "var(--semi)", hard: "var(--hard)", long: "var(--long)", shot: "var(--shot)" };
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = (n, d = 2) => (n == null ? "–" : Number(n).toFixed(d).replace(".", ","));
+const dayLabel = (iso) => {
+  const t = DATA.today, d = new Date(iso + "T12:00:00Z");
+  const diff = Math.round((d - new Date(t + "T12:00:00Z")) / 864e5);
+  if (diff === 0) return "Aujourd'hui";
+  if (diff === 1) return "Demain";
+  if (diff === -1) return "Hier";
+  return d.toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" });
+};
+const time = (iso) => new Date(iso).toLocaleString("fr-FR", { weekday: "short", hour: "2-digit", minute: "2-digit" });
+
+function status(c) {
+  if (c.single) return "";
+  const m = { won: ["won", "Gagné ✓"], lost: ["lost", "Perdu ✗"], pending: ["pending", "En cours"], void: ["pending", "Annulé"] }[c.status] || ["pending", c.status];
+  return `<span class="st ${m[0]}">${m[1]}</span>`;
+}
+function legHTML(l) {
+  const r = l.result === true ? `<span class="r ok">✓ ${esc(l.score)}</span>` : l.result === false ? `<span class="r ko">✗ ${esc(l.score)}</span>`
+    : l.result === "void" ? `<span class="r v">– ${esc(l.score)}</span>` : "";
+  const sp = l.sport === "tennis" ? "🎾" : "⚽";
+  return `<div class="leg" onclick="this.classList.toggle('open')">
+    <div class="m"><span class="sport">${sp}</span>${esc(l.competition)} · ${time(l.start)}</div>
+    <div class="teams">${esc(l.home)} – ${esc(l.away)}</div>
+    <div class="bet">${esc(l.label)} ${r}</div>
+    <div class="odd">${fmt(l.odds)}<small>${Math.round(l.p * 100)} %</small></div>
+    <div class="why">${esc(l.why)}</div></div>`;
+}
+function couponHTML(c) {
+  const tot = c.single ? `<div class="tot"><small>${c.legs.length} pari(s) simple(s)</small></div>`
+    : `<div class="tot"><b>${fmt(c.odds)}</b><small>proba ${Math.round(c.p * 100)} % · ${c.legs.length} matchs</small></div>`;
+  const win = c.window ? `<div class="m" style="padding:8px 14px 0;color:var(--mut);font-size:12px">Du ${dayLabel(c.window[0])} au ${dayLabel(c.window[1])}</div>` : "";
+  return `<div class="coupon"><div class="ch"><span class="tag t-${c.cat}">${CAT[c.cat]}</span>${status(c)}${tot}</div>${win}
+    ${c.legs.map(legHTML).join("")}</div>`;
+}
+
+function warnings() {
+  const d = DATA.diag || {};
+  let w = "";
+  if (d.last_odds) {
+    const h = (Date.now() - new Date(d.last_odds)) / 36e5;
+    if (h > 20) w += `<div class="warn">Dernier envoi de cotes il y a ${Math.round(h)} h : ouvre Betclic dans Edge pour mettre à jour les coupons.</div>`;
+  } else {
+    w += `<div class="warn">Aucune cote reçue pour l'instant : ouvre Betclic dans Edge avec l'extension LittleBoy.</div>`;
+  }
+  return w;
+}
+
+function renderToday() {
+  const byDay = {};
+  for (const c of DATA.coupons) if (["safe", "semi", "hard", "shot"].includes(c.cat)) (byDay[c.date] = byDay[c.date] || []).push(c);
+  const all = Object.keys(byDay).sort();
+  let days = all.filter((d) => d >= DATA.today);
+  if (all.includes(DATA.today) || !days.length) days = [...new Set([...all.filter((d) => d < DATA.today).slice(-1), ...days])];
+  days = days.slice(0, 4);
+  if (!DAY || !byDay[DAY]) DAY = days.includes(DATA.today) ? DATA.today : days[0];
+  let h = warnings();
+  if (!days.length) return (view.innerHTML = h + `<div class="empty" style="margin-top:14px">Pas encore de coupon.<br>Ils apparaîtront après le premier envoi de cotes depuis Betclic.</div>`);
+  h += `<div class="days">${days.map((d) => `<button class="${d === DAY ? "on" : ""}" onclick="DAY='${d}';render()">${dayLabel(d)}</button>`).join("")}</div>`;
+  const list = byDay[DAY] || [];
+  for (const cat of ["safe", "semi", "hard"]) {
+    const c = list.find((x) => x.cat === cat);
+    h += `<h2 style="color:${COL[cat]}">${CAT[cat]}</h2>` + (c ? couponHTML(c) : `<div class="empty">Pas de coupon ${CAT[cat]} : pas assez de matchs qui respectent les critères.</div>`);
+  }
+  const s = list.find((x) => x.cat === "shot");
+  if (s) h += `<h2 style="color:${COL.shot}">🔥 Gros coups à tenter</h2>` + couponHTML(s);
+  view.innerHTML = h;
+}
+
+function renderWeek() {
+  const ws = DATA.coupons.filter((c) => c.cat === "long");
+  view.innerHTML = `<h2 style="color:${COL.long}">Long safe de la semaine</h2>` +
+    (ws.length ? ws.slice(0, 6).map(couponHTML).join("") : `<div class="empty">Le long safe se construit dès que les cotes du week-end sont disponibles.</div>`);
+}
+
+function renderHist() {
+  const cats = ["all", "safe", "semi", "hard", "long", "shot"];
+  const past = DATA.coupons.filter((c) => (c.status !== "pending" || c.single) && (FILTER === "all" || c.cat === FILTER) && (c.date < DATA.today || c.status !== "pending"));
+  let h = `<div class="filters">${cats.map((c) => `<button class="${c === FILTER ? "on" : ""}" onclick="FILTER='${c}';render()">${c === "all" ? "Tous" : CAT[c]}</button>`).join("")}</div>`;
+  if (!past.length) h += `<div class="empty">Aucun coupon terminé pour l'instant.</div>`;
+  let last = "";
+  for (const c of past.slice(0, 80)) {
+    if (c.date !== last) { h += `<h2>${dayLabel(c.date)}</h2>`; last = c.date; }
+    h += couponHTML(c);
+  }
+  view.innerHTML = h;
+}
+
+function renderStats() {
+  const S = DATA.stats || {};
+  let h = `<h2>Taux de réussite depuis le début</h2><div class="grid">`;
+  for (const cat of ["safe", "semi", "hard", "long"]) {
+    const s = S[cat] || {};
+    h += `<div class="stat"><div class="lab" style="color:${COL[cat]};font-weight:700">${CAT[cat]}</div>
+      <div class="big">${s.rate == null ? "–" : s.rate + " %"}</div>
+      <div class="bar"><i style="width:${s.rate || 0}%;background:${COL[cat]}"></i></div>
+      <div class="lab">${s.won || 0} gagnés / ${s.played || 0} coupons</div>
+      <div class="lab">Matchs : ${s.legs_rate == null ? "–" : s.legs_rate + " %"} (${s.legs_won || 0}/${s.legs || 0})</div>
+      <div class="lab">Rentabilité : ${s.roi == null ? "–" : (s.roi > 0 ? "+" : "") + s.roi + " %"}</div></div>`;
+  }
+  const g = S.shot || {};
+  h += `<div class="stat" style="grid-column:1/3"><div class="lab" style="color:${COL.shot};font-weight:700">Gros coups</div>
+    <div class="big">${g.rate == null ? "–" : g.rate + " %"}</div><div class="bar"><i style="width:${g.rate || 0}%;background:${COL.shot}"></i></div>
+    <div class="lab">${g.won || 0} réussis / ${g.played || 0} tentés</div></div></div>`;
+  const d = DATA.diag || {};
+  h += `<h2>État du moteur</h2><div class="diag">Mise à jour : ${new Date(DATA.generated).toLocaleString("fr-FR")}<br>
+    Dernières cotes Betclic : ${d.last_odds ? new Date(d.last_odds).toLocaleString("fr-FR") : "aucune"}<br>
+    Matchs reçus : ${d.events_received ?? 0} · à venir suivis : ${d.events_upcoming ?? 0} · analysés : ${d.analysed ?? 0} (avec stats : ${d.with_stats ?? 0})<br>
+    Paris réglés lors de la dernière mise à jour : ${d.settled ?? 0}${d.stats_errors ? `<br>⚠ ${d.stats_errors} erreur(s) de la source de stats` : ""}</div>
+    <div class="resp">La rentabilité est calculée pour une mise de 1 par coupon. Aucun pronostic n'est garanti : ne mise que ce que tu peux te permettre de perdre.</div>`;
+  view.innerHTML = h;
+}
+
+function render() {
+  document.querySelectorAll("nav button").forEach((b) => b.classList.toggle("on", b.dataset.v === VIEW));
+  ({ today: renderToday, week: renderWeek, hist: renderHist, stats: renderStats })[VIEW]();
+}
+document.querySelectorAll("nav button").forEach((b) => b.onclick = () => { VIEW = b.dataset.v; render(); scrollTo(0, 0); });
+
+async function load() {
+  try {
+    const r = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
+    DATA = await r.json();
+    $("#upd").innerHTML = "Mis à jour<br>" + new Date(DATA.generated).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+    render();
+  } catch (e) {
+    view.innerHTML = `<div class="empty" style="margin-top:20px">Impossible de charger les coupons (connexion ?).</div>`;
+  }
+}
+load();
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
