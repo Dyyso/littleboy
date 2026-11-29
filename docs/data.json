@@ -1,1 +1,64 @@
-{"generated": "2026-11-29T01:10:16.356657+00:00", "today": "2026-11-29", "coupons": [], "stats": {}, "diag": {}, "log": []}
+{
+ "generated": "2026-11-29T01:44:57.341841+00:00",
+ "today": "2026-11-29",
+ "coupons": [],
+ "stats": {
+  "safe": {
+   "played": 0,
+   "won": 0,
+   "rate": null,
+   "legs": 0,
+   "legs_won": 0,
+   "legs_rate": null,
+   "roi": null,
+   "pending": 0
+  },
+  "semi": {
+   "played": 0,
+   "won": 0,
+   "rate": null,
+   "legs": 0,
+   "legs_won": 0,
+   "legs_rate": null,
+   "roi": null,
+   "pending": 0
+  },
+  "hard": {
+   "played": 0,
+   "won": 0,
+   "rate": null,
+   "legs": 0,
+   "legs_won": 0,
+   "legs_rate": null,
+   "roi": null,
+   "pending": 0
+  },
+  "long": {
+   "played": 0,
+   "won": 0,
+   "rate": null,
+   "legs": 0,
+   "legs_won": 0,
+   "legs_rate": null,
+   "roi": null,
+   "pending": 0
+  },
+  "shot": {
+   "played": 0,
+   "won": 0,
+   "rate": null,
+   "pending": 0
+  }
+ },
+ "diag": {
+  "events_received": 0,
+  "events_upcoming": 0,
+  "analysed": 0,
+  "with_stats": 0,
+  "stats_calls": 0,
+  "stats_errors": 0,
+  "settled": 0,
+  "last_odds": ""
+ },
+ "log": []
+}
