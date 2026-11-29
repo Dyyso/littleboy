@@ -179,7 +179,7 @@
    "id": "2026-11-29-semi",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:43:19.268436+00:00"
+   "created": "2026-11-29T03:44:16.387494+00:00"
   },
   "2026-11-29-hard": {
    "cat": "hard",
@@ -354,13 +354,57 @@
    "id": "2026-11-29-hard",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:43:19.268436+00:00"
+   "created": "2026-11-29T03:44:16.387494+00:00"
   },
   "2026-11-29-shots": {
    "id": "2026-11-29-shots",
    "cat": "shot",
    "date": "2026-11-29",
    "legs": [
+    {
+     "event_id": "bc-1287873935474688",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J13",
+     "start": "2026-11-29T13:00:00.000Z",
+     "home": "Eyupspor",
+     "away": "Istanbul Basaksehir",
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent ou + de 2,5 buts dans le match (t. rég)",
+     "odds": 3.0,
+     "p": 0.5802,
+     "p_market": 0.4628,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "why": "Istanbul Basaksehir 7e vs Eyupspor 18e · forme 12/15 vs 0/15 · Eyupspor : 9 défaites de suite · écart moyen en défaite 2.56 · 2 confrontations · proba 58 % · cote sous-estimée (Betclic 46 %)",
+     "result": null,
+     "score": "",
+     "surprise": true
+    },
+    {
+     "event_id": "bc-1287987187978241",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J13",
+     "start": "2026-11-29T16:00:00.000Z",
+     "home": "Fenerbahçe",
+     "away": "BB Erzurumspor",
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent ou + de 2,5 buts dans le match (t. rég)",
+     "odds": 2.9,
+     "p": 0.5464,
+     "p_market": 0.533,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "why": "Fenerbahçe 6e vs BB Erzurumspor 12e · forme 7/15 vs 6/15 · BB Erzurumspor : 3 défaites de suite · écart moyen en défaite 2.33 · proba 55 %",
+     "result": null,
+     "score": "",
+     "surprise": false
+    },
     {
      "event_id": "bc-1274386178912256",
      "sport": "football",
@@ -382,54 +426,10 @@
      "result": null,
      "score": "",
      "surprise": true
-    },
-    {
-     "event_id": "bc-1289459090857984",
-     "sport": "football",
-     "competition": "Japon J-League • J17",
-     "start": "2026-11-29T07:00:00.000Z",
-     "home": "Machida Zelvia",
-     "away": "Tokyo Verdy",
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent ou + de 2,5 buts dans le match (t. rég)",
-     "odds": 2.05,
-     "p": 0.6676,
-     "p_market": 0.5666,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "why": "Machida Zelvia 4e vs Tokyo Verdy 16e · forme 7/15 vs 10/15 · Tokyo Verdy : 1 défaites de suite · écart moyen en défaite 2.56 · 4 confrontations · proba 67 % · cote sous-estimée (Betclic 57 %)",
-     "result": null,
-     "score": "",
-     "surprise": true
-    },
-    {
-     "event_id": "bc-1289383585005568",
-     "sport": "football",
-     "competition": "Japon J-League • J17",
-     "start": "2026-11-29T05:00:00.000Z",
-     "home": "Yokohama Marinos",
-     "away": "FC Tokyo",
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent ou + de 2,5 buts dans le match (t. rég)",
-     "odds": 2.7,
-     "p": 0.5061,
-     "p_market": 0.4523,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "why": "FC Tokyo 1e vs Yokohama Marinos 7e · forme 13/15 vs 9/15 · écart moyen en défaite 1.0 · 4 confrontations · proba 51 % · cote sous-estimée (Betclic 45 %)",
-     "result": null,
-     "score": "",
-     "surprise": true
     }
    ],
    "status": "pending",
-   "created": "2026-11-29T03:43:19.268436+00:00",
+   "created": "2026-11-29T03:44:16.387494+00:00",
    "single": true
   },
   "2026-11-29-safe": {
@@ -579,7 +579,7 @@
    "id": "2026-11-29-safe",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:43:19.268436+00:00"
+   "created": "2026-11-29T03:44:16.387494+00:00"
   },
   "week-2026-11-27": {
    "cat": "long",
@@ -631,29 +631,6 @@
      "score": ""
     },
     {
-     "event_id": "bc-1275598065373184",
-     "sport": "football",
-     "competition": "Espagne LaLiga",
-     "start": "2026-11-29T13:00:00.000Z",
-     "home": "Valence",
-     "away": "Osasuna",
-     "label": "Osasuna ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "odds": 1.04,
-     "p": 0.9117,
-     "p_market": 0.9189,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "why": "Valence 17e vs Osasuna 14e · forme 7/15 vs 7/15 · écart moyen en défaite 2.43 · 2 confrontations · proba 91 % · historique compatible : Osasuna 12/15, Valencia 15/15",
-     "result": null,
-     "score": ""
-    },
-    {
      "event_id": "bc-1275216741281792",
      "sport": "football",
      "competition": "Italie Serie A",
@@ -673,29 +650,6 @@
      },
      "kind": "big_not_lose_by",
      "why": "Naples 9e vs Sassuolo 17e · forme 8/15 vs 0/15 · Sassuolo : 6 défaites de suite · écart moyen en défaite 2.12 · proba 95 % · historique compatible : Napoli 14/15, Sassuolo 12/12",
-     "result": null,
-     "score": ""
-    },
-    {
-     "event_id": "bc-1275279437737984",
-     "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
-     "start": "2026-11-29T14:00:00.000Z",
-     "home": "AJ Auxerre",
-     "away": "Marseille",
-     "label": "Marseille ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "odds": 1.08,
-     "p": 0.8981,
-     "p_market": 0.8841,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "why": "Marseille 7e vs AJ Auxerre 15e · forme 12/15 vs 5/15 · écart moyen en défaite 2.2 · 2 confrontations · proba 90 % · historique compatible : Marseille 14/15, AJ Auxerre 13/15",
      "result": null,
      "score": ""
     },
@@ -813,10 +767,56 @@
      "why": "Celta Vigo 15e vs Villarreal 10e · forme 5/15 vs 7/15 · Villarreal : 1 défaites de suite · écart moyen en défaite 1.29 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 84 %) · historique compatible : Villarreal 15/15, Celta Vigo 14/15",
      "result": null,
      "score": ""
+    },
+    {
+     "event_id": "bc-1288735135113216",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J13",
+     "start": "2026-11-30T16:00:00.000Z",
+     "home": "Goztepe",
+     "away": "Trabzonspor",
+     "label": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.08,
+     "p": 0.9208,
+     "p_market": 0.8726,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 87 %) · historique compatible : Trabzonspor 15/15, Goztepe 13/15",
+     "result": null,
+     "score": ""
+    },
+    {
+     "event_id": "bc-1293215187632128",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J14",
+     "start": "2026-12-05T10:30:00.000Z",
+     "home": "Konyaspor",
+     "away": "Gazisehir Gaziantep FK",
+     "label": "Gazisehir Gaziantep FK ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.9472,
+     "p_market": 0.8847,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : Gaziantep FK 14/15, Konyaspor 15/15",
+     "result": null,
+     "score": ""
     }
    ],
-   "odds": 2.11,
-   "p": 0.438,
+   "odds": 2.15,
+   "p": 0.4665,
    "id": "week-2026-11-27",
    "date": "2026-11-27",
    "window": [
@@ -824,14 +824,18 @@
     "2026-12-06"
    ],
    "status": "pending",
-   "created": "2026-11-29T03:43:19.268436+00:00"
+   "created": "2026-11-29T03:44:16.387494+00:00"
   }
  },
  "log": [
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-11-29T03:43:19.268436+00:00"
+ "last_run": "2026-11-29T03:44:16.387494+00:00"
 }
