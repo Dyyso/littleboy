@@ -4,9 +4,7 @@ on:
   push:
     paths: ["data/odds/**"]
   schedule:
-    - cron: "17 6 * * *"
-    - cron: "43 23 * * *"
-    - cron: "41 15 * * 6,0"
+    - cron: "7,27,47 * * * *"
   workflow_dispatch: {}
 
 permissions:
