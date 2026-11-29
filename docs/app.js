@@ -22,12 +22,24 @@ function status(c) {
   const m = { won: ["won", "Gagné ✓"], lost: ["lost", "Perdu ✗"], pending: ["pending", "En cours"], void: ["pending", "Annulé"] }[c.status] || ["pending", c.status];
   return `<span class="st ${m[0]}">${m[1]}</span>`;
 }
-function legHTML(l) {
+// Sélection personnelle : on peut décocher des matchs d'un coupon (cote et proba recalculées)
+const OFF = (() => { try { return JSON.parse(localStorage.getItem("lb-off") || "{}"); } catch (e) { return {}; } })();
+const saveOff = () => { try { localStorage.setItem("lb-off", JSON.stringify(OFF)); } catch (e) {} };
+const legKey = (c, l) => c.id + "|" + l.event_id;
+function toggleLeg(ev, cid, eid) {
+  ev.stopPropagation();
+  const k = cid + "|" + eid;
+  if (OFF[k]) delete OFF[k]; else OFF[k] = 1;
+  saveOff(); render();
+}
+function legHTML(l, c) {
   const r = l.result === true ? `<span class="r ok">✓ ${esc(l.score)}</span>` : l.result === false ? `<span class="r ko">✗ ${esc(l.score)}</span>`
     : l.result === "void" ? `<span class="r v">– ${esc(l.score)}</span>` : "";
   const sp = l.sport === "tennis" ? "🎾" : "⚽";
-  return `<div class="leg" onclick="this.classList.toggle('open')">
-    <div class="m"><span class="sport">${sp}</span>${esc(l.competition)} · ${time(l.start)}</div>
+  const off = !c.single && OFF[legKey(c, l)];
+  const chk = c.single ? "" : `<button class="chk ${off ? "" : "on"}" aria-label="Inclure ce match" onclick="toggleLeg(event,'${c.id}','${l.event_id}')">${off ? "" : "✓"}</button>`;
+  return `<div class="leg ${off ? "off" : ""}" onclick="this.classList.toggle('open')">
+    <div class="m">${chk}<span class="sport">${sp}</span>${esc(l.competition)} · ${time(l.start)}</div>
     <div class="teams">${esc(l.home)} – ${esc(l.away)}</div>
     <div class="bet">${l.evo === "ajouté" ? '<span class="evo add">+ ajouté</span>' : l.evo === "modifié" ? '<span class="evo mod">↑ modifié</span>' : ""}${esc(l.label)} ${r}</div>
     ${l.prev ? `<div class="m">au lieu de : ${esc(l.prev)}</div>` : ""}
@@ -35,12 +47,16 @@ function legHTML(l) {
     <div class="why">${esc(l.why)}</div></div>`;
 }
 function couponHTML(c) {
+  const kept = c.single ? c.legs : c.legs.filter((l) => !OFF[legKey(c, l)]);
+  const o = kept.reduce((a, l) => a * l.odds, 1), p = kept.reduce((a, l) => a * l.p, 1);
+  const partial = kept.length !== c.legs.length;
   const tot = c.single ? `<div class="tot"><small>${c.legs.length} pari(s) simple(s)</small></div>`
-    : `<div class="tot"><b>${fmt(c.odds)}</b><small>proba ${Math.round(c.p * 100)} % · ${c.legs.length} matchs</small></div>`;
+    : `<div class="tot"><b>${fmt(o)}</b><small>proba ${Math.round(p * 100)} % · ${kept.length}${partial ? "/" + c.legs.length : ""} matchs</small></div>`;
   const evo = c.based_on ? `<div class="m" style="padding:8px 14px 0;color:var(--mut);font-size:12px">Évolution du coupon ${c.cat === "semi" ? "Safe" : "Semi-safe"} : matchs repris, paris modifiés (↑) et ajouts (+)</div>` : "";
   const win = c.window ? `<div class="m" style="padding:8px 14px 0;color:var(--mut);font-size:12px">Du ${dayLabel(c.window[0])} au ${dayLabel(c.window[1])}</div>` : "";
-  return `<div class="coupon"><div class="ch"><span class="tag t-${c.cat}">${CAT[c.cat]}</span>${status(c)}${tot}</div>${evo}${win}
-    ${c.legs.map(legHTML).join("")}</div>`;
+  const hint = !c.single && c.legs.length > 6 ? `<div class="m" style="padding:6px 14px 0;color:var(--mut);font-size:12px">Décoche des matchs (✓) pour composer ton coupon : cote et proba se recalculent.</div>` : "";
+  return `<div class="coupon"><div class="ch"><span class="tag t-${c.cat}">${CAT[c.cat]}</span>${status(c)}${tot}</div>${evo}${win}${hint}
+    ${c.legs.map((l) => legHTML(l, c)).join("")}</div>`;
 }
 
 function warnings() {
@@ -116,8 +132,22 @@ function renderStats() {
     Dernières cotes Betclic : ${d.last_odds ? new Date(d.last_odds).toLocaleString("fr-FR") : "aucune"}<br>
     Matchs reçus : ${d.events_received ?? 0} · à venir suivis : ${d.events_upcoming ?? 0} · analysés : ${d.analysed ?? 0} (avec stats : ${d.with_stats ?? 0})<br>
     Paris réglés lors de la dernière mise à jour : ${d.settled ?? 0}${d.stats_errors ? `<br>⚠ ${d.stats_errors} erreur(s) de la source de stats` : ""}</div>
+    ${themePicker()}
     <div class="resp">La rentabilité est calculée pour une mise de 1 par coupon. Aucun pronostic n'est garanti : ne mise que ce que tu peux te permettre de perdre.</div>`;
   view.innerHTML = h;
+}
+
+const THEMES = [["diag", "Néon diagonal"], ["rain", "Pluie de code"], ["circuit", "Circuit"], ["pitch", "Terrain"], ["hex", "Hexagones"], ["chart", "Courbe"], ["none", "Sobre"]];
+function setTheme(t) {
+  document.body.className = "th-" + t;
+  try { localStorage.setItem("lb-theme", t); } catch (e) {}
+  if (VIEW === "stats") render();
+}
+try { const t = localStorage.getItem("lb-theme"); if (t) document.body.className = "th-" + t; } catch (e) {}
+function themePicker() {
+  const cur = document.body.className.replace("th-", "");
+  return `<h2>Arrière-plan</h2><div class="themes">${THEMES.map(([k, n]) =>
+    `<button class="${k === cur ? "on" : ""} th-prev-${k}" onclick="setTheme('${k}')">${n}</button>`).join("")}</div>`;
 }
 
 function render() {

@@ -11,12 +11,15 @@
 <link rel="apple-touch-icon" href="icons/icon-512.png">
 <link rel="icon" href="icons/icon-192.png">
 <title>LittleBoy</title>
+<link rel="stylesheet" href="themes.css">
 <style>
 :root{--bg:#05070a;--card:#0d1117;--card2:#111821;--line:#1c2533;--txt:#e6edf3;--mut:#8b98a8;
 --g:#39ff14;--safe:#39ff14;--semi:#ffc53d;--hard:#ff4d6d;--long:#38bdf8;--shot:#c084fc}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:var(--bg);color:var(--txt);font:15px -apple-system,"Segoe UI",system-ui,sans-serif;
+html{background:var(--bg)}
+body{position:relative;margin:0;background:transparent;color:var(--txt);font:15px -apple-system,"Segoe UI",system-ui,sans-serif;
 padding:calc(env(safe-area-inset-top) + 8px) 0 calc(env(safe-area-inset-bottom) + 76px)}
+header,main{position:relative;z-index:1}
 header{padding:8px 16px 4px;display:flex;align-items:center;gap:10px}
 header h1{margin:0;font:800 24px ui-monospace,Menlo,Consolas,monospace;color:var(--g);text-shadow:0 0 14px #39ff1466}
 header .brand{display:flex;flex-direction:column}
@@ -45,6 +48,9 @@ h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)
 .leg.open .why{display:block}
 .r{font-size:13px;margin-left:4px}.r.ok{color:var(--g)}.r.ko{color:var(--hard)}.r.v{color:var(--mut)}
 .sport{font-size:12px;margin-right:4px}
+.chk{width:20px;height:20px;border-radius:6px;border:1.5px solid var(--mut);background:none;color:#000;font-weight:800;font-size:12px;margin-right:8px;vertical-align:-4px;padding:0;line-height:17px}
+.chk.on{background:var(--g);border-color:var(--g)}
+.leg.off .teams,.leg.off .bet,.leg.off .odd{opacity:.35}
 .evo{font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;margin-right:6px;vertical-align:1px}
 .evo.add{background:#0f3d17;color:var(--g)}.evo.mod{background:#3a2e08;color:var(--semi)}
 .empty{color:var(--mut);background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:18px;text-align:center;font-size:14px}
@@ -57,15 +63,19 @@ h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)
 .filters button.on{color:#000;background:var(--txt)}
 .warn{background:#2a2108;border:1px solid #5c4a12;color:#ffd666;border-radius:12px;padding:10px 12px;font-size:13px;margin:8px 0}
 .diag{color:var(--mut);font-size:12px;line-height:1.6;background:var(--card);border-radius:12px;padding:12px;border:1px solid var(--line)}
-nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:rgba(10,14,20,.94);backdrop-filter:blur(12px);
+nav{position:fixed;z-index:10;left:0;right:0;bottom:0;display:flex;background:rgba(10,14,20,.94);backdrop-filter:blur(12px);
 border-top:1px solid var(--line);padding:6px 6px calc(env(safe-area-inset-bottom) + 6px)}
 nav button{flex:1;background:none;border:0;color:var(--mut);font-weight:600;font-size:11px;font-family:inherit;padding:6px 0;display:flex;flex-direction:column;align-items:center;gap:3px}
 nav button svg{width:22px;height:22px}
 nav button.on{color:var(--g)}
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.themes button{height:64px;border-radius:12px;border:2px solid var(--line);background:#05070a center/cover;color:var(--txt);font-weight:600;font-size:12px;font-family:inherit;display:flex;align-items:flex-end;justify-content:center;padding:6px;position:relative;overflow:hidden}
+.themes button.on{border-color:var(--g)}
 .resp{color:var(--mut);font-size:11px;text-align:center;margin:24px 10px}
 </style>
 </head>
-<body>
+<body class="th-diag">
+<div class="hero"></div>
 <header><div class="brand"><h1>LittleBoy</h1><div class="by">By 1928</div></div><div class="upd" id="upd"></div></header>
 <main id="view"></main>
 <nav>

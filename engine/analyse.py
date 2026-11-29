@@ -16,8 +16,8 @@ from .stats_espn import league_code
 LEAGUE_SIZE = {"eng.1": 20, "eng.2": 24, "esp.1": 20, "ita.1": 20, "ger.1": 18, "fra.1": 18, "ned.1": 18,
                "por.1": 18, "tur.1": 19, "ksa.1": 18, "jpn.1": 20, "kor.1": 12, "chn.1": 16}
 
-THRESH = {"safe": 0.86, "semi": 0.72, "hard": 0.55}
-MIN_ODDS = {"safe": 1.04, "semi": 1.15, "hard": 1.30}
+THRESH = {"safe": 0.86, "semi": 0.65, "hard": 0.55}
+MIN_ODDS = {"safe": 1.02, "semi": 1.15, "hard": 1.30}
 
 
 def fit_lambdas(p1, px, p2, pover=None):
@@ -51,6 +51,19 @@ def _devig(odds_list):
     return [(1 / o) / s for o in odds_list]
 
 
+def canonical(sport, mk, home, away):
+    """Certaines listes Betclic nomment le marché principal du nom du match (« Fulham - Bournemouth »)."""
+    from .markets import norm
+    n = norm(mk.get("name", ""))
+    names = [norm(x.get("name", "")) for x in mk.get("selections", [])]
+    if norm(home) in n and norm(away) in n:
+        if sport == "football" and len(names) == 3 and names[1] in ("nul", "x", "match nul"):
+            return "Résultat du match"
+        if sport == "tennis" and len(names) == 2:
+            return "Vainqueur du match"
+    return mk.get("name", "")
+
+
 def analyse_football(ev, stats):
     home, away = ev["home"], ev["away"]
     sels = []
@@ -62,7 +75,7 @@ def analyse_football(ev, stats):
                 continue
             if odds <= 1.0:
                 continue
-            cond, label = parse("football", mk["name"], s["name"], home, away)
+            cond, label = parse("football", canonical("football", mk, home, away), s["name"], home, away)
             if cond:
                 sels.append({"cond": cond, "label": label, "odds": odds, "market": mk["name"]})
     if not sels:
@@ -200,7 +213,7 @@ def analyse_tennis(ev, stats, today):
                 odds = float(s["odds"])
             except (TypeError, ValueError, KeyError):
                 continue
-            cond, label = parse("tennis", mk["name"], s["name"], home, away)
+            cond, label = parse("tennis", canonical("tennis", mk, home, away), s["name"], home, away)
             if cond and odds > 1.0:
                 sels.append({"cond": cond, "label": label, "odds": odds, "market": mk["name"]})
     wh = next((x["odds"] for x in sels if x["cond"] == {"k": "win", "side": "home"}), None)
@@ -216,10 +229,14 @@ def analyse_tennis(ev, stats, today):
             status = f"stats indisponibles ({e})"
     bi = ev.get("info") or {}
     if not (a and b and a.rank and b.rank) and bi.get("home_rank") and bi.get("away_rank"):
-        a, b = T.PlayerInfo(home, bi["home_rank"]), T.PlayerInfo(away, bi["away_rank"])
+        fm = lambda f: [{"won": x[0] > x[1], "opp_rank": None, "straight": False, "days_ago": 15} for x in reversed(f or [])]
+        a = T.PlayerInfo(home, bi["home_rank"], fm(bi.get("home_form")))
+        b = T.PlayerInfo(away, bi["away_rank"], fm(bi.get("away_form")))
         status = "classement Betclic + cotes"
     pmod = T.model_win_prob(a, b, h2h) if a and b else None
-    w = 0.4 if pmod is not None else 0.0
+    # le marché connaît le niveau réel (titres, surface…) mieux qu'un simple écart de classement :
+    # le modèle ne fait qu'ajuster (forme récente, face-à-face, défaite surprise)
+    w = 0.25 if pmod is not None else 0.0
     p_home = w * (pmod or 0) + (1 - w) * pm
     tour = "atp" if "atp" in (ev.get("competition", "").lower()) else "wta"
     bo = T.best_of(ev.get("competition", ""), tour)
@@ -233,13 +250,15 @@ def analyse_tennis(ev, stats, today):
         info.update({"rank_big": pb.rank, "rank_small": ps.rank,
                      "form_big": pb.form(), "form_small": ps.form(), "bad_loss_big": pb.bad_loss(),
                      "h2h": h2h[:5] if h2h else []})
-        big_ok = big_ok and (ps.rank >= pb.rank * 1.8 or ps.rank - pb.rank >= 25) and not pb.bad_loss()
+        big_ok = big_ok and (ps.rank >= pb.rank * 1.8 or ps.rank - pb.rank >= 25 or pwin[big] >= 0.85) \
+            and not pb.bad_loss()
     info["big_ok"] = big_ok
     out = []
     for s in sels:
         c = s["cond"]
-        p = T.prob_cond(c, p_home, bo)
         pmk = T.prob_cond(c, pm, bo)
+        # mélange : modèle en sets + prix Betclic de CE pari (marge retirée)
+        p = 0.5 * T.prob_cond(c, p_home, bo) + 0.5 * min(0.99, (1 / s["odds"]) / 1.05)
         if p - 1 / s["odds"] > 0.30:
             continue
         side = c.get("side")
@@ -248,6 +267,8 @@ def analyse_tennis(ev, stats, today):
         cats = []
         if side == big and big_ok and at_least_one:
             cats.append("safe")                       # « le gros joueur gagne au moins un set »
+        elif side == big and big_ok and c["k"] == "win" and p >= 0.88:
+            cats.append("safe")                       # victoire quasi certaine (ex. Alcaraz à 1,03)
         if side == big or c["k"] == "both_sets":
             cats += ["semi", "hard"]
         else:
