@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:48:05.255534+00:00",
+ "generated": "2026-11-29T16:25:23.129228+00:00",
  "today": "2026-11-29",
  "coupons": [
   {
@@ -31,7 +31,7 @@
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T13:48:05.255534+00:00",
+   "created": "2026-11-29T16:25:23.129228+00:00",
    "name": "Semi-safe"
   },
   {
@@ -60,7 +60,7 @@
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T13:48:05.255534+00:00",
+   "created": "2026-11-29T16:25:23.129228+00:00",
    "name": "Safe"
   },
   {
@@ -92,7 +92,7 @@
    "id": "2026-11-30-hard",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T13:48:05.255534+00:00",
+   "created": "2026-11-29T16:25:23.129228+00:00",
    "name": "Hard"
   },
   {
@@ -114,8 +114,8 @@
      "p_market": 0.4628,
      "kind": "other",
      "why": "Istanbul Basaksehir 7e vs Eyupspor 18e · forme 12/15 vs 0/15 · Eyupspor : 9 défaites de suite · écart moyen en défaite 2.56 · 2 confrontations · proba 58 % · cote sous-estimée (Betclic 46 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-5",
      "surprise": true
     },
     {
@@ -792,20 +792,20 @@
    "pending": 1
   },
   "shot": {
-   "played": 0,
+   "played": 1,
    "won": 0,
-   "rate": null,
-   "pending": 3
+   "rate": 0,
+   "pending": 2
   }
  },
  "diag": {
   "events_received": 83,
-  "events_upcoming": 60,
-  "analysed": 60,
-  "with_stats": 52,
-  "stats_calls": 0,
+  "events_upcoming": 45,
+  "analysed": 45,
+  "with_stats": 40,
+  "stats_calls": 1,
   "stats_errors": 0,
-  "settled": 0,
+  "settled": 1,
   "last_odds": "2026-11-29T03:51:47.089Z"
  },
  "log": [
