@@ -43,6 +43,35 @@ def _num(text: str):
     return float(m.group(1).replace(",", ".")) if m else None
 
 
+FOOT_MARKETS = ("resultat du match", "1n2", "resultat final", "vainqueur du match", "double chance",
+                "les 2 equipes marquent", "les deux equipes marquent", "nombre total de buts",
+                "ecart de buts", "handicap")
+TENNIS_MARKETS = ("vainqueur du match", "ecart de sets", "les deux joueurs gagnent un set",
+                  "les 2 joueurs gagnent un set", "score exact", "resultat en sets", "score en sets",
+                  "handicap de sets", "handicap sets", "gagne au moins un set", "nombre de sets")
+BAD_WORDS = ("mi-temps", "mi temps", "periode", "minute", "joueur ", "buteur", "corner", "carton", "aces",
+             "jeux", "1er set", "2eme set", "3eme set", "set 1", "set 2", "rembourse", "early", "mycombi",
+             "remporte le", "tir", "penalty", "qualif")
+
+
+def market_ok(sport, raw_market, home, away):
+    """N'accepte que les marchés « simples » sur le match entier (pas de combinés, pas de stats d'une équipe)."""
+    raw = re.sub(r"\(.*?\)", " ", raw_market or "")
+    m = norm(raw)
+    if "&" in raw or " et " in f" {m} ":
+        return False
+    if sport == "tennis" and m.startswith("les deux joueurs") and " " in m:
+        pass
+    elif any(b in m for b in BAD_WORDS):
+        return False
+    for t in (home, away):           # « Brighton - Nombre total de buts » = buts d'une seule équipe
+        k = norm(t)
+        if k and k in m:
+            return False
+    ok = TENNIS_MARKETS if sport == "tennis" else FOOT_MARKETS
+    return any(m == x or m.startswith(x + " ") for x in ok)
+
+
 def parse(sport: str, market: str, sel: str, home: str, away: str):
     """Retourne (condition, libellé lisible) ou (None, None) si le pari n'est pas géré."""
     # Betclic ajoute souvent « (t. rég) » / « (prolongations incluses) » au nom du pari
@@ -50,6 +79,8 @@ def parse(sport: str, market: str, sel: str, home: str, away: str):
     sel = re.sub(r"(\d),(\d)", r"\1.\2", sel or "")          # 2,5 -> 2.5
     sel = re.sub(r"^\s*\+\s*de\b", "Plus de", sel)              # « + de 1,5 »
     sel = re.sub(r"^\s*-\s*de\b", "Moins de", sel)               # « - de 2,5 »
+    if not market_ok(sport, market, home, away):
+        return None, None
     m, s = norm(market), norm(sel)
     other = {"home": "away", "away": "home"}
     name = {"home": home, "away": away}
@@ -158,7 +189,27 @@ def parse(sport: str, market: str, sel: str, home: str, away: str):
             txt = f"{name[side]} gagne par {lo} but{'s' if lo > 1 else ''} ou plus"
         return {"k": "diff", "side": side, "min": lo, "max": None}, txt
 
-    if "ecart" in m:   # "Écart de buts", "Victoire avec écart", ...
+    if m.startswith("ecart de buts"):
+        # Libellés Betclic : « X gagne de 2 buts ou + », « X gagne de 2 buts exactement »,
+        # « X ne perd pas ou perd de 3 buts ou - », « X ne perd pas ou perd de 1 but exactement »
+        side = _side_of(re.split(r" gagne| ne perd", sel)[0], home, away)
+        nm = re.search(r"de (\d+) but", s)
+        if side and nm:
+            n = int(nm.group(1))
+            if "ne perd pas" in s:
+                if "exactement" in s and n != 1:
+                    return None, None
+                return ({"k": "diff", "side": side, "min": -n, "max": None},
+                        f"{name[side]} ne perd pas ou perd de {n} but{'s' if n > 1 else ''} ou moins")
+            if "gagne de" in s:
+                if "exactement" in s:
+                    return {"k": "diff", "side": side, "min": n, "max": n}, f"{name[side]} gagne de {n} but{'s' if n > 1 else ''} exactement"
+                if "ou +" in sel or "ou plus" in s:
+                    return {"k": "diff", "side": side, "min": n, "max": None}, f"{name[side]} gagne de {n} buts ou +"
+        if "nul" in s and not side:
+            return {"k": "diff", "side": "home", "min": 0, "max": 0}, "Match nul"
+
+    if "ecart" in m:   # autres formulations
         side = _side_of(sel, home, away)
         if side is None:
             if "nul" in s:

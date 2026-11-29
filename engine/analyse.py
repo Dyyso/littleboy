@@ -17,7 +17,7 @@ LEAGUE_SIZE = {"eng.1": 20, "eng.2": 24, "esp.1": 20, "ita.1": 20, "ger.1": 18, 
                "por.1": 18, "tur.1": 19, "ksa.1": 18, "jpn.1": 20, "kor.1": 12, "chn.1": 16}
 
 THRESH = {"safe": 0.86, "semi": 0.72, "hard": 0.55}
-MIN_ODDS = {"safe": 1.08, "semi": 1.15, "hard": 1.30}
+MIN_ODDS = {"safe": 1.04, "semi": 1.15, "hard": 1.30}
 
 
 def fit_lambdas(p1, px, p2, pover=None):
@@ -96,6 +96,7 @@ def analyse_football(ev, stats):
         conv = lambda f: [tuple(x) for x in reversed(f or [])]      # Betclic : du plus ancien au plus récent
         th = F.TeamInfo(home, bi["home_rank"], n, recent=conv(bi.get("home_form")))
         ta = F.TeamInfo(away, bi["away_rank"], n, recent=conv(bi.get("away_form")))
+        th.real_scores = ta.real_scores = False
         status = "classement Betclic + cotes"
     xg = F.expected_goals(th, ta, h2h=h2h) if th and ta else None
     if xg:
@@ -126,16 +127,42 @@ def analyse_football(ev, stats):
         info.update({"rank_big": tb.rank, "rank_small": ts.rank, "teams": tb.n_teams,
                      "form_big": F.form_points(tb.recent[:5]), "form_small": F.form_points(ts.recent[:5]),
                      "streak_small": F.losing_streak(ts.recent),
-                     "avg_defeat_small": round(F.avg_defeat_margin(ts.recent), 2),
+                     "avg_defeat_small": round(F.avg_defeat_margin(ts.recent), 2) if ts.real_scores else None,
                      "h2h": h2h[:6] if h2h else []})
     else:
         vn_ok = big_ok and pw[big] >= 0.68     # pas de classement : on se fie au marché
     info.update({"big_ok": big_ok, "vn_ok": vn_ok})
 
+    team = {"home": th, "away": ta}
+
+    def empirical(c):
+        """Ce que disent les derniers résultats des deux équipes (écarts réels), vu du côté du pari."""
+        if c["k"] != "diff":
+            return None, 0, ""
+        ok_n = tot = 0
+        notes = []
+        for side_t, flip in ((c["side"], 1), ("away" if c["side"] == "home" else "home", -1)):
+            t = team.get(side_t)
+            if not t or not t.real_scores or len(t.recent) < 6:
+                continue
+            ds = [flip * (gf - ga) for gf, ga in t.recent[:15]]
+            k = sum(1 for d in ds if (c.get("min") is None or d >= c["min"]) and (c.get("max") is None or d <= c["max"]))
+            ok_n += k; tot += len(ds)
+            notes.append(f"{t.name} {k}/{len(ds)}")
+        if not tot:
+            return None, 0, ""
+        return ok_n / tot, tot, "historique compatible : " + ", ".join(notes)
+
     out = []
     for s in sels:
         c = s["cond"]
         p = F.prob(c, mat)
+        pe, n_e, note = empirical(c)
+        if pe is not None:            # mélange modèle / historique (plus de matchs = plus de poids)
+            p = (15 * p + n_e * pe) / (15 + n_e)
+        # garde-fou : une « affaire » énorme signifie presque toujours un pari mal lu
+        if p - 1 / s["odds"] > 0.30:
+            continue
         kind = "other"
         if c["k"] == "diff":
             if c["side"] == big and c.get("min") == 0 and c.get("max") is None:
@@ -144,16 +171,22 @@ def analyse_football(ev, stats):
                 kind = "big_not_lose_by"
             elif c["side"] == small and c.get("max") is not None and c["max"] <= -1:
                 kind = "small_margin"          # « la petite équipe perd par X buts »
+            elif c["side"] == small and c.get("min") is not None and c["min"] <= -1 and c.get("max") is None:
+                kind = "small_cap"             # « la petite équipe ne perd pas ou perd de N buts ou moins »
             elif c["side"] == small:
-                kind = "small_bet"             # pari sur la petite équipe (jamais en safe)
+                kind = "small_bet"             # victoire / nul / VN de la petite équipe
             elif c["side"] == big and c.get("min", 0) >= 1:
                 kind = "big_win"
         cats = []
-        if big_ok and (kind in ("big_not_lose_by", "small_margin") or (kind == "vn" and vn_ok)):
+        # Safe : écarts plafonnés (quel que soit l'écart au classement, si l'historique suit),
+        # VN de la grosse équipe seulement dans les bonnes conditions
+        if kind in ("big_not_lose_by", "small_cap") and (pe is None or pe >= 0.85):
+            cats.append("safe")
+        elif big_ok and (kind == "small_margin" or (kind == "vn" and vn_ok)):
             cats.append("safe")
         if kind != "other" or c["k"] in ("total", "btts"):
             cats += ["semi", "hard"]
-        out.append({**s, "p": round(p, 4), "kind": kind, "cats": cats,
+        out.append({**s, "p": round(p, 4), "kind": kind, "cats": cats, "note": note,
                     "p_market": round(F.prob(c, market_m), 4)})
     return {"selections": out, "info": info}
 
@@ -207,6 +240,8 @@ def analyse_tennis(ev, stats, today):
         c = s["cond"]
         p = T.prob_cond(c, p_home, bo)
         pmk = T.prob_cond(c, pm, bo)
+        if p - 1 / s["odds"] > 0.30:
+            continue
         side = c.get("side")
         at_least_one = c["k"] == "sets_min" or (c["k"] == "sets_hcp" and c["h"] > 0)
         kind = "set" if at_least_one else c["k"]

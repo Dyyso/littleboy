@@ -71,6 +71,7 @@ class TeamInfo:
         self.name, self.rank, self.n_teams = name, rank, n_teams
         self.played, self.gf, self.ga, self.points = played, gf, ga, points
         self.recent = recent or []          # [(gf, ga)] récents, le plus récent d'abord
+        self.real_scores = True             # False si seuls V/N/D sont connus (forme Betclic)
 
     @property
     def known(self):

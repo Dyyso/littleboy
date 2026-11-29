@@ -90,7 +90,8 @@ def leg_from(ev, sel, analysis):
     return {"event_id": ev["id"], "sport": ev["sport"], "competition": ev.get("competition", ""),
             "start": ev["start"], "home": ev["home"], "away": ev["away"], "label": sel["label"],
             "market": sel["market"], "odds": sel["odds"], "p": sel["p"], "p_market": sel.get("p_market"),
-            "cond": sel["cond"], "kind": sel["kind"], "why": why(ev, sel, analysis["info"]),
+            "cond": sel["cond"], "kind": sel["kind"],
+            "why": why(ev, sel, analysis["info"]) + (" · " + sel["note"] if sel.get("note") else ""),
             "result": None, "score": ""}
 
 
@@ -163,12 +164,15 @@ def run(stats=None, offline=False):
     coupons = state["coupons"]
     # 2) coupons quotidiens (aujourd'hui et demain) ----------------------------------
     for d in (today, today + dt.timedelta(days=1)):
+        prev = None
         for cat in CATS:
             cid = f"{d.isoformat()}-{cat}"
             old = coupons.get(cid)
             if old and coupon_started(old, now):
+                prev = old
                 continue          # coupon figé : un match a commencé
-            c = C.build(cat, picks(cat, {d}))
+            c = C.build(cat, picks(cat, {d})) if cat == "safe" else C.evolve(cat, prev, picks(cat, {d}))
+            prev = c or prev
             if c:
                 c.update({"id": cid, "date": d.isoformat(), "status": "pending", "created": now.isoformat()})
                 coupons[cid] = c

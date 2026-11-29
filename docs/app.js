@@ -29,15 +29,17 @@ function legHTML(l) {
   return `<div class="leg" onclick="this.classList.toggle('open')">
     <div class="m"><span class="sport">${sp}</span>${esc(l.competition)} · ${time(l.start)}</div>
     <div class="teams">${esc(l.home)} – ${esc(l.away)}</div>
-    <div class="bet">${esc(l.label)} ${r}</div>
-    <div class="odd">${fmt(l.odds)}<small>${Math.round(l.p * 100)} %</small></div>
+    <div class="bet">${l.evo === "ajouté" ? '<span class="evo add">+ ajouté</span>' : l.evo === "modifié" ? '<span class="evo mod">↑ modifié</span>' : ""}${esc(l.label)} ${r}</div>
+    ${l.prev ? `<div class="m">au lieu de : ${esc(l.prev)}</div>` : ""}
+    <div class="odd" style="grid-row:1/${l.prev ? 5 : 4}">${fmt(l.odds)}<small>${Math.round(l.p * 100)} %</small></div>
     <div class="why">${esc(l.why)}</div></div>`;
 }
 function couponHTML(c) {
   const tot = c.single ? `<div class="tot"><small>${c.legs.length} pari(s) simple(s)</small></div>`
     : `<div class="tot"><b>${fmt(c.odds)}</b><small>proba ${Math.round(c.p * 100)} % · ${c.legs.length} matchs</small></div>`;
+  const evo = c.based_on ? `<div class="m" style="padding:8px 14px 0;color:var(--mut);font-size:12px">Évolution du coupon ${c.cat === "semi" ? "Safe" : "Semi-safe"} : matchs repris, paris modifiés (↑) et ajouts (+)</div>` : "";
   const win = c.window ? `<div class="m" style="padding:8px 14px 0;color:var(--mut);font-size:12px">Du ${dayLabel(c.window[0])} au ${dayLabel(c.window[1])}</div>` : "";
-  return `<div class="coupon"><div class="ch"><span class="tag t-${c.cat}">${CAT[c.cat]}</span>${status(c)}${tot}</div>${win}
+  return `<div class="coupon"><div class="ch"><span class="tag t-${c.cat}">${CAT[c.cat]}</span>${status(c)}${tot}</div>${evo}${win}
     ${c.legs.map(legHTML).join("")}</div>`;
 }
 

@@ -195,7 +195,7 @@ class ESPN:
             res[side] = ms
         h2h = [m["gf"] - m["ga"] for m in res["home"] if m["opp_id"] == str(ta["id"])]
         mk = lambda t, ms: TeamInfo(t["name"], t["rank"], t["n"], t["played"], t["gf"], t["ga"], t["points"],
-                                    [(m["gf"], m["ga"]) for m in ms[:10]])
+                                    [(m["gf"], m["ga"]) for m in ms[:20]])
         return mk(th, res["home"]), mk(ta, res["away"]), h2h, lg
 
     def football_result(self, competition, home, away, date_iso):

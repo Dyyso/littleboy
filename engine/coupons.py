@@ -73,3 +73,42 @@ def big_shots(candidates, n=3):
         if len(out) >= n:
             break
     return out
+
+
+def evolve(cat, base, picks):
+    """Semi-safe = Safe modifié + ajouts ; Hard = Semi-safe modifié + ajouts.
+    base  : coupon de la catégorie inférieure (ou None)
+    picks : meilleurs paris de la catégorie, un par match (liste)."""
+    if not base or not base.get("legs"):
+        return build(cat, picks)
+    t = TARGET[cat]
+    by_ev = {x["event_id"]: x for x in picks}
+    legs = [{**{k: v for k, v in l.items() if k != "prev"}, "evo": "repris"} for l in base["legs"]]
+    # 1) modifications : sur un match déjà présent, passer au pari plus ambitieux de la catégorie
+    ups = []
+    for i, l in enumerate(legs):
+        u = by_ev.get(l["event_id"])
+        if u and u["label"] != l["label"] and u["odds"] > l["odds"] + 0.02:
+            ups.append((u["odds"] / l["odds"] * u["p"] / l["p"], i, u))
+    for _, i, u in sorted(ups, key=lambda x: -x[0]):
+        trial = legs[:i] + [dict(u, evo="modifié", prev=legs[i]["label"])] + legs[i + 1:]
+        o, p = combine(trial)
+        if o <= t["odds"][1] * 1.15 and p >= t["min_p"]:
+            legs = trial
+    # 2) ajouts : d'autres matchs jusqu'à la cote visée
+    used = {l["event_id"] for l in legs}
+    score = (lambda x: -(x["p"] ** 2 * x["odds"])) if cat == "semi" else (lambda x: -(x["p"] * x["odds"]))
+    max_legs = max(t["max_legs"], len(legs) + 3)
+    for x in sorted([x for x in picks if x["event_id"] not in used], key=score):
+        o, _ = combine(legs)
+        if o >= t["odds"][0] or len(legs) >= max_legs:
+            break
+        o2, p2 = combine(legs + [x])
+        if p2 < t["min_p"] or o2 > t["odds"][1] * 1.15:
+            continue
+        legs.append(dict(x, evo="ajouté"))
+    o, p = combine(legs)
+    if o <= base["odds"] + 0.05:      # rien n'a changé : pas de coupon identique
+        return None
+    legs.sort(key=lambda x: x["start"])
+    return {"cat": cat, "legs": legs, "odds": o, "p": p, "based_on": base.get("id")}
