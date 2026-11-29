@@ -179,7 +179,7 @@
    "id": "2026-11-29-semi",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:44:16.387494+00:00"
+   "created": "2026-11-29T03:45:42.057767+00:00"
   },
   "2026-11-29-hard": {
    "cat": "hard",
@@ -354,7 +354,7 @@
    "id": "2026-11-29-hard",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:44:16.387494+00:00"
+   "created": "2026-11-29T03:45:42.057767+00:00"
   },
   "2026-11-29-shots": {
    "id": "2026-11-29-shots",
@@ -429,7 +429,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-11-29T03:44:16.387494+00:00",
+   "created": "2026-11-29T03:45:42.057767+00:00",
    "single": true
   },
   "2026-11-29-safe": {
@@ -579,7 +579,7 @@
    "id": "2026-11-29-safe",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:44:16.387494+00:00"
+   "created": "2026-11-29T03:45:42.057767+00:00"
   },
   "week-2026-11-27": {
    "cat": "long",
@@ -824,7 +824,7 @@
     "2026-12-06"
    ],
    "status": "pending",
-   "created": "2026-11-29T03:44:16.387494+00:00"
+   "created": "2026-11-29T03:45:42.057767+00:00"
   }
  },
  "log": [
@@ -835,7 +835,11 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-11-29T03:44:16.387494+00:00"
+ "last_run": "2026-11-29T03:45:42.057767+00:00"
 }
