@@ -84,7 +84,7 @@ def tennis_tour(competition: str):
     return None
 
 
-STOP = {"fc", "cf", "sc", "ac", "as", "afc", "club", "de", "the", "sv", "ss", "us", "real", "fk", "sk", "cd", "ca"}
+STOP = {"bb", "fc", "cf", "sc", "ac", "as", "afc", "club", "de", "the", "sv", "ss", "us", "real", "fk", "sk", "cd", "ca"}
 
 
 def _key(name):
@@ -125,10 +125,18 @@ class ESPN:
 
     # --- HTTP + cache -------------------------------------------------------------
     def get(self, path, ttl_hours=6, store=True):
+        """Cache horodaté DANS le fichier : sur GitHub, chaque passage recrée les fichiers
+        (date de modification = maintenant), on ne peut donc pas se fier à leur date."""
         fn = os.path.join(self.cache_dir, path.replace("/", "_").replace("?", "_").replace("&", "_") + ".json")
-        if os.path.exists(fn) and time.time() - os.path.getmtime(fn) < ttl_hours * 3600:
-            with open(fn, encoding="utf-8") as f:
-                return json.load(f)
+        cached = None
+        if os.path.exists(fn):
+            try:
+                with open(fn, encoding="utf-8") as f:
+                    cached = json.load(f)
+            except (OSError, ValueError):
+                cached = None
+        if isinstance(cached, dict) and "_t" in cached and time.time() - cached["_t"] < ttl_hours * 3600:
+            return cached["data"]
         try:
             self.calls += 1
             req = urllib.request.Request(BASE + path, headers=UA)
@@ -136,15 +144,14 @@ class ESPN:
                 data = json.loads(r.read().decode("utf-8"))
             if store:
                 with open(fn, "w", encoding="utf-8") as f:
-                    json.dump(data, f)
+                    json.dump({"_t": time.time(), "data": data}, f)
             time.sleep(0.15)
             return data
         except Exception as e:
             self.errors += 1
             self.log.append(f"ESPN {path} : {e}")
-            if os.path.exists(fn):
-                with open(fn, encoding="utf-8") as f:
-                    return json.load(f)
+            if isinstance(cached, dict):
+                return cached.get("data", cached) if "_t" in cached else cached
             return None
 
     @staticmethod
@@ -229,6 +236,35 @@ class ESPN:
                                     [(m["gf"], m["ga"]) for m in ms[:20]])
         return mk(th, res["home"]), mk(ta, res["away"]), h2h, lg
 
+    @staticmethod
+    def pair(home, away, cs):
+        """(compétiteur domicile, compétiteur extérieur) d'un match ESPN, ou (None, None)."""
+        if len(cs) != 2:
+            return None, None
+        names = {c.get("team", {}).get("displayName") or c.get("team", {}).get("name"): c for c in cs}
+        for c in cs:     # noms courts / abréviations aussi
+            t = c.get("team", {})
+            for k in ("shortDisplayName", "name", "location", "abbreviation"):
+                if t.get(k):
+                    names.setdefault(t[k], c)
+        ch, ca = best_match(home, names), best_match(away, names)
+        if ch and ca and ch is not ca:
+            return ch, ca
+        if ch and not ca and best_match(home, names, cutoff=0.8):
+            return ch, next(c for c in cs if c is not ch)
+        if ca and not ch and best_match(away, names, cutoff=0.8):
+            return next(c for c in cs if c is not ca), ca
+        return None, None
+
+    def names_on(self, lg, date_iso):
+        day = dt.datetime.fromisoformat(date_iso.replace("Z", "+00:00")).strftime("%Y%m%d")
+        data = self.get(f"/site/v2/sports/soccer/{lg}/scoreboard?dates={day}", ttl_hours=0.1) or {}
+        out = []
+        for ev in data.get("events", []):
+            cs = ((ev.get("competitions") or [{}])[0]).get("competitors") or []
+            out.append(" – ".join((c.get("team") or {}).get("displayName", "?") for c in cs))
+        return out
+
     def _find_event(self, lg, home, away, date_iso):
         day = dt.datetime.fromisoformat(date_iso.replace("Z", "+00:00"))
         for delta in (0, 1, -1):
@@ -238,9 +274,8 @@ class ESPN:
                 comp = (ev.get("competitions") or [{}])[0]
                 st = ((comp.get("status") or ev.get("status") or {}).get("type") or {})
                 cs = comp.get("competitors") or []
-                names = {c.get("team", {}).get("displayName"): c for c in cs}
-                ch, ca = best_match(home, names), best_match(away, names)
-                if ch and ca and ch is not ca:
+                ch, ca = self.pair(home, away, cs)
+                if ch:
                     return ev, st
         return None, None
 
@@ -404,9 +439,8 @@ class ESPN:
                 comp = (ev.get("competitions") or [{}])[0]
                 st = ((comp.get("status") or ev.get("status") or {}).get("type") or {})
                 cs = comp.get("competitors") or []
-                names = {c.get("team", {}).get("displayName"): c for c in cs}
-                ch, ca = best_match(home, names), best_match(away, names)
-                if ch and ca and ch is not ca:
+                ch, ca = self.pair(home, away, cs)
+                if ch:
                     if not st.get("completed"):
                         live = st.get("state") == "in"
                         return {"pending": True, "live": live,

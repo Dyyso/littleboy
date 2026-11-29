@@ -24,7 +24,7 @@ header{padding:8px 16px 4px;display:flex;align-items:center;gap:10px}
 header h1{margin:0;font:800 24px ui-monospace,Menlo,Consolas,monospace;color:var(--g);text-shadow:0 0 14px #39ff1466}
 header .brand{display:flex;flex-direction:column}
 header .by{color:#9aa7b5;font-size:12px;font-weight:600;letter-spacing:.06em;margin-top:2px}
-header .upd{background:rgba(5,7,10,.35);padding:5px 9px;border-radius:9px;backdrop-filter:blur(4px);margin-left:auto;color:var(--mut);font-size:12px;text-align:right}
+header .upd{background:rgba(5,7,10,.22);padding:5px 9px;border-radius:9px;margin-left:auto;color:var(--mut);font-size:12px;text-align:right}
 main{padding:0 14px}
 .days{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;scrollbar-width:none}
 .days button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:20px;padding:7px 14px;font-weight:600;font-size:13px;font-family:inherit}
@@ -74,6 +74,47 @@ nav button.on{color:var(--g)}
 .themes button{height:64px;border-radius:12px;border:2px solid var(--line);background:#05070a center/cover;color:var(--txt);font-weight:600;font-size:12px;font-family:inherit;display:flex;align-items:flex-end;justify-content:center;padding:6px;position:relative;overflow:hidden}
 .themes button.on{border-color:var(--g)}
 .resp{color:var(--mut);font-size:11px;text-align:center;margin:24px 10px}
+
+/* ---------- coupons repliables ---------- */
+.ch.fold{cursor:pointer}
+.chev{font-size:13px;color:var(--mut);margin-left:8px;transition:transform .2s;display:inline-block}
+.coupon.closed .chev{transform:rotate(-90deg)}
+.coupon.closed .leg,.coupon.closed .m.note{display:none}
+/* ---------- périodes ---------- */
+.periods{display:flex;gap:6px;overflow-x:auto;margin:0 0 10px;scrollbar-width:none}
+.periods button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:14px;padding:5px 11px;font-weight:600;font-size:12px;font-family:inherit}
+.periods button.on{background:var(--g);color:#000;border-color:var(--g)}
+/* ---------- calculateur ---------- */
+.calc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.calc label{display:block;font-size:12px;color:var(--mut);margin:12px 0 6px}
+.calc label:first-child{margin-top:0}
+.calc select,.calc input{width:100%;font:inherit;font-size:16px;color:var(--txt);background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;-webkit-appearance:none;appearance:none}
+.seg{display:flex;gap:6px}
+.seg button{flex:1;border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:10px;padding:9px;font-weight:700;font-size:13px;font-family:inherit}
+.seg button.on{background:var(--g);color:#000;border-color:var(--g)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chips button{border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:8px;padding:6px 10px;font-size:13px;font-family:inherit}
+.orow{display:flex;gap:8px;margin-bottom:8px;align-items:center}
+.orow span{font-size:12px;color:var(--mut);width:54px;flex:none}
+.orow button{flex:none;width:40px;height:42px;border-radius:10px;border:0;background:#e23b4a;color:#fff;font-weight:800;font-size:16px}
+.addodd{width:100%;border:1px dashed var(--mut);background:none;color:var(--txt);border-radius:10px;padding:10px;font-weight:600;font-family:inherit;font-size:14px}
+.cres{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:14px}
+.cres div{background:var(--card2);border-radius:10px;padding:10px;text-align:center}
+.cres b{display:block;font-size:18px;margin-top:3px}.cres small{color:var(--mut);font-size:11px}
+/* ---------- thème clair ---------- */
+html.light{--bg:#f4f6f9;--card:#ffffff;--card2:#eef1f5;--line:#dde3ea;--txt:#0f172a;--mut:#5b6675;
+--g:#16a34a;--safe:#16a34a;--semi:#d99a00;--hard:#e23b4a;--long:#0284c7;--shot:#9333ea}
+html.light header h1{text-shadow:none}
+html.light header .upd{background:rgba(255,255,255,.25)}
+html.light nav{background:rgba(255,255,255,.95)}
+html.light .st.won{background:#dcfce7;color:#15803d}html.light .st.lost{background:#fee2e2;color:#b91c1c}html.light .st.pending{background:#e5e9ef}
+html.light .evo.add{background:#dcfce7;color:#15803d}html.light .evo.mod{background:#fef3c7;color:#92400e}
+html.light .warn{background:#fff7e0;border-color:#f3d48a;color:#7a5a00}
+html.light .days button.on,html.light .periods button.on,html.light .seg button.on,html.light .chk.on{color:#fff}
+html.light .themes button{background-color:#fff}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.modes button{border:2px solid var(--line);border-radius:12px;padding:12px;font-weight:700;font-family:inherit;font-size:13px}
+.modes button.on{border-color:var(--g)}
 </style>
 </head>
 <body class="th-chart">
@@ -86,6 +127,6 @@ nav button.on{color:var(--g)}
   <button data-v="hist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>Historique</button>
   <button data-v="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Réussite</button>
 </nav>
-<script src="app.js?v=8"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>

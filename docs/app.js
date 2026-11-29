@@ -47,6 +47,12 @@ function legHTML(l, c) {
     <div class="odd" style="grid-row:1/${l.prev ? 5 : 4}">${fmt(l.odds)}<small>${Math.round(l.p * 100)} %</small></div>
     <div class="why">${esc(l.why)}</div></div>`;
 }
+const CLOSED = (() => { try { return JSON.parse(localStorage.getItem("lb-closed") || "{}"); } catch (e) { return {}; } })();
+function toggleCoupon(id) {
+  if (CLOSED[id]) delete CLOSED[id]; else CLOSED[id] = 1;
+  try { localStorage.setItem("lb-closed", JSON.stringify(CLOSED)); } catch (e) {}
+  render();
+}
 function couponHTML(c) {
   const kept = c.single ? c.legs : c.legs.filter((l) => !OFF[legKey(c, l)]);
   const o = kept.reduce((a, l) => a * l.odds, 1), p = kept.reduce((a, l) => a * l.p, 1);
@@ -59,7 +65,9 @@ function couponHTML(c) {
   const evo = c.based_on ? `<div class="m" style="padding:8px 14px 0;color:var(--mut);font-size:12px">Évolution du coupon ${c.cat === "semi" ? "Safe" : "Semi-safe"} : matchs repris, paris modifiés (↑) et ajouts (+)</div>` : "";
   const win = c.window ? `<div class="m" style="padding:8px 14px 0;color:var(--mut);font-size:12px">Du ${dayLabel(c.window[0])} au ${dayLabel(c.window[1])}</div>` : "";
   const hint = !c.single && c.legs.length > 6 ? `<div class="m" style="padding:6px 14px 0;color:var(--mut);font-size:12px">Décoche des matchs (✓) pour composer ton coupon : cote et proba se recalculent.</div>` : "";
-  return `<div class="coupon"><div class="ch"><span class="tag t-${c.cat}">${CAT[c.cat]}</span>${status(c)}${tot}</div>${prog}${evo}${win}${hint}
+  const fold = ["safe", "semi", "hard", "long"].includes(c.cat);
+  const closed = fold && CLOSED[c.id];
+  return `<div class="coupon ${closed ? "closed" : ""}"><div class="ch ${fold ? "fold" : ""}" ${fold ? `onclick="toggleCoupon('${c.id}')"` : ""}><span class="tag t-${c.cat}">${CAT[c.cat]}</span>${status(c)}${tot}${fold ? '<span class="chev">▼</span>' : ""}</div>${prog}${closed ? "" : evo + win + hint}
     ${c.legs.map((l) => legHTML(l, c)).join("")}</div>`;
 }
 
@@ -115,9 +123,94 @@ function renderHist() {
   view.innerHTML = h;
 }
 
+// Taux de réussite calculés dans l'appli, à partir des résultats affichés
+function statsOf(coupons) {
+  const out = {};
+  for (const cat of ["safe", "semi", "hard", "long", "shot"]) {
+    const cs = coupons.filter((c) => c.cat === cat);
+    const legs = cs.flatMap((c) => c.legs).filter((l) => l.result === true || l.result === false);
+    const lw = legs.filter((l) => l.result === true).length;
+    if (cat === "shot") {
+      out[cat] = { played: legs.length, won: lw, rate: legs.length ? Math.round(lw / legs.length * 100) : null };
+      continue;
+    }
+    const done = cs.filter((c) => c.status === "won" || c.status === "lost");
+    const won = done.filter((c) => c.status === "won").length;
+    const odds = (c) => c.legs.filter((l) => l.result !== "void").reduce((a, l) => a * l.odds, 1);
+    const gain = done.reduce((g, c) => g + (c.status === "won" ? odds(c) - 1 : -1), 0);
+    out[cat] = { played: done.length, won, rate: done.length ? Math.round(won / done.length * 100) : null,
+      legs: legs.length, legs_won: lw, legs_rate: legs.length ? Math.round(lw / legs.length * 100) : null,
+      roi: done.length ? Math.round(gain / done.length * 100) : null };
+  }
+  return out;
+}
+
+const PERIODS = [["all", "Depuis le début", 0], ["3d", "3 jours", 3], ["1w", "1 semaine", 7], ["1m", "1 mois", 30],
+                 ["2m", "2 mois", 61], ["3m", "3 mois", 92], ["6m", "6 mois", 183]];
+let PERIOD = (() => { try { return localStorage.getItem("lb-period") || "all"; } catch (e) { return "all"; } })();
+if (!PERIODS.some((x) => x[0] === PERIOD)) PERIOD = "all";
+
+// ---------- calculateur de cotes ----------
+const CALC = (() => { try { return JSON.parse(localStorage.getItem("lb-calc")) || null; } catch (e) { return null; } })()
+  || { cur: "XOF", type: "simple", stake: "1000", odds: ["2"] };
+const saveCalc = () => { try { localStorage.setItem("lb-calc", JSON.stringify(CALC)); } catch (e) {} };
+const money = (n) => CALC.cur === "XOF" ? Math.round(n).toLocaleString("fr-FR") + " F" : n.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+const numv = (x) => parseFloat(String(x).replace(/\s/g, "").replace(",", ".")) || 0;
+function calcHTML() {
+  const chips = CALC.cur === "XOF" ? [500, 1000, 2000, 5000, 10000] : [10, 20, 50, 100, 200];
+  const odds = CALC.type === "simple" ? CALC.odds.slice(0, 1) : CALC.odds;
+  return `<h2>Calculateur de cote</h2><div class="calc">
+    <label>Devise</label><div class="seg">
+      <button class="${CALC.cur === "XOF" ? "on" : ""}" onclick="calcSet('cur','XOF')">FCFA</button>
+      <button class="${CALC.cur === "EUR" ? "on" : ""}" onclick="calcSet('cur','EUR')">Euro</button></div>
+    <label>Type de pari</label><select onchange="calcSet('type',this.value)">
+      <option value="simple" ${CALC.type === "simple" ? "selected" : ""}>Simple</option>
+      <option value="combi" ${CALC.type === "combi" ? "selected" : ""}>Combiné</option></select>
+    <label>Mise (${CALC.cur === "XOF" ? "FCFA" : "€"})</label>
+    <input inputmode="decimal" value="${esc(CALC.stake)}" oninput="CALC.stake=this.value;saveCalc();calcRes()">
+    <div class="chips">${chips.map((v) => `<button onclick="calcSet('stake','${v}')">${CALC.cur === "XOF" ? v.toLocaleString("fr-FR") + " F" : v + " €"}</button>`).join("")}</div>
+    <label>Cote${CALC.type === "combi" ? "s des matchs" : " du match"}</label>
+    ${odds.map((o, i) => `<div class="orow"><span>Match ${i + 1}</span><input inputmode="decimal" value="${esc(o)}" oninput="CALC.odds[${i}]=this.value;saveCalc();calcRes()">
+      ${CALC.type === "combi" && odds.length > 1 ? `<button onclick="calcDel(${i})">×</button>` : ""}</div>`).join("")}
+    ${CALC.type === "combi" ? `<button class="addodd" onclick="CALC.odds.push('');saveCalc();render()">+ Ajouter une cote</button>` : ""}
+    <div class="cres" id="cres"></div></div>`;
+}
+function calcSet(k, v) {
+  CALC[k] = v;
+  if (k === "cur") CALC.stake = v === "XOF" ? "1000" : "10";
+  if (k === "type" && v === "combi" && CALC.odds.length < 2) CALC.odds.push("");
+  saveCalc(); render();
+}
+function calcDel(i) { CALC.odds.splice(i, 1); saveCalc(); render(); }
+function calcRes() {
+  const el = document.getElementById("cres"); if (!el) return;
+  const odds = (CALC.type === "simple" ? CALC.odds.slice(0, 1) : CALC.odds).map(numv).filter((x) => x > 1);
+  const tot = odds.length ? odds.reduce((a, b) => a * b, 1) : 0, st = numv(CALC.stake);
+  el.innerHTML = `<div><small>Cote totale</small><b>${tot ? fmt(tot) : "–"}</b></div>
+    <div><small>Gains potentiels</small><b>${tot ? money(st * tot) : "–"}</b></div>
+    <div><small>Bénéfice</small><b>${tot ? money(st * tot - st) : "–"}</b></div>`;
+}
+
+// ---------- thème clair / sombre ----------
+function setMode(m) {
+  document.documentElement.classList.toggle("light", m === "light");
+  try { localStorage.setItem("lb-mode", m); } catch (e) {}
+  const tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.content = m === "light" ? "#f4f6f9" : "#05070a";
+  render();
+}
+try { if (localStorage.getItem("lb-mode") === "light") document.documentElement.classList.add("light"); } catch (e) {}
+function modePicker() {
+  const light = document.documentElement.classList.contains("light");
+  return `<div class="modes"><button class="${light ? "" : "on"}" style="background:#05070a;color:#e6edf3" onclick="setMode('dark')">🌙 Sombre</button>
+    <button class="${light ? "on" : ""}" style="background:#ffffff;color:#0f172a" onclick="setMode('light')">☀️ Clair</button></div>`;
+}
+
 function renderStats() {
-  const S = DATA.stats || {};
-  let h = `<h2>Taux de réussite depuis le début</h2><div class="grid">`;
+  const days = PERIODS.find((x) => x[0] === PERIOD)[2];
+  const from = days ? new Date(Date.parse(DATA.today + "T00:00:00Z") - (days - 1) * 864e5).toISOString().slice(0, 10) : "";
+  const S = statsOf(DATA.coupons.filter((c) => !from || c.date >= from));   // résultats affichés (direct compris)
+  let h = `<h2>Taux de réussite</h2><div class="periods">${PERIODS.map(([k, n]) =>
+    `<button class="${k === PERIOD ? "on" : ""}" onclick="PERIOD='${k}';try{localStorage.setItem('lb-period',PERIOD)}catch(e){};render()">${n}</button>`).join("")}</div><div class="grid">`;
   for (const cat of ["safe", "semi", "hard", "long"]) {
     const s = S[cat] || {};
     h += `<div class="stat"><div class="lab" style="color:${COL[cat]};font-weight:700">${CAT[cat]}</div>
@@ -132,14 +225,16 @@ function renderStats() {
     <div class="big">${g.rate == null ? "–" : g.rate + " %"}</div><div class="bar"><i style="width:${g.rate || 0}%;background:${COL.shot}"></i></div>
     <div class="lab">${g.won || 0} réussis / ${g.played || 0} tentés</div></div></div>`;
   const d = DATA.diag || {};
+  h += calcHTML();
   h += `<h2>État du moteur</h2><div class="diag">Mise à jour : ${new Date(DATA.generated).toLocaleString("fr-FR")}<br>
     Dernières cotes Betclic : ${d.last_odds ? new Date(d.last_odds).toLocaleString("fr-FR") : "aucune"}<br>
     Matchs reçus : ${d.events_received ?? 0} · à venir suivis : ${d.events_upcoming ?? 0} · analysés : ${d.analysed ?? 0} (avec stats : ${d.with_stats ?? 0})<br>
     Paris réglés lors de la dernière mise à jour : ${d.settled ?? 0}${d.stats_errors ? `<br>⚠ ${d.stats_errors} erreur(s) de la source de stats` : ""}
     ${(DATA.log || []).filter((x) => /introuvable/.test(x)).slice(0, 8).map((x) => `<br>⚠ ${esc(x)}`).join("")}</div>
-    ${themePicker()}
+    ${themePicker()}${modePicker()}
     <div class="resp">La rentabilité est calculée pour une mise de 1 par coupon. Aucun pronostic n'est garanti : ne mise que ce que tu peux te permettre de perdre.</div>`;
   view.innerHTML = h;
+  calcRes();
 }
 
 const THEMES = [["diag", "Néon diagonal"], ["rain", "Pluie de code"], ["circuit", "Circuit"], ["pitch", "Terrain"], ["hex", "Hexagones"], ["chart", "Courbe"], ["none", "Sobre"]];

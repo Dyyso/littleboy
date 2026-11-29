@@ -255,7 +255,13 @@ def run(stats=None, offline=False):
             elif res is None and l["sport"] == "football" and ts(l["start"]) + dt.timedelta(hours=3) < now \
                     and not l.get("warned"):
                 l["warned"] = True
-                log.append(f"Résultat introuvable chez ESPN : {l['home']} – {l['away']} ({l['competition']})")
+                seen = []
+                try:
+                    seen = stats.names_on(league_code(l["competition"]), l["start"]) if league_code(l["competition"]) else []
+                except Exception:
+                    pass
+                log.append(f"Résultat introuvable chez ESPN : {l['home']} – {l['away']} ({l['competition']})"
+                           + (f" · matchs ESPN ce jour : {'; '.join(seen[:8])}" if seen else " · aucun match ESPN ce jour"))
             if l["result"] is None and ts(l["start"]) + dt.timedelta(days=4) < now:
                 l["result"] = "void"; l["score"] = "résultat introuvable"
         rs = [l["result"] for l in c["legs"]]
