@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T03:47:15.865317+00:00",
+ "generated": "2026-11-29T03:49:51.766973+00:00",
  "today": "2026-11-29",
  "coupons": [
   {
@@ -63,7 +63,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-11-29T03:47:15.865317+00:00",
+   "created": "2026-11-29T03:49:51.766973+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -165,25 +165,6 @@
      "prev": "Augsbourg ne perd pas ou perd de 3 buts ou moins"
     },
     {
-     "event_id": "bc-1275216688857088",
-     "sport": "football",
-     "competition": "Italie Serie A",
-     "start": "2026-11-29T17:00:00.000Z",
-     "home": "Roma",
-     "away": "Monza",
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "odds": 1.3,
-     "p": 0.8133,
-     "p_market": 0.7145,
-     "kind": "other",
-     "why": "Roma 3e vs Monza 14e · forme 13/15 vs 3/15 · écart moyen en défaite 1.8 · 2 confrontations · proba 81 % · cote sous-estimée (Betclic 71 %)",
-     "result": null,
-     "score": "",
-     "evo": "modifié",
-     "prev": "Monza ne perd pas ou perd de 4 buts ou moins"
-    },
-    {
      "event_id": "bc-1275596779827202",
      "sport": "football",
      "competition": "Espagne LaLiga",
@@ -200,15 +181,34 @@
      "result": null,
      "score": "",
      "evo": "repris"
+    },
+    {
+     "event_id": "bc-1275399142117376",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J14",
+     "start": "2026-11-29T19:00:00.000Z",
+     "home": "NEC Nimègue",
+     "away": "Twente",
+     "label": "Twente ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.21,
+     "p": 0.7844,
+     "p_market": 0.7656,
+     "kind": "vn",
+     "why": "Twente 3e vs NEC Nimègue 13e · forme 10/15 vs 5/15 · NEC Nimègue : 1 défaites de suite · écart moyen en défaite 1.71 · 3 confrontations · proba 78 % · historique compatible : FC Twente 12/15, NEC Nijmegen 11/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Twente ne perd pas ou perd de 1 but ou moins"
     }
    ],
-   "odds": 4.01,
-   "p": 0.2913,
+   "odds": 3.74,
+   "p": 0.2809,
    "based_on": "2026-11-29-safe",
    "id": "2026-11-29-semi",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:47:15.865317+00:00",
+   "created": "2026-11-29T03:49:51.766973+00:00",
    "name": "Semi-safe"
   },
   {
@@ -283,23 +283,6 @@
      "score": ""
     },
     {
-     "event_id": "bc-1275216688857088",
-     "sport": "football",
-     "competition": "Italie Serie A",
-     "start": "2026-11-29T17:00:00.000Z",
-     "home": "Roma",
-     "away": "Monza",
-     "label": "Monza ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "odds": 1.07,
-     "p": 0.9177,
-     "p_market": 0.9003,
-     "kind": "small_cap",
-     "why": "Roma 3e vs Monza 14e · forme 13/15 vs 3/15 · écart moyen en défaite 1.8 · 2 confrontations · proba 92 % · historique compatible : Monza 15/15, AS Roma 15/15",
-     "result": null,
-     "score": ""
-    },
-    {
      "event_id": "bc-1275596779827202",
      "sport": "football",
      "competition": "Espagne LaLiga",
@@ -315,14 +298,31 @@
      "why": "Celta Vigo 15e vs Villarreal 10e · forme 5/15 vs 7/15 · Villarreal : 1 défaites de suite · écart moyen en défaite 1.29 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 84 %) · historique compatible : Villarreal 15/15, Celta Vigo 14/15",
      "result": null,
      "score": ""
+    },
+    {
+     "event_id": "bc-1275399142117376",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J14",
+     "start": "2026-11-29T19:00:00.000Z",
+     "home": "NEC Nimègue",
+     "away": "Twente",
+     "label": "Twente ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.9301,
+     "p_market": 0.8966,
+     "kind": "big_not_lose_by",
+     "why": "Twente 3e vs NEC Nimègue 13e · forme 10/15 vs 5/15 · NEC Nimègue : 1 défaites de suite · écart moyen en défaite 1.71 · 3 confrontations · proba 93 % · historique compatible : FC Twente 15/15, NEC Nijmegen 13/15",
+     "result": null,
+     "score": ""
     }
    ],
-   "odds": 1.55,
-   "p": 0.642,
+   "odds": 1.54,
+   "p": 0.6506,
    "id": "2026-11-29-safe",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:47:15.865317+00:00",
+   "created": "2026-11-29T03:49:51.766973+00:00",
    "name": "Safe"
   },
   {
@@ -423,24 +423,6 @@
      "prev": "Augsbourg ne perd pas ou perd de 2 buts ou moins"
     },
     {
-     "event_id": "bc-1275216688857088",
-     "sport": "football",
-     "competition": "Italie Serie A",
-     "start": "2026-11-29T17:00:00.000Z",
-     "home": "Roma",
-     "away": "Monza",
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "odds": 1.3,
-     "p": 0.8133,
-     "p_market": 0.7145,
-     "kind": "other",
-     "why": "Roma 3e vs Monza 14e · forme 13/15 vs 3/15 · écart moyen en défaite 1.8 · 2 confrontations · proba 81 % · cote sous-estimée (Betclic 71 %)",
-     "result": null,
-     "score": "",
-     "evo": "repris"
-    },
-    {
      "event_id": "bc-1275596779827202",
      "sport": "football",
      "competition": "Espagne LaLiga",
@@ -458,15 +440,34 @@
      "score": "",
      "evo": "modifié",
      "prev": "Villarreal ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "event_id": "bc-1275399142117376",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J14",
+     "start": "2026-11-29T19:00:00.000Z",
+     "home": "NEC Nimègue",
+     "away": "Twente",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.34,
+     "p": 0.7424,
+     "p_market": 0.6865,
+     "kind": "other",
+     "why": "Twente 3e vs NEC Nimègue 13e · forme 10/15 vs 5/15 · NEC Nimègue : 1 défaites de suite · écart moyen en défaite 1.71 · 3 confrontations · proba 74 % · cote sous-estimée (Betclic 69 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Twente ou nul (VN)"
     }
    ],
-   "odds": 18.75,
-   "p": 0.0807,
+   "odds": 19.32,
+   "p": 0.0737,
    "based_on": "2026-11-29-semi",
    "id": "2026-11-29-hard",
    "date": "2026-11-29",
    "status": "pending",
-   "created": "2026-11-29T03:47:15.865317+00:00",
+   "created": "2026-11-29T03:49:51.766973+00:00",
    "name": "Hard"
   },
   {
@@ -520,23 +521,6 @@
      "p_market": 0.9228,
      "kind": "big_not_lose_by",
      "why": "Naples 9e vs Sassuolo 17e · forme 8/15 vs 0/15 · Sassuolo : 6 défaites de suite · écart moyen en défaite 2.12 · proba 95 % · historique compatible : Napoli 14/15, Sassuolo 12/12",
-     "result": null,
-     "score": ""
-    },
-    {
-     "event_id": "bc-1274385845465088",
-     "sport": "football",
-     "competition": "Angl. Premier League",
-     "start": "2026-11-29T14:05:00.000Z",
-     "home": "Fulham",
-     "away": "Bournemouth",
-     "label": "Bournemouth ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "odds": 1.11,
-     "p": 0.9121,
-     "p_market": 0.851,
-     "kind": "big_not_lose_by",
-     "why": "Bournemouth 7e vs Fulham 17e · forme 15/15 vs 9/15 · écart moyen en défaite 1.2 · 2 confrontations · proba 91 % · cote sous-estimée (Betclic 85 %) · historique compatible : AFC Bournemouth 13/15, Fulham 15/15",
      "result": null,
      "score": ""
     },
@@ -609,6 +593,23 @@
      "score": ""
     },
     {
+     "event_id": "bc-1275399142117376",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J14",
+     "start": "2026-11-29T19:00:00.000Z",
+     "home": "NEC Nimègue",
+     "away": "Twente",
+     "label": "Twente ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.9301,
+     "p_market": 0.8966,
+     "kind": "big_not_lose_by",
+     "why": "Twente 3e vs NEC Nimègue 13e · forme 10/15 vs 5/15 · NEC Nimègue : 1 défaites de suite · écart moyen en défaite 1.71 · 3 confrontations · proba 93 % · historique compatible : FC Twente 15/15, NEC Nijmegen 13/15",
+     "result": null,
+     "score": ""
+    },
+    {
      "event_id": "bc-1288735135113216",
      "sport": "football",
      "competition": "Turquie Super Lig • J13",
@@ -643,8 +644,8 @@
      "score": ""
     }
    ],
-   "odds": 2.15,
-   "p": 0.4665,
+   "odds": 2.06,
+   "p": 0.4757,
    "id": "week-2026-11-27",
    "date": "2026-11-27",
    "window": [
@@ -652,7 +653,7 @@
     "2026-12-06"
    ],
    "status": "pending",
-   "created": "2026-11-29T03:47:15.865317+00:00",
+   "created": "2026-11-29T03:49:51.766973+00:00",
    "name": "Long safe"
   }
  ],
@@ -705,14 +706,14 @@
   }
  },
  "diag": {
-  "events_received": 78,
-  "events_upcoming": 73,
-  "analysed": 53,
-  "with_stats": 40,
-  "stats_calls": 4,
+  "events_received": 83,
+  "events_upcoming": 78,
+  "analysed": 58,
+  "with_stats": 45,
+  "stats_calls": 14,
   "stats_errors": 4,
   "settled": 0,
-  "last_odds": "2026-11-29T03:47:06.760Z"
+  "last_odds": "2026-11-29T03:49:41.231Z"
  },
  "log": [
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
