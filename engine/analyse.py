@@ -11,6 +11,10 @@ Applique la logique d'Emmanuel :
 from . import football as F
 from . import tennis as T
 from .markets import parse
+from .stats_espn import league_code
+
+LEAGUE_SIZE = {"eng.1": 20, "eng.2": 24, "esp.1": 20, "ita.1": 20, "ger.1": 18, "fra.1": 18, "ned.1": 18,
+               "por.1": 18, "tur.1": 19, "ksa.1": 18, "jpn.1": 20, "kor.1": 12, "chn.1": 16}
 
 THRESH = {"safe": 0.86, "semi": 0.72, "hard": 0.55}
 MIN_ODDS = {"safe": 1.08, "semi": 1.15, "hard": 1.30}
@@ -85,6 +89,14 @@ def analyse_football(ev, stats):
             th, ta, h2h, status = stats.football_context(ev.get("competition", ""), home, away)
         except Exception as e:     # une source en panne ne bloque pas l'analyse
             status = f"stats indisponibles ({e})"
+    # classement et forme affichés par Betclic : utilisés si la source de stats ne répond pas
+    bi = ev.get("info") or {}
+    if not (th and ta) and bi.get("home_rank") and bi.get("away_rank"):
+        n = LEAGUE_SIZE.get(league_code(ev.get("competition", "")) or "", 20)
+        conv = lambda f: [tuple(x) for x in reversed(f or [])]      # Betclic : du plus ancien au plus récent
+        th = F.TeamInfo(home, bi["home_rank"], n, recent=conv(bi.get("home_form")))
+        ta = F.TeamInfo(away, bi["away_rank"], n, recent=conv(bi.get("away_form")))
+        status = "classement Betclic + cotes"
     xg = F.expected_goals(th, ta, h2h=h2h) if th and ta else None
     if xg:
         w = 0.45 if (len(th.recent) >= 5 and len(ta.recent) >= 5) else 0.30
@@ -130,8 +142,10 @@ def analyse_football(ev, stats):
                 kind = "vn"
             elif c["side"] == big and c.get("min") is not None and c["min"] < 0 and c.get("max") is None:
                 kind = "big_not_lose_by"
+            elif c["side"] == small and c.get("max") is not None and c["max"] <= -1:
+                kind = "small_margin"          # « la petite équipe perd par X buts »
             elif c["side"] == small:
-                kind = "small_margin"
+                kind = "small_bet"             # pari sur la petite équipe (jamais en safe)
             elif c["side"] == big and c.get("min", 0) >= 1:
                 kind = "big_win"
         cats = []
@@ -167,6 +181,10 @@ def analyse_tennis(ev, stats, today):
             a, b, h2h, status = stats.tennis_context(ev.get("competition", ""), home, away, today)
         except Exception as e:
             status = f"stats indisponibles ({e})"
+    bi = ev.get("info") or {}
+    if not (a and b and a.rank and b.rank) and bi.get("home_rank") and bi.get("away_rank"):
+        a, b = T.PlayerInfo(home, bi["home_rank"]), T.PlayerInfo(away, bi["away_rank"])
+        status = "classement Betclic + cotes"
     pmod = T.model_win_prob(a, b, h2h) if a and b else None
     w = 0.4 if pmod is not None else 0.0
     p_home = w * (pmod or 0) + (1 - w) * pm
@@ -187,16 +205,15 @@ def analyse_tennis(ev, stats, today):
     out = []
     for s in sels:
         c = s["cond"]
-        if c["k"] == "win":
-            p = pwin[c["side"]]; pmk = pm if c["side"] == "home" else 1 - pm
-        else:
-            p = T.p_at_least_one_set(pwin[c["side"]], bo)
-            pmk = T.p_at_least_one_set(pm if c["side"] == "home" else 1 - pm, bo)
-        kind = "set" if c["k"] == "sets_min" else "win"
+        p = T.prob_cond(c, p_home, bo)
+        pmk = T.prob_cond(c, pm, bo)
+        side = c.get("side")
+        at_least_one = c["k"] == "sets_min" or (c["k"] == "sets_hcp" and c["h"] > 0)
+        kind = "set" if at_least_one else c["k"]
         cats = []
-        if c["side"] == big and big_ok and kind == "set":
-            cats.append("safe")
-        if c["side"] == big:
+        if side == big and big_ok and at_least_one:
+            cats.append("safe")                       # « le gros joueur gagne au moins un set »
+        if side == big or c["k"] == "both_sets":
             cats += ["semi", "hard"]
         else:
             cats += ["hard"]

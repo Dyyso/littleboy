@@ -56,6 +56,41 @@ def parse(sport: str, market: str, sel: str, home: str, away: str):
 
     if sport == "tennis":
         side = _side_of(sel, home, away)
+        if "deux joueurs gagnent un set" in m or "2 joueurs gagnent un set" in m:
+            if "&" in market or " et " in m:
+                return None, None
+            if s.startswith("oui"):
+                return {"k": "both_sets", "yes": True}, "Les deux joueurs gagnent un set"
+            if s.startswith("non"):
+                return {"k": "both_sets", "yes": False}, "Un des joueurs ne gagne aucun set"
+            return None, None
+        if "handicap" in m and "set" in m and side:
+            h = _num(re.search(r"\(([^)]*)\)", sel).group(1)) if re.search(r"\(([^)]*)\)", sel) else None
+            if h is None or h == int(h):
+                return None, None
+            if h > 0:
+                return {"k": "sets_hcp", "side": side, "h": h}, f"{name[side]} gagne au moins un set (handicap {h:+g})"
+            return {"k": "sets_hcp", "side": side, "h": h}, f"{name[side]} gagne sans perdre de set (handicap {h:+g})"
+        if "ecart de sets" in m and side:
+            # « X gagne de 2 ou + » / « X ne perd pas ou perd de 1 exactement »
+            n_ = re.search(r"de (\d+)", s)
+            k_ = int(n_.group(1)) if n_ else 1
+            if "ne perd pas" in s:
+                return {"k": "sets_hcp", "side": side, "h": k_ + 0.5}, \
+                       f"{name[side]} gagne au moins un set" if k_ == 1 else f"{name[side]} ne perd pas de plus de {k_} sets"
+            if "gagne de" in s:
+                return {"k": "sets_hcp", "side": side, "h": -(k_ - 0.5)}, f"{name[side]} gagne avec {k_} sets d'écart ou +"
+            return None, None
+        sc = re.fullmatch(r"(\d)\s*-\s*(\d)", s)
+        if sc and ("score" in m or "exact" in m or "set" in m or "resultat" in m):
+            a, b = int(sc.group(1)), int(sc.group(2))   # score vu du joueur 1
+            return {"k": "sets_exact", "side": "home", "won": a, "lost": b}, f"{home} – {away} : {a}-{b} en sets"
+        if ("score exact" in m or "resultat en sets" in m or "score en sets" in m) and side:
+            sc = re.search(r"(\d)\s*-\s*(\d)", s)
+            if sc:
+                a, b = int(sc.group(1)), int(sc.group(2))
+                return {"k": "sets_exact", "side": side, "won": a, "lost": b}, f"{name[side]} {a}-{b} en sets"
+            return None, None
         if ("au moins un set" in m or "au moins 1 set" in m or "gagne un set" in m) and side:
             if s.endswith("non") or s == "non":
                 return None, None
@@ -174,6 +209,17 @@ def settle(cond: dict, result: dict):
             return t > cond["over"] if "over" in cond else t < cond["under"]
         if k == "btts":
             return (h > 0 and a > 0) == cond["yes"]
+    if k in ("both_sets", "sets_hcp", "sets_exact"):
+        sets = result.get("sets")
+        if result.get("retired") or not sets:
+            return None
+        wh = sum(1 for a, b in sets if a > b); wa = len(sets) - wh
+        if k == "both_sets":
+            return (wh >= 1 and wa >= 1) == cond["yes"]
+        me, op = (wh, wa) if cond["side"] == "home" else (wa, wh)
+        if k == "sets_hcp":
+            return me + cond["h"] > op
+        return me == cond["won"] and op == cond["lost"]
     if k in ("win", "sets_min"):
         if result.get("retired"):
             return None

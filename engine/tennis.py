@@ -74,3 +74,31 @@ def model_win_prob(a: PlayerInfo, b: PlayerInfo, h2h=None):
         last = h2h[:5]
         p += 0.06 * ((sum(last) / len(last)) - 0.5) * 2
     return min(0.97, max(0.03, p))
+
+
+def set_score_dist(p_match, bo=3):
+    """Probabilités des scores finaux en sets (sets du joueur, sets de l'adversaire)."""
+    s = set_prob_from_match(p_match, bo)
+    need = 2 if bo == 3 else 3
+    from math import comb
+    d = {}
+    for lost in range(need):
+        d[(need, lost)] = comb(need - 1 + lost, lost) * s ** need * (1 - s) ** lost
+        d[(lost, need)] = comb(need - 1 + lost, lost) * (1 - s) ** need * s ** lost
+    return d
+
+
+def prob_cond(cond, p_home, bo=3):
+    """Probabilité d'une condition tennis à partir de la probabilité de victoire du joueur 1."""
+    d = set_score_dist(p_home, bo)
+    tot = 0.0
+    for (h, a), pr in d.items():
+        me, op = (h, a) if cond.get("side", "home") == "home" else (a, h)
+        k = cond["k"]
+        ok = (k == "win" and me > op) or (k == "sets_min" and me >= cond["n"]) or \
+             (k == "both_sets" and ((h >= 1 and a >= 1) == cond["yes"])) or \
+             (k == "sets_hcp" and me + cond["h"] > op) or \
+             (k == "sets_exact" and me == cond["won"] and op == cond["lost"])
+        if ok:
+            tot += pr
+    return tot
