@@ -207,13 +207,13 @@ def run(stats=None, offline=False):
     # 4) règlement des paris terminés ----------------------------------------------------
     settled_now = 0
     for c in coupons.values():
-        if c["status"] != "pending":
+        # on continue de régler chaque match même si le coupon est déjà perdu
+        if all(l["result"] is not None for l in c["legs"]):
             continue
         for l in c["legs"]:
             if l["result"] is not None:
                 continue
-            delay = 2.5 if l["sport"] == "football" else 1.0
-            if ts(l["start"]) + dt.timedelta(hours=delay) > now:
+            if ts(l["start"]) > now:          # pas encore commencé
                 continue
             res = None
             if stats:
@@ -223,6 +223,11 @@ def run(stats=None, offline=False):
                            stats.tennis_result(l["competition"], l["home"], l["away"], l["start"]))
                 except Exception as e:
                     log.append(f"résultat {l['home']}-{l['away']} : {e}")
+            if res and res.get("pending"):
+                if res.get("live"):
+                    l["live"] = (res.get("score", "") + (" · " + res["clock"] if res.get("clock") else "")).strip()
+                continue
+            l.pop("live", None)
             if res and not res.get("pending"):
                 r = settle(l["cond"], res)
                 if r is not None:
@@ -237,7 +242,7 @@ def run(stats=None, offline=False):
         if c.get("single"):
             if all(r is not None for r in rs):
                 c["status"] = "done"
-        elif False in rs:
+        elif c["status"] in ("lost",) or False in rs:
             c["status"] = "lost"
         elif all(r is not None for r in rs):
             c["status"] = "won" if any(r is True for r in rs) else "void"

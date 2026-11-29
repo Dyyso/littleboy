@@ -205,7 +205,7 @@ class ESPN:
         day = dt.datetime.fromisoformat(date_iso.replace("Z", "+00:00"))
         for delta in (0, 1, -1):
             d = (day + dt.timedelta(days=delta)).strftime("%Y%m%d")
-            data = self.get(f"/site/v2/sports/soccer/{lg}/scoreboard?dates={d}", ttl_hours=1)
+            data = self.get(f"/site/v2/sports/soccer/{lg}/scoreboard?dates={d}", ttl_hours=0.1)
             for ev in (data or {}).get("events", []):
                 comp = (ev.get("competitions") or [{}])[0]
                 st = ((comp.get("status") or ev.get("status") or {}).get("type") or {})
@@ -214,7 +214,10 @@ class ESPN:
                 ch, ca = best_match(home, names), best_match(away, names)
                 if ch and ca and ch is not ca:
                     if not st.get("completed"):
-                        return {"pending": True}
+                        live = st.get("state") == "in"
+                        return {"pending": True, "live": live,
+                                "score": f"{self._score(ch) or 0}-{self._score(ca) or 0}" if live else "",
+                                "clock": (st.get("shortDetail") or st.get("detail") or "") if live else ""}
                     return {"home": self._score(ch), "away": self._score(ca)}
         return None
 
@@ -295,14 +298,15 @@ class ESPN:
             return None
         day = dt.datetime.fromisoformat(date_iso.replace("Z", "+00:00")).date()
         for delta in (0, 1, -1, 2):
-            for m in self.tennis_day(tour, day + dt.timedelta(days=delta), ttl=1):
+            for m in self.tennis_day(tour, day + dt.timedelta(days=delta), ttl=0.1):
                 names = {m["p"][0]["name"]: 0, m["p"][1]["name"]: 1}
                 i1, i2 = best_match(p1, names, 0.8), best_match(p2, names, 0.8)
                 if i1 is None or i2 is None or i1 == i2:
                     continue
-                if not m["completed"]:
-                    return {"pending": True}
                 a, b = m["p"][i1], m["p"][i2]
+                if not m["completed"]:
+                    sets = " ".join(f"{x}-{y}" for x, y in zip(a["sets"], b["sets"]))
+                    return {"pending": True, "live": bool(sets), "score": sets, "clock": "en cours" if sets else ""}
                 sets = [[x, y] for x, y in zip(a["sets"], b["sets"])]
                 return {"sets": sets, "winner": "home" if a["winner"] else "away" if b["winner"] else None,
                         "retired": m["retired"]}

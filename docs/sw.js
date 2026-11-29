@@ -1,5 +1,5 @@
 // Cache minimal : l'appli s'ouvre même hors connexion (dernières données connues)
-const C = "littleboy-v4";
+const C = "littleboy-v5";
 self.addEventListener("install", (e) => e.waitUntil(caches.open(C).then((c) => c.addAll(["./", "index.html", "app.js", "manifest.json", "themes.css"]))));
 self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", (e) => {

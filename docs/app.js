@@ -34,7 +34,8 @@ function toggleLeg(ev, cid, eid) {
 }
 function legHTML(l, c) {
   const r = l.result === true ? `<span class="r ok">✓ ${esc(l.score)}</span>` : l.result === false ? `<span class="r ko">✗ ${esc(l.score)}</span>`
-    : l.result === "void" ? `<span class="r v">– ${esc(l.score)}</span>` : "";
+    : l.result === "void" ? `<span class="r v">– ${esc(l.score)}</span>`
+    : l.live ? `<span class="r live">● ${esc(l.live)}</span>` : "";
   const sp = l.sport === "tennis" ? "🎾" : "⚽";
   const off = !c.single && OFF[legKey(c, l)];
   const chk = c.single ? "" : `<button class="chk ${off ? "" : "on"}" aria-label="Inclure ce match" onclick="toggleLeg(event,'${c.id}','${l.event_id}')">${off ? "" : "✓"}</button>`;
@@ -52,10 +53,13 @@ function couponHTML(c) {
   const partial = kept.length !== c.legs.length;
   const tot = c.single ? `<div class="tot"><small>${c.legs.length} pari(s) simple(s)</small></div>`
     : `<div class="tot"><b>${fmt(o)}</b><small>proba ${Math.round(p * 100)} % · ${kept.length}${partial ? "/" + c.legs.length : ""} matchs</small></div>`;
+  const nOk = kept.filter((l) => l.result === true).length, nKo = kept.filter((l) => l.result === false).length;
+  const nLive = kept.filter((l) => l.result == null && l.live).length, nWait = kept.filter((l) => l.result == null && !l.live).length;
+  const prog = (nOk || nKo || nLive) ? `<div class="prog"><span class="ok">✓ ${nOk}</span><span class="ko">✗ ${nKo}</span>${nLive ? `<span class="lv">● ${nLive} en direct</span>` : ""}<span>${nWait} à venir</span></div>` : "";
   const evo = c.based_on ? `<div class="m" style="padding:8px 14px 0;color:var(--mut);font-size:12px">Évolution du coupon ${c.cat === "semi" ? "Safe" : "Semi-safe"} : matchs repris, paris modifiés (↑) et ajouts (+)</div>` : "";
   const win = c.window ? `<div class="m" style="padding:8px 14px 0;color:var(--mut);font-size:12px">Du ${dayLabel(c.window[0])} au ${dayLabel(c.window[1])}</div>` : "";
   const hint = !c.single && c.legs.length > 6 ? `<div class="m" style="padding:6px 14px 0;color:var(--mut);font-size:12px">Décoche des matchs (✓) pour composer ton coupon : cote et proba se recalculent.</div>` : "";
-  return `<div class="coupon"><div class="ch"><span class="tag t-${c.cat}">${CAT[c.cat]}</span>${status(c)}${tot}</div>${evo}${win}${hint}
+  return `<div class="coupon"><div class="ch"><span class="tag t-${c.cat}">${CAT[c.cat]}</span>${status(c)}${tot}</div>${prog}${evo}${win}${hint}
     ${c.legs.map((l) => legHTML(l, c)).join("")}</div>`;
 }
 
@@ -168,4 +172,5 @@ async function load() {
 }
 load();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+setInterval(() => { if (!document.hidden) load(); }, 120000);   // rafraîchit toutes les 2 min
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
