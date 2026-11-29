@@ -135,7 +135,8 @@ function renderStats() {
   h += `<h2>État du moteur</h2><div class="diag">Mise à jour : ${new Date(DATA.generated).toLocaleString("fr-FR")}<br>
     Dernières cotes Betclic : ${d.last_odds ? new Date(d.last_odds).toLocaleString("fr-FR") : "aucune"}<br>
     Matchs reçus : ${d.events_received ?? 0} · à venir suivis : ${d.events_upcoming ?? 0} · analysés : ${d.analysed ?? 0} (avec stats : ${d.with_stats ?? 0})<br>
-    Paris réglés lors de la dernière mise à jour : ${d.settled ?? 0}${d.stats_errors ? `<br>⚠ ${d.stats_errors} erreur(s) de la source de stats` : ""}</div>
+    Paris réglés lors de la dernière mise à jour : ${d.settled ?? 0}${d.stats_errors ? `<br>⚠ ${d.stats_errors} erreur(s) de la source de stats` : ""}
+    ${(DATA.log || []).filter((x) => /introuvable/.test(x)).slice(0, 8).map((x) => `<br>⚠ ${esc(x)}`).join("")}</div>
     ${themePicker()}
     <div class="resp">La rentabilité est calculée pour une mise de 1 par coupon. Aucun pronostic n'est garanti : ne mise que ce que tu peux te permettre de perdre.</div>`;
   view.innerHTML = h;
@@ -171,24 +172,56 @@ function evalCond(c, h, a) {
   if (c.k === "btts") return (h > 0 && a > 0) === c.yes;
   return null;                                  // paris joueurs : réglés par le moteur
 }
+const STOP = new Set(["fc", "sk", "fk", "bb", "cf", "sc", "ac", "as", "afc", "club", "de", "the", "sv", "ss", "us", "cd", "ca", "real", "1."]);
+const tkey = (n) => (n || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, " ")
+  .split(/\s+/).filter((w) => w && !STOP.has(w)).join(" ");
+function sameTeam(a, b) {
+  const x = tkey(a), y = tkey(b);
+  if (!x || !y) return false;
+  if (x === y || (x.length >= 4 && y.includes(x)) || (y.length >= 4 && x.includes(y))) return true;
+  const lx = x.split(" ").pop(), ly = y.split(" ").pop();
+  return lx.length > 3 && lx === ly;
+}
+function findEvent(l, events) {
+  for (const ev of Object.values(events)) {
+    const cs = ((ev.competitions || [{}])[0].competitors) || [];
+    if (cs.length !== 2) continue;
+    const names = (c) => { const t = c.team || {}; return [t.displayName, t.shortDisplayName, t.name, t.location].filter(Boolean); };
+    const i = cs.findIndex((c) => names(c).some((n) => sameTeam(l.home, n)));
+    const j = cs.findIndex((c) => names(c).some((n) => sameTeam(l.away, n)));
+    const h = i >= 0 ? cs[i] : j >= 0 ? cs[1 - j] : null;
+    if (h) return { id: String(ev.id), swap: h.homeAway === "away" };
+  }
+  return null;
+}
 async function liveScores() {
   if (!DATA) return;
   const now = Date.now(), legs = [];
   for (const c of DATA.coupons) for (const l of c.legs)
-    if (l.espn && l.result == null && Date.parse(l.start) <= now + 5 * 60e3 && Date.parse(l.start) > now - 6 * 3600e3) legs.push([c, l]);
+    if ((l.espn || l.lg) && l.result == null && Date.parse(l.start) <= now + 5 * 60e3 && Date.parse(l.start) > now - 12 * 3600e3) legs.push([c, l]);
   if (!legs.length) return;
   const boards = {};
-  for (const [, l] of legs) boards[l.espn.lg + "|" + l.espn.day] = 1;
+  const ymd = (t) => new Date(t).toISOString().slice(0, 10).replace(/-/g, "");
+  for (const [, l] of legs) {
+    if (l.espn) boards[l.espn.lg + "|" + l.espn.day] = 1;
+    else { boards[l.lg + "|" + ymd(l.start)] = 1; boards[l.lg + "|" + ymd(Date.parse(l.start) - 864e5)] = 1; }
+  }
   const events = {};
   await Promise.all(Object.keys(boards).map(async (k) => {
     const [lg, day] = k.split("|");
     try {
       const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/scoreboard?dates=${day}`, { cache: "no-store" });
-      for (const ev of (await r.json()).events || []) events[String(ev.id)] = ev;
+      for (const ev of (await r.json()).events || []) { ev._lg = lg; events[String(ev.id)] = ev; }
     } catch (e) {}
   }));
   let changed = false;
   for (const [c, l] of legs) {
+    if (!l.espn) {
+      const sub = Object.fromEntries(Object.entries(events).filter(([, e]) => e._lg === l.lg));
+      const f = findEvent(l, sub);
+      if (!f) continue;
+      l.espn = { lg: l.lg, id: f.id, swap: f.swap, day: ymd(l.start) };
+    }
     const ev = events[l.espn.id];
     if (!ev) continue;
     const comp = (ev.competitions || [{}])[0], st = ((comp.status || ev.status || {}).type) || {};
@@ -213,7 +246,7 @@ async function liveScores() {
     if (rs.includes(false)) c.status = "lost";
     else if (rs.every((r) => r != null)) c.status = rs.includes(true) ? "won" : "void";
   }
-  $("#upd").innerHTML = "Scores en direct<br>" + new Date().toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+  $("#upd").innerHTML = "Mise à jour<br>" + new Date().toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
   render();
 }
 setInterval(() => { if (!document.hidden) liveScores(); }, 60000);
@@ -222,7 +255,7 @@ async function load() {
   try {
     const r = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
     DATA = await r.json();
-    $("#upd").innerHTML = "Mis à jour<br>" + new Date(DATA.generated).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+    $("#upd").innerHTML = "Mise à jour<br>" + new Date(DATA.generated).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
     render();
     liveScores();
   } catch (e) {

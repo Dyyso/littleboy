@@ -252,7 +252,11 @@ def run(stats=None, offline=False):
                                   " ".join(f"{a}-{b}" for a, b in res.get("sets", [])))
                 elif res.get("retired"):
                     l["result"] = "void"; l["score"] = "abandon"
-            elif ts(l["start"]) + dt.timedelta(days=4) < now:
+            elif res is None and l["sport"] == "football" and ts(l["start"]) + dt.timedelta(hours=3) < now \
+                    and not l.get("warned"):
+                l["warned"] = True
+                log.append(f"Résultat introuvable chez ESPN : {l['home']} – {l['away']} ({l['competition']})")
+            if l["result"] is None and ts(l["start"]) + dt.timedelta(days=4) < now:
                 l["result"] = "void"; l["score"] = "résultat introuvable"
         rs = [l["result"] for l in c["legs"]]
         if c.get("single"):
@@ -268,6 +272,8 @@ def run(stats=None, offline=False):
         memo = {}
         for c in coupons.values():
             for l in c["legs"]:
+                if l["sport"] == "football" and not l.get("lg"):
+                    l["lg"] = league_code(l["competition"])
                 if l.get("espn") or l["sport"] != "football" or l["result"] is not None:
                     continue
                 if ts(l["start"]) - now > dt.timedelta(hours=36):
@@ -282,9 +288,7 @@ def run(stats=None, offline=False):
                         memo[key] = None
                         if ev:
                             comp = (ev.get("competitions") or [{}])[0]
-                            cs = {c_.get("team", {}).get("displayName"): c_ for c_ in comp.get("competitors") or []}
-                            from .stats_espn import best_match
-                            ch = best_match(l["home"], cs)
+                            ch, _ = stats.pair(l["home"], l["away"], comp.get("competitors") or [])
                             memo[key] = {"lg": lg, "id": str(ev.get("id")), "swap": bool(ch and ch.get("homeAway") == "away"),
                                          "day": (ev.get("date") or l["start"])[:10].replace("-", "")}
                     except Exception:
