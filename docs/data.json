@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T16:25:23.129228+00:00",
+ "generated": "2026-11-29T17:12:24.744708+00:00",
  "today": "2026-11-29",
  "coupons": [
   {
@@ -31,7 +31,7 @@
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T16:25:23.129228+00:00",
+   "created": "2026-11-29T17:12:24.744708+00:00",
    "name": "Semi-safe"
   },
   {
@@ -60,7 +60,7 @@
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T16:25:23.129228+00:00",
+   "created": "2026-11-29T17:12:24.744708+00:00",
    "name": "Safe"
   },
   {
@@ -92,7 +92,7 @@
    "id": "2026-11-30-hard",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T16:25:23.129228+00:00",
+   "created": "2026-11-29T17:12:24.744708+00:00",
    "name": "Hard"
   },
   {
@@ -150,8 +150,8 @@
      "p_market": 0.4835,
      "kind": "other",
      "why": "Tottenham 10e vs Sunderland 18e · forme 12/15 vs 5/15 · écart moyen en défaite 1.83 · proba 56 % · cote sous-estimée (Betclic 48 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "surprise": true
     }
    ],
@@ -196,8 +196,8 @@
      "p_market": 0.8286,
      "kind": "other",
      "why": "Naples 9e vs Sassuolo 17e · forme 8/15 vs 0/15 · Sassuolo : 6 défaites de suite · écart moyen en défaite 2.12 · proba 86 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Naples ne perd pas ou perd de 1 but ou moins"
     },
@@ -215,8 +215,8 @@
      "p_market": 0.7275,
      "kind": "big_not_lose_by",
      "why": "Hull 12e vs Crystal Palace 20e · forme 5/15 vs 0/15 · Crystal Palace : 5 défaites de suite · écart moyen en défaite 2.6 · proba 86 % · cote sous-estimée (Betclic 73 %) · historique compatible : Hull City 11/11, Crystal Palace 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-3",
      "evo": "ajouté"
     },
     {
@@ -236,7 +236,8 @@
      "result": null,
      "score": "",
      "evo": "modifié",
-     "prev": "Manchester City ne perd pas ou perd de 2 buts ou moins"
+     "prev": "Manchester City ne perd pas ou perd de 2 buts ou moins",
+     "live": "1-1 · 42'"
     },
     {
      "event_id": "bc-1275137188966400",
@@ -338,8 +339,8 @@
      "p_market": 0.9228,
      "kind": "big_not_lose_by",
      "why": "Naples 9e vs Sassuolo 17e · forme 8/15 vs 0/15 · Sassuolo : 6 défaites de suite · écart moyen en défaite 2.12 · proba 95 % · historique compatible : Napoli 14/15, Sassuolo 12/12",
-     "result": null,
-     "score": ""
+     "result": true,
+     "score": "0-0"
     },
     {
      "event_id": "bc-1274385966051330",
@@ -356,7 +357,8 @@
      "kind": "small_cap",
      "why": "Arsenal 1e vs Manchester City 3e · forme 13/15 vs 4/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 93 % · cote sous-estimée (Betclic 88 %) · historique compatible : Manchester City 15/15, Arsenal 14/15",
      "result": null,
-     "score": ""
+     "score": "",
+     "live": "1-1 · 42'"
     },
     {
      "event_id": "bc-1275137188966400",
@@ -454,8 +456,8 @@
      "p_market": 0.6074,
      "kind": "other",
      "why": "Naples 9e vs Sassuolo 17e · forme 8/15 vs 0/15 · Sassuolo : 6 défaites de suite · écart moyen en défaite 2.12 · proba 67 % · cote sous-estimée (Betclic 61 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts"
     },
@@ -473,8 +475,8 @@
      "p_market": 0.5044,
      "kind": "vn",
      "why": "Hull 12e vs Crystal Palace 20e · forme 5/15 vs 0/15 · Crystal Palace : 5 défaites de suite · écart moyen en défaite 2.6 · proba 70 % · cote sous-estimée (Betclic 50 %) · historique compatible : Hull City 8/11, Crystal Palace 11/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-3",
      "evo": "modifié",
      "prev": "Hull ne perd pas ou perd de 1 but ou moins"
     },
@@ -494,7 +496,8 @@
      "why": "Arsenal 1e vs Manchester City 3e · forme 13/15 vs 4/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 74 %) · historique compatible : Manchester City 14/15, Arsenal 12/15",
      "result": null,
      "score": "",
-     "evo": "repris"
+     "evo": "repris",
+     "live": "1-1 · 42'"
     },
     {
      "event_id": "bc-1275137188966400",
@@ -559,7 +562,7 @@
    "based_on": "2026-11-29-semi",
    "id": "2026-11-29-hard",
    "date": "2026-11-29",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-11-29T03:51:56.321306+00:00",
    "name": "Hard"
   },
@@ -614,8 +617,8 @@
      "p_market": 0.9228,
      "kind": "big_not_lose_by",
      "why": "Naples 9e vs Sassuolo 17e · forme 8/15 vs 0/15 · Sassuolo : 6 défaites de suite · écart moyen en défaite 2.12 · proba 95 % · historique compatible : Napoli 14/15, Sassuolo 12/12",
-     "result": null,
-     "score": ""
+     "result": true,
+     "score": "0-0"
     },
     {
      "event_id": "bc-1274385966051330",
@@ -632,7 +635,8 @@
      "kind": "small_cap",
      "why": "Arsenal 1e vs Manchester City 3e · forme 13/15 vs 4/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 93 % · cote sous-estimée (Betclic 88 %) · historique compatible : Manchester City 15/15, Arsenal 14/15",
      "result": null,
-     "score": ""
+     "score": "",
+     "live": "1-1 · 42'"
     },
     {
      "event_id": "bc-1275137188966400",
@@ -666,7 +670,8 @@
      "kind": "small_cap",
      "why": "Roma 3e vs Monza 14e · forme 13/15 vs 3/15 · écart moyen en défaite 1.8 · 2 confrontations · proba 92 % · historique compatible : Monza 15/15, AS Roma 15/15",
      "result": null,
-     "score": ""
+     "score": "",
+     "live": "0-0 · 12'"
     },
     {
      "event_id": "bc-1275596779827202",
@@ -755,8 +760,8 @@
    "played": 0,
    "won": 0,
    "rate": null,
-   "legs": 1,
-   "legs_won": 1,
+   "legs": 2,
+   "legs_won": 2,
    "legs_rate": 100,
    "roi": null,
    "pending": 2
@@ -765,47 +770,47 @@
    "played": 1,
    "won": 0,
    "rate": 0,
-   "legs": 1,
-   "legs_won": 0,
-   "legs_rate": 0,
+   "legs": 3,
+   "legs_won": 1,
+   "legs_rate": 33,
    "roi": -100,
    "pending": 1
   },
   "hard": {
-   "played": 0,
+   "played": 1,
    "won": 0,
-   "rate": null,
-   "legs": 1,
-   "legs_won": 1,
-   "legs_rate": 100,
-   "roi": null,
-   "pending": 2
+   "rate": 0,
+   "legs": 3,
+   "legs_won": 2,
+   "legs_rate": 67,
+   "roi": -100,
+   "pending": 1
   },
   "long": {
    "played": 0,
    "won": 0,
    "rate": null,
-   "legs": 2,
-   "legs_won": 2,
+   "legs": 3,
+   "legs_won": 3,
    "legs_rate": 100,
    "roi": null,
    "pending": 1
   },
   "shot": {
-   "played": 1,
-   "won": 0,
-   "rate": 0,
-   "pending": 2
+   "played": 2,
+   "won": 1,
+   "rate": 50,
+   "pending": 1
   }
  },
  "diag": {
   "events_received": 83,
-  "events_upcoming": 45,
-  "analysed": 45,
-  "with_stats": 40,
-  "stats_calls": 1,
+  "events_upcoming": 42,
+  "analysed": 42,
+  "with_stats": 38,
+  "stats_calls": 7,
   "stats_errors": 0,
-  "settled": 1,
+  "settled": 7,
   "last_odds": "2026-11-29T03:51:47.089Z"
  },
  "log": [
