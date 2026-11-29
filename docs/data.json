@@ -1,7 +1,100 @@
 {
- "generated": "2026-11-29T07:37:36.746037+00:00",
+ "generated": "2026-11-29T13:27:32.911083+00:00",
  "today": "2026-11-29",
  "coupons": [
+  {
+   "cat": "semi",
+   "legs": [
+    {
+     "event_id": "bc-1288735135113216",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J13",
+     "start": "2026-11-30T16:00:00.000Z",
+     "home": "Goztepe",
+     "away": "Trabzonspor",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.16,
+     "p": 0.8451,
+     "p_market": 0.8238,
+     "kind": "other",
+     "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 85 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Trabzonspor ne perd pas ou perd de 1 but ou moins"
+    }
+   ],
+   "odds": 1.16,
+   "p": 0.8451,
+   "based_on": "2026-11-30-safe",
+   "id": "2026-11-30-semi",
+   "date": "2026-11-30",
+   "status": "pending",
+   "created": "2026-11-29T13:27:32.911083+00:00",
+   "name": "Semi-safe"
+  },
+  {
+   "cat": "safe",
+   "legs": [
+    {
+     "event_id": "bc-1288735135113216",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J13",
+     "start": "2026-11-30T16:00:00.000Z",
+     "home": "Goztepe",
+     "away": "Trabzonspor",
+     "label": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.08,
+     "p": 0.9208,
+     "p_market": 0.8726,
+     "kind": "big_not_lose_by",
+     "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 87 %) · historique compatible : Trabzonspor 15/15, Goztepe 13/15",
+     "result": null,
+     "score": ""
+    }
+   ],
+   "odds": 1.08,
+   "p": 0.9208,
+   "id": "2026-11-30-safe",
+   "date": "2026-11-30",
+   "status": "pending",
+   "created": "2026-11-29T13:27:32.911083+00:00",
+   "name": "Safe"
+  },
+  {
+   "cat": "hard",
+   "legs": [
+    {
+     "event_id": "bc-1288735135113216",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J13",
+     "start": "2026-11-30T16:00:00.000Z",
+     "home": "Goztepe",
+     "away": "Trabzonspor",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.55,
+     "p": 0.6352,
+     "p_market": 0.5988,
+     "kind": "other",
+     "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 64 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts"
+    }
+   ],
+   "odds": 1.55,
+   "p": 0.6352,
+   "based_on": "2026-11-30-semi",
+   "id": "2026-11-30-hard",
+   "date": "2026-11-30",
+   "status": "pending",
+   "created": "2026-11-29T13:27:32.911083+00:00",
+   "name": "Hard"
+  },
   {
    "id": "2026-11-29-shots",
    "cat": "shot",
@@ -84,8 +177,8 @@
      "p_market": 0.7373,
      "kind": "vn",
      "why": "Kawasaki Frontale 6e vs Gamba Osaka 19e · forme 9/15 vs 5/15 · Gamba Osaka : 2 défaites de suite · écart moyen en défaite 1.44 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 74 %) · historique compatible : Kawasaki Frontale 11/15, Gamba Osaka 13/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-2",
      "evo": "modifié",
      "prev": "Gamba Osaka ne perd pas ou perd de 2 buts ou moins"
     },
@@ -207,7 +300,7 @@
    "based_on": "2026-11-29-safe",
    "id": "2026-11-29-semi",
    "date": "2026-11-29",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-11-29T03:51:56.321306+00:00",
    "name": "Semi-safe"
   },
@@ -228,8 +321,8 @@
      "p_market": 0.8666,
      "kind": "small_cap",
      "why": "Kawasaki Frontale 6e vs Gamba Osaka 19e · forme 9/15 vs 5/15 · Gamba Osaka : 2 défaites de suite · écart moyen en défaite 1.44 · 2 confrontations · proba 94 % · cote sous-estimée (Betclic 87 %) · historique compatible : Gamba Osaka 15/15, Kawasaki Frontale 15/15",
-     "result": null,
-     "score": ""
+     "result": true,
+     "score": "1-2"
     },
     {
      "event_id": "bc-1275216741281792",
@@ -342,8 +435,8 @@
      "p_market": 0.6284,
      "kind": "other",
      "why": "Kawasaki Frontale 6e vs Gamba Osaka 19e · forme 9/15 vs 5/15 · Gamba Osaka : 2 défaites de suite · écart moyen en défaite 1.44 · 2 confrontations · proba 67 % · cote sous-estimée (Betclic 63 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "evo": "modifié",
      "prev": "Kawasaki Frontale ou nul (VN)"
     },
@@ -487,8 +580,8 @@
      "p_market": 0.8666,
      "kind": "small_cap",
      "why": "Kawasaki Frontale 6e vs Gamba Osaka 19e · forme 9/15 vs 5/15 · Gamba Osaka : 2 défaites de suite · écart moyen en défaite 1.44 · 2 confrontations · proba 94 % · cote sous-estimée (Betclic 87 %) · historique compatible : Gamba Osaka 15/15, Kawasaki Frontale 15/15",
-     "result": null,
-     "score": ""
+     "result": true,
+     "score": "1-2"
     },
     {
      "event_id": "bc-1289421352615936",
@@ -504,8 +597,8 @@
      "p_market": 0.8738,
      "kind": "small_cap",
      "why": "Nagoya Grampus 12e vs Avispa Fukuoka 20e · forme 5/15 vs 1/15 · Avispa Fukuoka : 2 défaites de suite · écart moyen en défaite 1.38 · 4 confrontations · proba 91 % · historique compatible : Avispa Fukuoka 13/15, Nagoya Grampus 15/15",
-     "result": null,
-     "score": ""
+     "result": true,
+     "score": "1-0"
     },
     {
      "event_id": "bc-1275216741281792",
@@ -662,39 +755,39 @@
    "played": 0,
    "won": 0,
    "rate": null,
-   "legs": 0,
-   "legs_won": 0,
-   "legs_rate": null,
+   "legs": 1,
+   "legs_won": 1,
+   "legs_rate": 100,
    "roi": null,
-   "pending": 1
+   "pending": 2
   },
   "semi": {
-   "played": 0,
+   "played": 1,
    "won": 0,
-   "rate": null,
-   "legs": 0,
+   "rate": 0,
+   "legs": 1,
    "legs_won": 0,
-   "legs_rate": null,
-   "roi": null,
+   "legs_rate": 0,
+   "roi": -100,
    "pending": 1
   },
   "hard": {
    "played": 0,
    "won": 0,
    "rate": null,
-   "legs": 0,
-   "legs_won": 0,
-   "legs_rate": null,
+   "legs": 1,
+   "legs_won": 1,
+   "legs_rate": 100,
    "roi": null,
-   "pending": 1
+   "pending": 2
   },
   "long": {
    "played": 0,
    "won": 0,
    "rate": null,
-   "legs": 0,
-   "legs_won": 0,
-   "legs_rate": null,
+   "legs": 2,
+   "legs_won": 2,
+   "legs_rate": 100,
    "roi": null,
    "pending": 1
   },
@@ -707,12 +800,12 @@
  },
  "diag": {
   "events_received": 83,
-  "events_upcoming": 68,
-  "analysed": 48,
-  "with_stats": 40,
-  "stats_calls": 0,
+  "events_upcoming": 62,
+  "analysed": 62,
+  "with_stats": 54,
+  "stats_calls": 17,
   "stats_errors": 0,
-  "settled": 0,
+  "settled": 5,
   "last_odds": "2026-11-29T03:51:47.089Z"
  },
  "log": [
