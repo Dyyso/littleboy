@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T17:10:41.523878+00:00",
+ "generated": "2026-11-30T18:13:16.546806+00:00",
  "today": "2026-11-30",
  "coupons": [
   {
@@ -75,16 +75,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : Trabzonspor 15/15, Goztepe 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "0-1 · 47'"
+     }
     },
     {
      "event_id": "bc-1288239239417856",
@@ -114,7 +113,8 @@
       "id": "401874578",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-0 · 13'"
     },
     {
      "event_id": "bc-1275223077818368",
@@ -686,7 +686,7 @@
    "id": "2026-12-01-semi",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T17:10:41.523878+00:00",
+   "created": "2026-11-30T18:13:16.546806+00:00",
    "name": "Semi-safe"
   },
   {
@@ -752,7 +752,7 @@
    "id": "2026-12-01-safe",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T17:10:41.523878+00:00",
+   "created": "2026-11-30T18:13:16.546806+00:00",
    "name": "Safe"
   },
   {
@@ -819,7 +819,7 @@
    "id": "2026-12-01-hard",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T17:10:41.523878+00:00",
+   "created": "2026-11-30T18:13:16.546806+00:00",
    "name": "Hard"
   },
   {
@@ -921,8 +921,8 @@
      },
      "kind": "other",
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 85 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
      "lg": "tur.1",
@@ -931,8 +931,7 @@
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "0-1 · 47'"
+     }
     },
     {
      "event_id": "bc-1275216642703360",
@@ -963,7 +962,8 @@
       "id": "401875095",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-2 · 41'"
     },
     {
      "event_id": "bc-1288239239417856",
@@ -994,7 +994,8 @@
       "id": "401874578",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-0 · 13'"
     },
     {
      "event_id": "bc-1288735807242240",
@@ -1023,7 +1024,8 @@
       "id": "401888237",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1275223077818368",
@@ -1119,7 +1121,7 @@
    "based_on": "2026-11-30-safe",
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-11-30T12:39:34.404078+00:00",
    "name": "Semi-safe"
   },
@@ -1196,16 +1198,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : Trabzonspor 15/15, Goztepe 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "0-1 · 47'"
+     }
     },
     {
      "event_id": "bc-1275216642703360",
@@ -1235,7 +1236,8 @@
       "id": "401875095",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-2 · 41'"
     },
     {
      "event_id": "bc-1288239239417856",
@@ -1265,7 +1267,8 @@
       "id": "401874578",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-0 · 13'"
     },
     {
      "event_id": "bc-1275223077818368",
@@ -1458,8 +1461,8 @@
      },
      "kind": "other",
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 63 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "tur.1",
@@ -1468,8 +1471,7 @@
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "0-1 · 47'"
+     }
     },
     {
      "event_id": "bc-1275216642703360",
@@ -1499,7 +1501,8 @@
       "id": "401875095",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-2 · 41'"
     },
     {
      "event_id": "bc-1288239239417856",
@@ -1529,7 +1532,8 @@
       "id": "401874578",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-0 · 13'"
     },
     {
      "event_id": "bc-1288735807242240",
@@ -1558,7 +1562,8 @@
       "id": "401888237",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1275223077818368",
@@ -1651,7 +1656,7 @@
    "based_on": "2026-11-30-semi",
    "id": "2026-11-30-hard",
    "date": "2026-11-30",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-11-30T12:39:34.404078+00:00",
    "name": "Hard"
   },
@@ -2560,16 +2565,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 87 %) · historique compatible : Trabzonspor 15/15, Goztepe 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "espn": {
       "lg": "tur.1",
       "id": "401888239",
       "swap": false,
       "day": "20261130"
      },
-     "lg": "tur.1",
-     "live": "0-1 · 47'"
+     "lg": "tur.1"
     },
     {
      "event_id": "bc-1293215187632128",
@@ -2614,38 +2618,38 @@
    "played": 1,
    "won": 1,
    "rate": 100,
-   "legs": 6,
-   "legs_won": 6,
+   "legs": 7,
+   "legs_won": 7,
    "legs_rate": 100,
    "roi": 54,
    "pending": 2
   },
   "semi": {
-   "played": 1,
+   "played": 2,
    "won": 0,
    "rate": 0,
-   "legs": 7,
+   "legs": 8,
    "legs_won": 5,
-   "legs_rate": 71,
+   "legs_rate": 62,
    "roi": -100,
-   "pending": 2
+   "pending": 1
   },
   "hard": {
-   "played": 1,
+   "played": 2,
    "won": 0,
    "rate": 0,
-   "legs": 7,
+   "legs": 8,
    "legs_won": 3,
-   "legs_rate": 43,
+   "legs_rate": 38,
    "roi": -100,
-   "pending": 2
+   "pending": 1
   },
   "long": {
    "played": 0,
    "won": 0,
    "rate": null,
-   "legs": 8,
-   "legs_won": 8,
+   "legs": 10,
+   "legs_won": 10,
    "legs_rate": 100,
    "roi": null,
    "pending": 2
@@ -2659,12 +2663,12 @@
  },
  "diag": {
   "events_received": 291,
-  "events_upcoming": 152,
-  "analysed": 152,
-  "with_stats": 145,
-  "stats_calls": 49,
+  "events_upcoming": 149,
+  "analysed": 149,
+  "with_stats": 142,
+  "stats_calls": 234,
   "stats_errors": 47,
-  "settled": 0,
+  "settled": 5,
   "last_odds": "2026-11-30T12:08:45.058Z"
  },
  "log": [

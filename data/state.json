@@ -901,16 +901,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 87 %) · historique compatible : Trabzonspor 15/15, Goztepe 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "espn": {
       "lg": "tur.1",
       "id": "401888239",
       "swap": false,
       "day": "20261130"
      },
-     "lg": "tur.1",
-     "live": "0-1 · 47'"
+     "lg": "tur.1"
     },
     {
      "event_id": "bc-1293215187632128",
@@ -1021,16 +1020,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : Trabzonspor 15/15, Goztepe 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "0-1 · 47'"
+     }
     },
     {
      "event_id": "bc-1275216642703360",
@@ -1060,7 +1058,8 @@
       "id": "401875095",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-2 · 41'"
     },
     {
      "event_id": "bc-1288239239417856",
@@ -1090,7 +1089,8 @@
       "id": "401874578",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-0 · 13'"
     },
     {
      "event_id": "bc-1275223077818368",
@@ -1283,8 +1283,8 @@
      },
      "kind": "other",
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 85 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
      "lg": "tur.1",
@@ -1293,8 +1293,7 @@
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "0-1 · 47'"
+     }
     },
     {
      "event_id": "bc-1275216642703360",
@@ -1325,7 +1324,8 @@
       "id": "401875095",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-2 · 41'"
     },
     {
      "event_id": "bc-1288239239417856",
@@ -1356,7 +1356,8 @@
       "id": "401874578",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-0 · 13'"
     },
     {
      "event_id": "bc-1288735807242240",
@@ -1385,7 +1386,8 @@
       "id": "401888237",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1275223077818368",
@@ -1481,7 +1483,7 @@
    "based_on": "2026-11-30-safe",
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-11-30T12:39:34.404078+00:00"
   },
   "week-2026-12-04": {
@@ -1557,16 +1559,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : Trabzonspor 15/15, Goztepe 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "0-1 · 47'"
+     }
     },
     {
      "event_id": "bc-1288239239417856",
@@ -1596,7 +1597,8 @@
       "id": "401874578",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-0 · 13'"
     },
     {
      "event_id": "bc-1275223077818368",
@@ -2200,8 +2202,8 @@
      },
      "kind": "other",
      "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 63 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "tur.1",
@@ -2210,8 +2212,7 @@
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "0-1 · 47'"
+     }
     },
     {
      "event_id": "bc-1275216642703360",
@@ -2241,7 +2242,8 @@
       "id": "401875095",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-2 · 41'"
     },
     {
      "event_id": "bc-1288239239417856",
@@ -2271,7 +2273,8 @@
       "id": "401874578",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "1-0 · 13'"
     },
     {
      "event_id": "bc-1288735807242240",
@@ -2300,7 +2303,8 @@
       "id": "401888237",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1275223077818368",
@@ -2393,7 +2397,7 @@
    "based_on": "2026-11-30-semi",
    "id": "2026-11-30-hard",
    "date": "2026-11-30",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-11-30T12:39:34.404078+00:00"
   },
   "2026-12-01-safe": {
@@ -2459,7 +2463,7 @@
    "id": "2026-12-01-safe",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T17:10:41.523878+00:00"
+   "created": "2026-11-30T18:13:16.546806+00:00"
   },
   "2026-12-01-semi": {
    "cat": "semi",
@@ -2526,7 +2530,7 @@
    "id": "2026-12-01-semi",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T17:10:41.523878+00:00"
+   "created": "2026-11-30T18:13:16.546806+00:00"
   },
   "2026-12-01-hard": {
    "cat": "hard",
@@ -2592,7 +2596,7 @@
    "id": "2026-12-01-hard",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T17:10:41.523878+00:00"
+   "created": "2026-11-30T18:13:16.546806+00:00"
   }
  },
  "log": [
@@ -2649,13 +2653,13 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "Résultat introuvable chez ESPN : USM Khenchela – Setif (Algérie Ligue 1 • J11) · aucun match ESPN ce jour",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "Résultat introuvable chez ESPN : JS El Biar – Chlef (Algérie Ligue 1 • J11) · aucun match ESPN ce jour",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-11-30T17:10:41.523878+00:00"
+ "last_run": "2026-11-30T18:13:16.546806+00:00"
 }
