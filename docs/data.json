@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:04:39.833375+00:00",
+ "generated": "2026-11-30T23:18:17.071433+00:00",
  "today": "2026-11-30",
  "coupons": [
   {
@@ -167,7 +167,8 @@
      "why": "Ittihad Tanger 8e vs Hassania Agadir 9e · forme 6/15 vs 6/15 · proba 94 %",
      "result": null,
      "score": "",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1275996283088896",
@@ -189,16 +190,15 @@
      },
      "kind": "small_cap",
      "why": "Benfica 2e vs Famalicao 11e · forme 12/15 vs 9/15 · proba 90 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-0",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885386",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "4-0 · 90'+1'"
+     }
     },
     {
      "event_id": "bc-1292554768244736",
@@ -686,7 +686,7 @@
    "id": "2026-12-01-semi",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T22:04:39.833375+00:00",
+   "created": "2026-11-30T23:18:17.071433+00:00",
    "name": "Semi-safe"
   },
   {
@@ -752,7 +752,7 @@
    "id": "2026-12-01-safe",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T22:04:39.833375+00:00",
+   "created": "2026-11-30T23:18:17.071433+00:00",
    "name": "Safe"
   },
   {
@@ -819,7 +819,7 @@
    "id": "2026-12-01-hard",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T22:04:39.833375+00:00",
+   "created": "2026-11-30T23:18:17.071433+00:00",
    "name": "Hard"
   },
   {
@@ -1078,7 +1078,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Hassania Agadir ne perd pas ou perd de 2 buts ou moins",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1275996283088896",
@@ -1100,8 +1101,8 @@
      },
      "kind": "big_win",
      "why": "Benfica 2e vs Famalicao 11e · forme 12/15 vs 9/15 · proba 81 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-0",
      "evo": "modifié",
      "prev": "Famalicao ne perd pas ou perd de 4 buts ou moins",
      "lg": "por.1",
@@ -1110,8 +1111,7 @@
       "id": "401885386",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "4-0 · 90'+1'"
+     }
     }
    ],
    "odds": 4.1,
@@ -1318,7 +1318,8 @@
      "why": "Ittihad Tanger 8e vs Hassania Agadir 9e · forme 6/15 vs 6/15 · proba 94 %",
      "result": null,
      "score": "",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1275996283088896",
@@ -1340,16 +1341,15 @@
      },
      "kind": "small_cap",
      "why": "Benfica 2e vs Famalicao 11e · forme 12/15 vs 9/15 · proba 90 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-0",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885386",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "4-0 · 90'+1'"
+     }
     }
    ],
    "odds": 1.45,
@@ -1611,7 +1611,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1275996283088896",
@@ -1633,8 +1634,8 @@
      },
      "kind": "big_win",
      "why": "Benfica 2e vs Famalicao 11e · forme 12/15 vs 9/15 · proba 81 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-0",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -1642,8 +1643,7 @@
       "id": "401885386",
       "swap": false,
       "day": "20261130"
-     },
-     "live": "4-0 · 90'+1'"
+     }
     }
    ],
    "odds": 80.26,
@@ -2613,8 +2613,8 @@
    "played": 1,
    "won": 1,
    "rate": 100,
-   "legs": 10,
-   "legs_won": 10,
+   "legs": 11,
+   "legs_won": 11,
    "legs_rate": 100,
    "roi": 54,
    "pending": 2
@@ -2623,9 +2623,9 @@
    "played": 2,
    "won": 0,
    "rate": 0,
-   "legs": 12,
-   "legs_won": 8,
-   "legs_rate": 67,
+   "legs": 13,
+   "legs_won": 9,
+   "legs_rate": 69,
    "roi": -100,
    "pending": 1
   },
@@ -2633,9 +2633,9 @@
    "played": 2,
    "won": 0,
    "rate": 0,
-   "legs": 12,
-   "legs_won": 6,
-   "legs_rate": 50,
+   "legs": 13,
+   "legs_won": 7,
+   "legs_rate": 54,
    "roi": -100,
    "pending": 1
   },
@@ -2643,8 +2643,8 @@
    "played": 0,
    "won": 0,
    "rate": null,
-   "legs": 12,
-   "legs_won": 12,
+   "legs": 13,
+   "legs_won": 13,
    "legs_rate": 100,
    "roi": null,
    "pending": 2
@@ -2661,8 +2661,8 @@
   "events_upcoming": 144,
   "analysed": 144,
   "with_stats": 138,
-  "stats_calls": 61,
-  "stats_errors": 58,
+  "stats_calls": 92,
+  "stats_errors": 62,
   "settled": 4,
   "last_odds": "2026-11-30T12:08:45.058Z"
  },
@@ -2677,10 +2677,10 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Ittihad Tanger – Hassania Agadir (Maroc Botola Pro • J8) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
  ]
 }
