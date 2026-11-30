@@ -1,7 +1,197 @@
 {
- "generated": "2026-11-29T23:26:48.159628+00:00",
- "today": "2026-11-29",
+ "generated": "2026-11-30T00:15:34.741220+00:00",
+ "today": "2026-11-30",
  "coupons": [
+  {
+   "cat": "long",
+   "legs": [
+    {
+     "event_id": "bc-1288735135113216",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J13",
+     "start": "2026-11-30T16:00:00.000Z",
+     "home": "Goztepe",
+     "away": "Trabzonspor",
+     "label": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.08,
+     "p": 0.9208,
+     "p_market": 0.8726,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Trabzonspor 2e vs Goztepe 10e · forme 15/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 87 %) · historique compatible : Trabzonspor 15/15, Goztepe 13/15",
+     "result": null,
+     "score": "",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888239",
+      "swap": false,
+      "day": "20261130"
+     }
+    },
+    {
+     "event_id": "bc-1292554768244736",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J14",
+     "start": "2026-12-04T17:00:00.000Z",
+     "home": "Galatasaray",
+     "away": "Caykur Rizespor",
+     "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.16,
+     "p": 0.8909,
+     "p_market": 0.8188,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 15/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 89 % · cote sous-estimée (Betclic 82 %) · historique compatible : Caykur Rizespor 15/15, Galatasaray 13/15",
+     "result": null,
+     "score": "",
+     "lg": "tur.1"
+    },
+    {
+     "event_id": "bc-1288177174216704",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J15",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Telstar",
+     "away": "Groningen",
+     "label": "Groningen ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.02,
+     "p": 0.921,
+     "p_market": 0.9253,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Groningen 11e vs Telstar 16e · forme 2/15 vs 4/15 · Telstar : 2 défaites de suite · écart moyen en défaite 1.62 · proba 92 % · historique compatible : FC Groningen 13/15, Telstar 14/14",
+     "result": null,
+     "score": "",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1293215187632128",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J14",
+     "start": "2026-12-05T10:30:00.000Z",
+     "home": "Konyaspor",
+     "away": "Gazisehir Gaziantep FK",
+     "label": "Gazisehir Gaziantep FK ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.9472,
+     "p_market": 0.8847,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : Gaziantep FK 14/15, Konyaspor 15/15",
+     "result": null,
+     "score": "",
+     "lg": "tur.1"
+    },
+    {
+     "event_id": "bc-1288187272007680",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J15",
+     "start": "2026-12-05T17:45:00.000Z",
+     "home": "Sparta Rotterdam",
+     "away": "NEC Nimègue",
+     "label": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.9183,
+     "p_market": 0.9231,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Sparta Rotterdam 15e vs NEC Nimègue 14e · forme 4/15 vs 4/15 · NEC Nimègue : 2 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 92 % · historique compatible : NEC Nijmegen 13/15, Sparta Rotterdam 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288187783696384",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J15",
+     "start": "2026-12-05T19:00:00.000Z",
+     "home": "AZ",
+     "away": "PSV Eindhoven",
+     "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.02,
+     "p": 0.916,
+     "p_market": 0.9384,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 92 % · historique compatible : PSV Eindhoven 15/15, AZ Alkmaar 12/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288187784761350",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J15",
+     "start": "2026-12-05T20:00:00.000Z",
+     "home": "Fortuna Sittard",
+     "away": "Zwolle",
+     "label": "Zwolle ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.9126,
+     "p_market": 0.8859,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 91 % · historique compatible : PEC Zwolle 13/15, Fortuna Sittard 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1"
+    }
+   ],
+   "odds": 1.51,
+   "p": 0.5494,
+   "id": "week-2026-12-04",
+   "date": "2026-12-04",
+   "window": [
+    "2026-12-04",
+    "2026-12-13"
+   ],
+   "status": "pending",
+   "created": "2026-11-30T00:15:34.741220+00:00",
+   "name": "Long safe"
+  },
   {
    "cat": "semi",
    "legs": [
@@ -42,7 +232,7 @@
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T23:26:48.159628+00:00",
+   "created": "2026-11-30T00:15:34.741220+00:00",
    "name": "Semi-safe"
   },
   {
@@ -84,7 +274,7 @@
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-29T23:26:48.159628+00:00",
+   "created": "2026-11-30T00:15:34.741220+00:00",
    "name": "Safe"
   },
   {
@@ -1079,7 +1269,7 @@
    "legs_won": 8,
    "legs_rate": 100,
    "roi": null,
-   "pending": 1
+   "pending": 2
   },
   "shot": {
    "played": 3,
