@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:00:37.581082+00:00",
+ "generated": "2026-11-30T14:09:22.924457+00:00",
  "today": "2026-11-30",
  "coupons": [
   {
@@ -27,7 +27,7 @@
      "why": "USM Khenchela 14e vs Setif 10e · forme 2/15 vs 6/15 · proba 93 %",
      "result": null,
      "score": "",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1292404408741888",
@@ -51,7 +51,7 @@
      "why": "JS El Biar 8e vs Chlef 13e · forme 8/15 vs 6/15 · proba 92 %",
      "result": null,
      "score": "",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1288735135113216",
@@ -105,7 +105,13 @@
      "why": "FC Nordsjaelland 4e vs Odense BK 7e · forme 9/15 vs 7/15 · proba 89 %",
      "result": null,
      "score": "",
-     "lg": "jpn.1"
+     "lg": "den.1",
+     "espn": {
+      "lg": "den.1",
+      "id": "401874578",
+      "swap": false,
+      "day": "20261130"
+     }
     },
     {
      "event_id": "bc-1275223077818368",
@@ -183,7 +189,13 @@
      "why": "Benfica 2e vs Famalicao 11e · forme 12/15 vs 9/15 · proba 90 %",
      "result": null,
      "score": "",
-     "lg": "jpn.1"
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885386",
+      "swap": false,
+      "day": "20261130"
+     }
     },
     {
      "event_id": "bc-1292554768244736",
@@ -632,7 +644,7 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1287129771573248",
@@ -671,7 +683,7 @@
    "id": "2026-12-01-semi",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T14:00:37.581082+00:00",
+   "created": "2026-11-30T14:09:22.924457+00:00",
    "name": "Semi-safe"
   },
   {
@@ -699,7 +711,7 @@
      "why": "JS Kabylie 1e vs JS Saoura 15e · forme 11/15 vs 5/15 · JS Saoura : 1 défaites de suite · proba 90 %",
      "result": null,
      "score": "",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1287129771573248",
@@ -737,7 +749,7 @@
    "id": "2026-12-01-safe",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T14:00:37.581082+00:00",
+   "created": "2026-11-30T14:09:22.924457+00:00",
    "name": "Safe"
   },
   {
@@ -765,7 +777,7 @@
      "score": "",
      "evo": "modifié",
      "prev": "JS Kabylie ne perd pas ou perd de 1 but ou moins",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1287129771573248",
@@ -804,7 +816,7 @@
    "id": "2026-12-01-hard",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T14:00:37.581082+00:00",
+   "created": "2026-11-30T14:09:22.924457+00:00",
    "name": "Hard"
   },
   {
@@ -834,7 +846,7 @@
      "score": "",
      "evo": "modifié",
      "prev": "Setif ne perd pas ou perd de 2 buts ou moins",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1292404408741888",
@@ -860,7 +872,7 @@
      "score": "",
      "evo": "modifié",
      "prev": "Chlef ne perd pas ou perd de 2 buts ou moins",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1292404407689216",
@@ -883,7 +895,7 @@
      "result": null,
      "score": "",
      "evo": "ajouté",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1288735135113216",
@@ -969,7 +981,13 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "jpn.1"
+     "lg": "den.1",
+     "espn": {
+      "lg": "den.1",
+      "id": "401874578",
+      "swap": false,
+      "day": "20261130"
+     }
     },
     {
      "event_id": "bc-1288735807242240",
@@ -1080,7 +1098,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Famalicao ne perd pas ou perd de 4 buts ou moins",
-     "lg": "jpn.1"
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885386",
+      "swap": false,
+      "day": "20261130"
+     }
     }
    ],
    "odds": 4.1,
@@ -1117,7 +1141,7 @@
      "why": "USM Khenchela 14e vs Setif 10e · forme 2/15 vs 6/15 · proba 93 %",
      "result": null,
      "score": "",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1292404408741888",
@@ -1141,7 +1165,7 @@
      "why": "JS El Biar 8e vs Chlef 13e · forme 8/15 vs 6/15 · proba 92 %",
      "result": null,
      "score": "",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1288735135113216",
@@ -1225,7 +1249,13 @@
      "why": "FC Nordsjaelland 4e vs Odense BK 7e · forme 9/15 vs 7/15 · proba 89 %",
      "result": null,
      "score": "",
-     "lg": "jpn.1"
+     "lg": "den.1",
+     "espn": {
+      "lg": "den.1",
+      "id": "401874578",
+      "swap": false,
+      "day": "20261130"
+     }
     },
     {
      "event_id": "bc-1275223077818368",
@@ -1303,7 +1333,13 @@
      "why": "Benfica 2e vs Famalicao 11e · forme 12/15 vs 9/15 · proba 90 %",
      "result": null,
      "score": "",
-     "lg": "jpn.1"
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885386",
+      "swap": false,
+      "day": "20261130"
+     }
     }
    ],
    "odds": 1.45,
@@ -1340,7 +1376,7 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1292404408741888",
@@ -1365,7 +1401,7 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1292404407689216",
@@ -1389,7 +1425,7 @@
      "score": "",
      "evo": "modifié",
      "prev": "Plus de 0.5 buts",
-     "lg": "fra.1"
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1288735135113216",
@@ -1473,7 +1509,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "FC Nordsjaelland ne perd pas ou perd de 1 but ou moins",
-     "lg": "jpn.1"
+     "lg": "den.1",
+     "espn": {
+      "lg": "den.1",
+      "id": "401874578",
+      "swap": false,
+      "day": "20261130"
+     }
     },
     {
      "event_id": "bc-1288735807242240",
@@ -1581,7 +1623,13 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "jpn.1"
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885386",
+      "swap": false,
+      "day": "20261130"
+     }
     }
    ],
    "odds": 80.26,
@@ -2596,29 +2644,29 @@
  },
  "diag": {
   "events_received": 291,
-  "events_upcoming": 148,
-  "analysed": 148,
-  "with_stats": 138,
-  "stats_calls": 12,
-  "stats_errors": 4,
+  "events_upcoming": 153,
+  "analysed": 153,
+  "with_stats": 146,
+  "stats_calls": 164,
+  "stats_errors": 47,
   "settled": 0,
   "last_odds": "2026-11-30T12:08:45.058Z"
  },
  "log": [
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ]
 }
