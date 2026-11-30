@@ -237,22 +237,39 @@ function renderStats() {
   calcRes();
 }
 
-const THEMES = [["diag", "Néon diagonal"], ["rain", "Pluie de code"], ["circuit", "Circuit"], ["pitch", "Terrain"], ["hex", "Hexagones"], ["chart", "Courbe"], ["none", "Sobre"]];
-function setTheme(t) {
-  document.body.className = "th-" + t;
-  try { localStorage.setItem("lb-theme", t); } catch (e) {}
-  if (VIEW === "stats") render();
+const OLDTH = ["diag", "rain", "circuit", "pitch", "hex", "chart"];   // modèles qui ont une image fixe (themes.css)
+let TH = { k: "chart", g: "static" };
+try { TH = { k: localStorage.getItem("lb-theme") || "chart", g: localStorage.getItem("lb-group") || "static" }; } catch (e) {}
+function applyHero() {
+  const cv = document.getElementById("heroCv"), light = document.documentElement.classList.contains("light");
+  const svg = TH.g === "static" && OLDTH.includes(TH.k);
+  document.body.className = svg ? "th-" + TH.k : "th-anim";
+  if (!window.LBAnim || !cv) return;
+  if (svg || TH.k === "none") { LBAnim.unmount(cv); cv.getContext("2d").clearRect(0, 0, cv.width, cv.height); }
+  else LBAnim.mount(cv, TH.k, { animated: TH.g === "anim", light });
 }
-try { const t = localStorage.getItem("lb-theme"); if (t) document.body.className = "th-" + t; } catch (e) {}
+function setTheme(k) { TH.k = k; try { localStorage.setItem("lb-theme", k); } catch (e) {} applyHero(); if (VIEW === "stats") render(); }
+function setGroup(g) { TH.g = g; try { localStorage.setItem("lb-group", g); } catch (e) {} applyHero(); if (VIEW === "stats") render(); }
 function themePicker() {
-  const cur = document.body.className.replace("th-", "");
-  return `<h2>Arrière-plan</h2><div class="themes">${THEMES.map(([k, n]) =>
-    `<button class="${k === cur ? "on" : ""} th-prev-${k}" onclick="setTheme('${k}')">${n}</button>`).join("")}</div>`;
+  const list = (window.LBAnim ? LBAnim.LIST : OLDTH.map((k) => [k, k])).concat([["none", "Sobre"]]);
+  return `<h2>Arrière-plan</h2>
+  <div class="thseg"><button class="${TH.g === "static" ? "on" : ""}" onclick="setGroup('static')">Statique</button><button class="${TH.g === "anim" ? "on" : ""}" onclick="setGroup('anim')">Animé</button></div>
+  <div class="themes">${list.map(([k, n]) => {
+    const svg = TH.g === "static" && OLDTH.includes(k);
+    return `<button data-th="${k}" class="${k === TH.k ? "on" : ""} ${svg ? "th-prev-" + k : ""}" onclick="setTheme('${k}')">${!svg && k !== "none" ? "<canvas></canvas>" : ""}<span>${n}</span></button>`;
+  }).join("")}</div>`;
+}
+function mountPreviews() {
+  if (!window.LBAnim) return;
+  const light = document.documentElement.classList.contains("light");
+  document.querySelectorAll(".themes canvas").forEach((cv) => LBAnim.mount(cv, cv.parentNode.dataset.th, { animated: TH.g === "anim", light, fps: 20 }));
 }
 
 function render() {
+  if (window.LBAnim) document.querySelectorAll(".themes canvas").forEach(LBAnim.unmount);
   document.querySelectorAll("nav button").forEach((b) => b.classList.toggle("on", b.dataset.v === VIEW));
   ({ today: renderToday, week: renderWeek, hist: renderHist, stats: renderStats })[VIEW]();
+  mountPreviews();
 }
 document.querySelectorAll("nav button").forEach((b) => b.onclick = () => { VIEW = b.dataset.v; render(); scrollTo(0, 0); });
 
