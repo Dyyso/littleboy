@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T09:18:22.748362+00:00",
+ "generated": "2026-11-30T09:22:20.998974+00:00",
  "today": "2026-11-30",
  "coupons": [
   {
@@ -267,7 +267,7 @@
     "2026-12-13"
    ],
    "status": "pending",
-   "created": "2026-11-30T09:18:22.748362+00:00",
+   "created": "2026-11-30T09:22:20.998974+00:00",
    "name": "Long safe"
   },
   {
@@ -310,7 +310,7 @@
    "id": "2026-12-01-semi",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T09:18:22.748362+00:00",
+   "created": "2026-11-30T09:22:20.998974+00:00",
    "name": "Semi-safe"
   },
   {
@@ -352,7 +352,7 @@
    "id": "2026-12-01-safe",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T09:18:22.748362+00:00",
+   "created": "2026-11-30T09:22:20.998974+00:00",
    "name": "Safe"
   },
   {
@@ -507,7 +507,7 @@
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T09:18:22.748362+00:00",
+   "created": "2026-11-30T09:22:20.998974+00:00",
    "name": "Semi-safe"
   },
   {
@@ -657,7 +657,7 @@
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T09:18:22.748362+00:00",
+   "created": "2026-11-30T09:22:20.998974+00:00",
    "name": "Safe"
   },
   {
@@ -806,7 +806,7 @@
    "id": "2026-11-30-hard",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T09:18:22.748362+00:00",
+   "created": "2026-11-30T09:22:20.998974+00:00",
    "name": "Hard"
   },
   {
@@ -1811,14 +1811,14 @@
   }
  },
  "diag": {
-  "events_received": 215,
-  "events_upcoming": 87,
-  "analysed": 87,
-  "with_stats": 83,
-  "stats_calls": 21,
+  "events_received": 245,
+  "events_upcoming": 117,
+  "analysed": 117,
+  "with_stats": 112,
+  "stats_calls": 123,
   "stats_errors": 0,
   "settled": 0,
-  "last_odds": "2026-11-30T09:18:10.452Z"
+  "last_odds": "2026-11-30T09:22:09.870Z"
  },
  "log": [
   "Résultat introuvable chez ESPN : Fenerbahçe – BB Erzurumspor (Turquie Super Lig • J13)",
