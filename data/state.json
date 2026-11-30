@@ -1118,7 +1118,7 @@
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T11:59:39.426472+00:00"
+   "created": "2026-11-30T12:02:55.415836+00:00"
   },
   "2026-11-30-semi": {
    "cat": "semi",
@@ -1212,15 +1212,15 @@
     {
      "event_id": "bc-1288735807242240",
      "sport": "football",
-     "competition": "Turquie Super Lig • J13",
+     "competition": "Turquie Super Lig",
      "start": "2026-11-30T18:00:00.000Z",
      "home": "Besiktas",
      "away": "Galatasaray",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.17,
-     "p": 0.8721,
-     "p_market": 0.8239,
+     "p": 0.8706,
+     "p_market": 0.8211,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -1322,12 +1322,12 @@
     }
    ],
    "odds": 2.63,
-   "p": 0.2998,
+   "p": 0.2993,
    "based_on": "2026-11-30-safe",
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T11:59:39.426472+00:00"
+   "created": "2026-11-30T12:02:55.415836+00:00"
   },
   "week-2026-12-04": {
    "cat": "long",
@@ -1474,8 +1474,8 @@
      "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.16,
-     "p": 0.8915,
-     "p_market": 0.822,
+     "p": 0.8951,
+     "p_market": 0.8418,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -1483,7 +1483,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 15/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 89 % · cote sous-estimée (Betclic 82 %) · historique compatible : Caykur Rizespor 15/15, Galatasaray 13/15",
+     "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 15/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 90 % · cote sous-estimée (Betclic 84 %) · historique compatible : Caykur Rizespor 15/15, Galatasaray 13/15",
      "result": null,
      "score": "",
      "lg": "tur.1"
@@ -1498,8 +1498,8 @@
      "label": "Groningen ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.02,
-     "p": 0.9227,
-     "p_market": 0.9345,
+     "p": 0.9238,
+     "p_market": 0.9401,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -1714,8 +1714,8 @@
      "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.02,
-     "p": 0.9151,
-     "p_market": 0.9339,
+     "p": 0.9139,
+     "p_market": 0.9272,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -1723,7 +1723,7 @@
       "max": null
      },
      "kind": "big_not_lose_by",
-     "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 92 % · historique compatible : PSV Eindhoven 15/15, AZ Alkmaar 12/15",
+     "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 91 % · historique compatible : PSV Eindhoven 15/15, AZ Alkmaar 12/15",
      "result": null,
      "score": "",
      "lg": "ned.1"
@@ -1874,7 +1874,7 @@
     }
    ],
    "odds": 2.81,
-   "p": 0.1575,
+   "p": 0.1581,
    "id": "week-2026-12-04",
    "date": "2026-12-04",
    "window": [
@@ -1882,7 +1882,7 @@
     "2026-12-13"
    ],
    "status": "pending",
-   "created": "2026-11-30T11:59:39.426472+00:00"
+   "created": "2026-11-30T12:02:55.415836+00:00"
   },
   "2026-11-30-hard": {
    "cat": "hard",
@@ -1974,15 +1974,15 @@
     {
      "event_id": "bc-1288735807242240",
      "sport": "football",
-     "competition": "Turquie Super Lig • J13",
+     "competition": "Turquie Super Lig",
      "start": "2026-11-30T18:00:00.000Z",
      "home": "Besiktas",
      "away": "Galatasaray",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.17,
-     "p": 0.8721,
-     "p_market": 0.8239,
+     "p": 0.8706,
+     "p_market": 0.8211,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -2081,12 +2081,12 @@
     }
    ],
    "odds": 36.97,
-   "p": 0.1205,
+   "p": 0.1203,
    "based_on": "2026-11-30-semi",
    "id": "2026-11-30-hard",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T11:59:39.426472+00:00"
+   "created": "2026-11-30T12:02:55.415836+00:00"
   },
   "2026-12-01-safe": {
    "cat": "safe",
@@ -2127,7 +2127,7 @@
    "id": "2026-12-01-safe",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T11:59:39.426472+00:00"
+   "created": "2026-11-30T12:02:55.415836+00:00"
   },
   "2026-12-01-semi": {
    "cat": "semi",
@@ -2169,7 +2169,7 @@
    "id": "2026-12-01-semi",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T11:59:39.426472+00:00"
+   "created": "2026-11-30T12:02:55.415836+00:00"
   },
   "2026-12-01-hard": {
    "cat": "hard",
@@ -2211,7 +2211,7 @@
    "id": "2026-12-01-hard",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T11:59:39.426472+00:00"
+   "created": "2026-11-30T12:02:55.415836+00:00"
   }
  },
  "log": [
@@ -2276,5 +2276,5 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-11-30T11:59:39.426472+00:00"
+ "last_run": "2026-11-30T12:02:55.415836+00:00"
 }
