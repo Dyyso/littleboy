@@ -1118,7 +1118,7 @@
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T11:09:34.607601+00:00"
+   "created": "2026-11-30T11:12:44.792877+00:00"
   },
   "2026-11-30-semi": {
    "cat": "semi",
@@ -1327,7 +1327,7 @@
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T11:09:34.607601+00:00"
+   "created": "2026-11-30T11:12:44.792877+00:00"
   },
   "week-2026-12-04": {
    "cat": "long",
@@ -1738,7 +1738,7 @@
     "2026-12-13"
    ],
    "status": "pending",
-   "created": "2026-11-30T11:09:34.607601+00:00"
+   "created": "2026-11-30T11:12:44.792877+00:00"
   },
   "2026-11-30-hard": {
    "cat": "hard",
@@ -1941,7 +1941,7 @@
    "id": "2026-11-30-hard",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T11:09:34.607601+00:00"
+   "created": "2026-11-30T11:12:44.792877+00:00"
   },
   "2026-12-01-safe": {
    "cat": "safe",
@@ -1956,8 +1956,8 @@
      "label": "Ipswich ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.04,
-     "p": 0.9204,
-     "p_market": 0.9179,
+     "p": 0.9201,
+     "p_market": 0.9168,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -1978,11 +1978,11 @@
     }
    ],
    "odds": 1.04,
-   "p": 0.9204,
+   "p": 0.9201,
    "id": "2026-12-01-safe",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T11:09:34.607601+00:00"
+   "created": "2026-11-30T11:12:44.792877+00:00"
   },
   "2026-12-01-semi": {
    "cat": "semi",
@@ -1996,9 +1996,9 @@
      "away": "Ipswich",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "odds": 1.18,
-     "p": 0.8388,
-     "p_market": 0.8039,
+     "odds": 1.19,
+     "p": 0.8371,
+     "p_market": 0.8008,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -2018,13 +2018,55 @@
      }
     }
    ],
-   "odds": 1.18,
-   "p": 0.8388,
+   "odds": 1.19,
+   "p": 0.8371,
    "based_on": "2026-12-01-safe",
    "id": "2026-12-01-semi",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T11:09:34.607601+00:00"
+   "created": "2026-11-30T11:12:44.792877+00:00"
+  },
+  "2026-12-01-hard": {
+   "cat": "hard",
+   "legs": [
+    {
+     "event_id": "bc-1287129771573248",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-01T20:00:00.000Z",
+     "home": "Coventry",
+     "away": "Ipswich",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent",
+     "odds": 2.87,
+     "p": 0.6466,
+     "p_market": 0.6003,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "Coventry 16e vs Ipswich 15e · forme 6/15 vs 3/15 · écart moyen en défaite 1.92 · proba 65 % · cote sous-estimée (Betclic 60 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879221",
+      "swap": false,
+      "day": "20261201"
+     }
+    }
+   ],
+   "odds": 2.87,
+   "p": 0.6466,
+   "based_on": "2026-12-01-semi",
+   "id": "2026-12-01-hard",
+   "date": "2026-12-01",
+   "status": "pending",
+   "created": "2026-11-30T11:12:44.792877+00:00"
   }
  },
  "log": [
@@ -2080,14 +2122,14 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
   "Résultat introuvable chez ESPN : Fenerbahçe – BB Erzurumspor (Turquie Super Lig • J13)",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-11-30T11:09:34.607601+00:00"
+ "last_run": "2026-11-30T11:12:44.792877+00:00"
 }
