@@ -8,6 +8,7 @@ import difflib
 import json
 import math
 import os
+import re
 import time
 import urllib.request
 
@@ -18,59 +19,99 @@ from .tennis import PlayerInfo
 BASE = "https://site.api.espn.com/apis"
 UA = {"User-Agent": "Mozilla/5.0 LittleBoy/1.0"}
 
-# Championnat Betclic -> code ESPN
-# Ordre important : les noms les plus précis d'abord (ex. « Saudi Pro League » avant « Pro League »)
+# Championnat Betclic -> code ESPN.
+# Chaque championnat = (pays, mots du championnat). Un mot du championnat ne suffit pas :
+# si le nom contient un AUTRE pays (« Brésil Serie A », « Autriche Bundesliga », « Côte d'Ivoire Ligue 1 »),
+# ce n'est pas ce championnat. Les mots sont cherchés comme mots entiers (« j1 » ≠ « J16 »).
 LEAGUES = {
-    "ksa.1": ["saudi", "arabie saoudite", "roshn"],
-    "afc.champions": ["afc"],
-    "uefa.champions": ["ligue des champions", "champions league"],
-    "uefa.europa.conf": ["ligue conference", "conference league"],
-    "uefa.europa": ["ligue europa", "europa league"],
-    "eng.2": ["championship"],
-    "eng.1": ["premier league"],
-    "fra.2": ["ligue 2"],
-    "fra.1": ["ligue 1"],
-    "esp.1": ["laliga", "la liga", "espagne liga"],
-    "ita.1": ["serie a"],
-    "ger.1": ["bundesliga"],
-    "ned.1": ["eredivisie"],
-    "por.1": ["liga portugal", "primeira liga"],
-    "tur.1": ["super lig"],
-    "jpn.1": ["j1", "j-league", "j league"],
-    "kor.1": ["k league 1", "k-league 1"],
-    "chn.1": ["chine", "chinese super league", "csl"],
-    "bel.1": ["pro league", "jupiler", "belgique"],
-    "swe.1": ["allsvenskan"],
-    "mar.1": ["botola"],
+    "afc.champions": ((), ("afc",)),
+    "uefa.champions": ((), ("ligue des champions", "champions league")),
+    "uefa.europa.conf": ((), ("ligue conference", "conference league")),
+    "uefa.europa": ((), ("ligue europa", "europa league")),
+    "ksa.1": (("arabie saoudite", "arabie"), ("saudi pro league", "pro league", "roshn")),
+    "eng.2": (("angleterre", "angl"), ("championship",)),
+    "eng.1": (("angleterre", "angl"), ("premier league",)),
+    "fra.2": (("france",), ("ligue 2",)),
+    "fra.1": (("france",), ("ligue 1",)),
+    "esp.1": (("espagne",), ("laliga", "la liga", "liga ea sports")),
+    "ita.1": (("italie",), ("serie a",)),
+    "ger.1": (("allemagne",), ("bundesliga",)),
+    "ned.1": (("pays bas", "hollande"), ("eredivisie",)),
+    "por.1": (("portugal",), ("liga portugal", "primeira liga", "liga betclic")),
+    "tur.1": (("turquie",), ("super lig",)),
+    "jpn.1": (("japon",), ("j1", "j1 league", "j league", "j-league")),
+    "kor.1": (("coree du sud", "coree"), ("k league 1", "k-league 1")),
+    "chn.1": (("chine",), ("super league", "chinese super league", "csl")),
+    "bel.1": (("belgique",), ("pro league", "jupiler", "first division a")),
+    "swe.1": (("suede",), ("allsvenskan",)),
+    "mar.1": (("maroc",), ("botola", "botola pro")),
+    "alg.1": (("algerie",), ("ligue 1", "ligue professionnelle 1")),
+    "tun.1": (("tunisie",), ("ligue 1", "ligue professionnelle 1")),
+    "egy.1": (("egypte",), ("premier league",)),
+    "rsa.1": (("afrique du sud",), ("premiership", "psl")),
+    "den.1": (("danemark",), ("superliga",)),
 }
+STRICT = {"jpn.1", "chn.1", "alg.1", "tun.1", "egy.1", "rsa.1", "den.1", "kor.1", "swe.1"}
+# Pays qu'on peut trouver en tête d'un nom de championnat Betclic
+COUNTRIES = (
+    "afrique du sud", "albanie", "algerie", "allemagne", "angl", "angleterre", "angola", "arabie", "arabie saoudite",
+    "argentine", "armenie", "australie", "autriche", "azerbaidjan", "bahrein", "belgique", "benin", "bielorussie",
+    "bolivie", "bosnie", "bresil", "bulgarie", "burkina", "cameroun", "canada", "chili", "chine", "chypre", "colombie",
+    "congo", "coree", "coree du sud", "costa rica", "cote d ivoire", "croatie", "danemark", "ecosse", "egypte",
+    "emirats", "equateur", "espagne", "estonie", "etats unis", "usa", "ethiopie", "finlande", "france", "gabon",
+    "georgie", "ghana", "grece", "guatemala", "guinee", "honduras", "hongrie", "inde", "indonesie", "irak", "iran",
+    "irlande", "irlande du nord", "islande", "israel", "italie", "jamaique", "japon", "jordanie", "kazakhstan",
+    "kenya", "kosovo", "koweit", "lettonie", "libye", "lituanie", "luxembourg", "macedoine", "malaisie", "mali",
+    "malte", "maroc", "mexique", "moldavie", "montenegro", "mozambique", "nigeria", "norvege", "nouvelle zelande",
+    "oman", "ouganda", "panama", "paraguay", "pays bas", "pays de galles", "hollande", "perou", "pologne", "portugal",
+    "qatar", "rd congo", "republique tcheque", "tchequie", "roumanie", "russie", "rwanda", "salvador", "senegal",
+    "serbie", "singapour", "slovaquie", "slovenie", "soudan", "suede", "suisse", "tanzanie", "thailande", "togo",
+    "tunisie", "turquie", "ukraine", "uruguay", "venezuela", "vietnam", "zambie", "zimbabwe")
+# Compétitions analysées sans être un championnat ESPN suivi (coupes, sélections)
+CUPS = ("coupe de france", "coupe de la ligue", "trophee des champions", "coupe d italie", "super coupe",
+        "supercoupe", "coupe d asie", "coupe du monde", "championnat du monde", "euro", "ligue des nations",
+        "finalissima", "intercontinental", "jeux olympiques")
+EXCLUDED = ("feminin", "feminine", "women", "u17", "u19", "u20", "u21", "u23", "reserve", "2. bundesliga",
+            "bundesliga 2", "serie b", "laliga 2", "segunda", "league one", "league two", "k league 2", "j2",
+            "1. lig", "national", "caf", "concacaf", "conmebol")
 
-# Compétitions analysées (avec ou sans statistiques ESPN)
-FOLLOWED = [n for v in LEAGUES.values() for n in v] + [
-    "coupe de france", "coupe de la ligue", "trophee des champions", "coupe d italie", "super coupe",
-    "supercoupe", "coupe d asie", "coupe du monde", "championnat du monde", "euro", "ligue des nations",
-    "finalissima", "intercontinental", "jeux olympiques"]
-EXCLUDED = ("feminin", "women", "u17", "u19", "u20", "u21", "u23", "reserve", "2. bundesliga", "bundesliga 2",
-            "serie b", "laliga 2", "segunda", "league one", "league two", "k league 2", "j2", "1. lig", "national")
+
+def _has(c, w):
+    return re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", c) is not None
 
 
 def _excluded(c):
-    return any(x in c for x in EXCLUDED)
+    return any(_has(c, x) for x in EXCLUDED)
 
 
 def league_code(competition: str):
     """Code ESPN (statistiques) – None si ESPN ne couvre pas la compétition."""
-    c = norm(competition)
+    c = norm(competition).replace("-", " ")
+    c = re.sub(r"\s+j\d+$", "", c).strip()                 # retire la journée finale « J13 »
     if _excluded(c):
         return None
-    for code, names in LEAGUES.items():
-        if any(n in c for n in names):
-            return code
+    present = {k for k in COUNTRIES if _has(c, k)}
+    for code, (countries, keys) in LEAGUES.items():
+        if not any(_has(c, k.replace("-", " ")) for k in keys):
+            continue
+        if any(_has(c, k + " 2") or _has(c, k + " ii") for k in keys):   # deuxième division
+            continue
+        own = set(countries)
+        if present - own and not (present & own):
+            continue                                     # championnat d'un autre pays
+        if not countries and present:
+            continue                                     # coupe d'Europe/Asie : pas de nom de pays
+        if code in STRICT and not (present & own):
+            continue                                     # nom trop générique : le pays doit être écrit
+        return code
     return None
 
 
 def followed(competition: str) -> bool:
     c = norm(competition)
-    return not _excluded(c) and any(n in c for n in FOLLOWED)
+    if _excluded(c):
+        return False
+    return league_code(competition) is not None or any(_has(c, x) for x in CUPS)
 
 
 def tennis_tour(competition: str):

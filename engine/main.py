@@ -278,8 +278,11 @@ def run(stats=None, offline=False):
         memo = {}
         for c in coupons.values():
             for l in c["legs"]:
-                if l["sport"] == "football" and not l.get("lg"):
-                    l["lg"] = league_code(l["competition"])
+                if l["sport"] == "football" and l["result"] is None:
+                    lg0 = league_code(l["competition"])
+                    if l.get("espn") and l["espn"].get("lg") != lg0:
+                        l.pop("espn", None)          # ancien rattachement au mauvais championnat
+                    l["lg"] = lg0
                 if l.get("espn") or l["sport"] != "football" or l["result"] is not None:
                     continue
                 if ts(l["start"]) - now > dt.timedelta(hours=36):

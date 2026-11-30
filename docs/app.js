@@ -226,12 +226,12 @@ function renderStats() {
     <div class="lab">${g.won || 0} réussis / ${g.played || 0} tentés</div></div></div>`;
   const d = DATA.diag || {};
   h += calcHTML();
-  h += `<h2>État du moteur</h2><div class="diag">Mise à jour : ${new Date(DATA.generated).toLocaleString("fr-FR")}<br>
+  h += `${themePicker()}${modePicker()}
+    <h2>État du moteur</h2><div class="diag">Mise à jour : ${new Date(DATA.generated).toLocaleString("fr-FR")}<br>
     Dernières cotes Betclic : ${d.last_odds ? new Date(d.last_odds).toLocaleString("fr-FR") : "aucune"}<br>
     Matchs reçus : ${d.events_received ?? 0} · à venir suivis : ${d.events_upcoming ?? 0} · analysés : ${d.analysed ?? 0} (avec stats : ${d.with_stats ?? 0})<br>
     Paris réglés lors de la dernière mise à jour : ${d.settled ?? 0}${d.stats_errors ? `<br>⚠ ${d.stats_errors} erreur(s) de la source de stats` : ""}
     ${(DATA.log || []).filter((x) => /introuvable/.test(x)).slice(0, 8).map((x) => `<br>⚠ ${esc(x)}`).join("")}</div>
-    ${themePicker()}${modePicker()}
     <div class="resp">La rentabilité est calculée pour une mise de 1 par coupon. Aucun pronostic n'est garanti : ne mise que ce que tu peux te permettre de perdre.</div>`;
   view.innerHTML = h;
   calcRes();
