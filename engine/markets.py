@@ -56,7 +56,13 @@ BAD_WORDS = ("mi-temps", "mi temps", "periode", "minute", "joueur ", "buteur", "
 
 def market_ok(sport, raw_market, home, away):
     """N'accepte que les marchés « simples » sur le match entier (pas de combinés, pas de stats d'une équipe)."""
-    raw = re.sub(r"\(.*?\)", " ", raw_market or "")
+    full = raw_market or ""
+    # « (t. rég) » = temps réglementaire : seule parenthèse acceptée. Les autres (« (1ère MT) »…)
+    # désignent une variante du marché et sont vérifiées avec le reste du titre.
+    raw = re.sub(r"\(\s*t\.?\s*r[ée]g\.?\s*\)", " ", full, flags=re.I)
+    if "(" in raw and sport == "football":
+        return False
+    raw = re.sub(r"\(.*?\)", " ", raw)
     m = norm(raw)
     if "&" in raw or " et " in f" {m} ":
         return False
@@ -68,8 +74,12 @@ def market_ok(sport, raw_market, home, away):
         k = norm(t)
         if k and k in m:
             return False
-    ok = TENNIS_MARKETS if sport == "tennis" else FOOT_MARKETS
-    return any(m == x or m.startswith(x + " ") for x in ok)
+    if sport == "tennis":
+        return any(m == x or m.startswith(x + " ") for x in TENNIS_MARKETS)
+    # foot : titre exact (« Les 2 équipes marquent ou + de 2,5 buts » n'est PAS « Les 2 équipes marquent »)
+    if m in FOOT_MARKETS:
+        return True
+    return any(m.startswith(x + " ") for x in ("ecart de buts", "handicap")) and " ou " not in f" {m} "
 
 
 PLAYER_KINDS = ("player", "players_any", "players_all", "players_sum", "scorer_assist")
