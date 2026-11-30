@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T09:15:22.295072+00:00",
+ "generated": "2026-11-30T09:18:22.748362+00:00",
  "today": "2026-11-30",
  "coupons": [
   {
@@ -267,8 +267,93 @@
     "2026-12-13"
    ],
    "status": "pending",
-   "created": "2026-11-30T09:15:22.295072+00:00",
+   "created": "2026-11-30T09:18:22.748362+00:00",
    "name": "Long safe"
+  },
+  {
+   "cat": "semi",
+   "legs": [
+    {
+     "event_id": "bc-1287129771573248",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-01T20:00:00.000Z",
+     "home": "Coventry",
+     "away": "Ipswich",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.18,
+     "p": 0.8388,
+     "p_market": 0.8039,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Coventry 16e vs Ipswich 15e · forme 6/15 vs 3/15 · écart moyen en défaite 1.92 · proba 84 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Ipswich ne perd pas ou perd de 2 buts ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879221",
+      "swap": false,
+      "day": "20261201"
+     }
+    }
+   ],
+   "odds": 1.18,
+   "p": 0.8388,
+   "based_on": "2026-12-01-safe",
+   "id": "2026-12-01-semi",
+   "date": "2026-12-01",
+   "status": "pending",
+   "created": "2026-11-30T09:18:22.748362+00:00",
+   "name": "Semi-safe"
+  },
+  {
+   "cat": "safe",
+   "legs": [
+    {
+     "event_id": "bc-1287129771573248",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-01T20:00:00.000Z",
+     "home": "Coventry",
+     "away": "Ipswich",
+     "label": "Ipswich ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.04,
+     "p": 0.9204,
+     "p_market": 0.9179,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Coventry 16e vs Ipswich 15e · forme 6/15 vs 3/15 · écart moyen en défaite 1.92 · proba 92 % · historique compatible : Ipswich Town 14/15, Coventry City 11/12",
+     "result": null,
+     "score": "",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879221",
+      "swap": false,
+      "day": "20261201"
+     }
+    }
+   ],
+   "odds": 1.04,
+   "p": 0.9204,
+   "id": "2026-12-01-safe",
+   "date": "2026-12-01",
+   "status": "pending",
+   "created": "2026-11-30T09:18:22.748362+00:00",
+   "name": "Safe"
   },
   {
    "cat": "semi",
@@ -422,7 +507,7 @@
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T09:15:22.295072+00:00",
+   "created": "2026-11-30T09:18:22.748362+00:00",
    "name": "Semi-safe"
   },
   {
@@ -572,7 +657,7 @@
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T09:15:22.295072+00:00",
+   "created": "2026-11-30T09:18:22.748362+00:00",
    "name": "Safe"
   },
   {
@@ -721,7 +806,7 @@
    "id": "2026-11-30-hard",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T09:15:22.295072+00:00",
+   "created": "2026-11-30T09:18:22.748362+00:00",
    "name": "Hard"
   },
   {
@@ -1686,7 +1771,7 @@
    "legs_won": 6,
    "legs_rate": 100,
    "roi": 54,
-   "pending": 1
+   "pending": 2
   },
   "semi": {
    "played": 1,
@@ -1696,7 +1781,7 @@
    "legs_won": 5,
    "legs_rate": 71,
    "roi": -100,
-   "pending": 1
+   "pending": 2
   },
   "hard": {
    "played": 1,
@@ -1726,14 +1811,14 @@
   }
  },
  "diag": {
-  "events_received": 195,
+  "events_received": 215,
   "events_upcoming": 87,
   "analysed": 87,
   "with_stats": 83,
-  "stats_calls": 72,
+  "stats_calls": 21,
   "stats_errors": 0,
   "settled": 0,
-  "last_odds": "2026-11-30T09:15:08.345Z"
+  "last_odds": "2026-11-30T09:18:10.452Z"
  },
  "log": [
   "Résultat introuvable chez ESPN : Fenerbahçe – BB Erzurumspor (Turquie Super Lig • J13)",
