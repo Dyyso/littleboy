@@ -32,6 +32,58 @@ function toggleLeg(ev, cid, eid) {
   if (OFF[k]) delete OFF[k]; else OFF[k] = 1;
   saveOff(); render();
 }
+// ---- réglage manuel : pour les championnats dont ESPN ne donne pas le score ----
+const MANUAL = (() => { try { return JSON.parse(localStorage.getItem("lb-manual") || "{}"); } catch (e) { return {}; } })();
+const saveManual = () => { try { localStorage.setItem("lb-manual", JSON.stringify(MANUAL)); } catch (e) {} };
+const manKey = (l) => l.event_id + "|" + l.label;
+let MANEDIT = null;
+function manualHTML(l) {
+  const k = manKey(l), started = Date.parse(l.start) < Date.now() - 100 * 60e3;   // match normalement terminé
+  if (l.manual) return `<div class="man" onclick="event.stopPropagation()"><button onclick="manClear('${esc(k)}')">Effacer le score saisi</button></div>`;
+  if (l.result != null || l.live || !started) return "";
+  if (MANEDIT !== k) return `<div class="man" onclick="event.stopPropagation()"><button onclick="manEdit('${esc(k)}')">✎ Saisir le résultat</button></div>`;
+  const kind = l.cond && ["diff", "total", "btts"].includes(l.cond.k);
+  return `<div class="man open" onclick="event.stopPropagation()">${kind
+    ? `<span>${esc(l.home)}</span><input id="mh" type="number" inputmode="numeric" min="0" max="20" value="0">
+       <b>–</b><input id="ma" type="number" inputmode="numeric" min="0" max="20" value="0"><span>${esc(l.away)}</span>
+       <button class="ok" onclick="manSave('${esc(k)}')">OK</button>`
+    : `<span>Pari joueur :</span><button class="ok" onclick="manSave('${esc(k)}',true)">✓ Gagné</button><button class="ko" onclick="manSave('${esc(k)}',false)">✗ Perdu</button>`}
+    <button onclick="manEdit(null)">Annuler</button></div>`;
+}
+function manEdit(k) { MANEDIT = k; render(); }
+function manSave(k, r) {
+  if (r === undefined) {
+    const h = parseInt($("#mh").value, 10), a = parseInt($("#ma").value, 10);
+    if (!(h >= 0 && a >= 0)) return;
+    MANUAL[k] = { h, a };
+  } else MANUAL[k] = { r };
+  MANEDIT = null; saveManual(); applyManual(); render();
+}
+function manClear(k) {
+  delete MANUAL[k]; saveManual();
+  for (const c of DATA.coupons) for (const l of c.legs) if (manKey(l) === k && l.manual) { l.result = null; delete l.score; delete l.manual; }
+  recomputeStatus(); render();
+}
+function applyManual() {
+  if (!DATA) return;
+  for (const c of DATA.coupons) for (const l of c.legs) {
+    const m = MANUAL[manKey(l)];
+    if (!m || (l.result != null && !l.manual)) continue;       // le moteur a déjà réglé : sa réponse prime
+    const r = m.r !== undefined ? m.r : evalCond(l.cond, m.h, m.a);
+    if (r == null) continue;
+    l.result = r; l.score = m.r !== undefined ? "" : `${m.h}-${m.a}`; l.manual = 1; delete l.live;
+  }
+  recomputeStatus();
+}
+function recomputeStatus() {
+  for (const c of DATA.coupons) {
+    if (c.single) continue;
+    const rs = c.legs.map((l) => l.result);
+    if (rs.includes(false)) c.status = "lost";
+    else if (rs.every((r) => r != null)) c.status = rs.includes(true) ? "won" : "void";
+    else c.status = "pending";
+  }
+}
 function legHTML(l, c) {
   const r = l.result === true ? `<span class="r ok">✓ ${esc(l.score)}</span>` : l.result === false ? `<span class="r ko">✗ ${esc(l.score)}</span>`
     : l.result === "void" ? `<span class="r v">– ${esc(l.score)}</span>`
@@ -42,7 +94,8 @@ function legHTML(l, c) {
   return `<div class="leg ${off ? "off" : ""}" onclick="this.classList.toggle('open')">
     <div class="m">${chk}<span class="sport">${sp}</span>${esc(l.competition)} · ${time(l.start)}</div>
     <div class="teams">${esc(l.home)} – ${esc(l.away)}</div>
-    <div class="bet">${l.evo === "ajouté" ? '<span class="evo add">+ ajouté</span>' : l.evo === "modifié" ? '<span class="evo mod">↑ modifié</span>' : ""}${esc(l.label)} ${r}</div>
+    <div class="bet">${l.evo === "ajouté" ? '<span class="evo add">+ ajouté</span>' : l.evo === "modifié" ? '<span class="evo mod">↑ modifié</span>' : ""}${esc(l.label)} ${r}${l.manual ? '<span class="r v"> (saisi)</span>' : ""}</div>
+    ${manualHTML(l)}
     ${l.prev ? `<div class="m">au lieu de : ${esc(l.prev)}</div>` : ""}
     <div class="odd" style="grid-row:1/${l.prev ? 5 : 4}">${fmt(l.odds)}<small>${Math.round(l.p * 100)} %</small></div>
     <div class="why">${esc(l.why)}</div></div>`;
@@ -352,12 +405,7 @@ async function liveScores() {
     changed = true;
   }
   if (!changed) return;
-  for (const c of DATA.coupons) {
-    if (c.single) continue;
-    const rs = c.legs.map((l) => l.result);
-    if (rs.includes(false)) c.status = "lost";
-    else if (rs.every((r) => r != null)) c.status = rs.includes(true) ? "won" : "void";
-  }
+  applyManual();
   $("#upd").innerHTML = "Mise à jour<br>" + new Date().toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
   render();
 }
@@ -367,6 +415,7 @@ async function load() {
   try {
     const r = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
     DATA = await r.json();
+    applyManual();
     $("#upd").innerHTML = "Mise à jour<br>" + new Date(DATA.generated).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
     render();
     liveScores();

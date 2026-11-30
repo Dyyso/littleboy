@@ -120,6 +120,12 @@ html.light .themes button{background-color:#fff}
 .thseg{display:grid;grid-template-columns:1fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px;margin-bottom:10px}
 .thseg button{border:0;border-radius:9px;padding:9px;font-weight:700;font-size:13px;font-family:inherit;background:none;color:var(--mut)}
 .thseg button.on{background:var(--g);color:#000}html.light .thseg button.on{color:#fff}
+.man{margin-top:6px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;color:var(--mut)}
+.man button{border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:9px;padding:6px 10px;font-weight:600;font-size:12px;font-family:inherit}
+.man button.ok{background:var(--g);color:#000;border-color:var(--g)}.man button.ko{background:var(--hard);color:#fff;border-color:var(--hard)}
+.man input{width:46px;padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font:700 15px inherit;text-align:center}
+.man span{max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html.light .man button.ok{color:#fff}
 </style>
 </head>
 <body class="th-chart">
@@ -133,7 +139,7 @@ html.light .themes button{background-color:#fff}
   <button data-v="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Réussite</button>
 </nav>
 <script src="anim.js?v=1"></script>
-<script src="app.js?v=12"></script>
+<script src="app.js?v=13"></script>
 <script>applyHero(); let _rz; addEventListener("resize", () => { clearTimeout(_rz); _rz = setTimeout(applyHero, 300); });</script>
 </body>
 </html>
