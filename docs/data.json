@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T09:12:25.257594+00:00",
+ "generated": "2026-11-30T09:15:22.295072+00:00",
  "today": "2026-11-30",
  "coupons": [
   {
@@ -34,6 +34,30 @@
       "swap": false,
       "day": "20261130"
      }
+    },
+    {
+     "event_id": "bc-1288239239417856",
+     "sport": "football",
+     "competition": "Danemark Superliga • Gr. Superliga, J16",
+     "start": "2026-11-30T18:00:00.000Z",
+     "home": "Odense BK",
+     "away": "FC Nordsjaelland",
+     "label": "FC Nordsjaelland ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.8883,
+     "p_market": 0.8883,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "FC Nordsjaelland 4e vs Odense BK 7e · forme 9/15 vs 7/15 · proba 89 %",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1"
     },
     {
      "event_id": "bc-1275223077818368",
@@ -234,8 +258,8 @@
      "lg": "ned.1"
     }
    ],
-   "odds": 1.65,
-   "p": 0.4525,
+   "odds": 1.75,
+   "p": 0.402,
    "id": "week-2026-12-04",
    "date": "2026-12-04",
    "window": [
@@ -243,7 +267,7 @@
     "2026-12-13"
    ],
    "status": "pending",
-   "created": "2026-11-30T09:12:25.257594+00:00",
+   "created": "2026-11-30T09:15:22.295072+00:00",
    "name": "Long safe"
   },
   {
@@ -311,6 +335,31 @@
      }
     },
     {
+     "event_id": "bc-1288239239417856",
+     "sport": "football",
+     "competition": "Danemark Superliga • Gr. Superliga, J16",
+     "start": "2026-11-30T18:00:00.000Z",
+     "home": "Odense BK",
+     "away": "FC Nordsjaelland",
+     "label": "FC Nordsjaelland ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.8883,
+     "p_market": 0.8883,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "FC Nordsjaelland 4e vs Odense BK 7e · forme 9/15 vs 7/15 · proba 89 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "jpn.1"
+    },
+    {
      "event_id": "bc-1275223077818368",
      "sport": "football",
      "competition": "Italie Serie A • J13",
@@ -367,13 +416,13 @@
      "lg": "jpn.1"
     }
    ],
-   "odds": 1.83,
-   "p": 0.4679,
+   "odds": 1.94,
+   "p": 0.4156,
    "based_on": "2026-11-30-safe",
    "id": "2026-11-30-semi",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T09:12:25.257594+00:00",
+   "created": "2026-11-30T09:15:22.295072+00:00",
    "name": "Semi-safe"
   },
   {
@@ -440,6 +489,30 @@
      }
     },
     {
+     "event_id": "bc-1288239239417856",
+     "sport": "football",
+     "competition": "Danemark Superliga • Gr. Superliga, J16",
+     "start": "2026-11-30T18:00:00.000Z",
+     "home": "Odense BK",
+     "away": "FC Nordsjaelland",
+     "label": "FC Nordsjaelland ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.8883,
+     "p_market": 0.8883,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "FC Nordsjaelland 4e vs Odense BK 7e · forme 9/15 vs 7/15 · proba 89 %",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1"
+    },
+    {
      "event_id": "bc-1275223077818368",
      "sport": "football",
      "competition": "Italie Serie A • J13",
@@ -494,12 +567,12 @@
      "lg": "jpn.1"
     }
    ],
-   "odds": 1.25,
-   "p": 0.6668,
+   "odds": 1.32,
+   "p": 0.5923,
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T09:12:25.257594+00:00",
+   "created": "2026-11-30T09:15:22.295072+00:00",
    "name": "Safe"
   },
   {
@@ -565,6 +638,30 @@
      }
     },
     {
+     "event_id": "bc-1288239239417856",
+     "sport": "football",
+     "competition": "Danemark Superliga • Gr. Superliga, J16",
+     "start": "2026-11-30T18:00:00.000Z",
+     "home": "Odense BK",
+     "away": "FC Nordsjaelland",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent",
+     "odds": 2.5,
+     "p": 0.6419,
+     "p_market": 0.6419,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "FC Nordsjaelland 4e vs Odense BK 7e · forme 9/15 vs 7/15 · proba 64 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FC Nordsjaelland ne perd pas ou perd de 1 but ou moins",
+     "lg": "jpn.1"
+    },
+    {
      "event_id": "bc-1275223077818368",
      "sport": "football",
      "competition": "Italie Serie A • J13",
@@ -618,13 +715,13 @@
      "lg": "jpn.1"
     }
    ],
-   "odds": 5.65,
-   "p": 0.2881,
+   "odds": 14.12,
+   "p": 0.1849,
    "based_on": "2026-11-30-semi",
    "id": "2026-11-30-hard",
    "date": "2026-11-30",
    "status": "pending",
-   "created": "2026-11-30T09:12:25.257594+00:00",
+   "created": "2026-11-30T09:15:22.295072+00:00",
    "name": "Hard"
   },
   {
@@ -1629,14 +1726,14 @@
   }
  },
  "diag": {
-  "events_received": 124,
-  "events_upcoming": 67,
-  "analysed": 67,
-  "with_stats": 65,
-  "stats_calls": 177,
+  "events_received": 195,
+  "events_upcoming": 87,
+  "analysed": 87,
+  "with_stats": 83,
+  "stats_calls": 72,
   "stats_errors": 0,
   "settled": 0,
-  "last_odds": "2026-11-30T09:12:06.084Z"
+  "last_odds": "2026-11-30T09:15:08.345Z"
  },
  "log": [
   "Résultat introuvable chez ESPN : Fenerbahçe – BB Erzurumspor (Turquie Super Lig • J13)",
