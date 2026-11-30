@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T15:03:07.196538+00:00",
+ "generated": "2026-11-30T16:06:03.086765+00:00",
  "today": "2026-11-30",
  "coupons": [
   {
@@ -27,7 +27,8 @@
      "why": "USM Khenchela 14e vs Setif 10e · forme 2/15 vs 6/15 · proba 93 %",
      "result": null,
      "score": "",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1292404408741888",
@@ -51,7 +52,8 @@
      "why": "JS El Biar 8e vs Chlef 13e · forme 8/15 vs 6/15 · proba 92 %",
      "result": null,
      "score": "",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1288735135113216",
@@ -81,7 +83,8 @@
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "0-0 · 4'"
     },
     {
      "event_id": "bc-1288239239417856",
@@ -683,7 +686,7 @@
    "id": "2026-12-01-semi",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T15:03:07.196538+00:00",
+   "created": "2026-11-30T16:06:03.086765+00:00",
    "name": "Semi-safe"
   },
   {
@@ -749,7 +752,7 @@
    "id": "2026-12-01-safe",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T15:03:07.196538+00:00",
+   "created": "2026-11-30T16:06:03.086765+00:00",
    "name": "Safe"
   },
   {
@@ -816,7 +819,7 @@
    "id": "2026-12-01-hard",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-11-30T15:03:07.196538+00:00",
+   "created": "2026-11-30T16:06:03.086765+00:00",
    "name": "Hard"
   },
   {
@@ -846,7 +849,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Setif ne perd pas ou perd de 2 buts ou moins",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1292404408741888",
@@ -872,7 +876,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Chlef ne perd pas ou perd de 2 buts ou moins",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1292404407689216",
@@ -895,7 +900,8 @@
      "result": null,
      "score": "",
      "evo": "ajouté",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1288735135113216",
@@ -925,7 +931,8 @@
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "0-0 · 4'"
     },
     {
      "event_id": "bc-1275216642703360",
@@ -1141,7 +1148,8 @@
      "why": "USM Khenchela 14e vs Setif 10e · forme 2/15 vs 6/15 · proba 93 %",
      "result": null,
      "score": "",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1292404408741888",
@@ -1165,7 +1173,8 @@
      "why": "JS El Biar 8e vs Chlef 13e · forme 8/15 vs 6/15 · proba 92 %",
      "result": null,
      "score": "",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1288735135113216",
@@ -1195,7 +1204,8 @@
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "0-0 · 4'"
     },
     {
      "event_id": "bc-1275216642703360",
@@ -1376,7 +1386,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1292404408741888",
@@ -1401,7 +1412,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1292404407689216",
@@ -1425,7 +1437,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Plus de 0.5 buts",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1288735135113216",
@@ -1455,7 +1468,8 @@
       "id": "401888239",
       "swap": false,
       "day": "20261130"
-     }
+     },
+     "live": "0-0 · 4'"
     },
     {
      "event_id": "bc-1275216642703360",
@@ -2554,7 +2568,8 @@
       "swap": false,
       "day": "20261130"
      },
-     "lg": "tur.1"
+     "lg": "tur.1",
+     "live": "0-0 · 4'"
     },
     {
      "event_id": "bc-1293215187632128",
@@ -2644,11 +2659,11 @@
  },
  "diag": {
   "events_received": 291,
-  "events_upcoming": 153,
-  "analysed": 153,
-  "with_stats": 146,
-  "stats_calls": 48,
-  "stats_errors": 47,
+  "events_upcoming": 152,
+  "analysed": 152,
+  "with_stats": 145,
+  "stats_calls": 109,
+  "stats_errors": 57,
   "settled": 0,
   "last_odds": "2026-11-30T12:08:45.058Z"
  },
@@ -2659,14 +2674,14 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : USM Khenchela – Setif (Algérie Ligue 1 • J11) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : JS El Biar – Chlef (Algérie Ligue 1 • J11) · aucun match ESPN ce jour",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
  ]
 }
