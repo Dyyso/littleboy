@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T09:09:27.030131+00:00",
+ "generated": "2026-12-01T09:12:18.412151+00:00",
  "today": "2026-12-01",
  "coupons": [
   {
@@ -691,7 +691,7 @@
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-01T09:09:27.030131+00:00",
+   "created": "2026-12-01T09:12:18.412151+00:00",
    "name": "Semi-safe"
   },
   {
@@ -763,7 +763,7 @@
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-01T09:09:27.030131+00:00",
+   "created": "2026-12-01T09:12:18.412151+00:00",
    "name": "Safe"
   },
   {
@@ -839,7 +839,7 @@
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-01T09:09:27.030131+00:00",
+   "created": "2026-12-01T09:12:18.412151+00:00",
    "name": "Hard"
   },
   {
@@ -907,7 +907,7 @@
    "id": "2026-12-01-semi",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-12-01T09:09:27.030131+00:00",
+   "created": "2026-12-01T09:12:18.412151+00:00",
    "name": "Semi-safe"
   },
   {
@@ -973,7 +973,7 @@
    "id": "2026-12-01-safe",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-12-01T09:09:27.030131+00:00",
+   "created": "2026-12-01T09:12:18.412151+00:00",
    "name": "Safe"
   },
   {
@@ -1040,7 +1040,7 @@
    "id": "2026-12-01-hard",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-12-01T09:09:27.030131+00:00",
+   "created": "2026-12-01T09:12:18.412151+00:00",
    "name": "Hard"
   },
   {
@@ -2878,14 +2878,14 @@
   }
  },
  "diag": {
-  "events_received": 292,
+  "events_received": 294,
   "events_upcoming": 144,
   "analysed": 144,
   "with_stats": 138,
   "stats_calls": 58,
   "stats_errors": 58,
   "settled": 0,
-  "last_odds": "2026-12-01T09:09:05.972Z"
+  "last_odds": "2026-12-01T09:12:06.471Z"
  },
  "log": [
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
