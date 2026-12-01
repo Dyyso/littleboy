@@ -2458,7 +2458,7 @@
    "id": "2026-12-01-safe",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-12-01T07:57:28.144446+00:00"
+   "created": "2026-12-01T09:06:08.885984+00:00"
   },
   "2026-12-01-semi": {
    "cat": "semi",
@@ -2525,7 +2525,7 @@
    "id": "2026-12-01-semi",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-12-01T07:57:28.144446+00:00"
+   "created": "2026-12-01T09:06:08.885984+00:00"
   },
   "2026-12-01-hard": {
    "cat": "hard",
@@ -2591,7 +2591,225 @@
    "id": "2026-12-01-hard",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-12-01T07:57:28.144446+00:00"
+   "created": "2026-12-01T09:06:08.885984+00:00"
+  },
+  "2026-12-02-safe": {
+   "cat": "safe",
+   "legs": [
+    {
+     "event_id": "bc-1288131809673216",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J23",
+     "start": "2026-12-02T18:00:00.000Z",
+     "home": "Real Sociedad",
+     "away": "Real Madrid",
+     "label": "Real Madrid ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.02,
+     "p": 0.9612,
+     "p_market": 0.9359,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Real Madrid 3e vs Real Sociedad 6e · forme 12/15 vs 6/15 · Real Sociedad : 2 défaites de suite · écart moyen en défaite 1.9 · 3 confrontations · proba 96 % · historique compatible : Real Madrid 15/15, Real Sociedad 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882698",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1288131828551692",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J23",
+     "start": "2026-12-02T20:30:00.000Z",
+     "home": "Barcelone",
+     "away": "Atlético Madrid",
+     "label": "Atlético Madrid ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.8905,
+     "p_market": 0.9365,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Barcelone 1e vs Atlético Madrid 2e · forme 12/15 vs 12/15 · écart moyen en défaite 2.0 · 3 confrontations · proba 89 % · historique compatible : Atlético Madrid 15/15, Barcelona 11/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882698",
+      "swap": false,
+      "day": "20261202"
+     }
+    }
+   ],
+   "odds": 1.05,
+   "p": 0.8559,
+   "id": "2026-12-02-safe",
+   "date": "2026-12-02",
+   "status": "pending",
+   "created": "2026-12-01T09:06:08.885984+00:00"
+  },
+  "2026-12-02-semi": {
+   "cat": "semi",
+   "legs": [
+    {
+     "event_id": "bc-1288131809673216",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J23",
+     "start": "2026-12-02T18:00:00.000Z",
+     "home": "Real Sociedad",
+     "away": "Real Madrid",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.28,
+     "p": 0.7666,
+     "p_market": 0.7213,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Real Madrid 3e vs Real Sociedad 6e · forme 12/15 vs 6/15 · Real Sociedad : 2 défaites de suite · écart moyen en défaite 1.9 · 3 confrontations · proba 77 % · cote sous-estimée (Betclic 72 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Real Madrid ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882698",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1288131828551692",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J23",
+     "start": "2026-12-02T20:30:00.000Z",
+     "home": "Barcelone",
+     "away": "Atlético Madrid",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.25,
+     "p": 0.7702,
+     "p_market": 0.7406,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Barcelone 1e vs Atlético Madrid 2e · forme 12/15 vs 12/15 · écart moyen en défaite 2.0 · 3 confrontations · proba 77 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Atlético Madrid ne perd pas ou perd de 4 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882698",
+      "swap": false,
+      "day": "20261202"
+     }
+    }
+   ],
+   "odds": 1.6,
+   "p": 0.5904,
+   "based_on": "2026-12-02-safe",
+   "id": "2026-12-02-semi",
+   "date": "2026-12-02",
+   "status": "pending",
+   "created": "2026-12-01T09:06:08.885984+00:00"
+  },
+  "2026-12-02-hard": {
+   "cat": "hard",
+   "legs": [
+    {
+     "event_id": "bc-1288131809673216",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J23",
+     "start": "2026-12-02T18:00:00.000Z",
+     "home": "Real Sociedad",
+     "away": "Real Madrid",
+     "label": "Kylian Mbappé marque (ou son remplaçant)",
+     "market": "Buteur ou son remplaçant (t. rég)",
+     "odds": 1.42,
+     "p": 0.7293,
+     "p_market": 0.6521,
+     "cond": {
+      "k": "player",
+      "stat": "goals",
+      "player": "Kylian Mbappé",
+      "min": 1,
+      "sub": true
+     },
+     "kind": "player",
+     "why": "Real Madrid 3e vs Real Sociedad 6e · forme 12/15 vs 6/15 · Real Sociedad : 2 défaites de suite · écart moyen en défaite 1.9 · 3 confrontations · proba 73 % · cote sous-estimée (Betclic 65 %) · Kylian Mbappé : 10 but(s) sur 10 matchs joués (5 derniers : 5) · contre cet adversaire : 6 en 3",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 2.5 buts",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882698",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1288131828551692",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J23",
+     "start": "2026-12-02T20:30:00.000Z",
+     "home": "Barcelone",
+     "away": "Atlético Madrid",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "odds": 1.44,
+     "p": 0.6946,
+     "p_market": 0.6553,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "Barcelone 1e vs Atlético Madrid 2e · forme 12/15 vs 12/15 · écart moyen en défaite 2.0 · 3 confrontations · proba 69 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 2.5 buts",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882698",
+      "swap": false,
+      "day": "20261202"
+     }
+    }
+   ],
+   "odds": 2.04,
+   "p": 0.5066,
+   "based_on": "2026-12-02-semi",
+   "id": "2026-12-02-hard",
+   "date": "2026-12-02",
+   "status": "pending",
+   "created": "2026-12-01T09:06:08.885984+00:00"
   }
  },
  "log": [
@@ -2656,5 +2874,5 @@
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-01T07:57:28.144446+00:00"
+ "last_run": "2026-12-01T09:06:08.885984+00:00"
 }
