@@ -2458,7 +2458,7 @@
    "id": "2026-12-01-safe",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-12-01T03:41:53.534777+00:00"
+   "created": "2026-12-01T05:51:53.411124+00:00"
   },
   "2026-12-01-semi": {
    "cat": "semi",
@@ -2525,7 +2525,7 @@
    "id": "2026-12-01-semi",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-12-01T03:41:53.534777+00:00"
+   "created": "2026-12-01T05:51:53.411124+00:00"
   },
   "2026-12-01-hard": {
    "cat": "hard",
@@ -2591,7 +2591,7 @@
    "id": "2026-12-01-hard",
    "date": "2026-12-01",
    "status": "pending",
-   "created": "2026-12-01T03:41:53.534777+00:00"
+   "created": "2026-12-01T05:51:53.411124+00:00"
   }
  },
  "log": [
@@ -2656,5 +2656,5 @@
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-01T03:41:53.534777+00:00"
+ "last_run": "2026-12-01T05:51:53.411124+00:00"
 }
