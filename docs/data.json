@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:43:10.501965+00:00",
+ "generated": "2026-12-01T20:53:48.382576+00:00",
  "today": "2026-12-01",
  "coupons": [
   {
@@ -690,7 +690,7 @@
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-01T18:43:10.501965+00:00",
+   "created": "2026-12-01T20:53:48.382576+00:00",
    "name": "Safe"
   },
   {
@@ -763,7 +763,7 @@
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-01T18:43:10.501965+00:00",
+   "created": "2026-12-01T20:53:48.382576+00:00",
    "name": "Hard"
   },
   {
@@ -792,7 +792,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1287129771573248",
@@ -822,7 +823,8 @@
       "id": "401879221",
       "swap": false,
       "day": "20261201"
-     }
+     },
+     "live": "1-0 · HT"
     }
    ],
    "odds": 1.24,
@@ -859,7 +861,8 @@
      "why": "JS Kabylie 1e vs JS Saoura 15e · forme 11/15 vs 5/15 · JS Saoura : 1 défaites de suite · proba 90 %",
      "result": null,
      "score": "",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1287129771573248",
@@ -889,7 +892,8 @@
       "id": "401879221",
       "swap": false,
       "day": "20261201"
-     }
+     },
+     "live": "1-0 · HT"
     }
    ],
    "odds": 1.08,
@@ -925,7 +929,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "JS Kabylie ne perd pas ou perd de 1 but ou moins",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1287129771573248",
@@ -955,7 +960,8 @@
       "id": "401879221",
       "swap": false,
       "day": "20261201"
-     }
+     },
+     "live": "1-0 · HT"
     }
    ],
    "odds": 4.42,
@@ -2803,11 +2809,11 @@
  },
  "diag": {
   "events_received": 294,
-  "events_upcoming": 143,
-  "analysed": 143,
-  "with_stats": 138,
-  "stats_calls": 117,
-  "stats_errors": 66,
+  "events_upcoming": 142,
+  "analysed": 142,
+  "with_stats": 137,
+  "stats_calls": 254,
+  "stats_errors": 69,
   "settled": 0,
   "last_odds": "2026-12-01T09:58:58.369Z"
  },

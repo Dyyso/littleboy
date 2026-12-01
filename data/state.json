@@ -2420,7 +2420,8 @@
      "why": "JS Kabylie 1e vs JS Saoura 15e · forme 11/15 vs 5/15 · JS Saoura : 1 défaites de suite · proba 90 %",
      "result": null,
      "score": "",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1287129771573248",
@@ -2450,7 +2451,8 @@
       "id": "401879221",
       "swap": false,
       "day": "20261201"
-     }
+     },
+     "live": "1-0 · HT"
     }
    ],
    "odds": 1.08,
@@ -2486,7 +2488,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1287129771573248",
@@ -2516,7 +2519,8 @@
       "id": "401879221",
       "swap": false,
       "day": "20261201"
-     }
+     },
+     "live": "1-0 · HT"
     }
    ],
    "odds": 1.24,
@@ -2552,7 +2556,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "JS Kabylie ne perd pas ou perd de 1 but ou moins",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1287129771573248",
@@ -2582,7 +2587,8 @@
       "id": "401879221",
       "swap": false,
       "day": "20261201"
-     }
+     },
+     "live": "1-0 · HT"
     }
    ],
    "odds": 4.42,
@@ -2662,7 +2668,7 @@
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-01T18:43:10.501965+00:00"
+   "created": "2026-12-01T20:53:48.382576+00:00"
   },
   "2026-12-02-hard": {
    "cat": "hard",
@@ -2734,7 +2740,7 @@
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-01T18:43:10.501965+00:00"
+   "created": "2026-12-01T20:53:48.382576+00:00"
   }
  },
  "log": [
@@ -2784,20 +2790,20 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : JS Saoura – JS Kabylie (Algérie Ligue 1 • J11) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : JS Saoura – JS Kabylie (Algérie Ligue 1 • J11) · aucun match ESPN ce jour",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : JS Saoura – JS Kabylie (Algérie Ligue 1 • J11) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-01T18:43:10.501965+00:00"
+ "last_run": "2026-12-01T20:53:48.382576+00:00"
 }
