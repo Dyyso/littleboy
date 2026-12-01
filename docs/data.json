@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T20:53:48.382576+00:00",
+ "generated": "2026-12-01T22:36:53.734116+00:00",
  "today": "2026-12-01",
  "coupons": [
   {
@@ -690,7 +690,7 @@
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-01T20:53:48.382576+00:00",
+   "created": "2026-12-01T22:36:53.734116+00:00",
    "name": "Safe"
   },
   {
@@ -763,7 +763,7 @@
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-01T20:53:48.382576+00:00",
+   "created": "2026-12-01T22:36:53.734116+00:00",
    "name": "Hard"
   },
   {
@@ -813,8 +813,8 @@
      },
      "kind": "other",
      "why": "Coventry 16e vs Ipswich 15e · forme 6/15 vs 3/15 · écart moyen en défaite 1.92 · proba 84 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "evo": "modifié",
      "prev": "Ipswich ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
@@ -823,8 +823,7 @@
       "id": "401879221",
       "swap": false,
       "day": "20261201"
-     },
-     "live": "1-0 · HT"
+     }
     }
    ],
    "odds": 1.24,
@@ -884,16 +883,15 @@
      },
      "kind": "small_cap",
      "why": "Coventry 16e vs Ipswich 15e · forme 6/15 vs 3/15 · écart moyen en défaite 1.92 · proba 92 % · historique compatible : Ipswich Town 14/15, Coventry City 11/12",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401879221",
       "swap": false,
       "day": "20261201"
-     },
-     "live": "1-0 · HT"
+     }
     }
    ],
    "odds": 1.08,
@@ -950,8 +948,8 @@
      },
      "kind": "other",
      "why": "Coventry 16e vs Ipswich 15e · forme 6/15 vs 3/15 · écart moyen en défaite 1.92 · proba 65 % · cote sous-estimée (Betclic 60 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-0",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "eng.1",
@@ -960,8 +958,7 @@
       "id": "401879221",
       "swap": false,
       "day": "20261201"
-     },
-     "live": "1-0 · HT"
+     }
     }
    ],
    "odds": 4.42,
@@ -969,7 +966,7 @@
    "based_on": "2026-12-01-semi",
    "id": "2026-12-01-hard",
    "date": "2026-12-01",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-01T14:54:22.416572+00:00",
    "name": "Hard"
   },
@@ -2764,8 +2761,8 @@
    "played": 1,
    "won": 1,
    "rate": 100,
-   "legs": 11,
-   "legs_won": 11,
+   "legs": 12,
+   "legs_won": 12,
    "legs_rate": 100,
    "roi": 54,
    "pending": 3
@@ -2774,21 +2771,21 @@
    "played": 2,
    "won": 0,
    "rate": 0,
-   "legs": 13,
-   "legs_won": 9,
-   "legs_rate": 69,
+   "legs": 14,
+   "legs_won": 10,
+   "legs_rate": 71,
    "roi": -100,
    "pending": 1
   },
   "hard": {
-   "played": 2,
+   "played": 3,
    "won": 0,
    "rate": 0,
-   "legs": 13,
+   "legs": 14,
    "legs_won": 7,
-   "legs_rate": 54,
+   "legs_rate": 50,
    "roi": -100,
-   "pending": 2
+   "pending": 1
   },
   "long": {
    "played": 0,
@@ -2812,9 +2809,9 @@
   "events_upcoming": 142,
   "analysed": 142,
   "with_stats": 137,
-  "stats_calls": 254,
-  "stats_errors": 69,
-  "settled": 0,
+  "stats_calls": 68,
+  "stats_errors": 66,
+  "settled": 3,
   "last_odds": "2026-12-01T09:58:58.369Z"
  },
  "log": [
