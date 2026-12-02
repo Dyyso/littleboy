@@ -1,12 +1,20 @@
 {
  "notifs": [
   {
-   "id": 1796219173936,
-   "at": "2026-12-02T13:46:13.936Z",
-   "kind": "prep",
-   "text": "Préparation du coupon Hard du 2 déc. sur Betclic (18 paris)…",
+   "id": 1796219190143,
+   "at": "2026-12-02T13:46:30.143Z",
+   "kind": "error",
+   "text": "Lien Betclic non créé pour le coupon Hard du 2 déc. : aucun pari ajouté. Non ajoutés : Ceuta – Cadix (page du match inconnue (championnat pas encore collecté)) ; Real Sociedad – Real Madrid (page du match inconnue (championnat pas encore collecté)) ; Sant Andreu – Eibar (page du match inconnue (championnat pas encore collecté)) ; Almeria – Grenade (page du match inconnue (championnat pas encore collecté)) ; Club Deportivo Eldense – Tenerife (page du match inconnue (championnat pas encore collecté)) ; Mirandes – Leganes (page du match inconnue (championnat pas encore collecté)) ; Sabadell – Sporting Gijon (page du match inconnue (championnat pas encore collecté)) ; Zamora CF – Real Valladolid (page du match inconnue (championnat pas encore collecté)) ; Cultural Leonesa – CD Castellon (page du match inconnue (championnat pas encore collecté)) ; Chelsea – Crystal Palace (page du match inconnue (championnat pas encore collecté)) ; Liverpool – Sunderland (page du match inconnue (championnat pas encore collecté)) ; Manchester City – Leeds (page du match inconnue (championnat pas encore collecté)) ; Arosa SC – Celta Vigo (page du match inconnue (championnat pas encore collecté)) ; Côme – Cremonese (page du match inconnue (championnat pas encore collecté)) ; Bournemouth – Brighton (page du match inconnue (championnat pas encore collecté)) ; Aston Villa – Everton (page du match inconnue (championnat pas encore collecté)) ; Newcastle – Manchester United (page du match inconnue (championnat pas encore collecté)) ; Barcelone – Atlético Madrid (page du match inconnue (championnat pas encore collecté)).",
    "coupon": "2026-12-02-hard",
    "req": "mx66ih73fd8m"
+  },
+  {
+   "at": "2026-12-02T13:46:13.936Z",
+   "coupon": "2026-12-02-hard",
+   "id": 1796219173936,
+   "kind": "prep",
+   "req": "mx66ih73fd8m",
+   "text": "Préparation du coupon Hard du 2 déc. sur Betclic (18 paris)…"
   },
   {
    "at": "2026-12-02T11:05:08.948Z",
