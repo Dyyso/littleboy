@@ -66,6 +66,37 @@ def canonical(sport, mk, home, away):
     return mk.get("name", "")
 
 
+def _pair_key(c):
+    """Deux issues opposées d'un même pari (Oui/Non, Plus/Moins de X buts)."""
+    if c["k"] == "btts":
+        return ("btts",)
+    if c["k"] == "total":
+        return ("total", c.get("over", c.get("under")))
+    return None
+
+
+def _coherent(sels):
+    """Écarte les paris dont la cote est incohérente avec l'issue opposée.
+    Chez Betclic, 1/cote(Oui) + 1/cote(Non) vaut environ 1,04 à 1,12. Une somme très
+    différente signifie qu'une des deux cotes vient d'un autre marché (mi-temps, combiné…)."""
+    groups = {}
+    for x in sels:
+        k = _pair_key(x["cond"])
+        if k:
+            groups.setdefault(k, []).append(x)
+    bad = set()
+    for k, xs in groups.items():
+        yes = [x for x in xs if (x["cond"].get("yes") is True or "over" in x["cond"])]
+        no = [x for x in xs if x not in yes]
+        if len(yes) != 1 or len(no) != 1:
+            bad.update(id(x) for x in xs)       # plusieurs cotes pour la même issue : on ne sait pas laquelle est la bonne
+            continue
+        tot = 1 / yes[0]["odds"] + 1 / no[0]["odds"]
+        if not (0.99 <= tot <= 1.20):
+            bad.update((id(yes[0]), id(no[0])))
+    return [x for x in sels if id(x) not in bad]
+
+
 def analyse_football(ev, stats):
     home, away = ev["home"], ev["away"]
     sels = []
@@ -80,6 +111,7 @@ def analyse_football(ev, stats):
             cond, label = parse("football", canonical("football", mk, home, away), s["name"], home, away)
             if cond:
                 sels.append({"cond": cond, "label": label, "odds": odds, "market": mk["name"]})
+    sels = _coherent(sels)
     if not sels:
         return None
 
@@ -214,7 +246,7 @@ def analyse_football(ev, stats):
         if pe is not None:            # mélange modèle / historique (plus de matchs = plus de poids)
             p = (15 * p + n_e * pe) / (15 + n_e)
         # garde-fou : une « affaire » énorme signifie presque toujours un pari mal lu
-        if p - 1 / s["odds"] > 0.30:
+        if p - 1 / s["odds"] > 0.15:
             continue
         kind = "other"
         if c["k"] == "diff":

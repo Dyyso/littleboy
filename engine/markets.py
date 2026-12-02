@@ -218,6 +218,9 @@ def parse(sport: str, market: str, sel: str, home: str, away: str):
         return None, None
 
     # ---------------- football ----------------
+    # « Oui – 1ère mi-temps », « Naples ou Nul – 2ème MT (seule) » : pari sur une mi-temps, pas sur le match
+    if re.search(r"mi[- ]?temps|\b(1ere|2eme|1re|2e)\s*(mt|periode)\b|\bmt\b|\(seule\)|periode", norm(sel) + " " + (sel or "").lower()):
+        return None, None
     if m in ("resultat du match", "1n2", "resultat", "vainqueur du match", "resultat final") or "1n2" in m:
         if s in ("nul", "match nul", "x", "n"):
             return {"k": "diff", "side": "home", "min": 0, "max": 0}, "Match nul"
