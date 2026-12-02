@@ -3052,23 +3052,23 @@
     {
      "event_id": "bc-1287130424840195",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J13",
      "start": "2026-12-02T20:15:00.000Z",
      "home": "Newcastle",
      "away": "Manchester United",
-     "label": "Newcastle ne perd pas ou perd de 1 but ou moins",
+     "label": "Manchester United ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "odds": 1.14,
-     "p": 0.8754,
-     "p_market": 0.8297,
+     "odds": 1.04,
+     "p": 0.8662,
+     "p_market": 0.9148,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": -1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_not_lose_by",
-     "why": "Newcastle 12e vs Manchester United 19e · forme 8/15 vs 1/15 · Manchester United : 2 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 88 % · cote sous-estimée (Betclic 83 %) · historique compatible : Newcastle United 13/15, Manchester United 13/15",
+     "kind": "small_cap",
+     "why": "Newcastle 12e vs Manchester United 19e · forme 8/15 vs 1/15 · Manchester United : 2 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 87 % · historique compatible : Manchester United 12/15, Newcastle United 15/15",
      "result": null,
      "score": "",
      "lg": "eng.1",
@@ -3110,12 +3110,12 @@
      }
     }
    ],
-   "odds": 3.0,
-   "p": 0.2109,
+   "odds": 2.73,
+   "p": 0.2087,
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:35:16.515823+00:00"
+   "created": "2026-12-02T10:37:53.067243+00:00"
   },
   "2026-12-02-hard": {
    "cat": "hard",
@@ -3578,26 +3578,27 @@
     {
      "event_id": "bc-1287130424840195",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J13",
      "start": "2026-12-02T20:15:00.000Z",
      "home": "Newcastle",
      "away": "Manchester United",
-     "label": "Newcastle ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "odds": 1.14,
-     "p": 0.8754,
-     "p_market": 0.8297,
+     "label": "Newcastle ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.42,
+     "p": 0.7445,
+     "p_market": 0.652,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": -1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_not_lose_by",
-     "why": "Newcastle 12e vs Manchester United 19e · forme 8/15 vs 1/15 · Manchester United : 2 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 88 % · cote sous-estimée (Betclic 83 %) · historique compatible : Newcastle United 13/15, Manchester United 13/15",
+     "kind": "vn",
+     "why": "Newcastle 12e vs Manchester United 19e · forme 8/15 vs 1/15 · Manchester United : 2 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 74 % · cote sous-estimée (Betclic 65 %) · historique compatible : Newcastle United 9/15, Manchester United 13/15",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
@@ -3637,13 +3638,13 @@
      }
     }
    ],
-   "odds": 212.82,
-   "p": 0.0059,
+   "odds": 265.09,
+   "p": 0.005,
    "based_on": "2026-12-02-semi",
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:35:16.515823+00:00"
+   "created": "2026-12-02T10:37:53.067243+00:00"
   },
   "2026-12-02-semi": {
    "cat": "semi",
@@ -4118,26 +4119,25 @@
     {
      "event_id": "bc-1287130424840195",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J13",
      "start": "2026-12-02T20:15:00.000Z",
      "home": "Newcastle",
      "away": "Manchester United",
-     "label": "Newcastle ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "odds": 1.14,
-     "p": 0.8754,
-     "p_market": 0.8297,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.15,
+     "p": 0.855,
+     "p_market": 0.832,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "big_not_lose_by",
-     "why": "Newcastle 12e vs Manchester United 19e · forme 8/15 vs 1/15 · Manchester United : 2 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 88 % · cote sous-estimée (Betclic 83 %) · historique compatible : Newcastle United 13/15, Manchester United 13/15",
+     "kind": "other",
+     "why": "Newcastle 12e vs Manchester United 19e · forme 8/15 vs 1/15 · Manchester United : 2 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 86 %",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "Manchester United ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
@@ -4177,13 +4177,13 @@
      }
     }
    ],
-   "odds": 27.86,
-   "p": 0.0239,
+   "odds": 28.1,
+   "p": 0.0233,
    "based_on": "2026-12-02-safe",
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:35:16.515823+00:00"
+   "created": "2026-12-02T10:37:53.067243+00:00"
   },
   "2026-12-03-safe": {
    "cat": "safe",
@@ -4277,14 +4277,44 @@
       "swap": false,
       "day": "20261203"
      }
+    },
+    {
+     "event_id": "bc-1287130254958592",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "label": "Fulham ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.1,
+     "p": 0.9628,
+     "p_market": 0.8605,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Tottenham 8e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 96 % · cote sous-estimée (Betclic 86 %) · historique compatible : Fulham 15/15, Tottenham Hotspur 15/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878749",
+      "swap": false,
+      "day": "20261203"
+     }
     }
    ],
-   "odds": 1.63,
-   "p": 0.7315,
+   "odds": 1.79,
+   "p": 0.7042,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:35:16.515823+00:00"
+   "created": "2026-12-02T10:37:53.067243+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -4380,15 +4410,47 @@
       "swap": false,
       "day": "20261203"
      }
+    },
+    {
+     "event_id": "bc-1287130254958592",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "label": "Fulham ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.34,
+     "p": 0.7547,
+     "p_market": 0.6925,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Tottenham 8e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 69 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Fulham ne perd pas ou perd de 2 buts ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878749",
+      "swap": false,
+      "day": "20261203"
+     }
     }
    ],
-   "odds": 1.84,
-   "p": 0.6526,
+   "odds": 2.46,
+   "p": 0.4925,
    "based_on": "2026-12-03-safe",
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:35:16.515823+00:00"
+   "created": "2026-12-02T10:37:53.067243+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -4485,15 +4547,46 @@
       "swap": false,
       "day": "20261203"
      }
+    },
+    {
+     "event_id": "bc-1287130254958592",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "label": "Fulham ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.34,
+     "p": 0.7547,
+     "p_market": 0.6925,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Tottenham 8e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 69 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878749",
+      "swap": false,
+      "day": "20261203"
+     }
     }
    ],
-   "odds": 3.14,
-   "p": 0.357,
+   "odds": 4.21,
+   "p": 0.2694,
    "based_on": "2026-12-03-semi",
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:35:16.515823+00:00"
+   "created": "2026-12-02T10:37:53.067243+00:00"
   }
  },
  "log": [
@@ -4558,7 +4651,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-02T10:35:16.515823+00:00",
+ "last_run": "2026-12-02T10:37:53.067243+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -5583,47 +5676,169 @@
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J13",
    "start": "2026-12-03T20:00:00.000Z",
    "home": "Tottenham",
    "away": "Fulham",
    "lg": "eng.1",
    "why": "Tottenham 8e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations",
-   "n_markets": 2,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 107,
+   "safe": {
+    "label": "Fulham ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "odds": 1.1,
+    "p": 0.9628,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Tottenham",
-     "market": "Résultat du match (t. rég)",
-     "odds": 1.72,
-     "p": 0.437,
+     "label": "Fulham ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.02,
+     "p": 0.9872,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Fulham ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.1,
+     "p": 0.9628,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.8949,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Tottenham",
-     "market": "Tottenham - Fulham",
-     "odds": 1.78,
-     "p": 0.437,
+     "label": "Fulham ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.34,
+     "p": 0.7547,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tottenham ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.18,
+     "p": 0.7082,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.22,
+     "p": 0.6974,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Solanke ou J. Maddison buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.41,
+     "p": 0.5979,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Solanke",
+       "J. Maddison"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "odds": 1.55,
+     "p": 0.5974,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -5785,25 +6000,25 @@
   "bc-1287130424840195": {
    "id": "bc-1287130424840195",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J13",
    "start": "2026-12-02T20:15:00.000Z",
    "home": "Newcastle",
    "away": "Manchester United",
    "lg": "eng.1",
    "why": "Newcastle 12e vs Manchester United 19e · forme 8/15 vs 1/15 · Manchester United : 2 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations",
-   "n_markets": 25,
+   "n_markets": 54,
    "safe": {
-    "label": "Newcastle ne perd pas ou perd de 1 but ou moins",
+    "label": "Manchester United ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
-    "odds": 1.14,
-    "p": 0.8754,
+    "odds": 1.04,
+    "p": 0.8662,
     "cond": {
      "k": "diff",
-     "side": "home",
-     "min": -1,
+     "side": "away",
+     "min": -2,
      "max": null
     },
-    "kind": "big_not_lose_by",
+    "kind": "small_cap",
     "cats": [
      "safe",
      "semi",
@@ -5821,57 +6036,6 @@
      "cond": {
       "k": "total",
       "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Newcastle ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "odds": 1.03,
-     "p": 0.9202,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Newcastle ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "odds": 1.14,
-     "p": 0.8754,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "odds": 1.09,
-     "p": 0.872,
-     "cond": {
-      "k": "total",
-      "under": 5.5
      },
      "kind": "other",
      "cats": [
@@ -5913,21 +6077,6 @@
      ]
     },
     {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "odds": 1.24,
-     "p": 0.7479,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Newcastle ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.42,
@@ -5939,6 +6088,76 @@
       "max": null
      },
      "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "H. Barnes ou W. Osula buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.42,
+     "p": 0.7148,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "H. Barnes",
+       "W. Osula"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Fernandes ou H. Barnes buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.4,
+     "p": 0.6923,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Fernandes",
+       "H. Barnes"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Manchester United ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.18,
+     "p": 0.6792,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.53,
+     "p": 0.6532,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
