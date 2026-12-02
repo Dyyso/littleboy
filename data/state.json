@@ -2782,23 +2782,23 @@
     {
      "event_id": "bc-1294189304246273",
      "sport": "football",
-     "competition": "Espagne Coupe du Roi",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
      "start": "2026-12-02T19:00:00.000Z",
      "home": "Sabadell",
      "away": "Sporting Gijon",
-     "label": "Sabadell ne perd pas ou perd de 1 but ou moins",
+     "label": "Sporting Gijon ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "odds": 1.05,
-     "p": 0.8917,
-     "p_market": 0.8917,
+     "odds": 1.03,
+     "p": 0.9196,
+     "p_market": 0.9196,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": -1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_not_lose_by",
-     "why": "proba 89 %",
+     "kind": "small_cap",
+     "why": "proba 92 %",
      "result": null,
      "score": "",
      "lg": "esp.copa_del_rey",
@@ -2806,6 +2806,66 @@
       "lg": "esp.copa_del_rey",
       "id": "401936415",
       "swap": true,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1294189308440576",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Zamora CF",
+     "away": "Real Valladolid",
+     "label": "Real Valladolid ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.8836,
+     "p_market": 0.8836,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "proba 88 %",
+     "result": null,
+     "score": "",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936404",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1294189445808128",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Cultural Leonesa",
+     "away": "CD Castellon",
+     "label": "CD Castellon ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.04,
+     "p": 0.9068,
+     "p_market": 0.9068,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "proba 91 %",
+     "result": null,
+     "score": "",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936405",
+      "swap": false,
       "day": "20261202"
      }
     },
@@ -2840,12 +2900,12 @@
      }
     }
    ],
-   "odds": 1.33,
-   "p": 0.4873,
+   "odds": 1.44,
+   "p": 0.4026,
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:18:17.021838+00:00"
+   "created": "2026-12-02T10:21:17.234242+00:00"
   },
   "2026-12-02-hard": {
    "cat": "hard",
@@ -3034,7 +3094,7 @@
     {
      "event_id": "bc-1294189304246273",
      "sport": "football",
-     "competition": "Espagne Coupe du Roi",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
      "start": "2026-12-02T19:00:00.000Z",
      "home": "Sabadell",
      "away": "Sporting Gijon",
@@ -3058,6 +3118,64 @@
       "lg": "esp.copa_del_rey",
       "id": "401936415",
       "swap": true,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1294189308440576",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Zamora CF",
+     "away": "Real Valladolid",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.26,
+     "p": 0.7574,
+     "p_market": 0.7574,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 76 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936404",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1294189445808128",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Cultural Leonesa",
+     "away": "CD Castellon",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.23,
+     "p": 0.7678,
+     "p_market": 0.7678,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 77 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936405",
+      "swap": false,
       "day": "20261202"
      }
     },
@@ -3092,13 +3210,13 @@
      }
     }
    ],
-   "odds": 11.33,
-   "p": 0.0811,
+   "odds": 17.56,
+   "p": 0.0471,
    "based_on": "2026-12-02-semi",
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:18:17.021838+00:00"
+   "created": "2026-12-02T10:21:17.234242+00:00"
   },
   "2026-12-02-semi": {
    "cat": "semi",
@@ -3292,7 +3410,7 @@
     {
      "event_id": "bc-1294189304246273",
      "sport": "football",
-     "competition": "Espagne Coupe du Roi",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
      "start": "2026-12-02T19:00:00.000Z",
      "home": "Sabadell",
      "away": "Sporting Gijon",
@@ -3312,12 +3430,72 @@
      "result": null,
      "score": "",
      "evo": "modifié",
-     "prev": "Sabadell ne perd pas ou perd de 1 but ou moins",
+     "prev": "Sporting Gijon ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.copa_del_rey",
      "espn": {
       "lg": "esp.copa_del_rey",
       "id": "401936415",
       "swap": true,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1294189308440576",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Zamora CF",
+     "away": "Real Valladolid",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.26,
+     "p": 0.7574,
+     "p_market": 0.7574,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 76 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Real Valladolid ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936404",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1294189445808128",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Cultural Leonesa",
+     "away": "CD Castellon",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.23,
+     "p": 0.7678,
+     "p_market": 0.7678,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 77 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "CD Castellon ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936405",
+      "swap": false,
       "day": "20261202"
      }
     },
@@ -3352,13 +3530,13 @@
      }
     }
    ],
-   "odds": 3.99,
-   "p": 0.163,
+   "odds": 6.19,
+   "p": 0.0948,
    "based_on": "2026-12-02-safe",
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:18:17.021838+00:00"
+   "created": "2026-12-02T10:21:17.234242+00:00"
   },
   "2026-12-03-safe": {
    "cat": "safe",
@@ -3459,7 +3637,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:18:17.021838+00:00"
+   "created": "2026-12-02T10:21:17.234242+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -3563,7 +3741,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:18:17.021838+00:00"
+   "created": "2026-12-02T10:21:17.234242+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -3668,7 +3846,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:18:17.021838+00:00"
+   "created": "2026-12-02T10:21:17.234242+00:00"
   }
  },
  "log": [
@@ -3733,7 +3911,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-02T10:18:17.021838+00:00",
+ "last_run": "2026-12-02T10:21:17.234242+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -11691,25 +11869,25 @@
   "bc-1294189304246273": {
    "id": "bc-1294189304246273",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Sabadell",
    "away": "Sporting Gijon",
    "lg": "esp.copa_del_rey",
-   "why": "proba 89 %",
-   "n_markets": 13,
+   "why": "proba 92 %",
+   "n_markets": 39,
    "safe": {
-    "label": "Sabadell ne perd pas ou perd de 1 but ou moins",
+    "label": "Sporting Gijon ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
-    "odds": 1.05,
-    "p": 0.8917,
+    "odds": 1.03,
+    "p": 0.9196,
     "cond": {
      "k": "diff",
-     "side": "home",
-     "min": -1,
+     "side": "away",
+     "min": -2,
      "max": null
     },
-    "kind": "big_not_lose_by",
+    "kind": "small_cap",
     "cats": [
      "safe",
      "semi",
@@ -11719,21 +11897,6 @@
    },
    "reason": "Retenu pour le Safe",
    "picks": [
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "odds": 1.02,
-     "p": 0.9606,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
     {
      "label": "Sporting Gijon ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
@@ -11768,39 +11931,6 @@
      ]
     },
     {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "odds": 1.07,
-     "p": 0.8965,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sabadell ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "odds": 1.05,
-     "p": 0.8917,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Sporting Gijon ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.17,
@@ -11814,21 +11944,6 @@
      "kind": "small_cap",
      "cats": [
       "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "odds": 1.23,
-     "p": 0.7661,
-     "cond": {
-      "k": "total",
-      "under": 3.5
-     },
-     "kind": "other",
-     "cats": [
       "semi",
       "hard"
      ]
@@ -11849,34 +11964,224 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.33,
+     "p": 0.7145,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sporting Gijon ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.59,
+     "p": 0.5629,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.64,
+     "p": 0.5541,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "odds": 1.83,
+     "p": 0.5025,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   },
   "bc-1294189308440576": {
    "id": "bc-1294189308440576",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Zamora CF",
    "away": "Real Valladolid",
    "lg": "esp.copa_del_rey",
-   "why": "proba 45 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 88 %",
+   "n_markets": 70,
+   "safe": {
+    "label": "Real Valladolid ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "odds": 1.06,
+    "p": 0.8836,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Real Valladolid",
-     "market": "Résultat du match (t. rég)",
-     "odds": 2.07,
-     "p": 0.4459,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.04,
+     "p": 0.9218,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Real Valladolid ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.8836,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.26,
+     "p": 0.7574,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Real Valladolid ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.27,
+     "p": 0.7197,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Zamora CF ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.62,
+     "p": 0.5541,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "odds": 1.71,
+     "p": 0.546,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.83,
+     "p": 0.5015,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.81,
+     "p": 0.4985,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -11887,16 +12192,146 @@
   "bc-1294189445808128": {
    "id": "bc-1294189445808128",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Cultural Leonesa",
    "away": "CD Castellon",
    "lg": "esp.copa_del_rey",
-   "why": "proba 50 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 91 %",
+   "n_markets": 39,
+   "safe": {
+    "label": "CD Castellon ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "odds": 1.04,
+    "p": 0.9068,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.9262,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "CD Castellon ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.04,
+     "p": 0.9068,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.23,
+     "p": 0.7678,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "CD Castellon ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.21,
+     "p": 0.7621,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "odds": 1.7,
+     "p": 0.5441,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.77,
+     "p": 0.5161,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Cultural Leonesa ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.78,
+     "p": 0.5002,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire CD Castellon",
      "market": "Résultat du match (t. rég)",
