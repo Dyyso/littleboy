@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:15:14.980841+00:00",
+ "generated": "2026-12-02T10:18:17.021838+00:00",
  "today": "2026-12-02",
  "coupons": [
   {
@@ -723,7 +723,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:15:14.980841+00:00",
+   "created": "2026-12-02T10:18:17.021838+00:00",
    "name": "Semi-safe"
   },
   {
@@ -825,7 +825,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:15:14.980841+00:00",
+   "created": "2026-12-02T10:18:17.021838+00:00",
    "name": "Safe"
   },
   {
@@ -931,7 +931,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:15:14.980841+00:00",
+   "created": "2026-12-02T10:18:17.021838+00:00",
    "name": "Hard"
   },
   {
@@ -1094,6 +1094,68 @@
      }
     },
     {
+     "event_id": "bc-1294189235044352",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Mirandes",
+     "away": "Leganes",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.23,
+     "p": 0.7682,
+     "p_market": 0.7682,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 77 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Leganes ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936423",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1294189304246273",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Sabadell",
+     "away": "Sporting Gijon",
+     "label": "Sporting Gijon ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.17,
+     "p": 0.7859,
+     "p_market": 0.7859,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Sabadell ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936415",
+      "swap": true,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1288131828551692",
      "sport": "football",
      "competition": "Espagne LaLiga • J23",
@@ -1124,13 +1186,13 @@
      }
     }
    ],
-   "odds": 2.77,
-   "p": 0.27,
+   "odds": 3.99,
+   "p": 0.163,
    "based_on": "2026-12-02-safe",
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:15:14.980841+00:00",
+   "created": "2026-12-02T10:18:17.021838+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1287,6 +1349,66 @@
      }
     },
     {
+     "event_id": "bc-1294189235044352",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Mirandes",
+     "away": "Leganes",
+     "label": "Leganes ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.02,
+     "p": 0.937,
+     "p_market": 0.937,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 94 %",
+     "result": null,
+     "score": "",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936423",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1294189304246273",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Sabadell",
+     "away": "Sporting Gijon",
+     "label": "Sabadell ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.05,
+     "p": 0.8917,
+     "p_market": 0.8917,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "proba 89 %",
+     "result": null,
+     "score": "",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936415",
+      "swap": true,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1288131828551692",
      "sport": "football",
      "competition": "Espagne LaLiga • J23",
@@ -1317,12 +1439,12 @@
      }
     }
    ],
-   "odds": 1.24,
-   "p": 0.5832,
+   "odds": 1.33,
+   "p": 0.4873,
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:15:14.980841+00:00",
+   "created": "2026-12-02T10:18:17.021838+00:00",
    "name": "Safe"
   },
   {
@@ -1481,6 +1603,65 @@
      }
     },
     {
+     "event_id": "bc-1294189235044352",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Mirandes",
+     "away": "Leganes",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.23,
+     "p": 0.7682,
+     "p_market": 0.7682,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 77 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936423",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1294189304246273",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi",
+     "start": "2026-12-02T19:00:00.000Z",
+     "home": "Sabadell",
+     "away": "Sporting Gijon",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.33,
+     "p": 0.7145,
+     "p_market": 0.7145,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 71 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Sporting Gijon ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936415",
+      "swap": true,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1288131828551692",
      "sport": "football",
      "competition": "Espagne LaLiga • J23",
@@ -1511,13 +1692,13 @@
      }
     }
    ],
-   "odds": 6.93,
-   "p": 0.1477,
+   "odds": 11.33,
+   "p": 0.0811,
    "based_on": "2026-12-02-semi",
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:15:14.980841+00:00",
+   "created": "2026-12-02T10:18:17.021838+00:00",
    "name": "Hard"
   },
   {
@@ -4400,7 +4581,7 @@
    "away": "Tenerife",
    "lg": "esp.copa_del_rey",
    "why": "proba 93 %",
-   "n_markets": 39,
+   "n_markets": 70,
    "safe": {
     "label": "Tenerife ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -4574,42 +4755,126 @@
   {
    "id": "bc-1294189235044352",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Mirandes",
    "away": "Leganes",
    "lg": "esp.copa_del_rey",
-   "why": "proba 36 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 94 %",
+   "n_markets": 70,
+   "safe": {
+    "label": "Leganes ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "odds": 1.02,
+    "p": 0.937,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Mirandes",
-     "market": "Résultat du match (t. rég)",
-     "odds": 2.53,
-     "p": 0.3645,
+     "label": "Leganes ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.02,
+     "p": 0.937,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.9257,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Leganes",
-     "market": "Résultat du match (t. rég)",
-     "odds": 2.62,
-     "p": 0.3553,
+     "label": "Leganes ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.12,
+     "p": 0.8268,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.23,
+     "p": 0.7682,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Mirandes ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.42,
+     "p": 0.6423,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Leganes ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.42,
+     "p": 0.6331,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -4617,9 +4882,55 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "odds": 1.62,
+     "p": 0.566,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.75,
+     "p": 0.5161,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-02",
+     "label": "Leganes ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-02",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-02",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1294189304246273",
@@ -4629,30 +4940,178 @@
    "home": "Sabadell",
    "away": "Sporting Gijon",
    "lg": "esp.copa_del_rey",
-   "why": "proba 44 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 89 %",
+   "n_markets": 13,
+   "safe": {
+    "label": "Sabadell ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "odds": 1.05,
+    "p": 0.8917,
+    "cond": {
+     "k": "diff",
+     "side": "home",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Sabadell",
-     "market": "Résultat du match (t. rég)",
-     "odds": 2.12,
-     "p": 0.4356,
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.02,
+     "p": 0.9606,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sporting Gijon ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.9196,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.05,
+     "p": 0.9044,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.07,
+     "p": 0.8965,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sabadell ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.05,
+     "p": 0.8917,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sporting Gijon ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.17,
+     "p": 0.7859,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.23,
+     "p": 0.7661,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sabadell ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.25,
+     "p": 0.7252,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-02",
+     "label": "Sabadell ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-02",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-02",
+     "label": "Sporting Gijon ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1294189308440576",
@@ -18009,10 +18468,10 @@
   "events_upcoming": 224,
   "analysed": 224,
   "with_stats": 171,
-  "stats_calls": 75,
+  "stats_calls": 72,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-02T10:15:03.157Z",
+  "last_odds": "2026-12-02T10:18:04.573Z",
   "skipped": []
  },
  "log": [
