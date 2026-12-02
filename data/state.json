@@ -4559,7 +4559,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T14:28:52.079928+00:00"
+   "created": "2026-12-02T14:32:14.280324+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -4756,7 +4756,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T14:28:52.079928+00:00"
+   "created": "2026-12-02T14:32:14.280324+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -4953,7 +4953,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T14:28:52.079928+00:00"
+   "created": "2026-12-02T14:32:14.280324+00:00"
   },
   "2026-12-02-shots": {
    "id": "2026-12-02-shots",
@@ -4963,7 +4963,7 @@
     {
      "event_id": "bc-1288131809673216",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J23",
      "start": "2026-12-02T18:00:00.000Z",
      "home": "Real Sociedad",
      "away": "Real Madrid",
@@ -5033,7 +5033,7 @@
     {
      "event_id": "bc-1287130146959360",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J13",
      "start": "2026-12-02T19:30:00.000Z",
      "home": "Manchester City",
      "away": "Leeds",
@@ -5065,7 +5065,7 @@
     {
      "event_id": "bc-1287129641541632",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J13",
      "start": "2026-12-02T19:30:00.000Z",
      "home": "Chelsea",
      "away": "Crystal Palace",
@@ -5097,7 +5097,7 @@
     {
      "event_id": "bc-1287130164781056",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J13",
      "start": "2026-12-02T20:15:00.000Z",
      "home": "Aston Villa",
      "away": "Everton",
@@ -5128,7 +5128,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-02T14:28:52.079928+00:00",
+   "created": "2026-12-02T14:32:14.280324+00:00",
    "single": true
   }
  },
@@ -5194,12 +5194,12 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-02T14:28:52.079928+00:00",
+ "last_run": "2026-12-02T14:32:14.280324+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J13",
    "start": "2026-12-02T19:30:00.000Z",
    "home": "Chelsea",
    "away": "Crystal Palace",
@@ -5383,7 +5383,7 @@
   "bc-1287129643638784": {
    "id": "bc-1287129643638784",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J13",
    "start": "2026-12-02T19:30:00.000Z",
    "home": "Liverpool",
    "away": "Sunderland",
@@ -5734,7 +5734,7 @@
   "bc-1287130146959360": {
    "id": "bc-1287130146959360",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J13",
    "start": "2026-12-02T19:30:00.000Z",
    "home": "Manchester City",
    "away": "Leeds",
@@ -5914,7 +5914,7 @@
   "bc-1287130159538176": {
    "id": "bc-1287130159538176",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J13",
    "start": "2026-12-02T20:15:00.000Z",
    "home": "Bournemouth",
    "away": "Brighton",
@@ -6097,7 +6097,7 @@
   "bc-1287130164781056": {
    "id": "bc-1287130164781056",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J13",
    "start": "2026-12-02T20:15:00.000Z",
    "home": "Aston Villa",
    "away": "Everton",
@@ -6620,7 +6620,7 @@
   "bc-1287130424840195": {
    "id": "bc-1287130424840195",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J13",
    "start": "2026-12-02T20:15:00.000Z",
    "home": "Newcastle",
    "away": "Manchester United",
@@ -7413,7 +7413,7 @@
   "bc-1288131809673216": {
    "id": "bc-1288131809673216",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J23",
    "start": "2026-12-02T18:00:00.000Z",
    "home": "Real Sociedad",
    "away": "Real Madrid",
@@ -10881,7 +10881,7 @@
   "bc-1288131828551692": {
    "id": "bc-1288131828551692",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J23",
    "start": "2026-12-02T20:30:00.000Z",
    "home": "Barcelone",
    "away": "Atlético Madrid",
@@ -13827,7 +13827,7 @@
   "bc-1294162802544640": {
    "id": "bc-1294162802544640",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Almeria",
    "away": "Grenade",
@@ -13999,7 +13999,7 @@
   "bc-1294162896904192": {
    "id": "bc-1294162896904192",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T18:00:00.000Z",
    "home": "Sant Andreu",
    "away": "Eibar",
@@ -14168,7 +14168,7 @@
   "bc-1294162982895616": {
    "id": "bc-1294162982895616",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Club Deportivo Eldense",
    "away": "Tenerife",
@@ -14340,7 +14340,7 @@
   "bc-1294189235044352": {
    "id": "bc-1294189235044352",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Mirandes",
    "away": "Leganes",
@@ -14512,7 +14512,7 @@
   "bc-1294189304246273": {
    "id": "bc-1294189304246273",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Sabadell",
    "away": "Sporting Gijon",
@@ -14684,7 +14684,7 @@
   "bc-1294189308440576": {
    "id": "bc-1294189308440576",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Zamora CF",
    "away": "Real Valladolid",
@@ -14853,7 +14853,7 @@
   "bc-1294189445808128": {
    "id": "bc-1294189445808128",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Cultural Leonesa",
    "away": "CD Castellon",
@@ -15123,7 +15123,7 @@
   "bc-1294269191061504": {
    "id": "bc-1294269191061504",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T17:30:00.000Z",
    "home": "Ceuta",
    "away": "Cadix",
@@ -15961,7 +15961,7 @@
   "bc-1294949257609216": {
    "id": "bc-1294949257609216",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T20:00:00.000Z",
    "home": "Arosa SC",
    "away": "Celta Vigo",
@@ -22194,20 +22194,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 2.97,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.02,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -22218,14 +22218,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.02,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 2.97,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -23347,7 +23347,7 @@
   "bc-1279597272383488": {
    "id": "bc-1279597272383488",
    "sport": "football",
-   "competition": "Italie Coupe",
+   "competition": "Italie Coupe • 1/8e",
    "start": "2026-12-02T20:00:00.000Z",
    "home": "Côme",
    "away": "Cremonese",
