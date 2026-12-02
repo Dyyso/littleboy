@@ -172,8 +172,9 @@ html.light .nnow{background:#e6f6e8;border-color:#b9e3c0}
 html.light .nico.start{background:#dcefff}html.light .nico.end{background:#dff5df}html.light .nico.stop{background:#fff0d6}html.light .nico.error{background:#fde3e3}
 .ntxt{font-size:14px;line-height:1.35}.ntime{color:var(--mut);font-size:12px;margin-top:3px}
 .nitem.new .ntxt{font-weight:600}.nitem.new .ntime::after{content:" · nouveau";color:#ff3b4f;font-weight:700}
-.bcrow{padding:12px 14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
-.bcbtn{border:0;border-radius:12px;padding:12px;background:#e30613;color:#fff;font-weight:800;font-size:14px;font-family:inherit}
+.bcrow{padding:8px 14px;border-top:1px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:6px}
+.bcrow>.bcwait,.bcrow>.bclink{align-self:stretch}
+.bcbtn{border:0;border-radius:999px;padding:6px 14px;background:var(--g);color:#06140a;font-weight:700;font-size:12px;font-family:inherit}
 .bclink{display:block;text-align:center;border-radius:12px;padding:12px;background:#ffd400;color:#111;font-weight:800;font-size:14px;text-decoration:none}
 .bcinfo{color:var(--mut);font-size:12px;text-align:center}.bcinfo.ko{color:#ff6b6b;text-align:left}
 .bcwait{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--mut);font-size:13px;font-weight:600;padding:10px;border:1px dashed var(--line);border-radius:12px}
@@ -200,7 +201,7 @@ html.light .nico.start{background:#dcefff}html.light .nico.end{background:#dff5d
   <button data-v="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Réussite</button>
 </nav>
 <script src="anim.js?v=1"></script>
-<script src="app.js?v=17"></script>
+<script src="app.js?v=18"></script>
 <script>applyHero(); let _rz; addEventListener("resize", () => { clearTimeout(_rz); _rz = setTimeout(applyHero, 300); });</script>
 </body>
 </html>
