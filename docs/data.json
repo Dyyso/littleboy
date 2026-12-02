@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:37:53.067243+00:00",
+ "generated": "2026-12-02T10:46:12.316021+00:00",
  "today": "2026-12-02",
  "coupons": [
   {
@@ -755,7 +755,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:37:53.067243+00:00",
+   "created": "2026-12-02T10:46:12.316021+00:00",
    "name": "Semi-safe"
   },
   {
@@ -887,7 +887,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:37:53.067243+00:00",
+   "created": "2026-12-02T10:46:12.316021+00:00",
    "name": "Safe"
   },
   {
@@ -1024,7 +1024,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:37:53.067243+00:00",
+   "created": "2026-12-02T10:46:12.316021+00:00",
    "name": "Hard"
   },
   {
@@ -1564,7 +1564,7 @@
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:37:53.067243+00:00",
+   "created": "2026-12-02T10:46:12.316021+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2086,7 +2086,7 @@
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:37:53.067243+00:00",
+   "created": "2026-12-02T10:46:12.316021+00:00",
    "name": "Safe"
   },
   {
@@ -2616,7 +2616,7 @@
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:37:53.067243+00:00",
+   "created": "2026-12-02T10:46:12.316021+00:00",
    "name": "Hard"
   },
   {
@@ -11084,8 +11084,8 @@
     {
      "label": "Victoire West Ham",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.1,
-     "p": 0.3979,
+     "odds": 2.13,
+     "p": 0.3968,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11101,8 +11101,8 @@
     {
      "label": "Victoire Sheffield United",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.15,
-     "p": 0.3617,
+     "odds": 3.12,
+     "p": 0.362,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11938,7 +11938,7 @@
      "label": "Victoire Middlesbrough",
      "market": "Résultat du match (t. rég)",
      "odds": 1.22,
-     "p": 0.6394,
+     "p": 0.6401,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11970,8 +11970,8 @@
     {
      "label": "Victoire Millwall",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.27,
-     "p": 0.4214,
+     "odds": 2.28,
+     "p": 0.4206,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11987,8 +11987,8 @@
     {
      "label": "Victoire Watford",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.8,
-     "p": 0.3745,
+     "odds": 2.87,
+     "p": 0.3733,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -12020,8 +12020,8 @@
     {
      "label": "Victoire Swansea",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.8,
-     "p": 0.4732,
+     "odds": 2.68,
+     "p": 0.4765,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -12037,8 +12037,8 @@
     {
      "label": "Victoire Bristol City",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.32,
-     "p": 0.3257,
+     "odds": 2.45,
+     "p": 0.3208,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -13797,8 +13797,8 @@
     {
      "label": "Victoire Wolverhampton",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.71,
-     "p": 0.3759,
+     "odds": 1.74,
+     "p": 0.3743,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -13814,8 +13814,8 @@
     {
      "label": "Victoire Southampton",
      "market": "Résultat du match (t. rég)",
-     "odds": 4.25,
-     "p": 0.3376,
+     "odds": 4.15,
+     "p": 0.3386,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13980,8 +13980,8 @@
     {
      "label": "Victoire West Bromwich Albion",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.1,
-     "p": 0.4278,
+     "odds": 2.22,
+     "p": 0.4241,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13997,8 +13997,8 @@
     {
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.32,
-     "p": 0.3158,
+     "odds": 3.27,
+     "p": 0.3166,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -14030,8 +14030,8 @@
     {
      "label": "Victoire Birmingham",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.9,
-     "p": 0.5294,
+     "odds": 1.87,
+     "p": 0.5303,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19846,6 +19846,251 @@
    "in": []
   },
   {
+   "id": "bc-1296283702669312",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-08T19:45:00.000Z",
+   "home": "Blackburn",
+   "away": "Norwich City",
+   "lg": "eng.2",
+   "why": "Norwich City 12e vs Blackburn 9e · forme 11/15 vs 10/15 · écart moyen en défaite 1.5 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Norwich City",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.03,
+     "p": 0.4122,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Blackburn",
+     "market": "Résultat du match (t. rég)",
+     "odds": 3.22,
+     "p": 0.3956,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1296284046594050",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-08T19:45:00.000Z",
+   "home": "Wrexham",
+   "away": "Charlton",
+   "lg": "eng.2",
+   "why": "Wrexham 14e vs Charlton 16e · forme 11/15 vs 6/15 · Charlton : 1 défaites de suite · écart moyen en défaite 2.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Wrexham",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.68,
+     "p": 0.4938,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "odds": 3.68,
+     "p": 0.3104,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1296284820439052",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-08T19:45:00.000Z",
+   "home": "Swansea",
+   "away": "Bolton",
+   "lg": "eng.2",
+   "why": "Swansea 7e vs Bolton 15e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Swansea",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.64,
+     "p": 0.526,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Bolton",
+     "market": "Résultat du match (t. rég)",
+     "odds": 4.55,
+     "p": 0.3111,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1296286521241600",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-08T19:45:00.000Z",
+   "home": "QPR",
+   "away": "Wolverhampton",
+   "lg": "eng.2",
+   "why": "Wolverhampton 2e vs QPR 8e · forme 11/15 vs 9/15 · écart moyen en défaite 3.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Wolverhampton",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.05,
+     "p": 0.3805,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "odds": 3.53,
+     "p": 0.3347,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1296290939936768",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-08T19:45:00.000Z",
+   "home": "West Bromwich Albion",
+   "away": "Cardiff",
+   "lg": "eng.2",
+   "why": "West Bromwich Albion 3e vs Cardiff 19e · forme 11/15 vs 4/15 · Cardiff : 3 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire West Bromwich Albion",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.79,
+     "p": 0.5606,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1296292799053824",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-08T19:45:00.000Z",
+   "home": "Millwall",
+   "away": "Sheffield United",
+   "lg": "eng.2",
+   "why": "Sheffield United 11e vs Millwall 18e · forme 8/15 vs 0/15 · Millwall : 5 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [],
+   "in": []
+  },
+  {
    "id": "bc-1290930301726741",
    "sport": "football",
    "competition": "Ligue des Champions",
@@ -20095,6 +20340,89 @@
      "market": "Résultat du match (t. rég)",
      "odds": 1.64,
      "p": 0.5626,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1296295379611648",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-08T20:00:00.000Z",
+   "home": "Birmingham",
+   "away": "Watford",
+   "lg": "eng.2",
+   "why": "Birmingham 5e vs Watford 20e · forme 9/15 vs 5/15 · écart moyen en défaite 1.91",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Birmingham",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.46,
+     "p": 0.6317,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1296301640658944",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-08T20:00:00.000Z",
+   "home": "West Ham",
+   "away": "Middlesbrough",
+   "lg": "eng.2",
+   "why": "West Ham 10e vs Middlesbrough 1e · forme 5/15 vs 7/15 · Middlesbrough : 1 défaites de suite · écart moyen en défaite 1.75",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Middlesbrough",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.8,
+     "p": 0.3728,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire West Ham",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.18,
+     "p": 0.3494,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20792,6 +21120,39 @@
    "in": []
   },
   {
+   "id": "bc-1295044441034752",
+   "sport": "football",
+   "competition": "Belgique Division 1A",
+   "start": "2026-12-11T19:45:00.000Z",
+   "home": "Genk",
+   "away": "Oud-Heverlee Leuven",
+   "lg": "bel.1",
+   "why": "Genk 7e vs Oud-Heverlee Leuven 14e · forme 7/15 vs 8/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Genk",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.53,
+     "p": 0.5362,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1294232081956864",
    "sport": "football",
    "competition": "Espagne LaLiga",
@@ -20874,14 +21235,14 @@
   }
  },
  "diag": {
-  "events_received": 301,
-  "events_upcoming": 224,
-  "analysed": 224,
-  "with_stats": 171,
-  "stats_calls": 75,
+  "events_received": 310,
+  "events_upcoming": 233,
+  "analysed": 233,
+  "with_stats": 180,
+  "stats_calls": 110,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-02T10:37:41.303Z",
+  "last_odds": "2026-12-02T10:46:01.596Z",
   "skipped": []
  },
  "log": [
