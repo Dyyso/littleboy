@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:55:29.710872+00:00",
+ "generated": "2026-12-02T08:58:56.878493+00:00",
  "today": "2026-12-02",
  "coupons": [
   {
@@ -690,7 +690,7 @@
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T08:55:29.710872+00:00",
+   "created": "2026-12-02T08:58:56.878493+00:00",
    "name": "Safe"
   },
   {
@@ -763,7 +763,7 @@
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T08:55:29.710872+00:00",
+   "created": "2026-12-02T08:58:56.878493+00:00",
    "name": "Hard"
   },
   {
@@ -2809,10 +2809,10 @@
   "events_upcoming": 145,
   "analysed": 145,
   "with_stats": 140,
-  "stats_calls": 101,
+  "stats_calls": 89,
   "stats_errors": 66,
   "settled": 0,
-  "last_odds": "2026-12-02T08:54:55.694Z"
+  "last_odds": "2026-12-02T08:57:57.699Z"
  },
  "log": [
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
