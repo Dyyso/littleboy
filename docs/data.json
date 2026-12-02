@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:21:17.234242+00:00",
+ "generated": "2026-12-02T10:24:13.286382+00:00",
  "today": "2026-12-02",
  "coupons": [
   {
@@ -723,7 +723,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:21:17.234242+00:00",
+   "created": "2026-12-02T10:24:13.286382+00:00",
    "name": "Semi-safe"
   },
   {
@@ -825,7 +825,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:21:17.234242+00:00",
+   "created": "2026-12-02T10:24:13.286382+00:00",
    "name": "Safe"
   },
   {
@@ -931,7 +931,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:21:17.234242+00:00",
+   "created": "2026-12-02T10:24:13.286382+00:00",
    "name": "Hard"
   },
   {
@@ -1216,6 +1216,38 @@
      }
     },
     {
+     "event_id": "bc-1294949257609216",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T20:00:00.000Z",
+     "home": "Arosa SC",
+     "away": "Celta Vigo",
+     "label": "Victoire Celta Vigo",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.21,
+     "p": 0.7634,
+     "p_market": 0.7634,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "why": "proba 76 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Celta Vigo ou nul (VN)",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936416",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1288131828551692",
      "sport": "football",
      "competition": "Espagne LaLiga • J23",
@@ -1246,13 +1278,13 @@
      }
     }
    ],
-   "odds": 6.19,
-   "p": 0.0948,
+   "odds": 7.49,
+   "p": 0.0724,
    "based_on": "2026-12-02-safe",
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:21:17.234242+00:00",
+   "created": "2026-12-02T10:24:13.286382+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1529,6 +1561,36 @@
      }
     },
     {
+     "event_id": "bc-1294949257609216",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T20:00:00.000Z",
+     "home": "Arosa SC",
+     "away": "Celta Vigo",
+     "label": "Celta Vigo ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.04,
+     "p": 0.9153,
+     "p_market": 0.9153,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "proba 92 %",
+     "result": null,
+     "score": "",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936416",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1288131828551692",
      "sport": "football",
      "competition": "Espagne LaLiga • J23",
@@ -1559,12 +1621,12 @@
      }
     }
    ],
-   "odds": 1.44,
-   "p": 0.4026,
+   "odds": 1.49,
+   "p": 0.3685,
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:21:17.234242+00:00",
+   "created": "2026-12-02T10:24:13.286382+00:00",
    "name": "Safe"
   },
   {
@@ -1840,6 +1902,36 @@
      }
     },
     {
+     "event_id": "bc-1294949257609216",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-02T20:00:00.000Z",
+     "home": "Arosa SC",
+     "away": "Celta Vigo",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.32,
+     "p": 0.6901,
+     "p_market": 0.6901,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "proba 69 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Victoire Celta Vigo",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936416",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1288131828551692",
      "sport": "football",
      "competition": "Espagne LaLiga • J23",
@@ -1870,13 +1962,13 @@
      }
     }
    ],
-   "odds": 17.56,
-   "p": 0.0471,
+   "odds": 23.18,
+   "p": 0.0325,
    "based_on": "2026-12-02-semi",
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:21:17.234242+00:00",
+   "created": "2026-12-02T10:24:13.286382+00:00",
    "name": "Hard"
   },
   {
@@ -5476,7 +5568,7 @@
    "away": "CD Castellon",
    "lg": "esp.copa_del_rey",
    "why": "proba 91 %",
-   "n_markets": 39,
+   "n_markets": 70,
    "safe": {
     "label": "CD Castellon ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -5911,21 +6003,72 @@
   {
    "id": "bc-1294949257609216",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T20:00:00.000Z",
    "home": "Arosa SC",
    "away": "Celta Vigo",
    "lg": "esp.copa_del_rey",
-   "why": "proba 77 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 92 %",
+   "n_markets": 69,
+   "safe": {
+    "label": "Celta Vigo ou nul (VN)",
+    "market": "Double chance (t. rég)",
+    "odds": 1.04,
+    "p": 0.9153,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": 0,
+     "max": null
+    },
+    "kind": "vn",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Celta Vigo ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.04,
+     "p": 0.9153,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.08,
+     "p": 0.8755,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire Celta Vigo",
      "market": "Résultat du match (t. rég)",
      "odds": 1.21,
-     "p": 0.7651,
+     "p": 0.7634,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -5937,9 +6080,102 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.32,
+     "p": 0.6901,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Celta Vigo gagne de 2 buts ou +",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.55,
+     "p": 0.562,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 2,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "odds": 1.73,
+     "p": 0.536,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.82,
+     "p": 0.5238,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.82,
+     "p": 0.4762,
+     "cond": {
+      "k": "total",
+      "over": 3.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-02",
+     "label": "Celta Vigo ou nul (VN)"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-02",
+     "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-02",
+     "label": "Victoire Celta Vigo"
+    }
+   ]
   },
   {
    "id": "bc-1294949868920832",
@@ -18935,10 +19171,10 @@
   "events_upcoming": 224,
   "analysed": 224,
   "with_stats": 171,
-  "stats_calls": 75,
+  "stats_calls": 72,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-02T10:21:06.120Z",
+  "last_odds": "2026-12-02T10:24:01.476Z",
   "skipped": []
  },
  "log": [
