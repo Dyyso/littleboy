@@ -2609,8 +2609,8 @@
      "label": "Real Madrid ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.02,
-     "p": 0.9612,
-     "p_market": 0.9359,
+     "p": 0.9627,
+     "p_market": 0.9437,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2632,15 +2632,15 @@
     {
      "event_id": "bc-1288131828551692",
      "sport": "football",
-     "competition": "Espagne LaLiga • J23",
+     "competition": "Espagne LaLiga",
      "start": "2026-12-02T20:30:00.000Z",
      "home": "Barcelone",
      "away": "Atlético Madrid",
      "label": "Atlético Madrid ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.03,
-     "p": 0.8905,
-     "p_market": 0.9365,
+     "p": 0.89,
+     "p_market": 0.9341,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2661,11 +2661,11 @@
     }
    ],
    "odds": 1.05,
-   "p": 0.8559,
+   "p": 0.8568,
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T06:55:45.277241+00:00"
+   "created": "2026-12-02T08:41:41.675322+00:00"
   },
   "2026-12-02-hard": {
    "cat": "hard",
@@ -2680,8 +2680,8 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent",
      "odds": 2.43,
-     "p": 0.6566,
-     "p_market": 0.6539,
+     "p": 0.6573,
+     "p_market": 0.6553,
      "cond": {
       "k": "btts",
       "yes": true
@@ -2703,21 +2703,21 @@
     {
      "event_id": "bc-1288131828551692",
      "sport": "football",
-     "competition": "Espagne LaLiga • J23",
+     "competition": "Espagne LaLiga",
      "start": "2026-12-02T20:30:00.000Z",
      "home": "Barcelone",
      "away": "Atlético Madrid",
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent",
      "odds": 2.4,
-     "p": 0.6946,
-     "p_market": 0.6553,
+     "p": 0.6919,
+     "p_market": 0.6506,
      "cond": {
       "k": "btts",
       "yes": true
      },
      "kind": "other",
-     "why": "Barcelone 1e vs Atlético Madrid 2e · forme 12/15 vs 12/15 · écart moyen en défaite 2.0 · 3 confrontations · proba 69 %",
+     "why": "Barcelone 1e vs Atlético Madrid 2e · forme 12/15 vs 12/15 · écart moyen en défaite 2.0 · 3 confrontations · proba 69 % · cote sous-estimée (Betclic 65 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2732,12 +2732,12 @@
     }
    ],
    "odds": 5.83,
-   "p": 0.4561,
+   "p": 0.4548,
    "based_on": "2026-12-02-safe",
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T06:55:45.277241+00:00"
+   "created": "2026-12-02T08:41:41.675322+00:00"
   }
  },
  "log": [
@@ -2802,5 +2802,5 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-02T06:55:45.277241+00:00"
+ "last_run": "2026-12-02T08:41:41.675322+00:00"
 }
