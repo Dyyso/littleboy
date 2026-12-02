@@ -3009,16 +3009,15 @@
      },
      "kind": "vn",
      "why": "proba 92 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-0",
      "lg": "esp.copa_del_rey",
      "espn": {
       "lg": "esp.copa_del_rey",
       "id": "401936416",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "0-0 · 82'"
+     }
     },
     {
      "event_id": "bc-1279597272383488",
@@ -3040,16 +3039,15 @@
      },
      "kind": "small_cap",
      "why": "proba 90 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "lg": "ita.coppa_italia",
      "espn": {
       "lg": "ita.coppa_italia",
       "id": "401912495",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "0-1 · 81'"
+     }
     },
     {
      "event_id": "bc-1287130159538176",
@@ -3071,16 +3069,15 @@
      },
      "kind": "small_cap",
      "why": "Bournemouth 5e vs Brighton 3e · forme 15/15 vs 6/15 · Brighton : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 90 %) · historique compatible : Brighton & Hove Albion 15/15, AFC Bournemouth 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401879223",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "0-0 · 67'"
+     }
     },
     {
      "event_id": "bc-1287130164781056",
@@ -3102,16 +3099,15 @@
      },
      "kind": "small_cap",
      "why": "Aston Villa 13e vs Everton 10e · forme 7/15 vs 7/15 · écart moyen en défaite 2.2 · 2 confrontations · proba 94 % · cote sous-estimée (Betclic 89 %) · historique compatible : Everton 14/15, Aston Villa 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401878751",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "1-1 · 64'"
+     }
     },
     {
      "event_id": "bc-1287130424840195",
@@ -3594,8 +3590,8 @@
      },
      "kind": "other",
      "why": "proba 69 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Victoire Celta Vigo",
      "lg": "esp.copa_del_rey",
@@ -3604,8 +3600,7 @@
       "id": "401936416",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "0-0 · 82'"
+     }
     },
     {
      "event_id": "bc-1279597272383488",
@@ -3625,8 +3620,8 @@
      },
      "kind": "other",
      "why": "proba 68 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "Cremonese ne perd pas ou perd de 3 buts ou moins",
      "lg": "ita.coppa_italia",
@@ -3635,8 +3630,7 @@
       "id": "401912495",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "0-1 · 81'"
+     }
     },
     {
      "event_id": "bc-1287130159538176",
@@ -3658,8 +3652,8 @@
      },
      "kind": "small_bet",
      "why": "Bournemouth 5e vs Brighton 3e · forme 15/15 vs 6/15 · Brighton : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 55 %) · historique compatible : Brighton & Hove Albion 11/15, AFC Bournemouth 8/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "eng.1",
@@ -3668,8 +3662,7 @@
       "id": "401879223",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "0-0 · 67'"
+     }
     },
     {
      "event_id": "bc-1287130164781056",
@@ -3691,8 +3684,8 @@
      },
      "kind": "small_bet",
      "why": "Aston Villa 13e vs Everton 10e · forme 7/15 vs 7/15 · écart moyen en défaite 2.2 · 2 confrontations · proba 67 % · cote sous-estimée (Betclic 52 %) · historique compatible : Everton 12/15, Aston Villa 10/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Everton ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.1",
@@ -3701,8 +3694,7 @@
       "id": "401878751",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "1-1 · 64'"
+     }
     },
     {
      "event_id": "bc-1287130424840195",
@@ -4203,8 +4195,8 @@
      },
      "kind": "big_win",
      "why": "proba 76 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Celta Vigo ou nul (VN)",
      "lg": "esp.copa_del_rey",
@@ -4213,8 +4205,7 @@
       "id": "401936416",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "0-0 · 82'"
+     }
     },
     {
      "event_id": "bc-1279597272383488",
@@ -4236,8 +4227,8 @@
      },
      "kind": "small_cap",
      "why": "proba 79 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "Cremonese ne perd pas ou perd de 4 buts ou moins",
      "lg": "ita.coppa_italia",
@@ -4246,8 +4237,7 @@
       "id": "401912495",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "0-1 · 81'"
+     }
     },
     {
      "event_id": "bc-1287130159538176",
@@ -4267,8 +4257,8 @@
      },
      "kind": "other",
      "why": "Bournemouth 5e vs Brighton 3e · forme 15/15 vs 6/15 · Brighton : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 80 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Brighton ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
@@ -4277,8 +4267,7 @@
       "id": "401879223",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "0-0 · 67'"
+     }
     },
     {
      "event_id": "bc-1287130164781056",
@@ -4300,8 +4289,8 @@
      },
      "kind": "small_cap",
      "why": "Aston Villa 13e vs Everton 10e · forme 7/15 vs 7/15 · écart moyen en défaite 2.2 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 74 %) · historique compatible : Everton 12/15, Aston Villa 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Everton ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
@@ -4310,8 +4299,7 @@
       "id": "401878751",
       "swap": false,
       "day": "20261202"
-     },
-     "live": "1-1 · 64'"
+     }
     },
     {
      "event_id": "bc-1287130424840195",
@@ -4523,7 +4511,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Tottenham 8e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 96 % · cote sous-estimée (Betclic 86 %) · historique compatible : Fulham 15/15, Tottenham Hotspur 15/15",
+     "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 96 % · cote sous-estimée (Betclic 86 %) · historique compatible : Fulham 15/15, Tottenham Hotspur 15/15",
      "result": null,
      "score": "",
      "lg": "eng.1",
@@ -4571,7 +4559,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T21:38:14.806088+00:00"
+   "created": "2026-12-02T23:29:58.732889+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -4716,7 +4704,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Tottenham 8e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 69 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
+     "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 69 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -4768,7 +4756,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T21:38:14.806088+00:00"
+   "created": "2026-12-02T23:29:58.732889+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -4913,7 +4901,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Tottenham 8e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 69 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
+     "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 69 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -4965,7 +4953,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T21:38:14.806088+00:00"
+   "created": "2026-12-02T23:29:58.732889+00:00"
   },
   "2026-12-02-shots": {
    "id": "2026-12-02-shots",
@@ -5127,8 +5115,8 @@
      },
      "kind": "player",
      "why": "Aston Villa 13e vs Everton 10e · forme 7/15 vs 7/15 · écart moyen en défaite 2.2 · 2 confrontations · proba 55 % · cote sous-estimée (Betclic 49 %) · Nicolas Jackson : 7 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 5)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 3 tirs (0 cadrés)",
      "surprise": true,
      "lg": "eng.1",
      "espn": {
@@ -5139,7 +5127,7 @@
      }
     }
    ],
-   "status": "pending",
+   "status": "done",
    "created": "2026-12-02T15:54:10.477678+00:00",
    "single": true
   }
@@ -5206,7 +5194,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-02T21:38:14.806088+00:00",
+ "last_run": "2026-12-02T23:29:58.732889+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -6296,7 +6284,7 @@
    "home": "Tottenham",
    "away": "Fulham",
    "lg": "eng.1",
-   "why": "Tottenham 8e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations",
+   "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations",
    "n_markets": 107,
    "safe": {
     "label": "Fulham ne perd pas ou perd de 2 buts ou moins",
@@ -6818,7 +6806,7 @@
    "home": "Chelsea",
    "away": "Liverpool",
    "lg": "eng.1",
-   "why": "Liverpool 4e vs Chelsea 11e · forme 10/15 vs 3/15 · Chelsea : 3 défaites de suite · écart moyen en défaite 1.86 · 2 confrontations",
+   "why": "Liverpool 3e vs Chelsea 8e · forme 10/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations",
    "n_markets": 2,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -6828,7 +6816,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Liverpool",
      "odds": 2.03,
-     "p": 0.4498,
+     "p": 0.4445,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6846,7 +6834,7 @@
      "market": "Chelsea - Liverpool",
      "sel": "Liverpool",
      "odds": 1.96,
-     "p": 0.4498,
+     "p": 0.4445,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6864,7 +6852,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Chelsea",
      "odds": 2.98,
-     "p": 0.3146,
+     "p": 0.3413,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6882,7 +6870,7 @@
      "market": "Chelsea - Liverpool",
      "sel": "Chelsea",
      "odds": 3.13,
-     "p": 0.3146,
+     "p": 0.3413,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6905,7 +6893,7 @@
    "home": "Bournemouth",
    "away": "Hull",
    "lg": "eng.1",
-   "why": "Bournemouth 5e vs Hull 9e · forme 15/15 vs 8/15 · écart moyen en défaite 1.0",
+   "why": "Bournemouth 5e vs Hull 10e · forme 13/15 vs 8/15 · écart moyen en défaite 1.0",
    "n_markets": 2,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -6915,7 +6903,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Bournemouth",
      "odds": 1.35,
-     "p": 0.4514,
+     "p": 0.4365,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6933,7 +6921,7 @@
      "market": "Bournemouth - Hull",
      "sel": "Bournemouth",
      "odds": 1.36,
-     "p": 0.4514,
+     "p": 0.4365,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6945,6 +6933,36 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 4.75,
+     "p": 0.3131,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    },
+    {
+     "label": "Match nul",
+     "market": "Bournemouth - Hull",
+     "sel": "Nul",
+     "odds": 4.5,
+     "p": 0.3131,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
     }
    ]
   },
@@ -6956,7 +6974,7 @@
    "home": "Aston Villa",
    "away": "Crystal Palace",
    "lg": "eng.1",
-   "why": "Aston Villa 13e vs Crystal Palace 20e · forme 7/15 vs 0/15 · Crystal Palace : 6 défaites de suite · écart moyen en défaite 2.45 · 2 confrontations",
+   "why": "Aston Villa 12e vs Crystal Palace 20e · forme 7/15 vs 0/15 · Crystal Palace : 7 défaites de suite · écart moyen en défaite 2.27 · 2 confrontations",
    "n_markets": 2,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -6966,7 +6984,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Aston Villa",
      "odds": 1.56,
-     "p": 0.5177,
+     "p": 0.5421,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6984,7 +7002,7 @@
      "market": "Aston Villa - Crystal Palace",
      "sel": "Aston Villa",
      "odds": 1.55,
-     "p": 0.5177,
+     "p": 0.5421,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7007,7 +7025,7 @@
    "home": "Leeds",
    "away": "Ipswich",
    "lg": "eng.1",
-   "why": "Leeds 7e vs Ipswich 16e · forme 10/15 vs 2/15 · Ipswich : 1 défaites de suite · écart moyen en défaite 2.0",
+   "why": "Leeds 7e vs Ipswich 16e · forme 9/15 vs 2/15 · Ipswich : 1 défaites de suite · écart moyen en défaite 2.0",
    "n_markets": 2,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -7017,7 +7035,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Leeds",
      "odds": 1.42,
-     "p": 0.5818,
+     "p": 0.5609,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7035,7 +7053,7 @@
      "market": "Leeds - Ipswich",
      "sel": "Leeds",
      "odds": 1.4,
-     "p": 0.5818,
+     "p": 0.5609,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7068,7 +7086,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester United",
      "odds": 1.41,
-     "p": 0.4093,
+     "p": 0.4095,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7086,7 +7104,7 @@
      "market": "Manchester United - Coventry",
      "sel": "Manchester United",
      "odds": 1.55,
-     "p": 0.4093,
+     "p": 0.4095,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7109,7 +7127,7 @@
    "home": "Tottenham",
    "away": "Arsenal",
    "lg": "eng.1",
-   "why": "Arsenal 1e vs Tottenham 8e · forme 11/15 vs 12/15 · écart moyen en défaite 2.1 · 2 confrontations",
+   "why": "Arsenal 1e vs Tottenham 11e · forme 9/15 vs 12/15 · écart moyen en défaite 2.1 · 2 confrontations",
    "n_markets": 2,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -7119,7 +7137,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
      "odds": 1.98,
-     "p": 0.5419,
+     "p": 0.5383,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7137,7 +7155,7 @@
      "market": "Tottenham - Arsenal",
      "sel": "Arsenal",
      "odds": 1.74,
-     "p": 0.5419,
+     "p": 0.5383,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7160,7 +7178,7 @@
    "home": "Brentford",
    "away": "Manchester City",
    "lg": "eng.1",
-   "why": "Brentford 6e vs Manchester City 2e · forme 10/15 vs 2/15 · écart moyen en défaite 1.33 · 2 confrontations",
+   "why": "Brentford 6e vs Manchester City 2e · forme 10/15 vs 5/15 · écart moyen en défaite 1.33 · 2 confrontations",
    "n_markets": 2,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -7170,7 +7188,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester City",
      "odds": 1.87,
-     "p": 0.3777,
+     "p": 0.4065,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7188,7 +7206,7 @@
      "market": "Brentford - Manchester City",
      "sel": "Manchester City",
      "odds": 2.08,
-     "p": 0.3777,
+     "p": 0.4065,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7206,7 +7224,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Brentford",
      "odds": 3.35,
-     "p": 0.3484,
+     "p": 0.3153,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7224,7 +7242,7 @@
      "market": "Brentford - Manchester City",
      "sel": "Brentford",
      "odds": 2.88,
-     "p": 0.3484,
+     "p": 0.3153,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7247,7 +7265,7 @@
    "home": "Nottingham Forest",
    "away": "Brighton",
    "lg": "eng.1",
-   "why": "Brighton 3e vs Nottingham Forest 15e · forme 6/15 vs 7/15 · écart moyen en défaite 1.4 · 2 confrontations",
+   "why": "Brighton 4e vs Nottingham Forest 15e · forme 7/15 vs 7/15 · écart moyen en défaite 1.44 · 2 confrontations",
    "n_markets": 2,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -7257,7 +7275,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Brighton",
      "odds": 2.33,
-     "p": 0.522,
+     "p": 0.4987,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7275,7 +7293,7 @@
      "market": "Nottingham Forest - Brighton",
      "sel": "Brighton",
      "odds": 2.35,
-     "p": 0.522,
+     "p": 0.4987,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7298,7 +7316,7 @@
    "home": "Newcastle",
    "away": "Sunderland",
    "lg": "eng.1",
-   "why": "Newcastle 12e vs Sunderland 18e · forme 8/15 vs 5/15 · Sunderland : 1 défaites de suite · écart moyen en défaite 1.86",
+   "why": "Newcastle 9e vs Sunderland 18e · forme 8/15 vs 4/15 · Sunderland : 2 défaites de suite · écart moyen en défaite 1.75",
    "n_markets": 2,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -7308,7 +7326,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Newcastle",
      "odds": 1.73,
-     "p": 0.4871,
+     "p": 0.5031,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7326,7 +7344,7 @@
      "market": "Newcastle - Sunderland",
      "sel": "Newcastle",
      "odds": 1.93,
-     "p": 0.4871,
+     "p": 0.5031,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7349,7 +7367,7 @@
    "home": "Everton",
    "away": "Fulham",
    "lg": "eng.1",
-   "why": "Everton 10e vs Fulham 17e · forme 7/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations",
+   "why": "Everton 13e vs Fulham 17e · forme 7/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations",
    "n_markets": 2,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -7359,7 +7377,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Everton",
      "odds": 2.23,
-     "p": 0.4527,
+     "p": 0.4295,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7377,7 +7395,7 @@
      "market": "Everton - Fulham",
      "sel": "Everton",
      "odds": 2.15,
-     "p": 0.4527,
+     "p": 0.4295,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7395,7 +7413,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.28,
-     "p": 0.3208,
+     "p": 0.3206,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7410,7 +7428,7 @@
      "market": "Everton - Fulham",
      "sel": "Nul",
      "odds": 3.3,
-     "p": 0.3208,
+     "p": 0.3206,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11238,7 +11256,7 @@
    "home": "Villarreal",
    "away": "Real Sociedad",
    "lg": "esp.1",
-   "why": "Villarreal 10e vs Real Sociedad 6e · forme 9/15 vs 6/15 · Real Sociedad : 2 défaites de suite · écart moyen en défaite 1.9 · 2 confrontations",
+   "why": "Villarreal 10e vs Real Sociedad 6e · forme 9/15 vs 3/15 · Real Sociedad : 3 défaites de suite · écart moyen en défaite 2.2 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -11248,7 +11266,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Villarreal",
      "odds": 1.69,
-     "p": 0.4744,
+     "p": 0.4867,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11266,7 +11284,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Real Sociedad",
      "odds": 3.78,
-     "p": 0.3666,
+     "p": 0.3577,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11299,7 +11317,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Barcelone",
      "odds": 1.1,
-     "p": 0.7054,
+     "p": 0.7043,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11370,7 +11388,7 @@
    "home": "Atlético Madrid",
    "away": "Betis",
    "lg": "esp.1",
-   "why": "Atlético Madrid 2e vs Betis 4e · forme 12/15 vs 8/15 · Betis : 1 défaites de suite · écart moyen en défaite 2.5 · 2 confrontations",
+   "why": "Atlético Madrid 3e vs Betis 4e · forme 12/15 vs 8/15 · Betis : 1 défaites de suite · écart moyen en défaite 2.5 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -11380,7 +11398,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Atlético Madrid",
      "odds": 1.58,
-     "p": 0.543,
+     "p": 0.5399,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11403,7 +11421,7 @@
    "home": "Athletic Bilbao",
    "away": "Real Madrid",
    "lg": "esp.1",
-   "why": "Real Madrid 3e vs Athletic Bilbao 8e · forme 12/15 vs 10/15 · écart moyen en défaite 1.83 · 2 confrontations",
+   "why": "Real Madrid 2e vs Athletic Bilbao 8e · forme 12/15 vs 10/15 · écart moyen en défaite 1.83 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -11413,7 +11431,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Real Madrid",
      "odds": 1.6,
-     "p": 0.5581,
+     "p": 0.5635,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22206,20 +22224,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 2.97,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.02,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -22230,14 +22248,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.02,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 2.97,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
