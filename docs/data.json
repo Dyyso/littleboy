@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:54:16.796177+00:00",
+ "generated": "2026-12-02T10:57:43.645462+00:00",
  "today": "2026-12-02",
  "coupons": [
   {
@@ -717,6 +717,30 @@
      }
     },
     {
+     "event_id": "bc-1294358480453632",
+     "sport": "football",
+     "competition": "Suède Allsvenskan • Finale",
+     "start": "2026-12-03T18:00:00.000Z",
+     "home": "Varbergs BoIS",
+     "away": "Örgryte",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.2,
+     "p": 0.7883,
+     "p_market": 0.7883,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Örgryte ne perd pas ou perd de 2 buts ou moins",
+     "lg": "swe.1"
+    },
+    {
      "event_id": "bc-1287130254958592",
      "sport": "football",
      "competition": "Angl. Premier League • J13",
@@ -749,13 +773,13 @@
      }
     }
    ],
-   "odds": 2.46,
-   "p": 0.4925,
+   "odds": 2.95,
+   "p": 0.3882,
    "based_on": "2026-12-03-safe",
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:54:16.796177+00:00",
+   "created": "2026-12-02T10:57:43.645462+00:00",
    "name": "Semi-safe"
   },
   {
@@ -852,6 +876,30 @@
      }
     },
     {
+     "event_id": "bc-1294358480453632",
+     "sport": "football",
+     "competition": "Suède Allsvenskan • Finale",
+     "start": "2026-12-03T18:00:00.000Z",
+     "home": "Varbergs BoIS",
+     "away": "Örgryte",
+     "label": "Örgryte ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.9298,
+     "p_market": 0.9298,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 93 %",
+     "result": null,
+     "score": "",
+     "lg": "swe.1"
+    },
+    {
      "event_id": "bc-1287130254958592",
      "sport": "football",
      "competition": "Angl. Premier League • J13",
@@ -882,12 +930,12 @@
      }
     }
    ],
-   "odds": 1.79,
-   "p": 0.7042,
+   "odds": 1.84,
+   "p": 0.6548,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:54:16.796177+00:00",
+   "created": "2026-12-02T10:57:43.645462+00:00",
    "name": "Safe"
   },
   {
@@ -987,6 +1035,29 @@
      }
     },
     {
+     "event_id": "bc-1294358480453632",
+     "sport": "football",
+     "competition": "Suède Allsvenskan • Finale",
+     "start": "2026-12-03T18:00:00.000Z",
+     "home": "Varbergs BoIS",
+     "away": "Örgryte",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.2,
+     "p": 0.7883,
+     "p_market": 0.7883,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "swe.1"
+    },
+    {
      "event_id": "bc-1287130254958592",
      "sport": "football",
      "competition": "Angl. Premier League • J13",
@@ -1018,13 +1089,13 @@
      }
     }
    ],
-   "odds": 4.21,
-   "p": 0.2694,
+   "odds": 5.05,
+   "p": 0.2124,
    "based_on": "2026-12-03-semi",
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:54:16.796177+00:00",
+   "created": "2026-12-02T10:57:43.645462+00:00",
    "name": "Hard"
   },
   {
@@ -1564,7 +1635,7 @@
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:54:16.796177+00:00",
+   "created": "2026-12-02T10:57:43.645462+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2086,12 +2157,43 @@
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:54:16.796177+00:00",
+   "created": "2026-12-02T10:57:43.645462+00:00",
    "name": "Safe"
   },
   {
    "cat": "hard",
    "legs": [
+    {
+     "event_id": "bc-1295227555971072",
+     "sport": "football",
+     "competition": "Ligue des Champions Asiatique",
+     "start": "2026-12-02T12:15:00.000Z",
+     "home": "Port FC",
+     "away": "Kashima Antlers",
+     "label": "Victoire Kashima Antlers",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.47,
+     "p": 0.771,
+     "p_market": 0.6408,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "why": "Kashima Antlers 2e vs Port FC 15e · forme 13/15 vs 3/15 · Port FC : 1 défaites de suite · écart moyen en défaite 2.5 · proba 77 % · cote sous-estimée (Betclic 64 %)",
+     "result": null,
+     "score": "",
+     "evo": "ajouté",
+     "lg": "afc.champions",
+     "espn": {
+      "lg": "afc.champions",
+      "id": "401912591",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
     {
      "event_id": "bc-1294269191061504",
      "sport": "football",
@@ -2610,13 +2712,13 @@
      }
     }
    ],
-   "odds": 265.09,
-   "p": 0.005,
+   "odds": 389.68,
+   "p": 0.0039,
    "based_on": "2026-12-02-semi",
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:54:16.796177+00:00",
+   "created": "2026-12-02T10:57:43.645462+00:00",
    "name": "Hard"
   },
   {
@@ -4610,6 +4712,45 @@
   }
  ],
  "matches": [
+  {
+   "id": "bc-1295227555971072",
+   "sport": "football",
+   "competition": "Ligue des Champions Asiatique",
+   "start": "2026-12-02T12:15:00.000Z",
+   "home": "Port FC",
+   "away": "Kashima Antlers",
+   "lg": "afc.champions",
+   "why": "Kashima Antlers 2e vs Port FC 15e · forme 13/15 vs 3/15 · Port FC : 1 défaites de suite · écart moyen en défaite 2.5",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Kashima Antlers",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.47,
+     "p": 0.771,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-02",
+     "label": "Victoire Kashima Antlers"
+    }
+   ]
+  },
   {
    "id": "bc-1294269191061504",
    "sport": "football",
@@ -8926,42 +9067,126 @@
   {
    "id": "bc-1294358480453632",
    "sport": "football",
-   "competition": "Suède Allsvenskan",
+   "competition": "Suède Allsvenskan • Finale",
    "start": "2026-12-03T18:00:00.000Z",
    "home": "Varbergs BoIS",
    "away": "Örgryte",
    "lg": "swe.1",
-   "why": "proba 42 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 93 %",
+   "n_markets": 72,
+   "safe": {
+    "label": "Örgryte ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "odds": 1.03,
+    "p": 0.9298,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Varbergs BoIS",
-     "market": "Résultat du match (t. rég)",
-     "odds": 2.22,
-     "p": 0.4175,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.9334,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Örgryte",
-     "market": "Résultat du match (t. rég)",
-     "odds": 2.9,
-     "p": 0.3201,
+     "label": "Örgryte ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.9298,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Örgryte ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.13,
+     "p": 0.815,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.2,
+     "p": 0.7883,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Varbergs BoIS ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.41,
+     "p": 0.6476,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Örgryte ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.46,
+     "p": 0.6207,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -8969,9 +9194,55 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "odds": 1.58,
+     "p": 0.5878,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.67,
+     "p": 0.5447,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-03",
+     "label": "Örgryte ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-03",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-03",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1287130254958592",
@@ -9427,6 +9698,53 @@
    "in": []
   },
   {
+   "id": "bc-1296084003471360",
+   "sport": "football",
+   "competition": "Algérie Ligue 1",
+   "start": "2026-12-04T14:30:00.000Z",
+   "home": "US Biskra",
+   "away": "USM Khenchela",
+   "lg": "alg.1",
+   "why": "US Biskra 16e vs USM Khenchela 15e · forme 4/15 vs 3/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire US Biskra",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.91,
+     "p": 0.4685,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.92,
+     "p": 0.3038,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1282239724793856",
    "sport": "football",
    "competition": "Arabie Saoudite PL",
@@ -9460,6 +9778,86 @@
    "in": []
   },
   {
+   "id": "bc-1296168925544448",
+   "sport": "football",
+   "competition": "Algérie Ligue 1",
+   "start": "2026-12-04T16:45:00.000Z",
+   "home": "MB Rouissat",
+   "away": "Constantine",
+   "lg": "alg.1",
+   "why": "MB Rouissat 3e vs Constantine 13e · forme 7/15 vs 4/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire MB Rouissat",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.03,
+     "p": 0.4411,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.87,
+     "p": 0.3099,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1296168926593041",
+   "sport": "football",
+   "competition": "Algérie Ligue 1",
+   "start": "2026-12-04T16:45:00.000Z",
+   "home": "Setif",
+   "away": "JS El Biar",
+   "lg": "alg.1",
+   "why": "Setif 11e vs JS El Biar 8e · forme 6/15 vs 8/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Setif",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.58,
+     "p": 0.5667,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1292554768244736",
    "sport": "football",
    "competition": "Turquie Super Lig",
@@ -9473,7 +9871,7 @@
     "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.16,
-    "p": 0.8992,
+    "p": 0.9028,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -9494,7 +9892,7 @@
      "label": "Caykur Rizespor ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.05,
-     "p": 0.9745,
+     "p": 0.9764,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9512,7 +9910,7 @@
      "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.16,
-     "p": 0.8992,
+     "p": 0.9028,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9530,7 +9928,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.07,
-     "p": 0.8908,
+     "p": 0.8919,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -9545,7 +9943,7 @@
      "label": "Caykur Rizespor ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.44,
-     "p": 0.8259,
+     "p": 0.8315,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9563,7 +9961,7 @@
      "label": "Galatasaray ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.05,
-     "p": 0.7635,
+     "p": 0.7593,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9580,7 +9978,7 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.29,
-     "p": 0.7178,
+     "p": 0.7197,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -9594,8 +9992,8 @@
     {
      "label": "Victoire Galatasaray",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.23,
-     "p": 0.6204,
+     "odds": 1.32,
+     "p": 0.6141,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9612,7 +10010,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.66,
-     "p": 0.5977,
+     "p": 0.6135,
      "cond": {
       "k": "btts",
       "yes": true
@@ -12287,7 +12685,7 @@
     "label": "Alanyaspor ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.04,
-    "p": 0.87,
+    "p": 0.8696,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -12308,7 +12706,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.02,
-     "p": 0.9558,
+     "p": 0.9564,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -12323,7 +12721,7 @@
      "label": "Alanyaspor ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.04,
-     "p": 0.87,
+     "p": 0.8696,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -12341,7 +12739,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.19,
-     "p": 0.8472,
+     "p": 0.8489,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -12356,7 +12754,7 @@
      "label": "Amed Sportif Faaliyetler ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.11,
-     "p": 0.776,
+     "p": 0.7765,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -12373,7 +12771,7 @@
      "label": "Alanyaspor ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.15,
-     "p": 0.7727,
+     "p": 0.772,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -12390,7 +12788,7 @@
      "label": "Alanyaspor ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.48,
-     "p": 0.6806,
+     "p": 0.6797,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -12407,7 +12805,7 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.63,
-     "p": 0.6475,
+     "p": 0.65,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -12421,8 +12819,8 @@
     {
      "label": "Victoire Amed Sportif Faaliyetler",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.47,
-     "p": 0.5998,
+     "odds": 1.46,
+     "p": 0.6006,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -14388,7 +14786,7 @@
      "label": "Fenerbahçe ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.06,
-     "p": 0.8305,
+     "p": 0.8297,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -14420,7 +14818,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.44,
-     "p": 0.6857,
+     "p": 0.6869,
      "cond": {
       "k": "btts",
       "yes": true
@@ -14435,7 +14833,7 @@
      "label": "Fenerbahçe ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.23,
-     "p": 0.6531,
+     "p": 0.6517,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -14452,7 +14850,7 @@
      "label": "Istanbul Basaksehir ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.78,
-     "p": 0.5079,
+     "p": 0.5095,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -14468,8 +14866,8 @@
     {
      "label": "Victoire Fenerbahçe",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.8,
-     "p": 0.4921,
+     "odds": 1.83,
+     "p": 0.4905,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -14485,8 +14883,8 @@
     {
      "label": "Victoire Istanbul Basaksehir",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.53,
-     "p": 0.3469,
+     "odds": 3.42,
+     "p": 0.3483,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -14564,6 +14962,70 @@
       "semi",
       "hard"
      ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1296657863950336",
+   "sport": "football",
+   "competition": "Algérie Ligue 1",
+   "start": "2026-12-05T16:45:00.000Z",
+   "home": "Chlef",
+   "away": "Olympique Akbou",
+   "lg": "alg.1",
+   "why": "Chlef 14e vs Olympique Akbou 4e · forme 5/15 vs 11/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Chlef",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.43,
+     "p": 0.3683,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Olympique Akbou",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.8,
+     "p": 0.3178,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.85,
+     "p": 0.3139,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
     }
    ],
    "in": []
@@ -16581,7 +17043,25 @@
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [],
+   "picks": [
+    {
+     "label": "Victoire Kocaelispor",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.85,
+     "p": 0.5007,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
    "in": []
   },
   {
@@ -17027,7 +17507,7 @@
      "label": "Victoire Besiktas",
      "market": "Résultat du match (t. rég)",
      "odds": 1.21,
-     "p": 0.6702,
+     "p": 0.6707,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18023,8 +18503,8 @@
     {
      "label": "Victoire Trabzonspor",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.31,
-     "p": 0.6928,
+     "odds": 1.37,
+     "p": 0.687,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19186,8 +19666,8 @@
     {
      "label": "Victoire Kasimpasa",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.5,
-     "p": 0.3958,
+     "odds": 2.42,
+     "p": 0.3978,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19203,8 +19683,8 @@
     {
      "label": "Victoire Goztepe",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.5,
-     "p": 0.3192,
+     "odds": 2.6,
+     "p": 0.3162,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20463,7 +20943,7 @@
    "home": "Palmeiras",
    "away": "Deportivo Toluca",
    "lg": null,
-   "why": "proba 52 %",
+   "why": "proba 51 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -20471,8 +20951,8 @@
     {
      "label": "Victoire Palmeiras",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.71,
-     "p": 0.5242,
+     "odds": 1.78,
+     "p": 0.5099,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -21094,19 +21574,19 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.97,
-     "p": 0.3822,
+     "odds": 2.02,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -21117,13 +21597,13 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.02,
-     "p": 0.3667,
+     "odds": 2.97,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -21663,6 +22143,56 @@
    "in": []
   },
   {
+   "id": "bc-1295067489787904",
+   "sport": "football",
+   "competition": "Turquie Super Lig",
+   "start": "2026-12-11T17:00:00.000Z",
+   "home": "Corum Belediyespor",
+   "away": "Amed Sportif Faaliyetler",
+   "lg": "tur.1",
+   "why": "Amed Sportif Faaliyetler 4e vs Corum Belediyespor 11e · forme 9/15 vs 3/15 · Corum Belediyespor : 3 défaites de suite · écart moyen en défaite 2.29",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Amed Sportif Faaliyetler",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.32,
+     "p": 0.5423,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Corum Belediyespor",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.47,
+     "p": 0.305,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1294287912325120",
    "sport": "football",
    "competition": "Ligue 2 BKT®",
@@ -22141,14 +22671,14 @@
   }
  },
  "diag": {
-  "events_received": 333,
-  "events_upcoming": 256,
-  "analysed": 255,
-  "with_stats": 201,
-  "stats_calls": 144,
-  "stats_errors": 72,
+  "events_received": 339,
+  "events_upcoming": 262,
+  "analysed": 261,
+  "with_stats": 203,
+  "stats_calls": 85,
+  "stats_errors": 76,
   "settled": 0,
-  "last_odds": "2026-12-02T10:54:02.950Z",
+  "last_odds": "2026-12-02T10:57:30.753Z",
   "skipped": []
  },
  "log": [
@@ -22158,14 +22688,14 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ]
 }
