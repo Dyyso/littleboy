@@ -5754,8 +5754,8 @@
     {
      "label": "Victoire Chelsea",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.52,
-     "p": 0.5771,
+     "odds": 1.6,
+     "p": 0.5756,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -5772,7 +5772,7 @@
      "label": "Victoire Chelsea",
      "market": "Chelsea - Crystal Palace",
      "odds": 1.57,
-     "p": 0.5771,
+     "p": 0.5756,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -5804,8 +5804,8 @@
     {
      "label": "Victoire Liverpool",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.27,
-     "p": 0.5691,
+     "odds": 1.29,
+     "p": 0.5729,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -5822,7 +5822,7 @@
      "label": "Victoire Liverpool",
      "market": "Liverpool - Sunderland",
      "odds": 1.37,
-     "p": 0.5691,
+     "p": 0.5729,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -5854,8 +5854,8 @@
     {
      "label": "Victoire Hull",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.6,
-     "p": 0.3997,
+     "odds": 3.93,
+     "p": 0.3974,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -5872,7 +5872,7 @@
      "label": "Victoire Hull",
      "market": "Hull - Nottingham Forest",
      "odds": 3.78,
-     "p": 0.3997,
+     "p": 0.3974,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -5888,8 +5888,8 @@
     {
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.37,
-     "p": 0.3108,
+     "odds": 3.47,
+     "p": 0.3113,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -5903,7 +5903,7 @@
      "label": "Match nul",
      "market": "Hull - Nottingham Forest",
      "odds": 3.42,
-     "p": 0.3108,
+     "p": 0.3113,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -5932,8 +5932,8 @@
     {
      "label": "Victoire Manchester City",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.61,
-     "p": 0.4174,
+     "odds": 1.66,
+     "p": 0.4176,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -5950,7 +5950,7 @@
      "label": "Victoire Manchester City",
      "market": "Manchester City - Leeds",
      "odds": 1.61,
-     "p": 0.4174,
+     "p": 0.4176,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -5966,8 +5966,8 @@
     {
      "label": "Victoire Leeds",
      "market": "Résultat du match (t. rég)",
-     "odds": 4.4,
-     "p": 0.301,
+     "odds": 4.7,
+     "p": 0.3,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -5984,7 +5984,7 @@
      "label": "Victoire Leeds",
      "market": "Manchester City - Leeds",
      "odds": 4.35,
-     "p": 0.301,
+     "p": 0.3,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6259,8 +6259,8 @@
     {
      "label": "Victoire Brighton",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.05,
-     "p": 0.4549,
+     "odds": 3.28,
+     "p": 0.4528,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6277,7 +6277,7 @@
      "label": "Victoire Brighton",
      "market": "Bournemouth - Brighton",
      "odds": 2.67,
-     "p": 0.4549,
+     "p": 0.4528,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6293,8 +6293,8 @@
     {
      "label": "Victoire Bournemouth",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.08,
-     "p": 0.3686,
+     "odds": 2.12,
+     "p": 0.3701,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6311,7 +6311,7 @@
      "label": "Victoire Bournemouth",
      "market": "Bournemouth - Brighton",
      "odds": 2.3,
-     "p": 0.3686,
+     "p": 0.3701,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6343,8 +6343,8 @@
     {
      "label": "Victoire Aston Villa",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.86,
-     "p": 0.3363,
+     "odds": 1.97,
+     "p": 0.3353,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6361,7 +6361,7 @@
      "label": "Victoire Aston Villa",
      "market": "Aston Villa - Everton",
      "odds": 1.91,
-     "p": 0.3363,
+     "p": 0.3353,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6377,8 +6377,8 @@
     {
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.55,
-     "p": 0.3331,
+     "odds": 3.6,
+     "p": 0.3342,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6392,7 +6392,7 @@
      "label": "Match nul",
      "market": "Aston Villa - Everton",
      "odds": 3.5,
-     "p": 0.3331,
+     "p": 0.3342,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6405,8 +6405,8 @@
     {
      "label": "Victoire Everton",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.55,
-     "p": 0.3306,
+     "odds": 3.65,
+     "p": 0.3305,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6423,7 +6423,7 @@
      "label": "Victoire Everton",
      "market": "Aston Villa - Everton",
      "odds": 3.45,
-     "p": 0.3306,
+     "p": 0.3305,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6455,8 +6455,8 @@
     {
      "label": "Victoire Arsenal",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.85,
-     "p": 0.4449,
+     "odds": 1.94,
+     "p": 0.4439,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6473,7 +6473,7 @@
      "label": "Victoire Arsenal",
      "market": "Brentford - Arsenal",
      "odds": 1.79,
-     "p": 0.4449,
+     "p": 0.4439,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6505,8 +6505,8 @@
     {
      "label": "Victoire Newcastle",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.13,
-     "p": 0.4802,
+     "odds": 2.35,
+     "p": 0.4758,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6523,7 +6523,7 @@
      "label": "Victoire Newcastle",
      "market": "Newcastle - Manchester United",
      "odds": 2.18,
-     "p": 0.4802,
+     "p": 0.4758,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7454,8 +7454,8 @@
     {
      "label": "Victoire Tottenham",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.64,
-     "p": 0.4396,
+     "odds": 1.72,
+     "p": 0.437,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7472,7 +7472,7 @@
      "label": "Victoire Tottenham",
      "market": "Tottenham - Fulham",
      "odds": 1.78,
-     "p": 0.4396,
+     "p": 0.437,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -10180,8 +10180,8 @@
     {
      "label": "Victoire Liverpool",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.05,
-     "p": 0.449,
+     "odds": 2.03,
+     "p": 0.4498,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -10198,7 +10198,7 @@
      "label": "Victoire Liverpool",
      "market": "Chelsea - Liverpool",
      "odds": 1.96,
-     "p": 0.449,
+     "p": 0.4498,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -10214,8 +10214,8 @@
     {
      "label": "Victoire Chelsea",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.95,
-     "p": 0.3155,
+     "odds": 2.98,
+     "p": 0.3146,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -10232,7 +10232,7 @@
      "label": "Victoire Chelsea",
      "market": "Chelsea - Liverpool",
      "odds": 3.13,
-     "p": 0.3155,
+     "p": 0.3146,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11459,8 +11459,8 @@
     {
      "label": "Victoire Bournemouth",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.36,
-     "p": 0.4508,
+     "odds": 1.35,
+     "p": 0.4514,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11477,7 +11477,7 @@
      "label": "Victoire Bournemouth",
      "market": "Bournemouth - Hull",
      "odds": 1.36,
-     "p": 0.4508,
+     "p": 0.4514,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11509,8 +11509,8 @@
     {
      "label": "Victoire Aston Villa",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.58,
-     "p": 0.5169,
+     "odds": 1.56,
+     "p": 0.5177,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11527,7 +11527,7 @@
      "label": "Victoire Aston Villa",
      "market": "Aston Villa - Crystal Palace",
      "odds": 1.55,
-     "p": 0.5169,
+     "p": 0.5177,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11559,8 +11559,8 @@
     {
      "label": "Victoire Leeds",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.48,
-     "p": 0.5766,
+     "odds": 1.42,
+     "p": 0.5818,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11577,7 +11577,7 @@
      "label": "Victoire Leeds",
      "market": "Leeds - Ipswich",
      "odds": 1.4,
-     "p": 0.5766,
+     "p": 0.5818,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11609,8 +11609,8 @@
     {
      "label": "Victoire Manchester United",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.43,
-     "p": 0.407,
+     "odds": 1.41,
+     "p": 0.4093,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11627,7 +11627,7 @@
      "label": "Victoire Manchester United",
      "market": "Manchester United - Coventry",
      "odds": 1.55,
-     "p": 0.407,
+     "p": 0.4093,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -13107,8 +13107,8 @@
     {
      "label": "Victoire Brighton",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.32,
-     "p": 0.5223,
+     "odds": 2.33,
+     "p": 0.522,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13125,7 +13125,7 @@
      "label": "Victoire Brighton",
      "market": "Nottingham Forest - Brighton",
      "odds": 2.35,
-     "p": 0.5223,
+     "p": 0.522,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -14175,8 +14175,8 @@
     {
      "label": "Victoire Manchester City",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.86,
-     "p": 0.3786,
+     "odds": 1.87,
+     "p": 0.3777,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -14193,7 +14193,7 @@
      "label": "Victoire Manchester City",
      "market": "Brentford - Manchester City",
      "odds": 2.08,
-     "p": 0.3786,
+     "p": 0.3777,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -14210,7 +14210,7 @@
      "label": "Victoire Brentford",
      "market": "Résultat du match (t. rég)",
      "odds": 3.35,
-     "p": 0.3481,
+     "p": 0.3484,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -14227,7 +14227,7 @@
      "label": "Victoire Brentford",
      "market": "Brentford - Manchester City",
      "odds": 2.88,
-     "p": 0.3481,
+     "p": 0.3484,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -15501,8 +15501,8 @@
     {
      "label": "Victoire Newcastle",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.86,
-     "p": 0.4797,
+     "odds": 1.73,
+     "p": 0.4871,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -15519,7 +15519,7 @@
      "label": "Victoire Newcastle",
      "market": "Newcastle - Sunderland",
      "odds": 1.93,
-     "p": 0.4797,
+     "p": 0.4871,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -15551,8 +15551,8 @@
     {
      "label": "Victoire Everton",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.2,
-     "p": 0.4537,
+     "odds": 2.23,
+     "p": 0.4527,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -15569,7 +15569,7 @@
      "label": "Victoire Everton",
      "market": "Everton - Fulham",
      "odds": 2.15,
-     "p": 0.4537,
+     "p": 0.4527,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -15585,8 +15585,8 @@
     {
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.3,
-     "p": 0.3206,
+     "odds": 3.28,
+     "p": 0.3208,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -15600,7 +15600,7 @@
      "label": "Match nul",
      "market": "Everton - Fulham",
      "odds": 3.3,
-     "p": 0.3206,
+     "p": 0.3208,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -16465,8 +16465,8 @@
     {
      "label": "Victoire Arsenal",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.95,
-     "p": 0.5438,
+     "odds": 1.98,
+     "p": 0.5419,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -16483,7 +16483,7 @@
      "label": "Victoire Arsenal",
      "market": "Tottenham - Arsenal",
      "odds": 1.74,
-     "p": 0.5438,
+     "p": 0.5419,
      "cond": {
       "k": "diff",
       "side": "away",
