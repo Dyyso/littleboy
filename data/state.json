@@ -2692,15 +2692,15 @@
     {
      "event_id": "bc-1294162802544640",
      "sport": "football",
-     "competition": "Espagne Coupe du Roi",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
      "start": "2026-12-02T19:00:00.000Z",
      "home": "Almeria",
      "away": "Grenade",
      "label": "Grenade ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "odds": 1.05,
-     "p": 0.8936,
-     "p_market": 0.8936,
+     "odds": 1.06,
+     "p": 0.8921,
+     "p_market": 0.8921,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2722,7 +2722,7 @@
     {
      "event_id": "bc-1294162982895616",
      "sport": "football",
-     "competition": "Espagne Coupe du Roi",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
      "start": "2026-12-02T19:00:00.000Z",
      "home": "Club Deportivo Eldense",
      "away": "Tenerife",
@@ -2780,12 +2780,12 @@
      }
     }
    ],
-   "odds": 1.23,
-   "p": 0.5842,
+   "odds": 1.24,
+   "p": 0.5832,
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:11:35.897832+00:00"
+   "created": "2026-12-02T10:15:14.980841+00:00"
   },
   "2026-12-02-hard": {
    "cat": "hard",
@@ -2886,21 +2886,21 @@
     {
      "event_id": "bc-1294162802544640",
      "sport": "football",
-     "competition": "Espagne Coupe du Roi",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
      "start": "2026-12-02T19:00:00.000Z",
      "home": "Almeria",
      "away": "Grenade",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "odds": 1.22,
-     "p": 0.7714,
-     "p_market": 0.7714,
+     "odds": 1.21,
+     "p": 0.7782,
+     "p_market": 0.7782,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "proba 77 %",
+     "why": "proba 78 %",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -2915,7 +2915,7 @@
     {
      "event_id": "bc-1294162982895616",
      "sport": "football",
-     "competition": "Espagne Coupe du Roi",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
      "start": "2026-12-02T19:00:00.000Z",
      "home": "Club Deportivo Eldense",
      "away": "Tenerife",
@@ -2973,13 +2973,13 @@
      }
     }
    ],
-   "odds": 6.98,
-   "p": 0.1464,
+   "odds": 6.93,
+   "p": 0.1477,
    "based_on": "2026-12-02-semi",
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:11:35.897832+00:00"
+   "created": "2026-12-02T10:15:14.980841+00:00"
   },
   "2026-12-02-semi": {
    "cat": "semi",
@@ -3082,21 +3082,21 @@
     {
      "event_id": "bc-1294162802544640",
      "sport": "football",
-     "competition": "Espagne Coupe du Roi",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
      "start": "2026-12-02T19:00:00.000Z",
      "home": "Almeria",
      "away": "Grenade",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "odds": 1.22,
-     "p": 0.7714,
-     "p_market": 0.7714,
+     "odds": 1.21,
+     "p": 0.7782,
+     "p_market": 0.7782,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "proba 77 %",
+     "why": "proba 78 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -3112,7 +3112,7 @@
     {
      "event_id": "bc-1294162982895616",
      "sport": "football",
-     "competition": "Espagne Coupe du Roi",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
      "start": "2026-12-02T19:00:00.000Z",
      "home": "Club Deportivo Eldense",
      "away": "Tenerife",
@@ -3171,13 +3171,13 @@
      }
     }
    ],
-   "odds": 2.8,
-   "p": 0.2676,
+   "odds": 2.77,
+   "p": 0.27,
    "based_on": "2026-12-02-safe",
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:11:35.897832+00:00"
+   "created": "2026-12-02T10:15:14.980841+00:00"
   },
   "2026-12-03-safe": {
    "cat": "safe",
@@ -3278,7 +3278,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:11:35.897832+00:00"
+   "created": "2026-12-02T10:15:14.980841+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -3382,7 +3382,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:11:35.897832+00:00"
+   "created": "2026-12-02T10:15:14.980841+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -3487,7 +3487,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:11:35.897832+00:00"
+   "created": "2026-12-02T10:15:14.980841+00:00"
   }
  },
  "log": [
@@ -3552,7 +3552,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-02T10:11:35.897832+00:00",
+ "last_run": "2026-12-02T10:15:14.980841+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -10861,7 +10861,7 @@
   "bc-1294162802544640": {
    "id": "bc-1294162802544640",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Almeria",
    "away": "Grenade",
@@ -10871,8 +10871,8 @@
    "safe": {
     "label": "Grenade ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
-    "odds": 1.05,
-    "p": 0.8936,
+    "odds": 1.06,
+    "p": 0.8921,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -10893,7 +10893,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.03,
-     "p": 0.9274,
+     "p": 0.9299,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -10907,8 +10907,8 @@
     {
      "label": "Grenade ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "odds": 1.05,
-     "p": 0.8936,
+     "odds": 1.06,
+     "p": 0.8921,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -10925,8 +10925,8 @@
     {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "odds": 1.22,
-     "p": 0.7714,
+     "odds": 1.21,
+     "p": 0.7782,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -10940,8 +10940,8 @@
     {
      "label": "Grenade ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
-     "odds": 1.22,
-     "p": 0.7461,
+     "odds": 1.23,
+     "p": 0.7444,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -10959,7 +10959,7 @@
      "label": "Almeria ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.24,
-     "p": 0.7412,
+     "p": 0.7394,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -10975,8 +10975,8 @@
     {
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
-     "odds": 1.65,
-     "p": 0.5549,
+     "odds": 1.61,
+     "p": 0.5626,
      "cond": {
       "k": "btts",
       "yes": true
@@ -10988,10 +10988,25 @@
      ]
     },
     {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.7,
+     "p": 0.5305,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Grenade ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.69,
-     "p": 0.5241,
+     "p": 0.5237,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -10999,21 +11014,6 @@
       "max": null
      },
      "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "odds": 1.74,
-     "p": 0.521,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -11184,13 +11184,13 @@
   "bc-1294162982895616": {
    "id": "bc-1294162982895616",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T19:00:00.000Z",
    "home": "Club Deportivo Eldense",
    "away": "Tenerife",
    "lg": "esp.copa_del_rey",
    "why": "proba 93 %",
-   "n_markets": 15,
+   "n_markets": 39,
    "safe": {
     "label": "Tenerife ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -11751,7 +11751,7 @@
   "bc-1294271011377152": {
    "id": "bc-1294271011377152",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-02T18:00:00.000Z",
    "home": "Club Portugalete",
    "away": "Deportivo La Corogne",
