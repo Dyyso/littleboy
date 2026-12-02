@@ -89,7 +89,7 @@ def weekend_start(d: dt.date) -> dt.date:
 def leg_from(ev, sel, analysis):
     return {"event_id": ev["id"], "sport": ev["sport"], "competition": ev.get("competition", ""),
             "start": ev["start"], "home": ev["home"], "away": ev["away"], "label": sel["label"],
-            "market": sel["market"], "odds": sel["odds"], "p": sel["p"], "p_market": sel.get("p_market"),
+            "market": sel["market"], "sel": sel.get("sel", ""), "odds": sel["odds"], "p": sel["p"], "p_market": sel.get("p_market"),
             "cond": sel["cond"], "kind": sel["kind"],
             "why": why(ev, sel, analysis["info"]) + (" · " + sel["note"] if sel.get("note") else ""),
             "result": None, "score": ""}
@@ -126,7 +126,7 @@ def why(ev, sel, info):
 
 
 def _compact(s):
-    return {"label": s["label"], "market": s["market"], "odds": s["odds"], "p": s["p"], "cond": s["cond"],
+    return {"label": s["label"], "market": s["market"], "sel": s.get("sel", ""), "odds": s["odds"], "p": s["p"], "cond": s["cond"],
             "kind": s["kind"], "cats": s["cats"]}
 
 

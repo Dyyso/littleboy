@@ -153,8 +153,71 @@ function couponHTML(c) {
   const fold = ["safe", "semi", "hard", "long"].includes(c.cat);
   const closed = fold && CLOSED[c.id];
   return `<div class="coupon ${closed ? "closed" : ""}"><div class="ch ${fold ? "fold" : ""}" ${fold ? `onclick="toggleCoupon('${c.id}')"` : ""}><span class="tag t-${c.cat}">${CAT[c.cat]}</span>${status(c)}${tot}${fold ? '<span class="chev">▼</span>' : ""}</div>${prog}${closed ? "" : evo + win + hint}
-    ${c.legs.map((l) => legHTML(l, c)).join("")}</div>`;
+    ${c.legs.map((l) => legHTML(l, c)).join("")}${fold ? betRowHTML(c, kept) : ""}</div>`;
 }
+
+// ---- lien Betclic : l'appli dépose une demande, l'extension sur le PC remplit le panier et renvoie le lien ----
+const GH = (() => {
+  let g = {}; try { g = JSON.parse(localStorage.getItem("lb-gh") || "{}"); } catch (e) {}
+  const host = location.hostname.endsWith(".github.io") ? location.hostname.split(".")[0] : "";
+  return { owner: g.owner || host, repo: g.repo || (location.pathname.split("/").filter(Boolean)[0] || "littleboy"), token: g.token || "" };
+})();
+const PEND = (() => { try { return JSON.parse(localStorage.getItem("lb-pend") || "{}"); } catch (e) { return {}; } })();
+const savePend = () => { try { localStorage.setItem("lb-pend", JSON.stringify(PEND)); } catch (e) {} };
+function betRowHTML(c, kept) {
+  const now = Date.now();
+  const legs = kept.filter((l) => l.result == null && !l.live && Date.parse(l.start) > now + 60e3);
+  const link = NOTIFS.find((n) => n.kind === "link" && n.coupon === c.id);
+  const pend = PEND[c.id];
+  const done = pend && NOTIFS.find((n) => n.req === pend.req && (n.kind === "link" || n.kind === "error"));
+  if (done || (pend && now - pend.at > 3 * 3600e3)) { delete PEND[c.id]; savePend(); }
+  const p = PEND[c.id];
+  const lk = link ? `<a class="bclink" href="${esc(link.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Ouvrir dans Betclic</a>` : "";
+  const err = !p && done && done.kind === "error" ? `<div class="bcinfo ko">${esc(done.text)}</div>` : "";
+  if (!legs.length && !link) return "";
+  return `<div class="bcrow" onclick="event.stopPropagation()">${lk}
+    ${p ? `<div class="bcwait"><i></i>Préparation… (${p.n} paris)</div>`
+        : legs.length ? `<button class="bcbtn" onclick="betLink('${c.id}')">🔗 ${link ? "Recréer le lien" : "Créer le lien Betclic"} · ${legs.length} paris</button>` : ""}${err}</div>`;
+}
+async function betLink(cid) {
+  if (!GH.token || !GH.owner) return ghSheet(cid);
+  const c = DATA.coupons.find((x) => x.id === cid); if (!c) return;
+  const now = Date.now();
+  const legs = c.legs.filter((l) => !OFF[legKey(c, l)] && l.result == null && !l.live && Date.parse(l.start) > now + 60e3)
+    .map((l) => ({ event_id: l.event_id, home: l.home, away: l.away, competition: l.competition, start: l.start,
+                   market: l.market, sel: l.sel || "", label: l.label, odds: l.odds }));
+  if (!legs.length) return;
+  const id = now.toString(36) + Math.random().toString(36).slice(2, 6);
+  const body = { id, created: new Date().toISOString(), coupon: cid, cat: c.cat, name: `${CAT[c.cat]} du ${new Date(c.date + "T12:00:00Z").toLocaleDateString("fr-FR", { day: "numeric", month: "short" })}`, legs };
+  const content = btoa(unescape(encodeURIComponent(JSON.stringify(body, null, 1))));
+  try {
+    const r = await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/data/requests/${id}.json`, {
+      method: "PUT", headers: { Authorization: "Bearer " + GH.token, Accept: "application/vnd.github+json" },
+      body: JSON.stringify({ message: `Demande de lien Betclic (${CAT[c.cat]})`, content }) });
+    if (r.status === 401 || r.status === 403 || r.status === 404) { alertBox("GitHub a refusé la demande : vérifie le jeton (accès au dépôt, Contents en lecture et écriture)."); return ghSheet(cid); }
+    if (!r.ok) return alertBox("Envoi impossible (" + r.status + "). Réessaie dans un instant.");
+  } catch (e) { return alertBox("Envoi impossible : pas de connexion ?"); }
+  PEND[cid] = { req: id, at: now, n: legs.length }; savePend(); render();
+}
+function alertBox(t) { const d = document.createElement("div"); d.className = "toast"; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 5000); }
+function ghSheet(cid) {
+  let d = $("#ghs");
+  if (!d) { d = document.createElement("div"); d.id = "ghs"; document.body.appendChild(d); d.onclick = (e) => { if (e.target === d) d.classList.remove("on"); }; }
+  d.innerHTML = `<div class="nbox"><div class="nhead"><b>Lien Betclic</b><button onclick="$('#ghs').classList.remove('on')">✕</button></div>
+    <label class="ghl">Compte GitHub<input id="gho" value="${esc(GH.owner)}" autocapitalize="off" autocorrect="off"></label>
+    <label class="ghl">Dépôt<input id="ghr" value="${esc(GH.repo)}" autocapitalize="off" autocorrect="off"></label>
+    <label class="ghl">Jeton<input id="ght" type="password" value="${esc(GH.token)}" placeholder="github_pat_…" autocapitalize="off" autocorrect="off"></label>
+    <button class="bcbtn" style="width:100%;margin-top:12px" onclick="ghSave('${cid || ""}')">Enregistrer${cid ? " et créer le lien" : ""}</button>
+    ${GH.token ? `<button class="ghdel" onclick="ghForget()">Effacer le jeton de ce téléphone</button>` : ""}</div>`;
+  d.classList.add("on");
+}
+function ghSave(cid) {
+  GH.owner = $("#gho").value.trim(); GH.repo = $("#ghr").value.trim() || "littleboy"; GH.token = $("#ght").value.trim();
+  try { localStorage.setItem("lb-gh", JSON.stringify(GH)); } catch (e) {}
+  $("#ghs").classList.remove("on");
+  if (cid && GH.token) betLink(cid);
+}
+function ghForget() { GH.token = ""; try { localStorage.setItem("lb-gh", JSON.stringify({ owner: GH.owner, repo: GH.repo })); } catch (e) {} $("#ghs").classList.remove("on"); }
 
 function warnings() {
   const d = DATA.diag || {};
@@ -522,6 +585,7 @@ async function loadNotifs() {
   } catch (e) {}
   paintBell();
   if ($("#notif.on")) openNotifs(true);
+  if (DATA && (VIEW === "today" || VIEW === "week")) render();
 }
 function paintBell() {
   const b = $("#bell"); if (!b) return;
@@ -533,13 +597,13 @@ function openNotifs(keep) {
   if (!d) { d = document.createElement("div"); d.id = "notif"; document.body.appendChild(d); d.onclick = (e) => { if (e.target === d) closeNotifs(); }; }
   const seen = keep ? +(d.dataset.seen || 0) : seenId();
   d.dataset.seen = seen;
-  const ico = { start: "▶", end: "✓", stop: "■", error: "!" };
+  const ico = { start: "▶", end: "✓", stop: "■", error: "!", prep: "⏳", link: "🔗" };
   const when = (t) => new Date(t).toLocaleString("fr-FR", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
   const run = NOTIFS.length && NOTIFS[0].kind === "start";
   d.innerHTML = `<div class="nbox"><div class="nhead"><b>Notifications</b><button onclick="closeNotifs()">✕</button></div>
     ${run ? `<div class="nnow"><i></i>Collecte en cours depuis ${new Date(NOTIFS[0].at).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}</div>` : ""}
     ${NOTIFS.length ? NOTIFS.slice(0, 30).map((n) => `<div class="nitem ${n.id > seen ? "new" : ""}"><div class="nico ${esc(n.kind)}">${ico[n.kind] || "•"}</div>
-      <div><div class="ntxt">${esc(n.text)}</div><div class="ntime">${when(n.at)}</div></div></div>`).join("")
+      <div><div class="ntxt">${esc(n.text)}</div>${n.kind === "link" && n.url ? `<a class="bclink" style="margin-top:8px" href="${esc(n.url)}" target="_blank" rel="noopener">Ouvrir dans Betclic</a>` : ""}<div class="ntime">${when(n.at)}</div></div></div>`).join("")
       : `<div class="empty">Aucune notification pour l'instant. Tu seras prévenu ici quand une collecte démarre et quand elle se termine.</div>`}</div>`;
   d.classList.add("on");
   if (NOTIFS.length) { try { localStorage.setItem("lb-notif-seen", NOTIFS[0].id); } catch (e) {} }

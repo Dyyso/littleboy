@@ -110,7 +110,7 @@ def analyse_football(ev, stats):
                 continue
             cond, label = parse("football", canonical("football", mk, home, away), s["name"], home, away)
             if cond:
-                sels.append({"cond": cond, "label": label, "odds": odds, "market": mk["name"]})
+                sels.append({"cond": cond, "label": label, "odds": odds, "market": mk["name"], "sel": s["name"]})
     sels = _coherent(sels)
     if not sels:
         return None
@@ -287,7 +287,7 @@ def analyse_tennis(ev, stats, today):
                 continue
             cond, label = parse("tennis", canonical("tennis", mk, home, away), s["name"], home, away)
             if cond and odds > 1.0:
-                sels.append({"cond": cond, "label": label, "odds": odds, "market": mk["name"]})
+                sels.append({"cond": cond, "label": label, "odds": odds, "market": mk["name"], "sel": s["name"]})
     wh = next((x["odds"] for x in sels if x["cond"] == {"k": "win", "side": "home"}), None)
     wa = next((x["odds"] for x in sels if x["cond"] == {"k": "win", "side": "away"}), None)
     if not (wh and wa):
