@@ -511,7 +511,46 @@ async function load() {
     view.innerHTML = `<div class="empty" style="margin-top:20px">Impossible de charger les coupons (connexion ?).</div>`;
   }
 }
+
+// ---- cloche : messages de collecte envoyés par l'extension (docs/notifs.json) ----
+let NOTIFS = [];
+const seenId = () => { try { return +localStorage.getItem("lb-notif-seen") || 0; } catch (e) { return 0; } };
+async function loadNotifs() {
+  try {
+    const r = await fetch("notifs.json?t=" + Date.now(), { cache: "no-store" });
+    if (r.ok) NOTIFS = ((await r.json()).notifs || []).sort((x, y) => y.id - x.id);
+  } catch (e) {}
+  paintBell();
+  if ($("#notif.on")) openNotifs(true);
+}
+function paintBell() {
+  const b = $("#bell"); if (!b) return;
+  b.classList.toggle("unread", !!NOTIFS.length && NOTIFS[0].id > seenId());
+  b.classList.toggle("run", !!NOTIFS.length && NOTIFS[0].kind === "start");
+}
+function openNotifs(keep) {
+  let d = $("#notif");
+  if (!d) { d = document.createElement("div"); d.id = "notif"; document.body.appendChild(d); d.onclick = (e) => { if (e.target === d) closeNotifs(); }; }
+  const seen = keep ? +(d.dataset.seen || 0) : seenId();
+  d.dataset.seen = seen;
+  const ico = { start: "▶", end: "✓", stop: "■", error: "!" };
+  const when = (t) => new Date(t).toLocaleString("fr-FR", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+  const run = NOTIFS.length && NOTIFS[0].kind === "start";
+  d.innerHTML = `<div class="nbox"><div class="nhead"><b>Notifications</b><button onclick="closeNotifs()">✕</button></div>
+    ${run ? `<div class="nnow"><i></i>Collecte en cours depuis ${new Date(NOTIFS[0].at).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}</div>` : ""}
+    ${NOTIFS.length ? NOTIFS.slice(0, 30).map((n) => `<div class="nitem ${n.id > seen ? "new" : ""}"><div class="nico ${esc(n.kind)}">${ico[n.kind] || "•"}</div>
+      <div><div class="ntxt">${esc(n.text)}</div><div class="ntime">${when(n.at)}</div></div></div>`).join("")
+      : `<div class="empty">Aucune notification pour l'instant. Tu seras prévenu ici quand une collecte démarre et quand elle se termine.</div>`}</div>`;
+  d.classList.add("on");
+  if (NOTIFS.length) { try { localStorage.setItem("lb-notif-seen", NOTIFS[0].id); } catch (e) {} }
+  paintBell();
+}
+function closeNotifs() { const d = $("#notif"); if (d) d.classList.remove("on"); }
+$("#bell").onclick = () => openNotifs(false);
 load();
+loadNotifs();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
 setInterval(() => { if (!document.hidden) load(); }, 120000);   // rafraîchit toutes les 2 min
+setInterval(() => { if (!document.hidden) loadNotifs(); }, 60000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) loadNotifs(); });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
