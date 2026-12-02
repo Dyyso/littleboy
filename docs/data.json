@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:27:22.928636+00:00",
+ "generated": "2026-12-02T10:32:15.003019+00:00",
  "today": "2026-12-02",
  "coupons": [
   {
@@ -723,7 +723,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:27:22.928636+00:00",
+   "created": "2026-12-02T10:32:15.003019+00:00",
    "name": "Semi-safe"
   },
   {
@@ -825,7 +825,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:27:22.928636+00:00",
+   "created": "2026-12-02T10:32:15.003019+00:00",
    "name": "Safe"
   },
   {
@@ -931,7 +931,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:27:22.928636+00:00",
+   "created": "2026-12-02T10:32:15.003019+00:00",
    "name": "Hard"
   },
   {
@@ -1279,6 +1279,38 @@
      }
     },
     {
+     "event_id": "bc-1287130146959360",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-02T19:30:00.000Z",
+     "home": "Manchester City",
+     "away": "Leeds",
+     "label": "Leeds ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.41,
+     "p": 0.7729,
+     "p_market": 0.6614,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Manchester City 2e vs Leeds 7e · forme 2/15 vs 10/15 · écart moyen en défaite 1.5 · proba 77 % · cote sous-estimée (Betclic 66 %) · historique compatible : Leeds United 11/12, Manchester City 10/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Leeds ne perd pas ou perd de 2 buts ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879222",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1294949257609216",
      "sport": "football",
      "competition": "Espagne Coupe du Roi • 2ème tour",
@@ -1306,6 +1338,68 @@
      "espn": {
       "lg": "esp.copa_del_rey",
       "id": "401936416",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1287130159538176",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-02T20:15:00.000Z",
+     "home": "Bournemouth",
+     "away": "Brighton",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.2,
+     "p": 0.7991,
+     "p_market": 0.7976,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Bournemouth 5e vs Brighton 3e · forme 15/15 vs 6/15 · Brighton : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 80 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Brighton ne perd pas ou perd de 2 buts ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879223",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1287130164781056",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-02T20:15:00.000Z",
+     "home": "Aston Villa",
+     "away": "Everton",
+     "label": "Everton ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.26,
+     "p": 0.8285,
+     "p_market": 0.7428,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Aston Villa 13e vs Everton 10e · forme 7/15 vs 7/15 · écart moyen en défaite 2.2 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 74 %) · historique compatible : Everton 12/15, Aston Villa 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Everton ne perd pas ou perd de 2 buts ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878751",
       "swap": false,
       "day": "20261202"
      }
@@ -1341,13 +1435,13 @@
      }
     }
    ],
-   "odds": 11.46,
-   "p": 0.0534,
+   "odds": 24.44,
+   "p": 0.0273,
    "based_on": "2026-12-02-safe",
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:27:22.928636+00:00",
+   "created": "2026-12-02T10:32:15.003019+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1684,6 +1778,36 @@
      }
     },
     {
+     "event_id": "bc-1287130146959360",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-02T19:30:00.000Z",
+     "home": "Manchester City",
+     "away": "Leeds",
+     "label": "Leeds ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.13,
+     "p": 0.915,
+     "p_market": 0.8367,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Manchester City 2e vs Leeds 7e · forme 2/15 vs 10/15 · écart moyen en défaite 1.5 · proba 92 % · cote sous-estimée (Betclic 84 %) · historique compatible : Leeds United 12/12, Manchester City 13/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879222",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1294949257609216",
      "sport": "football",
      "competition": "Espagne Coupe du Roi • 2ème tour",
@@ -1709,6 +1833,66 @@
      "espn": {
       "lg": "esp.copa_del_rey",
       "id": "401936416",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1287130159538176",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-02T20:15:00.000Z",
+     "home": "Bournemouth",
+     "away": "Brighton",
+     "label": "Brighton ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.9527,
+     "p_market": 0.9002,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Bournemouth 5e vs Brighton 3e · forme 15/15 vs 6/15 · Brighton : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 90 %) · historique compatible : Brighton & Hove Albion 15/15, AFC Bournemouth 14/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879223",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1287130164781056",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-02T20:15:00.000Z",
+     "home": "Aston Villa",
+     "away": "Everton",
+     "label": "Everton ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.07,
+     "p": 0.9437,
+     "p_market": 0.8905,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Aston Villa 13e vs Everton 10e · forme 7/15 vs 7/15 · écart moyen en défaite 2.2 · 2 confrontations · proba 94 % · cote sous-estimée (Betclic 89 %) · historique compatible : Everton 14/15, Aston Villa 15/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878751",
       "swap": false,
       "day": "20261202"
      }
@@ -1744,12 +1928,12 @@
      }
     }
    ],
-   "odds": 2.05,
-   "p": 0.2929,
+   "odds": 2.63,
+   "p": 0.2409,
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:27:22.928636+00:00",
+   "created": "2026-12-02T10:32:15.003019+00:00",
    "name": "Safe"
   },
   {
@@ -2086,6 +2270,37 @@
      }
     },
     {
+     "event_id": "bc-1287130146959360",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-02T19:30:00.000Z",
+     "home": "Manchester City",
+     "away": "Leeds",
+     "label": "Leeds ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.41,
+     "p": 0.7729,
+     "p_market": 0.6614,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Manchester City 2e vs Leeds 7e · forme 2/15 vs 10/15 · écart moyen en défaite 1.5 · proba 77 % · cote sous-estimée (Betclic 66 %) · historique compatible : Leeds United 11/12, Manchester City 10/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879222",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1294949257609216",
      "sport": "football",
      "competition": "Espagne Coupe du Roi • 2ème tour",
@@ -2111,6 +2326,70 @@
      "espn": {
       "lg": "esp.copa_del_rey",
       "id": "401936416",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1287130159538176",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-02T20:15:00.000Z",
+     "home": "Bournemouth",
+     "away": "Brighton",
+     "label": "Brighton ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.65,
+     "p": 0.6287,
+     "p_market": 0.5505,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Bournemouth 5e vs Brighton 3e · forme 15/15 vs 6/15 · Brighton : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 55 %) · historique compatible : Brighton & Hove Albion 11/15, AFC Bournemouth 8/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879223",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
+     "event_id": "bc-1287130164781056",
+     "sport": "football",
+     "competition": "Angl. Premier League • J13",
+     "start": "2026-12-02T20:15:00.000Z",
+     "home": "Aston Villa",
+     "away": "Everton",
+     "label": "Everton ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.76,
+     "p": 0.6655,
+     "p_market": 0.5234,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Aston Villa 13e vs Everton 10e · forme 7/15 vs 7/15 · écart moyen en défaite 2.2 · 2 confrontations · proba 67 % · cote sous-estimée (Betclic 52 %) · historique compatible : Everton 12/15, Aston Villa 10/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Everton ne perd pas ou perd de 1 but ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878751",
       "swap": false,
       "day": "20261202"
      }
@@ -2146,13 +2425,13 @@
      }
     }
    ],
-   "odds": 45.59,
-   "p": 0.021,
+   "odds": 186.68,
+   "p": 0.0068,
    "based_on": "2026-12-02-semi",
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:27:22.928636+00:00",
+   "created": "2026-12-02T10:32:15.003019+00:00",
    "name": "Hard"
   },
   {
@@ -6462,86 +6741,190 @@
   {
    "id": "bc-1287130146959360",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J13",
    "start": "2026-12-02T19:30:00.000Z",
    "home": "Manchester City",
    "away": "Leeds",
    "lg": "eng.1",
    "why": "Manchester City 2e vs Leeds 7e · forme 2/15 vs 10/15 · écart moyen en défaite 1.5",
-   "n_markets": 2,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 108,
+   "safe": {
+    "label": "Leeds ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "odds": 1.13,
+    "p": 0.915,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Manchester City",
-     "market": "Résultat du match (t. rég)",
-     "odds": 1.66,
-     "p": 0.4176,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Manchester City",
-     "market": "Manchester City - Leeds",
-     "odds": 1.61,
-     "p": 0.4176,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Leeds",
-     "market": "Résultat du match (t. rég)",
-     "odds": 4.7,
-     "p": 0.3,
+     "label": "Leeds ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.9859,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -3,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.02,
+     "p": 0.9266,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Leeds",
-     "market": "Manchester City - Leeds",
-     "odds": 4.35,
-     "p": 0.3,
+     "label": "Leeds ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.13,
+     "p": 0.915,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Leeds ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.41,
+     "p": 0.7729,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.18,
+     "p": 0.7705,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Manchester City ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.17,
+     "p": 0.7004,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Haaland ou D. Calvert-Lewin buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.27,
+     "p": 0.6801,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Haaland",
+       "D. Calvert-Lewin"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "odds": 1.42,
+     "p": 0.6521,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-02",
+     "label": "Leeds ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-02",
+     "label": "Leeds ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-02",
+     "label": "Leeds ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1294949257609216",
@@ -6789,198 +7172,383 @@
   {
    "id": "bc-1287130159538176",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J13",
    "start": "2026-12-02T20:15:00.000Z",
    "home": "Bournemouth",
    "away": "Brighton",
    "lg": "eng.1",
    "why": "Bournemouth 5e vs Brighton 3e · forme 15/15 vs 6/15 · Brighton : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 2,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 107,
+   "safe": {
+    "label": "Brighton ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "odds": 1.06,
+    "p": 0.9527,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Brighton",
-     "market": "Résultat du match (t. rég)",
-     "odds": 3.28,
-     "p": 0.4528,
+     "label": "Brighton ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.9527,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.9375,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Brighton",
-     "market": "Bournemouth - Brighton",
-     "odds": 2.67,
-     "p": 0.4528,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.2,
+     "p": 0.7991,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Brighton ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.22,
+     "p": 0.781,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Bournemouth",
-     "market": "Résultat du match (t. rég)",
-     "odds": 2.12,
-     "p": 0.3701,
+     "label": "Evanilson ou Eli Kroupi Jr buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.36,
+     "p": 0.6808,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Evanilson",
+       "Eli Kroupi Jr"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Bournemouth",
-     "market": "Bournemouth - Brighton",
-     "odds": 2.3,
-     "p": 0.3701,
+     "label": "Eli Kroupi Jr ou A. Rodriguez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.39,
+     "p": 0.6661,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Eli Kroupi Jr",
+       "A. Rodriguez"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
+     "kind": "player",
      "cats": [
-      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Eli Kroupi Jr ou M. Tavernier buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.42,
+     "p": 0.6521,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Eli Kroupi Jr",
+       "M. Tavernier"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "odds": 1.42,
+     "p": 0.6521,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-02",
+     "label": "Brighton ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-02",
+     "label": "Brighton ou nul (VN)"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-02",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1287130164781056",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J13",
    "start": "2026-12-02T20:15:00.000Z",
    "home": "Aston Villa",
    "away": "Everton",
    "lg": "eng.1",
    "why": "Aston Villa 13e vs Everton 10e · forme 7/15 vs 7/15 · écart moyen en défaite 2.2 · 2 confrontations",
-   "n_markets": 2,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 54,
+   "safe": {
+    "label": "Everton ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "odds": 1.07,
+    "p": 0.9437,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Aston Villa",
-     "market": "Résultat du match (t. rég)",
-     "odds": 1.97,
-     "p": 0.3353,
+     "label": "Everton ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.07,
+     "p": 0.9437,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.03,
+     "p": 0.9235,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Aston Villa",
-     "market": "Aston Villa - Everton",
-     "odds": 1.91,
-     "p": 0.3353,
+     "label": "Everton ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.26,
+     "p": 0.8285,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.22,
+     "p": 0.762,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "odds": 3.6,
-     "p": 0.3342,
+     "label": "N. Jackson ou T. Barry buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.42,
+     "p": 0.7178,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Jackson",
+       "T. Barry"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Jackson ou J. Manzambi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.39,
+     "p": 0.7156,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Jackson",
+       "J. Manzambi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Abraham ou N. Jackson buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.32,
+     "p": 0.6841,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Abraham",
+       "N. Jackson"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Aston Villa ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.26,
+     "p": 0.6686,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    },
-    {
-     "label": "Match nul",
-     "market": "Aston Villa - Everton",
-     "odds": 3.5,
-     "p": 0.3342,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    },
-    {
-     "label": "Victoire Everton",
-     "market": "Résultat du match (t. rég)",
-     "odds": 3.65,
-     "p": 0.3305,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
       "max": null
      },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Everton",
-     "market": "Aston Villa - Everton",
-     "odds": 3.45,
-     "p": 0.3305,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-02",
+     "label": "Everton ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-02",
+     "label": "Everton ou nul (VN)"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-02",
+     "label": "Everton ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1287130318929920",
@@ -19714,10 +20282,10 @@
   "events_upcoming": 224,
   "analysed": 224,
   "with_stats": 171,
-  "stats_calls": 125,
+  "stats_calls": 104,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-02T10:27:11.264Z",
+  "last_odds": "2026-12-02T10:32:02.921Z",
   "skipped": []
  },
  "log": [
