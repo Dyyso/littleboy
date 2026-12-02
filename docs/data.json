@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:46:12.316021+00:00",
+ "generated": "2026-12-02T10:47:05.084290+00:00",
  "today": "2026-12-02",
  "coupons": [
   {
@@ -755,7 +755,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:46:12.316021+00:00",
+   "created": "2026-12-02T10:47:05.084290+00:00",
    "name": "Semi-safe"
   },
   {
@@ -887,7 +887,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:46:12.316021+00:00",
+   "created": "2026-12-02T10:47:05.084290+00:00",
    "name": "Safe"
   },
   {
@@ -1024,7 +1024,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:46:12.316021+00:00",
+   "created": "2026-12-02T10:47:05.084290+00:00",
    "name": "Hard"
   },
   {
@@ -1564,7 +1564,7 @@
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:46:12.316021+00:00",
+   "created": "2026-12-02T10:47:05.084290+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2086,7 +2086,7 @@
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:46:12.316021+00:00",
+   "created": "2026-12-02T10:47:05.084290+00:00",
    "name": "Safe"
   },
   {
@@ -2616,7 +2616,7 @@
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:46:12.316021+00:00",
+   "created": "2026-12-02T10:47:05.084290+00:00",
    "name": "Hard"
   },
   {
@@ -19778,8 +19778,8 @@
     {
      "label": "Victoire Viking FK",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.55,
-     "p": 0.5198,
+     "odds": 2.62,
+     "p": 0.5194,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19796,7 +19796,7 @@
      "label": "Victoire Feyenoord",
      "market": "Résultat du match (t. rég)",
      "odds": 2.2,
-     "p": 0.3104,
+     "p": 0.312,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19828,8 +19828,8 @@
     {
      "label": "Victoire Villarreal",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.15,
-     "p": 0.7329,
+     "odds": 1.16,
+     "p": 0.74,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20106,8 +20106,8 @@
     {
      "label": "Victoire Galatasaray",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.5,
-     "p": 0.4472,
+     "odds": 2.53,
+     "p": 0.4499,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20123,8 +20123,8 @@
     {
      "label": "Victoire AEK Athènes",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.3,
-     "p": 0.3203,
+     "odds": 2.35,
+     "p": 0.3181,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20156,8 +20156,8 @@
     {
      "label": "Victoire Bayern Munich",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.16,
-     "p": 0.6628,
+     "odds": 1.14,
+     "p": 0.6706,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20189,8 +20189,8 @@
     {
      "label": "Victoire Paris SG",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.79,
-     "p": 0.4983,
+     "odds": 1.82,
+     "p": 0.4981,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20222,7 +20222,7 @@
     {
      "label": "Victoire Roma",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.53,
+     "odds": 1.55,
      "p": 0.4152,
      "cond": {
       "k": "diff",
@@ -20239,7 +20239,7 @@
     {
      "label": "Victoire Sporting Portugal",
      "market": "Résultat du match (t. rég)",
-     "odds": 4.5,
+     "odds": 4.6,
      "p": 0.3454,
      "cond": {
       "k": "diff",
@@ -20272,8 +20272,8 @@
     {
      "label": "Victoire Naples",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.66,
-     "p": 0.4158,
+     "odds": 1.7,
+     "p": 0.4145,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20305,8 +20305,8 @@
     {
      "label": "Victoire Manchester United",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.86,
-     "p": 0.6534,
+     "odds": 1.87,
+     "p": 0.655,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20338,8 +20338,8 @@
     {
      "label": "Victoire Barcelone",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.64,
-     "p": 0.5626,
+     "odds": 1.66,
+     "p": 0.5633,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20487,8 +20487,8 @@
     {
      "label": "Victoire Shakhtar Donetsk",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.6,
-     "p": 0.6228,
+     "odds": 1.62,
+     "p": 0.6236,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20520,8 +20520,8 @@
     {
      "label": "Victoire Côme",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.22,
-     "p": 0.4706,
+     "odds": 2.27,
+     "p": 0.4711,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20537,8 +20537,8 @@
     {
      "label": "Victoire Betis",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.55,
-     "p": 0.3083,
+     "odds": 2.58,
+     "p": 0.3089,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20570,8 +20570,8 @@
     {
      "label": "Victoire Inter Milan",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.35,
-     "p": 0.4122,
+     "odds": 2.4,
+     "p": 0.4115,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20587,8 +20587,8 @@
     {
      "label": "Victoire Borussia Dortmund",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.45,
-     "p": 0.3912,
+     "odds": 2.48,
+     "p": 0.3921,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20620,8 +20620,8 @@
     {
      "label": "Victoire Liverpool",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.41,
-     "p": 0.7274,
+     "odds": 1.43,
+     "p": 0.7282,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20653,8 +20653,8 @@
     {
      "label": "Victoire Atlético Madrid",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.85,
-     "p": 0.4939,
+     "odds": 1.88,
+     "p": 0.4948,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20670,8 +20670,8 @@
     {
      "label": "Victoire PSV Eindhoven",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.2,
-     "p": 0.3292,
+     "odds": 3.25,
+     "p": 0.3287,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20703,7 +20703,7 @@
     {
      "label": "Victoire Bodø/Glimt",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.78,
+     "odds": 2.83,
      "p": 0.4202,
      "cond": {
       "k": "diff",
@@ -20720,7 +20720,7 @@
     {
      "label": "Victoire RC Lens",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.07,
+     "odds": 2.12,
      "p": 0.3475,
      "cond": {
       "k": "diff",
@@ -20753,8 +20753,8 @@
     {
      "label": "Victoire LASK Linz",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.67,
-     "p": 0.4699,
+     "odds": 2.72,
+     "p": 0.4719,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20770,8 +20770,8 @@
     {
      "label": "Victoire Fenerbahçe",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.18,
-     "p": 0.3128,
+     "odds": 2.23,
+     "p": 0.3101,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20803,7 +20803,7 @@
     {
      "label": "Victoire Stuttgart",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.64,
+     "odds": 1.67,
      "p": 0.4614,
      "cond": {
       "k": "diff",
@@ -20820,7 +20820,7 @@
     {
      "label": "Victoire Lille",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.9,
+     "odds": 3.98,
      "p": 0.3468,
      "cond": {
       "k": "diff",
@@ -20853,7 +20853,7 @@
     {
      "label": "Victoire Arsenal",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.07,
+     "odds": 2.1,
      "p": 0.4654,
      "cond": {
       "k": "diff",
@@ -20870,7 +20870,7 @@
     {
      "label": "Victoire Real Madrid",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.8,
+     "odds": 2.85,
      "p": 0.3906,
      "cond": {
       "k": "diff",
@@ -21239,10 +21239,10 @@
   "events_upcoming": 233,
   "analysed": 233,
   "with_stats": 180,
-  "stats_calls": 110,
+  "stats_calls": 72,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-02T10:46:01.596Z",
+  "last_odds": "2026-12-02T10:46:53.351Z",
   "skipped": []
  },
  "log": [
