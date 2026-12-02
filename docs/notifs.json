@@ -1,12 +1,20 @@
 {
  "notifs": [
   {
-   "id": 1796221701516,
-   "at": "2026-12-02T14:28:21.516Z",
-   "kind": "error",
-   "text": "Lien Betclic non créé pour le coupon Semi-safe du 2 déc. : bouton « Partager » introuvable. Cotes qui ont bougé : Ceuta – Cadix → 1,21 ; Sant Andreu – Eibar → 1,21 ; Almeria – Grenade → 1,20 ; Club Deportivo Eldense – Tenerife → 1,01 ; Mirandes – Leganes → 1,23 ; Sabadell – Sporting Gijon → 1,14 ; Zamora CF – Real Valladolid → 1,26 ; Cultural Leonesa – CD Castellon → 1,22 ; Arosa SC – Celta Vigo → 1,22 ; Côme – Cremonese → 1,21 ; Bournemouth – Brighton → 1,21 ; Aston Villa – Everton → 1,27 ; Newcastle – Manchester United → 1,15 ; Barcelone – Atlético Madrid → 1,32. Les 18 paris sont quand même dans ton panier Betclic sur le PC.",
+   "id": 1796221714433,
+   "at": "2026-12-02T14:28:34.433Z",
+   "kind": "prep",
+   "text": "Préparation du coupon Semi-safe du 2 déc. sur Betclic (18 paris)…",
    "coupon": "2026-12-02-semi",
-   "req": "mx67qcfekja7"
+   "req": "mx67qdx0z7es"
+  },
+  {
+   "at": "2026-12-02T14:28:21.516Z",
+   "coupon": "2026-12-02-semi",
+   "id": 1796221701516,
+   "kind": "error",
+   "req": "mx67qcfekja7",
+   "text": "Lien Betclic non créé pour le coupon Semi-safe du 2 déc. : bouton « Partager » introuvable. Cotes qui ont bougé : Ceuta – Cadix → 1,21 ; Sant Andreu – Eibar → 1,21 ; Almeria – Grenade → 1,20 ; Club Deportivo Eldense – Tenerife → 1,01 ; Mirandes – Leganes → 1,23 ; Sabadell – Sporting Gijon → 1,14 ; Zamora CF – Real Valladolid → 1,26 ; Cultural Leonesa – CD Castellon → 1,22 ; Arosa SC – Celta Vigo → 1,22 ; Côme – Cremonese → 1,21 ; Bournemouth – Brighton → 1,21 ; Aston Villa – Everton → 1,27 ; Newcastle – Manchester United → 1,15 ; Barcelone – Atlético Madrid → 1,32. Les 18 paris sont quand même dans ton panier Betclic sur le PC."
   },
   {
    "at": "2026-12-02T14:25:35.061Z",
