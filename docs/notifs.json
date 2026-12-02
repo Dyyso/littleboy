@@ -1,12 +1,20 @@
 {
  "notifs": [
   {
-   "id": 1796221474753,
+   "id": 1796221535061,
+   "at": "2026-12-02T14:25:35.061Z",
+   "kind": "prep",
+   "text": "Préparation du coupon Semi-safe du 2 déc. sur Betclic (18 paris)…",
+   "coupon": "2026-12-02-semi",
+   "req": "mx67qcfekja7"
+  },
+  {
    "at": "2026-12-02T14:24:34.753Z",
-   "kind": "error",
-   "text": "Lien Betclic non créé pour le coupon Hard du 2 déc. : bouton « Partager » introuvable. Non ajoutés : pari introuvable sur la page (retiré ou suspendu) (Club Deportivo Eldense – Tenerife, Sabadell – Sporting Gijon). Cotes qui ont bougé : Ceuta – Cadix → 1,21 ; Real Sociedad – Real Madrid → 1,86 ; Sant Andreu – Eibar → 1,21 ; Almeria – Grenade → 1,20 ; Mirandes – Leganes → 1,23 ; Zamora CF – Real Valladolid → 1,26 ; Cultural Leonesa – CD Castellon → 1,22 ; Chelsea – Crystal Palace → 1,51 ; Arosa SC – Celta Vigo → 1,32 ; Côme – Cremonese → 1,36 ; Aston Villa – Everton → 1,80 ; Newcastle – Manchester United → 1,43 ; Barcelone – Atlético Madrid → 1,52. Les 16 paris sont quand même dans ton panier Betclic sur le PC.",
    "coupon": "2026-12-02-hard",
-   "req": "mx67p3f0zr9q"
+   "id": 1796221474753,
+   "kind": "error",
+   "req": "mx67p3f0zr9q",
+   "text": "Lien Betclic non créé pour le coupon Hard du 2 déc. : bouton « Partager » introuvable. Non ajoutés : pari introuvable sur la page (retiré ou suspendu) (Club Deportivo Eldense – Tenerife, Sabadell – Sporting Gijon). Cotes qui ont bougé : Ceuta – Cadix → 1,21 ; Real Sociedad – Real Madrid → 1,86 ; Sant Andreu – Eibar → 1,21 ; Almeria – Grenade → 1,20 ; Mirandes – Leganes → 1,23 ; Zamora CF – Real Valladolid → 1,26 ; Cultural Leonesa – CD Castellon → 1,22 ; Chelsea – Crystal Palace → 1,51 ; Arosa SC – Celta Vigo → 1,32 ; Côme – Cremonese → 1,36 ; Aston Villa – Everton → 1,80 ; Newcastle – Manchester United → 1,43 ; Barcelone – Atlético Madrid → 1,52. Les 16 paris sont quand même dans ton panier Betclic sur le PC."
   },
   {
    "at": "2026-12-02T14:20:41.084Z",
