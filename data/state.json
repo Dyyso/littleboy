@@ -3115,7 +3115,7 @@
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:47:05.084290+00:00"
+   "created": "2026-12-02T10:54:16.796177+00:00"
   },
   "2026-12-02-hard": {
    "cat": "hard",
@@ -3644,7 +3644,7 @@
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:47:05.084290+00:00"
+   "created": "2026-12-02T10:54:16.796177+00:00"
   },
   "2026-12-02-semi": {
    "cat": "semi",
@@ -4183,7 +4183,7 @@
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:47:05.084290+00:00"
+   "created": "2026-12-02T10:54:16.796177+00:00"
   },
   "2026-12-03-safe": {
    "cat": "safe",
@@ -4314,7 +4314,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:47:05.084290+00:00"
+   "created": "2026-12-02T10:54:16.796177+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -4450,7 +4450,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:47:05.084290+00:00"
+   "created": "2026-12-02T10:54:16.796177+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -4586,7 +4586,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:47:05.084290+00:00"
+   "created": "2026-12-02T10:54:16.796177+00:00"
   }
  },
  "log": [
@@ -4651,7 +4651,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-02T10:47:05.084290+00:00",
+ "last_run": "2026-12-02T10:54:16.796177+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -6951,7 +6951,7 @@
     "label": "Kashima Antlers ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.02,
-    "p": 0.8793,
+    "p": 0.8801,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -6972,7 +6972,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.02,
-     "p": 0.9489,
+     "p": 0.9496,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -6987,7 +6987,7 @@
      "label": "Kashima Antlers ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.02,
-     "p": 0.8793,
+     "p": 0.8801,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7005,7 +7005,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.21,
-     "p": 0.8311,
+     "p": 0.8328,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -7020,7 +7020,7 @@
      "label": "Kashima Antlers ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.13,
-     "p": 0.7251,
+     "p": 0.7268,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7037,7 +7037,7 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.69,
-     "p": 0.617,
+     "p": 0.6196,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -7052,7 +7052,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.76,
-     "p": 0.6082,
+     "p": 0.6065,
      "cond": {
       "k": "btts",
       "yes": true
@@ -7067,7 +7067,7 @@
      "label": "JEF United Chiba ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 2.13,
-     "p": 0.5299,
+     "p": 0.5274,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7083,8 +7083,8 @@
     {
      "label": "Victoire Kashima Antlers",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.56,
-     "p": 0.4701,
+     "odds": 1.5,
+     "p": 0.4726,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7750,7 +7750,7 @@
     "label": "Groningen ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.02,
-    "p": 0.9238,
+    "p": 0.9241,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -7771,7 +7771,7 @@
      "label": "Groningen ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.02,
-     "p": 0.9238,
+     "p": 0.9241,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7789,7 +7789,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.1,
-     "p": 0.9095,
+     "p": 0.9082,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -7804,7 +7804,7 @@
      "label": "Groningen ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.12,
-     "p": 0.8202,
+     "p": 0.8209,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7821,7 +7821,7 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.39,
-     "p": 0.7671,
+     "p": 0.765,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -7836,7 +7836,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.38,
-     "p": 0.7599,
+     "p": 0.7579,
      "cond": {
       "k": "btts",
       "yes": true
@@ -7851,7 +7851,7 @@
      "label": "Groningen ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.38,
-     "p": 0.6749,
+     "p": 0.6757,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7868,7 +7868,7 @@
      "label": "Telstar ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.53,
-     "p": 0.5799,
+     "p": 0.5792,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -7884,8 +7884,8 @@
     {
      "label": "Victoire Groningen",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.1,
-     "p": 0.4201,
+     "odds": 2.07,
+     "p": 0.4208,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7932,7 +7932,7 @@
      "label": "Feyenoord ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.03,
-     "p": 0.9111,
+     "p": 0.9118,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7963,8 +7963,8 @@
     {
      "label": "Victoire Feyenoord",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.19,
-     "p": 0.653,
+     "odds": 1.18,
+     "p": 0.6542,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -7981,7 +7981,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.72,
-     "p": 0.6394,
+     "p": 0.6356,
      "cond": {
       "k": "btts",
       "yes": true
@@ -7996,7 +7996,7 @@
      "label": "Willem II ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 2.4,
-     "p": 0.5087,
+     "p": 0.5073,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -8013,7 +8013,7 @@
      "label": "Feyenoord gagne de 2 buts ou +",
      "market": "Écart de buts (t. rég)",
      "odds": 1.42,
-     "p": 0.4913,
+     "p": 0.4927,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8030,7 +8030,7 @@
      "label": "Feyenoord gagne de 3 buts ou +",
      "market": "Écart de buts (t. rég)",
      "odds": 2.02,
-     "p": 0.3651,
+     "p": 0.3664,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8059,7 +8059,7 @@
     "label": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.03,
-    "p": 0.9213,
+    "p": 0.9218,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -8080,7 +8080,7 @@
      "label": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.03,
-     "p": 0.9213,
+     "p": 0.9218,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8113,7 +8113,7 @@
      "label": "NEC Nimègue ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.14,
-     "p": 0.8399,
+     "p": 0.8409,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8146,7 +8146,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.36,
-     "p": 0.7542,
+     "p": 0.7535,
      "cond": {
       "k": "btts",
       "yes": true
@@ -8161,7 +8161,7 @@
      "label": "NEC Nimègue ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.43,
-     "p": 0.6516,
+     "p": 0.653,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8178,7 +8178,7 @@
      "label": "Sparta Rotterdam ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.47,
-     "p": 0.6202,
+     "p": 0.6186,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -8194,8 +8194,8 @@
     {
      "label": "Victoire NEC Nimègue",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.05,
-     "p": 0.3798,
+     "odds": 2.02,
+     "p": 0.3814,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8224,7 +8224,7 @@
     "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.02,
-    "p": 0.9139,
+    "p": 0.9137,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -8245,7 +8245,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.05,
-     "p": 0.9261,
+     "p": 0.9252,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -8260,7 +8260,7 @@
      "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.02,
-     "p": 0.9139,
+     "p": 0.9137,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8278,7 +8278,7 @@
      "label": "PSV Eindhoven ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.1,
-     "p": 0.842,
+     "p": 0.8417,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8295,7 +8295,7 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.24,
-     "p": 0.7924,
+     "p": 0.7906,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -8310,7 +8310,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.27,
-     "p": 0.762,
+     "p": 0.7608,
      "cond": {
       "k": "btts",
       "yes": true
@@ -8325,7 +8325,7 @@
      "label": "PSV Eindhoven ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.31,
-     "p": 0.663,
+     "p": 0.6624,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8342,7 +8342,7 @@
      "label": "AZ ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.68,
-     "p": 0.5142,
+     "p": 0.515,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -8358,8 +8358,8 @@
     {
      "label": "Victoire PSV Eindhoven",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.1,
-     "p": 0.4858,
+     "odds": 2.13,
+     "p": 0.485,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8388,7 +8388,7 @@
     "label": "Zwolle ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.06,
-    "p": 0.9139,
+    "p": 0.9146,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -8409,7 +8409,7 @@
      "label": "Zwolle ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.06,
-     "p": 0.9139,
+     "p": 0.9146,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8442,7 +8442,7 @@
      "label": "Zwolle ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.23,
-     "p": 0.7768,
+     "p": 0.7781,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8459,7 +8459,7 @@
      "label": "Fortuna Sittard ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.28,
-     "p": 0.7259,
+     "p": 0.7244,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -8476,7 +8476,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.47,
-     "p": 0.6592,
+     "p": 0.66,
      "cond": {
       "k": "btts",
       "yes": true
@@ -8506,7 +8506,7 @@
      "label": "Zwolle ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.66,
-     "p": 0.5757,
+     "p": 0.5774,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8522,8 +8522,8 @@
     {
      "label": "Victoire Fortuna Sittard",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.02,
-     "p": 0.4243,
+     "odds": 2.07,
+     "p": 0.4226,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17182,8 +17182,8 @@
     {
      "label": "Victoire Heerenveen",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.56,
-     "p": 0.5201,
+     "odds": 1.54,
+     "p": 0.5217,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17214,8 +17214,8 @@
     {
      "label": "Victoire Ajax Amsterdam",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.3,
-     "p": 0.6225,
+     "odds": 1.28,
+     "p": 0.6243,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17246,8 +17246,8 @@
     {
      "label": "Victoire SBV Excelsior",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.9,
-     "p": 0.4401,
+     "odds": 2.72,
+     "p": 0.4438,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17263,8 +17263,8 @@
     {
      "label": "Victoire ADO La Haye",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.12,
-     "p": 0.363,
+     "odds": 2.25,
+     "p": 0.3584,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17295,8 +17295,8 @@
     {
      "label": "Victoire Twente",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.48,
-     "p": 0.567,
+     "odds": 1.47,
+     "p": 0.5685,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17314,8 +17314,8 @@
   "bc-1288754014728192": {
    "id": "bc-1288754014728192",
    "sport": "football",
-   "competition": "Ligue 2 BKT® • J14",
-   "start": "2026-12-05T13:00:00.000Z",
+   "competition": "Ligue 2 BKT®",
+   "start": "2026-12-04T19:00:00.000Z",
    "home": "Montpellier",
    "away": "FC Nantes",
    "lg": "fra.2",
@@ -17325,7 +17325,7 @@
     "label": "FC Nantes ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.02,
-    "p": 0.8919,
+    "p": 0.8925,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -17361,7 +17361,7 @@
      "label": "FC Nantes ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.02,
-     "p": 0.8919,
+     "p": 0.8925,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17379,7 +17379,7 @@
      "label": "FC Nantes ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.12,
-     "p": 0.815,
+     "p": 0.8162,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17396,7 +17396,7 @@
      "label": "Montpellier ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.42,
-     "p": 0.7329,
+     "p": 0.731,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17443,7 +17443,7 @@
      "label": "Les deux équipes ne marquent pas toutes les deux",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 2.07,
-     "p": 0.515,
+     "p": 0.5151,
      "cond": {
       "k": "btts",
       "yes": false
@@ -17458,7 +17458,7 @@
      "label": "FC Nantes ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.42,
-     "p": 0.5131,
+     "p": 0.5149,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17476,7 +17476,7 @@
   "bc-1288754035699712": {
    "id": "bc-1288754035699712",
    "sport": "football",
-   "competition": "Ligue 2 BKT® • J14",
+   "competition": "Ligue 2 BKT®",
    "start": "2026-12-07T19:45:00.000Z",
    "home": "Rodez AF",
    "away": "Reims",
@@ -17639,7 +17639,7 @@
   "bc-1288754096521216": {
    "id": "bc-1288754096521216",
    "sport": "football",
-   "competition": "Ligue 2 BKT® • J14",
+   "competition": "Ligue 2 BKT®",
    "start": "2026-12-05T13:00:00.000Z",
    "home": "Dunkerque",
    "away": "Red Star FC",
@@ -17802,7 +17802,7 @@
   "bc-1288754122735616": {
    "id": "bc-1288754122735616",
    "sport": "football",
-   "competition": "Ligue 2 BKT® • J14",
+   "competition": "Ligue 2 BKT®",
    "start": "2026-12-05T19:45:00.000Z",
    "home": "ASSE",
    "away": "Nancy",
@@ -17813,7 +17813,7 @@
     "label": "Nancy ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.09,
-    "p": 0.9148,
+    "p": 0.9138,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -17834,7 +17834,7 @@
      "label": "Nancy ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.02,
-     "p": 0.9633,
+     "p": 0.9628,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17852,7 +17852,7 @@
      "label": "Nancy ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.09,
-     "p": 0.9148,
+     "p": 0.9138,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17870,7 +17870,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.03,
-     "p": 0.8953,
+     "p": 0.8954,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -17885,7 +17885,7 @@
      "label": "Nancy ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.32,
-     "p": 0.764,
+     "p": 0.7624,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17902,7 +17902,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.22,
-     "p": 0.6977,
+     "p": 0.6976,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -17917,7 +17917,7 @@
      "label": "ASSE ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.16,
-     "p": 0.645,
+     "p": 0.6465,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17949,7 +17949,7 @@
      "label": "Les deux équipes ne marquent pas toutes les deux",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.91,
-     "p": 0.5221,
+     "p": 0.5243,
      "cond": {
       "k": "btts",
       "yes": false
@@ -17965,7 +17965,7 @@
   "bc-1288754565234688": {
    "id": "bc-1288754565234688",
    "sport": "football",
-   "competition": "Ligue 2 BKT® • J14",
+   "competition": "Ligue 2 BKT®",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Dijon FCO",
    "away": "FC Sochaux",
@@ -17976,7 +17976,7 @@
     "label": "FC Sochaux ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.08,
-    "p": 0.9194,
+    "p": 0.92,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -17997,7 +17997,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.03,
-     "p": 0.9278,
+     "p": 0.9271,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -18012,7 +18012,7 @@
      "label": "FC Sochaux ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.08,
-     "p": 0.9194,
+     "p": 0.92,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18030,7 +18030,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.19,
-     "p": 0.7699,
+     "p": 0.7681,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -18045,7 +18045,7 @@
      "label": "Dijon FCO ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.2,
-     "p": 0.7597,
+     "p": 0.7591,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18062,7 +18062,7 @@
      "label": "FC Sochaux ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.28,
-     "p": 0.7572,
+     "p": 0.7581,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18079,7 +18079,7 @@
      "label": "FC Sochaux ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.8,
-     "p": 0.5247,
+     "p": 0.5257,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18096,7 +18096,7 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.67,
-     "p": 0.5206,
+     "p": 0.518,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -18111,7 +18111,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.63,
-     "p": 0.516,
+     "p": 0.5148,
      "cond": {
       "k": "btts",
       "yes": true
@@ -18127,7 +18127,7 @@
   "bc-1288754592485376": {
    "id": "bc-1288754592485376",
    "sport": "football",
-   "competition": "Ligue 2 BKT® • J14",
+   "competition": "Ligue 2 BKT®",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Grenoble",
    "away": "EA Guingamp",
@@ -18268,7 +18268,7 @@
   "bc-1288754696302592": {
    "id": "bc-1288754696302592",
    "sport": "football",
-   "competition": "Ligue 2 BKT® • J14",
+   "competition": "Ligue 2 BKT®",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Boulogne",
    "away": "Pau FC",
@@ -18279,7 +18279,7 @@
     "label": "Pau FC ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.02,
-    "p": 0.9586,
+    "p": 0.9575,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -18300,7 +18300,7 @@
      "label": "Pau FC ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.02,
-     "p": 0.9586,
+     "p": 0.9575,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18318,7 +18318,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.05,
-     "p": 0.851,
+     "p": 0.8519,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -18333,7 +18333,7 @@
      "label": "Pau FC ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.13,
-     "p": 0.8276,
+     "p": 0.8254,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18350,7 +18350,7 @@
      "label": "Boulogne ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.32,
-     "p": 0.6658,
+     "p": 0.6683,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18367,7 +18367,7 @@
      "label": "Pau FC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.48,
-     "p": 0.658,
+     "p": 0.655,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18384,7 +18384,7 @@
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.68,
-     "p": 0.6552,
+     "p": 0.6524,
      "cond": {
       "k": "total",
       "under": 2.5
@@ -18399,7 +18399,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.3,
-     "p": 0.6114,
+     "p": 0.6136,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -18414,7 +18414,7 @@
      "label": "Les deux équipes ne marquent pas toutes les deux",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.87,
-     "p": 0.5795,
+     "p": 0.5782,
      "cond": {
       "k": "btts",
       "yes": false
@@ -18430,7 +18430,7 @@
   "bc-1288754712018944": {
    "id": "bc-1288754712018944",
    "sport": "football",
-   "competition": "Ligue 2 BKT® • J14",
+   "competition": "Ligue 2 BKT®",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "FC Annecy",
    "away": "Laval MFC",
@@ -18441,7 +18441,7 @@
     "label": "Laval MFC ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.04,
-    "p": 0.9131,
+    "p": 0.9143,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -18462,7 +18462,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.03,
-     "p": 0.9217,
+     "p": 0.9231,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -18477,7 +18477,7 @@
      "label": "Laval MFC ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.04,
-     "p": 0.9131,
+     "p": 0.9143,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18495,7 +18495,7 @@
      "label": "Laval MFC ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.18,
-     "p": 0.7791,
+     "p": 0.7818,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18513,7 +18513,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.23,
-     "p": 0.7574,
+     "p": 0.761,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -18528,7 +18528,7 @@
      "label": "FC Annecy ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.28,
-     "p": 0.7111,
+     "p": 0.706,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18545,7 +18545,7 @@
      "label": "Laval MFC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.58,
-     "p": 0.5638,
+     "p": 0.5682,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18562,7 +18562,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "odds": 1.66,
-     "p": 0.5479,
+     "p": 0.5526,
      "cond": {
       "k": "btts",
       "yes": true
@@ -18577,7 +18577,7 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "odds": 1.78,
-     "p": 0.5015,
+     "p": 0.5064,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -18593,7 +18593,7 @@
   "bc-1288754859880448": {
    "id": "bc-1288754859880448",
    "sport": "football",
-   "competition": "Ligue 2 BKT® • J14",
+   "competition": "Ligue 2 BKT®",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Clermont",
    "away": "FC Metz",
@@ -18747,8 +18747,8 @@
     {
      "label": "Victoire Viking FK",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.25,
-     "p": 0.5039,
+     "odds": 1.76,
+     "p": 0.5214,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18764,8 +18764,8 @@
     {
      "label": "Victoire Molde",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.55,
-     "p": 0.3202,
+     "odds": 3.07,
+     "p": 0.307,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18796,8 +18796,8 @@
     {
      "label": "Victoire Bodø/Glimt",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.23,
-     "p": 0.7414,
+     "odds": 1.17,
+     "p": 0.7422,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18828,8 +18828,8 @@
     {
      "label": "Victoire Rosenborg BK",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.84,
-     "p": 0.6012,
+     "odds": 1.6,
+     "p": 0.6109,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18860,8 +18860,8 @@
     {
      "label": "Victoire Cerezo Osaka",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.74,
-     "p": 0.3948,
+     "odds": 1.69,
+     "p": 0.3964,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18877,8 +18877,8 @@
     {
      "label": "Victoire Mito Hollyhock",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.85,
-     "p": 0.3416,
+     "odds": 3.8,
+     "p": 0.3412,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18909,8 +18909,8 @@
     {
      "label": "Victoire Shimizu S-Pulse",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.45,
-     "p": 0.3685,
+     "odds": 2.42,
+     "p": 0.3677,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18926,8 +18926,8 @@
     {
      "label": "Victoire V-Varen Nagasaki",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.7,
-     "p": 0.3525,
+     "odds": 2.63,
+     "p": 0.3535,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18958,8 +18958,8 @@
     {
      "label": "Victoire Sanfrecce Hiroshima",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.8,
-     "p": 0.4117,
+     "odds": 1.75,
+     "p": 0.4127,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18975,8 +18975,8 @@
     {
      "label": "Victoire Vissel Kobe",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.58,
-     "p": 0.3286,
+     "odds": 3.47,
+     "p": 0.3292,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19007,8 +19007,8 @@
     {
      "label": "Victoire FC Tokyo",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.61,
-     "p": 0.5795,
+     "odds": 1.55,
+     "p": 0.5818,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19039,8 +19039,8 @@
     {
      "label": "Victoire Urawa Red Diamonds",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.12,
-     "p": 0.4318,
+     "odds": 2.1,
+     "p": 0.4324,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19056,8 +19056,8 @@
     {
      "label": "Victoire Nagoya Grampus",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.92,
-     "p": 0.372,
+     "odds": 2.97,
+     "p": 0.3708,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19088,8 +19088,8 @@
     {
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.4,
-     "p": 0.4221,
+     "odds": 3.5,
+     "p": 0.4202,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19105,8 +19105,8 @@
     {
      "label": "Victoire Yokohama Marinos",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.95,
-     "p": 0.3949,
+     "odds": 2.82,
+     "p": 0.3962,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19137,8 +19137,8 @@
     {
      "label": "Victoire Kyoto",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.48,
-     "p": 0.44,
+     "odds": 2.45,
+     "p": 0.4392,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19169,8 +19169,8 @@
     {
      "label": "Victoire Machida Zelvia",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.76,
-     "p": 0.5178,
+     "odds": 1.71,
+     "p": 0.5188,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19202,7 +19202,7 @@
      "label": "Victoire Kashiwa Reysol",
      "market": "Résultat du match (t. rég)",
      "odds": 1.48,
-     "p": 0.7208,
+     "p": 0.7201,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19360,8 +19360,8 @@
     {
      "label": "Victoire Tromsø IL",
      "market": "Résultat du match (t. rég)",
-     "odds": 1.53,
-     "p": 0.522,
+     "odds": 1.45,
+     "p": 0.5236,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19378,7 +19378,7 @@
      "label": "Victoire Start",
      "market": "Résultat du match (t. rég)",
      "odds": 5.1,
-     "p": 0.3234,
+     "p": 0.3223,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19401,7 +19401,7 @@
    "home": "KFUM Oslo",
    "away": "Fredrikstad",
    "lg": "nor.1",
-   "why": "KFUM Oslo 12e vs Fredrikstad 8e · forme 2/15 vs 5/15 · écart moyen en défaite 2.29 · 3 confrontations",
+   "why": "Fredrikstad 8e vs KFUM Oslo 12e · forme 5/15 vs 2/15 · KFUM Oslo : 3 défaites de suite · écart moyen en défaite 2.44 · 3 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -19409,15 +19409,15 @@
     {
      "label": "Victoire Fredrikstad",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.72,
-     "p": 0.369,
+     "odds": 2.48,
+     "p": 0.3737,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": 1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
@@ -19426,15 +19426,15 @@
     {
      "label": "Victoire KFUM Oslo",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.25,
-     "p": 0.3471,
+     "odds": 2.33,
+     "p": 0.3436,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -19490,8 +19490,8 @@
     {
      "label": "Victoire Lillestrøm SK",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.07,
-     "p": 0.5207,
+     "odds": 2.28,
+     "p": 0.5109,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19499,6 +19499,23 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Kristiansund BK",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.33,
+     "p": 0.3034,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -19571,8 +19588,8 @@
     {
      "label": "Victoire Sandefjord",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.68,
-     "p": 0.3621,
+     "odds": 2.47,
+     "p": 0.3653,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19588,8 +19605,8 @@
     {
      "label": "Victoire Ham-Kam",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.32,
-     "p": 0.3326,
+     "odds": 2.45,
+     "p": 0.3262,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19605,8 +19622,8 @@
     {
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
-     "odds": 3.65,
-     "p": 0.3053,
+     "odds": 3.28,
+     "p": 0.3085,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19626,7 +19643,7 @@
    "home": "Kongsvinger IL",
    "away": "Stabæk",
    "lg": "nor.1",
-   "why": "proba 39 %",
+   "why": "proba 42 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -19634,8 +19651,8 @@
     {
      "label": "Victoire Stabæk",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.33,
-     "p": 0.3892,
+     "odds": 2.13,
+     "p": 0.4203,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19651,8 +19668,8 @@
     {
      "label": "Victoire Kongsvinger IL",
      "market": "Résultat du match (t. rég)",
-     "odds": 2.4,
-     "p": 0.3812,
+     "odds": 2.43,
+     "p": 0.3674,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20545,6 +20562,873 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291882520940544": {
+   "id": "bc-1291882520940544",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Salzbourg",
+   "away": "Sparta Prague",
+   "lg": "uefa.europa",
+   "why": "Salzbourg 1e vs Sparta Prague 29e · forme 15/15 vs 4/15 · Sparta Prague : 3 défaites de suite · écart moyen en défaite 1.67 · 1 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Salzbourg",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.87,
+     "p": 0.6638,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291918446202880": {
+   "id": "bc-1291918446202880",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Milan AC",
+   "away": "Sunderland",
+   "lg": "uefa.europa",
+   "why": "Milan AC 20e vs Sunderland 13e · forme 6/15 vs 8/15 · écart moyen en défaite 2.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Milan AC",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.75,
+     "p": 0.4594,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291918576209920": {
+   "id": "bc-1291918576209920",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Real Sociedad",
+   "away": "Torreense",
+   "lg": "uefa.europa",
+   "why": "Real Sociedad 27e vs Torreense 23e · forme 5/15 vs 6/15 · Torreense : 1 défaites de suite · écart moyen en défaite 1.67",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Real Sociedad",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.17,
+     "p": 0.6041,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291918626541568": {
+   "id": "bc-1291918626541568",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Hapoel Beer Sheva",
+   "away": "Juventus",
+   "lg": "uefa.europa",
+   "why": "Juventus 2e vs Hapoel Beer Sheva 35e · forme 13/15 vs 1/15 · Hapoel Beer Sheva : 4 défaites de suite · écart moyen en défaite 2.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Juventus",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.25,
+     "p": 0.7784,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291918709395456": {
+   "id": "bc-1291918709395456",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Rennes",
+   "away": "Dinamo Zagreb",
+   "lg": "uefa.europa",
+   "why": "Rennes 22e vs Dinamo Zagreb 17e · forme 6/15 vs 7/15 · Dinamo Zagreb : 1 défaites de suite · écart moyen en défaite 2.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Rennes",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.67,
+     "p": 0.4712,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291918735597568": {
+   "id": "bc-1291918735597568",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Omonia Nicosie",
+   "away": "Celtic Glasgow",
+   "lg": "uefa.europa",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Omonia Nicosie",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.97,
+     "p": 0.3822,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Celtic Glasgow",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.02,
+     "p": 0.3667,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291918788038656": {
+   "id": "bc-1291918788038656",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Marseille",
+   "away": "Celta Vigo",
+   "lg": "uefa.europa",
+   "why": "Marseille 24e vs Celta Vigo 32e · forme 6/15 vs 3/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Marseille",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.2,
+     "p": 0.3869,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Celta Vigo",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.83,
+     "p": 0.3089,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "odds": 3.22,
+     "p": 0.3042,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ]
+  },
+  "bc-1291918843613184": {
+   "id": "bc-1291918843613184",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Bayer Leverkusen",
+   "away": "Besiktas",
+   "lg": "uefa.europa",
+   "why": "Bayer Leverkusen 4e vs Besiktas 7e · forme 12/15 vs 10/15 · écart moyen en défaite 1.83",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Bayer Leverkusen",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.48,
+     "p": 0.5729,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291918900219904": {
+   "id": "bc-1291918900219904",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Lyon",
+   "away": "Union Saint-Gilloise",
+   "lg": "uefa.europa",
+   "why": "Union Saint-Gilloise 6e vs Lyon 14e · forme 11/15 vs 8/15 · écart moyen en défaite 1.67",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Union Saint-Gilloise",
+     "market": "Résultat du match (t. rég)",
+     "odds": 3.08,
+     "p": 0.365,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Lyon",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.0,
+     "p": 0.3297,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "odds": 3.38,
+     "p": 0.3053,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291918986203136": {
+   "id": "bc-1291918986203136",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Anderlecht",
+   "away": "Hoffenheim",
+   "lg": "uefa.europa",
+   "why": "Anderlecht 11e vs Hoffenheim 15e · forme 9/15 vs 7/15 · écart moyen en défaite 1.8 · 1 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Anderlecht",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.47,
+     "p": 0.4317,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Hoffenheim",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.32,
+     "p": 0.3186,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291919006142464": {
+   "id": "bc-1291919006142464",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "NK Celje",
+   "away": "Olympiakos",
+   "lg": "uefa.europa",
+   "why": "Olympiakos 9e vs NK Celje 28e · forme 10/15 vs 5/15 · écart moyen en défaite 2.5",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Olympiakos",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.51,
+     "p": 0.5309,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291919100510208": {
+   "id": "bc-1291919100510208",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Benfica",
+   "away": "OFI Crête",
+   "lg": "uefa.europa",
+   "why": "Benfica 5e vs OFI Crête 21e · forme 12/15 vs 6/15 · OFI Crête : 1 défaites de suite · écart moyen en défaite 1.67",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Benfica",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.08,
+     "p": 0.7622,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291919155040256": {
+   "id": "bc-1291919155040256",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Levski Sofia",
+   "away": "Lillestrøm SK",
+   "lg": "uefa.europa",
+   "why": "Levski Sofia 16e vs Lillestrøm SK 33e · forme 7/15 vs 2/15 · écart moyen en défaite 2.67",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Levski Sofia",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.62,
+     "p": 0.5836,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291949105508353": {
+   "id": "bc-1291949105508353",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Ararat-Armenia",
+   "away": "NEC Nimègue",
+   "lg": "uefa.europa",
+   "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire NEC Nimègue",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.34,
+     "p": 0.7117,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291949656010752": {
+   "id": "bc-1291949656010752",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Lech Poznan",
+   "away": "Ferencvárosi TC",
+   "lg": "uefa.europa",
+   "why": "Ferencvárosi TC 3e vs Lech Poznan 34e · forme 13/15 vs 2/15 · écart moyen en défaite 3.33",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": []
+  },
+  "bc-1291949659148288": {
+   "id": "bc-1291949659148288",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Jagiellonia Bialystok",
+   "away": "Crystal Palace",
+   "lg": "uefa.europa",
+   "why": "Crystal Palace 12e vs Jagiellonia Bialystok 30e · forme 8/15 vs 4/15 · écart moyen en défaite 1.67",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Crystal Palace",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.58,
+     "p": 0.5544,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1292035594158080": {
+   "id": "bc-1292035594158080",
+   "sport": "football",
+   "competition": "Ligue Europa",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Bournemouth",
+   "away": "FC Viktoria Plzen",
+   "lg": "uefa.europa",
+   "why": "Bournemouth 1e vs FC Viktoria Plzen 19e · forme 15/15 vs 6/15 · écart moyen en défaite 1.43",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Bournemouth",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.15,
+     "p": 0.6191,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294287912325120": {
+   "id": "bc-1294287912325120",
+   "sport": "football",
+   "competition": "Ligue 2 BKT®",
+   "start": "2026-12-11T19:00:00.000Z",
+   "home": "FC Nantes",
+   "away": "FC Annecy",
+   "lg": "fra.2",
+   "why": "FC Nantes 12e vs FC Annecy 8e · forme 7/15 vs 6/15 · écart moyen en défaite 1.62",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire FC Nantes",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.48,
+     "p": 0.4401,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294287974199296": {
+   "id": "bc-1294287974199296",
+   "sport": "football",
+   "competition": "Ligue 2 BKT®",
+   "start": "2026-12-11T19:00:00.000Z",
+   "home": "Nancy",
+   "away": "Clermont",
+   "lg": "fra.2",
+   "why": "Nancy 2e vs Clermont 3e · forme 15/15 vs 9/15 · Clermont : 2 défaites de suite · écart moyen en défaite 1.33 · 1 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Nancy",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.44,
+     "p": 0.4786,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Clermont",
+     "market": "Résultat du match (t. rég)",
+     "odds": 5.9,
+     "p": 0.3174,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294288097927168": {
+   "id": "bc-1294288097927168",
+   "sport": "football",
+   "competition": "Ligue 2 BKT®",
+   "start": "2026-12-11T19:00:00.000Z",
+   "home": "Boulogne",
+   "away": "Rodez AF",
+   "lg": "fra.2",
+   "why": "Boulogne 14e vs Rodez AF 11e · forme 7/15 vs 9/15 · écart moyen en défaite 1.75",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Boulogne",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.1,
+     "p": 0.3646,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "odds": 3.15,
+     "p": 0.3343,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    },
+    {
+     "label": "Victoire Rodez AF",
+     "market": "Résultat du match (t. rég)",
+     "odds": 3.05,
+     "p": 0.3011,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294288241582080": {
+   "id": "bc-1294288241582080",
+   "sport": "football",
+   "competition": "Ligue 2 BKT®",
+   "start": "2026-12-11T19:00:00.000Z",
+   "home": "EA Guingamp",
+   "away": "Dijon FCO",
+   "lg": "fra.2",
+   "why": "EA Guingamp 13e vs Dijon FCO 9e · forme 6/15 vs 6/15 · Dijon FCO : 1 défaites de suite · écart moyen en défaite 1.2",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Dijon FCO",
+     "market": "Résultat du match (t. rég)",
+     "odds": 3.03,
+     "p": 0.3942,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire EA Guingamp",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.05,
+     "p": 0.3759,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294288294010882": {
+   "id": "bc-1294288294010882",
+   "sport": "football",
+   "competition": "Ligue 2 BKT®",
+   "start": "2026-12-11T19:00:00.000Z",
+   "home": "Laval MFC",
+   "away": "Dunkerque",
+   "lg": "fra.2",
+   "why": "Laval MFC 15e vs Dunkerque 10e · forme 9/15 vs 7/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Laval MFC",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.38,
+     "p": 0.375,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Dunkerque",
+     "market": "Résultat du match (t. rég)",
+     "odds": 2.57,
+     "p": 0.3474,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
