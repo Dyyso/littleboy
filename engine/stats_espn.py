@@ -24,25 +24,36 @@ UA = {"User-Agent": "Mozilla/5.0 LittleBoy/1.0"}
 # si le nom contient un AUTRE pays (« Brésil Serie A », « Autriche Bundesliga », « Côte d'Ivoire Ligue 1 »),
 # ce n'est pas ce championnat. Les mots sont cherchés comme mots entiers (« j1 » ≠ « J16 »).
 LEAGUES = {
-    "afc.champions": ((), ("afc",)),
+    "afc.champions": ((), ("afc", "ligue des champions asiatique", "afc champions league elite")),
+    "uefa.nations": ((), ("ligue des nations", "ligue des nations uefa")),
     "uefa.champions": ((), ("ligue des champions", "champions league")),
     "uefa.europa.conf": ((), ("ligue conference", "conference league")),
     "uefa.europa": ((), ("ligue europa", "europa league")),
-    "ksa.1": (("arabie saoudite", "arabie"), ("saudi pro league", "pro league", "roshn")),
+    "ksa.1": (("arabie saoudite", "arabie"), ("saudi pro league", "pro league", "roshn", "pl", "premier league")),
+    "eng.fa": (("angleterre", "angl"), ("fa cup",)),
+    "eng.league_cup": (("angleterre", "angl"), ("efl cup", "league cup", "carabao cup")),
     "eng.2": (("angleterre", "angl"), ("championship",)),
     "eng.1": (("angleterre", "angl"), ("premier league",)),
+    "fra.coupe_de_france": (("france",), ("coupe de france",)),
     "fra.2": (("france",), ("ligue 2",)),
     "fra.1": (("france",), ("ligue 1",)),
+    "esp.super_cup": (("espagne",), ("super coupe", "supercoupe")),
+    "esp.copa_del_rey": (("espagne",), ("coupe du roi", "copa del rey")),
     "esp.1": (("espagne",), ("laliga", "la liga", "liga ea sports")),
+    "esp.2": (("espagne",), ("laliga 2", "la liga 2", "laliga hypermotion", "segunda division")),
+    "ita.super_cup": (("italie",), ("super coupe", "supercoupe")),
+    "ita.coppa_italia": (("italie",), ("coupe", "coppa italia")),
     "ita.1": (("italie",), ("serie a",)),
+    "ger.dfb_pokal": (("allemagne",), ("coupe", "dfb pokal")),
     "ger.1": (("allemagne",), ("bundesliga",)),
     "ned.1": (("pays bas", "hollande"), ("eredivisie",)),
     "por.1": (("portugal",), ("liga portugal", "primeira liga", "liga betclic")),
     "tur.1": (("turquie",), ("super lig",)),
     "jpn.1": (("japon",), ("j1", "j1 league", "j league", "j-league")),
-    "kor.1": (("coree du sud", "coree"), ("k league 1", "k-league 1")),
+    "kor.1": (("coree du sud", "coree"), ("k league 1", "k league")),
     "chn.1": (("chine",), ("super league", "chinese super league", "csl")),
-    "bel.1": (("belgique",), ("pro league", "jupiler", "first division a")),
+    "bel.1": (("belgique",), ("pro league", "jupiler", "first division a", "division 1a")),
+    "nor.1": (("norvege",), ("eliteserien",)),
     "swe.1": (("suede",), ("allsvenskan",)),
     "mar.1": (("maroc",), ("botola", "botola pro")),
     "alg.1": (("algerie",), ("ligue 1", "ligue professionnelle 1")),
@@ -51,7 +62,10 @@ LEAGUES = {
     "rsa.1": (("afrique du sud",), ("premiership", "psl")),
     "den.1": (("danemark",), ("superliga",)),
 }
-STRICT = {"jpn.1", "chn.1", "alg.1", "tun.1", "egy.1", "rsa.1", "den.1", "kor.1", "swe.1"}
+STRICT = {"jpn.1", "chn.1", "alg.1", "tun.1", "egy.1", "rsa.1", "den.1", "kor.1", "swe.1", "ksa.1", "nor.1",
+          "ita.coppa_italia", "ger.dfb_pokal", "ita.super_cup", "esp.super_cup", "esp.2"}
+# coupes d'Europe : jamais pour une compétition d'un autre continent
+NOT_UEFA = ("asiatique", "afc", "africaine", "afrique", "caf", "concacaf", "conmebol", "amerique")
 # Pays qu'on peut trouver en tête d'un nom de championnat Betclic
 COUNTRIES = (
     "afrique du sud", "albanie", "algerie", "allemagne", "angl", "angleterre", "angola", "arabie", "arabie saoudite",
@@ -70,9 +84,9 @@ COUNTRIES = (
 # Compétitions analysées sans être un championnat ESPN suivi (coupes, sélections)
 CUPS = ("coupe de france", "coupe de la ligue", "trophee des champions", "coupe d italie", "super coupe",
         "supercoupe", "coupe d asie", "coupe du monde", "championnat du monde", "euro", "ligue des nations",
-        "finalissima", "intercontinental", "jeux olympiques")
+        "finalissima", "intercontinental", "coupe intercontinentale", "jeux olympiques")
 EXCLUDED = ("feminin", "feminine", "women", "u17", "u19", "u20", "u21", "u23", "reserve", "2. bundesliga",
-            "bundesliga 2", "serie b", "laliga 2", "segunda", "league one", "league two", "k league 2", "j2",
+            "bundesliga 2", "serie b", "league one", "league two", "k league 2", "j2",
             "1. lig", "national", "caf", "concacaf", "conmebol")
 
 
@@ -99,6 +113,8 @@ def league_code(competition: str):
         own = set(countries)
         if present - own and not (present & own):
             continue                                     # championnat d'un autre pays
+        if code.startswith("uefa.") and any(_has(c, w) for w in NOT_UEFA):
+            continue
         if not countries and present:
             continue                                     # coupe d'Europe/Asie : pas de nom de pays
         if code in STRICT and not (present & own):

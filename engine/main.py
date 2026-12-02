@@ -125,6 +125,37 @@ def why(ev, sel, info):
     return " · ".join(bits)
 
 
+def _compact(s):
+    return {"label": s["label"], "market": s["market"], "odds": s["odds"], "p": s["p"], "cond": s["cond"],
+            "kind": s["kind"], "cats": s["cats"]}
+
+
+def match_entry(ev, a):
+    """Résumé d'un match analysé pour la page « Matchs analysés » de l'appli."""
+    sels = sorted([s for s in a["selections"]], key=lambda s: -s["p"])
+    safe_ok = [s for s in sels if "safe" in s["cats"] and s["odds"] >= A.MIN_ODDS["safe"]]
+    best = A.best_pick(a, "safe") or (max(safe_ok, key=lambda s: (s["p"], s["odds"])) if safe_ok else None)
+    if best and best["p"] >= A.THRESH["safe"]:
+        reason = "Retenu pour le Safe"
+    elif best:
+        reason = f"Sous le seuil du Safe ({round(best['p'] * 100)} % < 86 %)"
+    elif any(s["kind"] in ("big_not_lose_by", "small_cap") and s["odds"] >= A.MIN_ODDS["safe"] for s in sels):
+        reason = "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)"
+    elif any("safe" in s["cats"] for s in sels):
+        reason = "Pari Safe possible, mais cote trop basse (< 1,02)"
+    else:
+        reason = "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés"
+    top = [s for s in sels if s["odds"] >= 1.02 and s["p"] >= 0.30][:8]
+    if best and best not in top:
+        top.insert(0, best)
+    lg = league_code(ev.get("competition", "")) if ev["sport"] == "football" else None
+    base = why(ev, best or (top[0] if top else {"p": 0}), a["info"]).rsplit(" · proba", 1)[0]
+    return {"id": ev["id"], "sport": ev["sport"], "competition": ev.get("competition", ""), "start": ev["start"],
+            "home": ev["home"], "away": ev["away"], "lg": lg, "why": base, "n_markets": len(ev.get("markets", [])),
+            "safe": dict(_compact(best), ok=best["p"] >= A.THRESH["safe"]) if best else None, "reason": reason,
+            "picks": [_compact(s) for s in top]}
+
+
 def coupon_started(c, now):
     return any(ts(l["start"]) <= now for l in c["legs"])
 
@@ -151,6 +182,22 @@ def run(stats=None, offline=False):
             a = None
         if a:
             analysed[ev["id"]] = (ev, a)
+
+    # instantané des analyses (gardé jusqu'au lendemain du match pour la page « Matchs analysés »)
+    snap = state.setdefault("analysed", {})
+    for eid, (ev, a) in analysed.items():
+        try:
+            snap[eid] = match_entry(ev, a)
+        except Exception as e:
+            log.append(f"résumé {ev['home']}-{ev['away']} : {e}")
+    for eid in list(snap):
+        if ts(snap[eid]["start"]) < now - dt.timedelta(hours=30):
+            del snap[eid]
+    skipped = {}
+    for e in events.values():
+        if not sport_ok(e) and now - dt.timedelta(hours=3) < ts(e["start"]) <= now + dt.timedelta(days=2):
+            k = e.get("competition", "").split(" • ")[0] or "?"
+            skipped[k] = skipped.get(k, 0) + 1
 
     def picks(cat, days):
         out = []
@@ -314,6 +361,7 @@ def run(stats=None, offline=False):
         "with_stats": sum(1 for _, a in analysed.values() if a["info"].get("weight_stats")),
         "stats_calls": getattr(stats, "calls", 0), "stats_errors": getattr(stats, "errors", 0),
         "settled": settled_now, "last_odds": max((e.get("captured_at", "") for e in events.values()), default=""),
+        "skipped": sorted(skipped.items(), key=lambda x: -x[1])[:30],
     })
     return state
 
@@ -349,7 +397,16 @@ def build_site(state, now, diag):
         c2["legs"] = [dict(l) for l in c["legs"]]
         c2["name"] = CAT_NAMES.get(c["cat"], c["cat"])
         public.append(c2)
-    data = {"generated": now.isoformat(), "today": now.date().isoformat(), "coupons": public,
+    inc = {}
+    for c in state["coupons"].values():
+        for l in c["legs"]:
+            inc.setdefault(l["event_id"], []).append({"cat": c["cat"], "date": c["date"], "label": l["label"]})
+    matches = []
+    for m in state.get("analysed", {}).values():
+        m2 = dict(m); m2["in"] = inc.get(m["id"], [])
+        matches.append(m2)
+    matches.sort(key=lambda m: m["start"])
+    data = {"generated": now.isoformat(), "today": now.date().isoformat(), "coupons": public, "matches": matches,
             "stats": stats_of(list(state["coupons"].values())), "diag": diag, "log": state.get("log", [])[:15]}
     save_json(os.path.join(DOCS, "data.json"), data)
 

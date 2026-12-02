@@ -32,6 +32,38 @@ function toggleLeg(ev, cid, eid) {
   if (OFF[k]) delete OFF[k]; else OFF[k] = 1;
   saveOff(); render();
 }
+// ---- paris ajoutés à la main depuis « Matchs analysés » (selon ta propre estimation) ----
+const CUSTOM = (() => { try { return JSON.parse(localStorage.getItem("lb-custom") || "[]"); } catch (e) { return []; } })();
+const saveCustom = () => { try { localStorage.setItem("lb-custom", JSON.stringify(CUSTOM)); } catch (e) {} };
+function applyCustom() {
+  if (!DATA) return;
+  for (const x of CUSTOM) {
+    const cid = `${x.date}-${x.cat}`;
+    let c = DATA.coupons.find((k) => k.id === cid);
+    if (!c) { c = { id: cid, cat: x.cat, date: x.date, legs: [], status: "pending", perso: true }; DATA.coupons.unshift(c); }
+    const i = c.legs.findIndex((l) => l.event_id === x.leg.event_id);
+    if (i >= 0 && c.legs[i].custom && c.legs[i].label === x.leg.label) continue;
+    const leg = Object.assign({}, x.leg, { custom: true, result: null, score: "" });
+    if (i >= 0) { leg.prev = c.legs[i].label; c.legs[i] = leg; } else c.legs.push(leg);   // un seul pari par match
+  }
+}
+function addCustom(k, pi, cat) {
+  const m = (DATA.matches || [])[k], s = m && m.picks[pi], mid = m && m.id;
+  if (!s) return;
+  const date = m.start.slice(0, 10);
+  for (let i = CUSTOM.length - 1; i >= 0; i--) if (CUSTOM[i].cat === cat && CUSTOM[i].leg.event_id === mid) CUSTOM.splice(i, 1);
+  CUSTOM.push({ cat, date, leg: { event_id: m.id, sport: m.sport, competition: m.competition, start: m.start, home: m.home, away: m.away,
+    lg: m.lg, label: s.label, market: s.market, odds: s.odds, p: s.p, cond: s.cond, kind: s.kind,
+    why: `${m.why} · proba ${Math.round(s.p * 100)} % · ajouté selon ton estimation` } });
+  saveCustom(); PICK = null; load();
+}
+function delCustom(ev, cid, eid) {
+  ev.stopPropagation();
+  const [date, cat] = [cid.slice(0, 10), cid.slice(11)];
+  for (let i = CUSTOM.length - 1; i >= 0; i--) if (CUSTOM[i].date === date && CUSTOM[i].cat === cat && CUSTOM[i].leg.event_id === eid) CUSTOM.splice(i, 1);
+  saveCustom(); load();
+}
+
 // ---- réglage manuel : pour les championnats dont ESPN ne donne pas le score ----
 const MANUAL = (() => { try { return JSON.parse(localStorage.getItem("lb-manual") || "{}"); } catch (e) { return {}; } })();
 const saveManual = () => { try { localStorage.setItem("lb-manual", JSON.stringify(MANUAL)); } catch (e) {} };
@@ -94,7 +126,7 @@ function legHTML(l, c) {
   return `<div class="leg ${off ? "off" : ""}" onclick="this.classList.toggle('open')">
     <div class="m">${chk}<span class="sport">${sp}</span>${esc(l.competition)} · ${time(l.start)}</div>
     <div class="teams">${esc(l.home)} – ${esc(l.away)}</div>
-    <div class="bet">${l.evo === "ajouté" ? '<span class="evo add">+ ajouté</span>' : l.evo === "modifié" ? '<span class="evo mod">↑ modifié</span>' : ""}${esc(l.label)} ${r}${l.manual ? '<span class="r v"> (saisi)</span>' : ""}</div>
+    <div class="bet">${l.custom ? `<span class="evo perso">★ perso</span><button class="xdel" onclick="delCustom(event,'${c.id}','${l.event_id}')">retirer</button>` : l.evo === "ajouté" ? '<span class="evo add">+ ajouté</span>' : l.evo === "modifié" ? '<span class="evo mod">↑ modifié</span>' : ""}${esc(l.label)} ${r}${l.manual ? '<span class="r v"> (saisi)</span>' : ""}</div>
     ${manualHTML(l)}
     ${l.prev ? `<div class="m">au lieu de : ${esc(l.prev)}</div>` : ""}
     <div class="odd" style="grid-row:1/${l.prev ? 5 : 4}">${fmt(l.odds)}<small>${Math.round(l.p * 100)} %</small></div>
@@ -279,7 +311,7 @@ function renderStats() {
     <div class="lab">${g.won || 0} réussis / ${g.played || 0} tentés</div></div></div>`;
   const d = DATA.diag || {};
   h += calcHTML();
-  h += `${themePicker()}${modePicker()}
+  h += `<div class="m" style="margin:16px 2px 0;color:var(--mut);font-size:12px">Arrière-plan et thème clair/sombre : touche « LittleBoy » en haut à gauche.</div>
     <h2>État du moteur</h2><div class="diag">Mise à jour : ${new Date(DATA.generated).toLocaleString("fr-FR")}<br>
     Dernières cotes Betclic : ${d.last_odds ? new Date(d.last_odds).toLocaleString("fr-FR") : "aucune"}<br>
     Matchs reçus : ${d.events_received ?? 0} · à venir suivis : ${d.events_upcoming ?? 0} · analysés : ${d.analysed ?? 0} (avec stats : ${d.with_stats ?? 0})<br>
@@ -301,8 +333,8 @@ function applyHero() {
   if (svg || TH.k === "none") { LBAnim.unmount(cv); cv.getContext("2d").clearRect(0, 0, cv.width, cv.height); }
   else LBAnim.mount(cv, TH.k, { animated: TH.g === "anim", light });
 }
-function setTheme(k) { TH.k = k; try { localStorage.setItem("lb-theme", k); } catch (e) {} applyHero(); if (VIEW === "stats") render(); }
-function setGroup(g) { TH.g = g; try { localStorage.setItem("lb-group", g); } catch (e) {} applyHero(); if (VIEW === "stats") render(); }
+function setTheme(k) { TH.k = k; try { localStorage.setItem("lb-theme", k); } catch (e) {} applyHero(); render(); }
+function setGroup(g) { TH.g = g; try { localStorage.setItem("lb-group", g); } catch (e) {} applyHero(); render(); }
 function themePicker() {
   const list = (window.LBAnim ? LBAnim.LIST : OLDTH.map((k) => [k, k])).concat([["none", "Sobre"]]);
   return `<h2>Arrière-plan</h2>
@@ -318,10 +350,65 @@ function mountPreviews() {
   document.querySelectorAll(".themes canvas").forEach((cv) => LBAnim.mount(cv, cv.parentNode.dataset.th, { animated: TH.g === "anim", light, fps: 20 }));
 }
 
+// ---- page « Matchs analysés » ----
+let MDAY = null, MFILT = "all", PICK = null;
+function renderMatches() {
+  const ms = DATA.matches || [];
+  const allD = [...new Set(ms.map((m) => m.start.slice(0, 10)))].sort();
+  let days = allD.filter((d) => d >= DATA.today).slice(0, 3);
+  if (!days.length) days = allD.slice(-3);
+  if (!MDAY || !days.includes(MDAY)) MDAY = days.includes(DATA.today) ? DATA.today : days[0];
+  let h = `<h2>Matchs analysés</h2>`;
+  if (!ms.length) return (view.innerHTML = h + `<div class="empty">Aucun match analysé pour l'instant (la mise à jour du moteur est peut-être en attente).</div>`);
+  h += `<div class="days">${days.map((d) => `<button class="${d === MDAY ? "on" : ""}" onclick="MDAY='${d}';render()">${dayLabel(d)}</button>`).join("")}</div>`;
+  const day = ms.filter((m) => m.start.slice(0, 10) === MDAY);
+  const ok = day.filter((m) => m.safe && m.safe.ok).length, low = day.filter((m) => m.safe && !m.safe.ok).length, none = day.filter((m) => !m.safe).length;
+  h += `<div class="msum"><b>${day.length}</b> matchs · <span class="ok">${ok} ≥ 86 %</span> · <span class="lowc">${low} sous 86 %</span> · <span>${none} sans pari Safe</span></div>`;
+  const F = [["all", "Tous"], ["low", "Sous 86 %"], ["none", "Sans pari Safe"], ["in", "Dans un coupon"]];
+  h += `<div class="filters">${F.map(([k, n]) => `<button class="${k === MFILT ? "on" : ""}" onclick="MFILT='${k}';render()">${n}</button>`).join("")}</div>`;
+  const list = day.filter((m) => MFILT === "all" || (MFILT === "low" && m.safe && !m.safe.ok) || (MFILT === "none" && !m.safe)
+    || (MFILT === "in" && (m.in.some((x) => x.date === MDAY) || CUSTOM.some((x) => x.leg.event_id === m.id))));
+  h += list.map(matchHTML).join("") || `<div class="empty">Aucun match dans ce filtre.</div>`;
+  const sk = (DATA.diag || {}).skipped || [];
+  if (sk.length) h += `<div class="diag" style="margin-top:14px">Matchs reçus mais non suivis (championnat non reconnu) :<br>${sk.map(([c, n]) => `${esc(c)} (${n})`).join(" · ")}</div>`;
+  view.innerHTML = h;
+}
+function matchHTML(m) {
+  const sp = m.sport === "tennis" ? "🎾" : "⚽";
+  const tags = [...new Set([...m.in.filter((x) => x.date === m.start.slice(0, 10)).map((x) => x.cat),
+    ...CUSTOM.filter((x) => x.leg.event_id === m.id).map((x) => x.cat + "*")])]
+    .map((c) => `<span class="tag t-${c.replace("*", "")}">${CAT[c.replace("*", "")]}${c.endsWith("*") ? " ★" : ""}</span>`).join("");
+  const s = m.safe;
+  const best = s ? `<div class="mbest"><span class="pc ${s.ok ? "ok" : "lowc"}">${Math.round(s.p * 100)} %</span>${esc(s.label)} <b>${fmt(s.odds)}</b></div>` : "";
+  const k = DATA.matches.indexOf(m), open = PICK && PICK.m === k;
+  const picks = open ? `<div class="mpicks">${m.picks.map((p, i) => {
+    const chooser = PICK.i === i ? `<div class="mchoose">Ajouter au coupon : ${["safe", "semi", "hard"].map((c) =>
+      `<button class="t-${c}" onclick="event.stopPropagation();addCustom(${k},${i},'${c}')">${CAT[c]}</button>`).join("")}</div>` : "";
+    return `<div class="mp"><span class="pc ${p.p >= .86 ? "ok" : p.p >= .65 ? "mid" : "lowc"}">${Math.round(p.p * 100)} %</span><span class="ml">${esc(p.label)}</span><b>${fmt(p.odds)}</b>
+      <button class="madd" onclick="event.stopPropagation();PICK={m:${k},i:${PICK.i === i ? -1 : i}};render()">+</button></div>${chooser}`;
+  }).join("")}<div class="m" style="margin-top:6px">Touche + pour ajouter un pari à un coupon, même s'il ne respecte pas le minimum.</div></div>` : "";
+  return `<div class="match ${open ? "open" : ""}" onclick="PICK=${open ? "null" : `{m:${k},i:-1}`};render()">
+    <div class="m"><span class="sport">${sp}</span>${esc(m.competition)} · ${time(m.start)} ${tags}</div>
+    <div class="teams">${esc(m.home)} – ${esc(m.away)}</div>${best}
+    <div class="mreason ${s && s.ok ? "ok" : ""}">${esc(m.reason)}</div>${picks}</div>`;
+}
+
+// ---- fenêtre « Apparence » (touche LittleBoy en haut à gauche) ----
+function openLook() {
+  let d = $("#look");
+  if (!d) { d = document.createElement("div"); d.id = "look"; document.body.appendChild(d); d.onclick = (e) => { if (e.target === d) closeLook(); }; }
+  d.innerHTML = `<div class="lookbox"><div class="lookhead"><b>Apparence</b><button onclick="closeLook()">✕</button></div>${themePicker()}${modePicker()}</div>`;
+  d.classList.add("on");
+  if (window.LBAnim) d.querySelectorAll(".themes canvas").forEach((cv) => LBAnim.mount(cv, cv.parentNode.dataset.th, { animated: TH.g === "anim", light: document.documentElement.classList.contains("light"), fps: 20 }));
+}
+function closeLook() { const d = $("#look"); if (!d) return; if (window.LBAnim) d.querySelectorAll(".themes canvas").forEach(LBAnim.unmount); d.classList.remove("on"); d.innerHTML = ""; }
+$("header h1").onclick = openLook;
+
 function render() {
   if (window.LBAnim) document.querySelectorAll(".themes canvas").forEach(LBAnim.unmount);
   document.querySelectorAll("nav button").forEach((b) => b.classList.toggle("on", b.dataset.v === VIEW));
-  ({ today: renderToday, week: renderWeek, hist: renderHist, stats: renderStats })[VIEW]();
+  ({ today: renderToday, week: renderWeek, matches: renderMatches, hist: renderHist, stats: renderStats })[VIEW]();
+  if ($("#look.on")) openLook();
   mountPreviews();
 }
 document.querySelectorAll("nav button").forEach((b) => b.onclick = () => { VIEW = b.dataset.v; render(); scrollTo(0, 0); });
@@ -415,6 +502,7 @@ async function load() {
   try {
     const r = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
     DATA = await r.json();
+    applyCustom();
     applyManual();
     $("#upd").innerHTML = "Mise à jour<br>" + new Date(DATA.generated).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
     render();

@@ -126,6 +126,30 @@ html.light .themes button{background-color:#fff}
 .man input{width:46px;padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font:700 15px inherit;text-align:center}
 .man span{max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 html.light .man button.ok{color:#fff}
+header h1{cursor:pointer}
+.evo.perso{background:#2a1f4a;color:#c9a7ff}.xdel{margin:0 6px 0 2px;border:1px solid var(--line);background:none;color:var(--mut);border-radius:7px;font-size:11px;padding:1px 6px;font-family:inherit}
+.msum{color:var(--mut);font-size:13px;margin:2px 2px 8px}.msum b{color:var(--txt)}.msum .ok{color:var(--g)}.msum .lowc{color:#ffb020}
+.match{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.match.open{border-color:var(--g)}
+.match .m .tag{margin-left:6px;font-size:10px;padding:2px 6px;white-space:nowrap}
+.match .teams{font-weight:700;font-size:16px;margin:4px 0}
+.mbest{font-size:14px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}.mbest b{margin-left:auto}
+.pc{display:inline-block;min-width:44px;text-align:center;border-radius:7px;padding:2px 5px;font-weight:800;font-size:12px;background:#3a2a10;color:#ffb020}
+.pc.ok{background:#123a12;color:var(--g)}.pc.mid{background:#2b2b12;color:#e6d84a}.pc.lowc{background:#3a1717;color:#ff6b6b}
+.mreason{color:var(--mut);font-size:12px;margin-top:5px}.mreason.ok{color:var(--g)}
+.mpicks{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.mp{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:13px}.mp .ml{flex:1}.mp b{min-width:36px;text-align:right}
+.madd{width:30px;height:30px;border-radius:9px;border:1px solid var(--g);background:none;color:var(--g);font-size:18px;font-weight:800;line-height:1}
+.mchoose{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--mut);padding:4px 0 8px}
+.mchoose button{border:0;border-radius:8px;padding:6px 10px;font-weight:700;font-family:inherit;color:#000}
+.mchoose .t-safe{background:var(--safe)}.mchoose .t-semi{background:var(--semi)}.mchoose .t-hard{background:var(--hard);color:#fff}
+#look{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center}
+#look.on{display:flex}
+.lookbox{background:var(--bg);border:1px solid var(--line);border-radius:18px 18px 0 0;width:100%;max-width:560px;max-height:86vh;overflow:auto;padding:14px 16px calc(20px + env(safe-area-inset-bottom))}
+.lookhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}.lookhead b{font-size:17px}
+.lookhead button{border:0;background:var(--card);color:var(--txt);border-radius:50%;width:32px;height:32px;font-size:15px}
+.lookbox h2{margin-top:6px}
+html.light .pc.ok{background:#dff5df}html.light .pc.lowc{background:#fde3e3}html.light .pc{background:#fff0d6}html.light .pc.mid{background:#f6f1c8}
 </style>
 </head>
 <body class="th-chart">
@@ -135,11 +159,12 @@ html.light .man button.ok{color:#fff}
 <nav>
   <button data-v="today" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>Coupons</button>
   <button data-v="week"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Long safe</button>
+  <button data-v="matches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg>Matchs</button>
   <button data-v="hist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>Historique</button>
   <button data-v="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Réussite</button>
 </nav>
 <script src="anim.js?v=1"></script>
-<script src="app.js?v=13"></script>
+<script src="app.js?v=14"></script>
 <script>applyHero(); let _rz; addEventListener("resize", () => { clearTimeout(_rz); _rz = setTimeout(applyHero, 300); });</script>
 </body>
 </html>
