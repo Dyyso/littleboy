@@ -2600,6 +2600,36 @@
    "cat": "safe",
    "legs": [
     {
+     "event_id": "bc-1295227555971072",
+     "sport": "football",
+     "competition": "Ligue des Champions Asiatique • Gr. East, J6",
+     "start": "2026-12-02T12:15:00.000Z",
+     "home": "Port FC",
+     "away": "Kashima Antlers",
+     "label": "Kashima Antlers ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.13,
+     "p": 0.9053,
+     "p_market": 0.8437,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Kashima Antlers 2e vs Port FC 15e · forme 13/15 vs 3/15 · Port FC : 1 défaites de suite · écart moyen en défaite 2.5 · proba 91 % · cote sous-estimée (Betclic 84 %)",
+     "result": null,
+     "score": "",
+     "lg": "afc.champions",
+     "espn": {
+      "lg": "afc.champions",
+      "id": "401912591",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1294269191061504",
      "sport": "football",
      "competition": "Espagne Coupe du Roi • 2ème tour",
@@ -2990,6 +3020,36 @@
      }
     },
     {
+     "event_id": "bc-1279597272383488",
+     "sport": "football",
+     "competition": "Italie Coupe • 1/8e",
+     "start": "2026-12-02T20:00:00.000Z",
+     "home": "Côme",
+     "away": "Cremonese",
+     "label": "Cremonese ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.9043,
+     "p_market": 0.9043,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 90 %",
+     "result": null,
+     "score": "",
+     "lg": "ita.coppa_italia",
+     "espn": {
+      "lg": "ita.coppa_italia",
+      "id": "401912495",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1287130159538176",
      "sport": "football",
      "competition": "Angl. Premier League • J13",
@@ -3110,12 +3170,12 @@
      }
     }
    ],
-   "odds": 2.73,
-   "p": 0.2087,
+   "odds": 3.27,
+   "p": 0.1709,
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:57:43.645462+00:00"
+   "created": "2026-12-02T11:03:31.499229+00:00"
   },
   "2026-12-02-hard": {
    "cat": "hard",
@@ -3123,15 +3183,15 @@
     {
      "event_id": "bc-1295227555971072",
      "sport": "football",
-     "competition": "Ligue des Champions Asiatique",
+     "competition": "Ligue des Champions Asiatique • Gr. East, J6",
      "start": "2026-12-02T12:15:00.000Z",
      "home": "Port FC",
      "away": "Kashima Antlers",
      "label": "Victoire Kashima Antlers",
      "market": "Résultat du match (t. rég)",
      "odds": 1.47,
-     "p": 0.771,
-     "p_market": 0.6408,
+     "p": 0.7711,
+     "p_market": 0.6409,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -3142,7 +3202,7 @@
      "why": "Kashima Antlers 2e vs Port FC 15e · forme 13/15 vs 3/15 · Port FC : 1 défaites de suite · écart moyen en défaite 2.5 · proba 77 % · cote sous-estimée (Betclic 64 %)",
      "result": null,
      "score": "",
-     "evo": "ajouté",
+     "evo": "repris",
      "lg": "afc.champions",
      "espn": {
       "lg": "afc.champions",
@@ -3543,6 +3603,36 @@
      }
     },
     {
+     "event_id": "bc-1279597272383488",
+     "sport": "football",
+     "competition": "Italie Coupe • 1/8e",
+     "start": "2026-12-02T20:00:00.000Z",
+     "home": "Côme",
+     "away": "Cremonese",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.39,
+     "p": 0.6754,
+     "p_market": 0.6754,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "proba 68 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Cremonese ne perd pas ou perd de 3 buts ou moins",
+     "lg": "ita.coppa_italia",
+     "espn": {
+      "lg": "ita.coppa_italia",
+      "id": "401912495",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1287130159538176",
      "sport": "football",
      "competition": "Angl. Premier League • J13",
@@ -3669,17 +3759,49 @@
      }
     }
    ],
-   "odds": 389.68,
-   "p": 0.0039,
+   "odds": 541.65,
+   "p": 0.0026,
    "based_on": "2026-12-02-semi",
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:57:43.645462+00:00"
+   "created": "2026-12-02T11:03:31.499229+00:00"
   },
   "2026-12-02-semi": {
    "cat": "semi",
    "legs": [
+    {
+     "event_id": "bc-1295227555971072",
+     "sport": "football",
+     "competition": "Ligue des Champions Asiatique • Gr. East, J6",
+     "start": "2026-12-02T12:15:00.000Z",
+     "home": "Port FC",
+     "away": "Kashima Antlers",
+     "label": "Victoire Kashima Antlers",
+     "market": "Résultat du match (t. rég)",
+     "odds": 1.47,
+     "p": 0.7711,
+     "p_market": 0.6409,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "why": "Kashima Antlers 2e vs Port FC 15e · forme 13/15 vs 3/15 · Port FC : 1 défaites de suite · écart moyen en défaite 2.5 · proba 77 % · cote sous-estimée (Betclic 64 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Kashima Antlers ou nul (VN)",
+     "lg": "afc.champions",
+     "espn": {
+      "lg": "afc.champions",
+      "id": "401912591",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
     {
      "event_id": "bc-1294269191061504",
      "sport": "football",
@@ -4086,6 +4208,38 @@
      }
     },
     {
+     "event_id": "bc-1279597272383488",
+     "sport": "football",
+     "competition": "Italie Coupe • 1/8e",
+     "start": "2026-12-02T20:00:00.000Z",
+     "home": "Côme",
+     "away": "Cremonese",
+     "label": "Cremonese ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.2,
+     "p": 0.7948,
+     "p_market": 0.7948,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Cremonese ne perd pas ou perd de 4 buts ou moins",
+     "lg": "ita.coppa_italia",
+     "espn": {
+      "lg": "ita.coppa_italia",
+      "id": "401912495",
+      "swap": false,
+      "day": "20261202"
+     }
+    },
+    {
      "event_id": "bc-1287130159538176",
      "sport": "football",
      "competition": "Angl. Premier League • J13",
@@ -4208,13 +4362,13 @@
      }
     }
    ],
-   "odds": 28.1,
-   "p": 0.0233,
+   "odds": 49.57,
+   "p": 0.0143,
    "based_on": "2026-12-02-safe",
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:57:43.645462+00:00"
+   "created": "2026-12-02T11:03:31.499229+00:00"
   },
   "2026-12-03-safe": {
    "cat": "safe",
@@ -4362,14 +4516,44 @@
       "swap": false,
       "day": "20261203"
      }
+    },
+    {
+     "event_id": "bc-1279597528227840",
+     "sport": "football",
+     "competition": "Italie Coupe • 1/8e",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Juventus",
+     "away": "Sassuolo",
+     "label": "Juventus ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.07,
+     "p": 0.8984,
+     "p_market": 0.8984,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "proba 90 %",
+     "result": null,
+     "score": "",
+     "lg": "ita.coppa_italia",
+     "espn": {
+      "lg": "ita.coppa_italia",
+      "id": "401912261",
+      "swap": false,
+      "day": "20261203"
+     }
     }
    ],
-   "odds": 1.84,
-   "p": 0.6548,
+   "odds": 1.97,
+   "p": 0.5883,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:57:43.645462+00:00"
+   "created": "2026-12-02T11:03:31.499229+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -4521,15 +4705,46 @@
       "swap": false,
       "day": "20261203"
      }
+    },
+    {
+     "event_id": "bc-1279597528227840",
+     "sport": "football",
+     "competition": "Italie Coupe • 1/8e",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Juventus",
+     "away": "Sassuolo",
+     "label": "Juventus ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.07,
+     "p": 0.8984,
+     "p_market": 0.8984,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "proba 90 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ita.coppa_italia",
+     "espn": {
+      "lg": "ita.coppa_italia",
+      "id": "401912261",
+      "swap": false,
+      "day": "20261203"
+     }
     }
    ],
-   "odds": 2.95,
-   "p": 0.3882,
+   "odds": 3.16,
+   "p": 0.3488,
    "based_on": "2026-12-03-safe",
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:57:43.645462+00:00"
+   "created": "2026-12-02T11:03:31.499229+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -4680,15 +4895,47 @@
       "swap": false,
       "day": "20261203"
      }
+    },
+    {
+     "event_id": "bc-1279597528227840",
+     "sport": "football",
+     "competition": "Italie Coupe • 1/8e",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Juventus",
+     "away": "Sassuolo",
+     "label": "Sassuolo ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.32,
+     "p": 0.7106,
+     "p_market": 0.7106,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 71 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Juventus ou nul (VN)",
+     "lg": "ita.coppa_italia",
+     "espn": {
+      "lg": "ita.coppa_italia",
+      "id": "401912261",
+      "swap": false,
+      "day": "20261203"
+     }
     }
    ],
-   "odds": 5.05,
-   "p": 0.2124,
+   "odds": 6.67,
+   "p": 0.1509,
    "based_on": "2026-12-03-semi",
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:57:43.645462+00:00"
+   "created": "2026-12-02T11:03:31.499229+00:00"
   }
  },
  "log": [
@@ -4753,7 +5000,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-02T10:57:43.645462+00:00",
+ "last_run": "2026-12-02T11:03:31.499229+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -21722,21 +21969,148 @@
   "bc-1295227555971072": {
    "id": "bc-1295227555971072",
    "sport": "football",
-   "competition": "Ligue des Champions Asiatique",
+   "competition": "Ligue des Champions Asiatique • Gr. East, J6",
    "start": "2026-12-02T12:15:00.000Z",
    "home": "Port FC",
    "away": "Kashima Antlers",
    "lg": "afc.champions",
    "why": "Kashima Antlers 2e vs Port FC 15e · forme 13/15 vs 3/15 · Port FC : 1 défaites de suite · écart moyen en défaite 2.5",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 26,
+   "safe": {
+    "label": "Kashima Antlers ou nul (VN)",
+    "market": "Double chance (t. rég)",
+    "odds": 1.13,
+    "p": 0.9053,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": 0,
+     "max": null
+    },
+    "kind": "vn",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Kashima Antlers ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.02,
+     "p": 0.966,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Kashima Antlers ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.13,
+     "p": 0.9053,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.13,
+     "p": 0.9025,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Tagawa ou Haruto Matsumoto buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.15,
+     "p": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Tagawa",
+       "Haruto Matsumoto"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Ceará ou K. Tagawa marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "odds": 1.17,
+     "p": 0.7914,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "L. Ceará",
+       "K. Tagawa"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Ceará ou Mi. Yoshida marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "odds": 1.17,
+     "p": 0.7914,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "L. Ceará",
+       "Mi. Yoshida"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
     {
      "label": "Victoire Kashima Antlers",
      "market": "Résultat du match (t. rég)",
      "odds": 1.47,
-     "p": 0.771,
+     "p": 0.7711,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21746,6 +22120,25 @@
      "kind": "big_win",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Ceará ou Haruto Matsumoto marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "L. Ceará",
+       "Haruto Matsumoto"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -21935,6 +22328,367 @@
      },
      "kind": "other",
      "cats": []
+    }
+   ]
+  },
+  "bc-1279597272383488": {
+   "id": "bc-1279597272383488",
+   "sport": "football",
+   "competition": "Italie Coupe • 1/8e",
+   "start": "2026-12-02T20:00:00.000Z",
+   "home": "Côme",
+   "away": "Cremonese",
+   "lg": "ita.coppa_italia",
+   "why": "proba 90 %",
+   "n_markets": 53,
+   "safe": {
+    "label": "Cremonese ne perd pas ou perd de 4 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "odds": 1.06,
+    "p": 0.9043,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -4,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "Côme ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.04,
+     "p": 0.9336,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Cremonese ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.06,
+     "p": 0.9043,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.11,
+     "p": 0.8669,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Paz ou A. Douvikas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.08,
+     "p": 0.8573,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Paz",
+       "A. Douvikas"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Paz ou M. Baturina buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.11,
+     "p": 0.8342,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Paz",
+       "M. Baturina"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Baturina ou A. Douvikas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.13,
+     "p": 0.8194,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Baturina",
+       "A. Douvikas"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Paz ou Mattia Liberali buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.14,
+     "p": 0.8122,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Paz",
+       "Mattia Liberali"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Mattia Liberali ou A. Douvikas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.16,
+     "p": 0.7982,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Mattia Liberali",
+       "A. Douvikas"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1279597528227840": {
+   "id": "bc-1279597528227840",
+   "sport": "football",
+   "competition": "Italie Coupe • 1/8e",
+   "start": "2026-12-03T20:00:00.000Z",
+   "home": "Juventus",
+   "away": "Sassuolo",
+   "lg": "ita.coppa_italia",
+   "why": "proba 90 %",
+   "n_markets": 53,
+   "safe": {
+    "label": "Juventus ou nul (VN)",
+    "market": "Double chance (t. rég)",
+    "odds": 1.07,
+    "p": 0.8984,
+    "cond": {
+     "k": "diff",
+     "side": "home",
+     "min": 0,
+     "max": null
+    },
+    "kind": "vn",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "Sassuolo ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.02,
+     "p": 0.9414,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Juventus ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "odds": 1.07,
+     "p": 0.8984,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sassuolo ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "odds": 1.11,
+     "p": 0.8592,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "odds": 1.14,
+     "p": 0.8402,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Kolo Muani ou N. Woltemade buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Kolo Muani",
+       "N. Woltemade"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Woltemade ou J. Ekhator buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Woltemade",
+       "J. Ekhator"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Kolo Muani ou J. Ekhator buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Kolo Muani",
+       "J. Ekhator"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Woltemade ou E. Zhegrova buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.23,
+     "p": 0.7528,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Woltemade",
+       "E. Zhegrova"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ]
   }
