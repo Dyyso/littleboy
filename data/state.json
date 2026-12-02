@@ -2785,7 +2785,7 @@
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:00:29.233635+00:00"
+   "created": "2026-12-02T10:03:32.563227+00:00"
   },
   "2026-12-02-hard": {
    "cat": "hard",
@@ -2974,7 +2974,7 @@
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:00:29.233635+00:00"
+   "created": "2026-12-02T10:03:32.563227+00:00"
   },
   "2026-12-02-semi": {
    "cat": "semi",
@@ -3169,7 +3169,7 @@
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:00:29.233635+00:00"
+   "created": "2026-12-02T10:03:32.563227+00:00"
   },
   "2026-12-03-safe": {
    "cat": "safe",
@@ -3237,15 +3237,15 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
      "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.18,
-     "p": 0.8792,
-     "p_market": 0.8083,
+     "p": 0.8772,
+     "p_market": 0.7975,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -3253,7 +3253,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 88 % · cote sous-estimée (Betclic 81 %) · historique compatible : Al Diriyah 13/13, Al Hilal 13/15",
+     "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 88 % · cote sous-estimée (Betclic 80 %) · historique compatible : Al Diriyah 13/13, Al Hilal 13/15",
      "result": null,
      "score": "",
      "lg": "ksa.1",
@@ -3266,11 +3266,11 @@
     }
    ],
    "odds": 1.6,
-   "p": 0.7331,
+   "p": 0.7315,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:00:29.233635+00:00"
+   "created": "2026-12-02T10:03:32.563227+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -3339,15 +3339,15 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
      "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.18,
-     "p": 0.8792,
-     "p_market": 0.8083,
+     "p": 0.8772,
+     "p_market": 0.7975,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -3355,7 +3355,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 88 % · cote sous-estimée (Betclic 81 %) · historique compatible : Al Diriyah 13/13, Al Hilal 13/15",
+     "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 88 % · cote sous-estimée (Betclic 80 %) · historique compatible : Al Diriyah 13/13, Al Hilal 13/15",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -3369,12 +3369,12 @@
     }
    ],
    "odds": 1.8,
-   "p": 0.6541,
+   "p": 0.6526,
    "based_on": "2026-12-03-safe",
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:00:29.233635+00:00"
+   "created": "2026-12-02T10:03:32.563227+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -3444,15 +3444,15 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
      "label": "Diriyah Club ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.47,
-     "p": 0.7484,
-     "p_market": 0.644,
+     "p": 0.7455,
+     "p_market": 0.6289,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -3460,7 +3460,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 75 % · cote sous-estimée (Betclic 64 %) · historique compatible : Al Diriyah 12/13, Al Hilal 11/15",
+     "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 75 % · cote sous-estimée (Betclic 63 %) · historique compatible : Al Diriyah 12/13, Al Hilal 11/15",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -3475,12 +3475,12 @@
     }
    ],
    "odds": 8.09,
-   "p": 0.2842,
+   "p": 0.2831,
    "based_on": "2026-12-03-semi",
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:00:29.233635+00:00"
+   "created": "2026-12-02T10:03:32.563227+00:00"
   }
  },
  "log": [
@@ -3545,7 +3545,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-02T10:00:29.233635+00:00",
+ "last_run": "2026-12-02T10:03:32.563227+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -9370,7 +9370,7 @@
   "bc-1279834545209344": {
    "id": "bc-1279834545209344",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J14",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-03T17:30:00.000Z",
    "home": "Al-Hilal",
    "away": "Diriyah Club",
@@ -9381,7 +9381,7 @@
     "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "odds": 1.18,
-    "p": 0.8792,
+    "p": 0.8772,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -9402,7 +9402,7 @@
      "label": "Diriyah Club ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.05,
-     "p": 0.9416,
+     "p": 0.9404,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9440,7 +9440,7 @@
      "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "odds": 1.18,
-     "p": 0.8792,
+     "p": 0.8772,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9513,7 +9513,7 @@
      "label": "Al-Hilal ou nul (VN)",
      "market": "Double chance (t. rég)",
      "odds": 1.05,
-     "p": 0.8606,
+     "p": 0.8621,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9530,7 +9530,7 @@
      "label": "Al-Hilal ou nul (VN)",
      "market": "Double chance",
      "odds": 1.08,
-     "p": 0.8606,
+     "p": 0.8621,
      "cond": {
       "k": "diff",
       "side": "home",
