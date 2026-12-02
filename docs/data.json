@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:03:32.563227+00:00",
+ "generated": "2026-12-02T10:06:34.462344+00:00",
  "today": "2026-12-02",
  "coupons": [
   {
@@ -688,13 +688,13 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J14",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
      "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "odds": 1.18,
+     "odds": 1.2,
      "p": 0.8772,
      "p_market": 0.7975,
      "cond": {
@@ -717,13 +717,13 @@
      }
     }
    ],
-   "odds": 1.8,
+   "odds": 1.84,
    "p": 0.6526,
    "based_on": "2026-12-03-safe",
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:03:32.563227+00:00",
+   "created": "2026-12-02T10:06:34.462344+00:00",
    "name": "Semi-safe"
   },
   {
@@ -792,13 +792,13 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J14",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
      "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "odds": 1.18,
+     "odds": 1.2,
      "p": 0.8772,
      "p_market": 0.7975,
      "cond": {
@@ -820,12 +820,12 @@
      }
     }
    ],
-   "odds": 1.6,
+   "odds": 1.63,
    "p": 0.7315,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:03:32.563227+00:00",
+   "created": "2026-12-02T10:06:34.462344+00:00",
    "name": "Safe"
   },
   {
@@ -896,23 +896,23 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J14",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
-     "label": "Diriyah Club ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "odds": 1.47,
-     "p": 0.7455,
-     "p_market": 0.6289,
+     "label": "Ollie Watkins buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "odds": 1.38,
+     "p": 0.6966,
+     "p_market": 0.671,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
+      "k": "player",
+      "stat": "ga",
+      "player": "Ollie Watkins",
+      "min": 1
      },
-     "kind": "small_cap",
-     "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 75 % · cote sous-estimée (Betclic 63 %) · historique compatible : Al Diriyah 12/13, Al Hilal 11/15",
+     "kind": "player",
+     "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 70 % · Ollie Watkins : 12 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 7)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -926,13 +926,13 @@
      }
     }
    ],
-   "odds": 8.09,
-   "p": 0.2831,
+   "odds": 7.6,
+   "p": 0.2645,
    "based_on": "2026-12-03-semi",
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T10:03:32.563227+00:00",
+   "created": "2026-12-02T10:06:34.462344+00:00",
    "name": "Hard"
   },
   {
@@ -1128,7 +1128,7 @@
    "id": "2026-12-02-semi",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:03:32.563227+00:00",
+   "created": "2026-12-02T10:06:34.462344+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1320,7 +1320,7 @@
    "id": "2026-12-02-safe",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:03:32.563227+00:00",
+   "created": "2026-12-02T10:06:34.462344+00:00",
    "name": "Safe"
   },
   {
@@ -1510,7 +1510,7 @@
    "id": "2026-12-02-hard",
    "date": "2026-12-02",
    "status": "pending",
-   "created": "2026-12-02T10:03:32.563227+00:00",
+   "created": "2026-12-02T10:06:34.462344+00:00",
    "name": "Hard"
   },
   {
@@ -5966,17 +5966,17 @@
   {
    "id": "bc-1279834545209344",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J14",
    "start": "2026-12-03T17:30:00.000Z",
    "home": "Al-Hilal",
    "away": "Diriyah Club",
    "lg": "ksa.1",
    "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8",
-   "n_markets": 94,
+   "n_markets": 129,
    "safe": {
     "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
-    "odds": 1.18,
+    "odds": 1.2,
     "p": 0.8772,
     "cond": {
      "k": "diff",
@@ -5997,7 +5997,7 @@
     {
      "label": "Diriyah Club ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "odds": 1.05,
+     "odds": 1.06,
      "p": 0.9404,
      "cond": {
       "k": "diff",
@@ -6035,7 +6035,7 @@
     {
      "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "odds": 1.18,
+     "odds": 1.2,
      "p": 0.8772,
      "cond": {
       "k": "diff",
@@ -6125,7 +6125,7 @@
     {
      "label": "Al-Hilal ou nul (VN)",
      "market": "Double chance",
-     "odds": 1.08,
+     "odds": 1.07,
      "p": 0.8621,
      "cond": {
       "k": "diff",
@@ -6154,7 +6154,7 @@
     {
      "cat": "hard",
      "date": "2026-12-03",
-     "label": "Diriyah Club ne perd pas ou perd de 2 buts ou moins"
+     "label": "Ollie Watkins buteur ou passeur décisif"
     }
    ]
   },
@@ -18215,7 +18215,7 @@
   "stats_calls": 72,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-02T10:03:18.613Z",
+  "last_odds": "2026-12-02T10:06:21.772Z",
   "skipped": []
  },
  "log": [
