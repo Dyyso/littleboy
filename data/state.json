@@ -4719,7 +4719,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:05:54.929896+00:00"
+   "created": "2026-12-03T10:17:04.040231+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -5042,7 +5042,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:05:54.929896+00:00"
+   "created": "2026-12-03T10:17:04.040231+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -5360,7 +5360,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:05:54.929896+00:00"
+   "created": "2026-12-03T10:17:04.040231+00:00"
   },
   "2026-12-02-shots": {
    "id": "2026-12-02-shots",
@@ -5541,6 +5541,37 @@
   "2026-12-04-safe": {
    "cat": "safe",
    "legs": [
+    {
+     "event_id": "bc-1293961010376704",
+     "sport": "football",
+     "competition": "Japon J-League • J18",
+     "start": "2026-12-04T09:30:00.000Z",
+     "home": "FC Tokyo",
+     "away": "Kawasaki Frontale",
+     "label": "Kawasaki Frontale ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kawasaki Frontale ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.8845,
+     "p_market": 0.9282,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Tokyo 1e vs Kawasaki Frontale 6e · forme 11/15 vs 6/15 · Kawasaki Frontale : 1 défaites de suite · écart moyen en défaite 1.14 · 4 confrontations · proba 88 % · historique compatible : Kawasaki Frontale 15/15, FC Tokyo 12/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877522",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
     {
      "event_id": "bc-1282239649284096",
      "sport": "football",
@@ -6100,16 +6131,49 @@
      }
     }
    ],
-   "odds": 2.6,
-   "p": 0.2129,
+   "odds": 2.68,
+   "p": 0.1883,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:05:54.929896+00:00"
+   "created": "2026-12-03T10:17:04.040231+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
    "legs": [
+    {
+     "event_id": "bc-1293961010376704",
+     "sport": "football",
+     "competition": "Japon J-League • J18",
+     "start": "2026-12-04T09:30:00.000Z",
+     "home": "FC Tokyo",
+     "away": "Kawasaki Frontale",
+     "label": "FC Tokyo ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "FC Tokyo ou Nul",
+     "odds": 1.19,
+     "p": 0.7747,
+     "p_market": 0.7962,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "FC Tokyo 1e vs Kawasaki Frontale 6e · forme 11/15 vs 6/15 · Kawasaki Frontale : 1 défaites de suite · écart moyen en défaite 1.14 · 4 confrontations · proba 77 % · historique compatible : FC Tokyo 15/15, Kawasaki Frontale 7/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Kawasaki Frontale ne perd pas ou perd de 3 buts ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877522",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
     {
      "event_id": "bc-1282239649284096",
      "sport": "football",
@@ -6690,17 +6754,48 @@
      }
     }
    ],
-   "odds": 37.26,
-   "p": 0.0287,
+   "odds": 44.34,
+   "p": 0.0223,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:05:54.929896+00:00"
+   "created": "2026-12-03T10:17:04.040231+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
    "legs": [
+    {
+     "event_id": "bc-1293961010376704",
+     "sport": "football",
+     "competition": "Japon J-League • J18",
+     "start": "2026-12-04T09:30:00.000Z",
+     "home": "FC Tokyo",
+     "away": "Kawasaki Frontale",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.45,
+     "p": 0.6742,
+     "p_market": 0.6201,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "FC Tokyo 1e vs Kawasaki Frontale 6e · forme 11/15 vs 6/15 · Kawasaki Frontale : 1 défaites de suite · écart moyen en défaite 1.14 · 4 confrontations · proba 67 % · cote sous-estimée (Betclic 62 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FC Tokyo ou nul (VN)",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877522",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
     {
      "event_id": "bc-1282239649284096",
      "sport": "football",
@@ -7271,13 +7366,13 @@
      }
     }
    ],
-   "odds": 364.07,
-   "p": 0.0047,
+   "odds": 527.9,
+   "p": 0.0032,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:05:54.929896+00:00"
+   "created": "2026-12-03T10:17:04.040231+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7446,7 +7541,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T10:05:54.929896+00:00",
+   "created": "2026-12-03T10:17:04.040231+00:00",
    "single": true
   }
  },
@@ -7512,7 +7607,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T10:05:54.929896+00:00",
+ "last_run": "2026-12-03T10:17:04.040231+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -25019,31 +25114,183 @@
   "bc-1293961010376704": {
    "id": "bc-1293961010376704",
    "sport": "football",
-   "competition": "Japon J-League",
+   "competition": "Japon J-League • J18",
    "start": "2026-12-04T09:30:00.000Z",
    "home": "FC Tokyo",
    "away": "Kawasaki Frontale",
    "lg": "jpn.1",
    "why": "FC Tokyo 1e vs Kawasaki Frontale 6e · forme 11/15 vs 6/15 · Kawasaki Frontale : 1 défaites de suite · écart moyen en défaite 1.14 · 4 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 53,
+   "safe": {
+    "label": "Kawasaki Frontale ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Kawasaki Frontale ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.03,
+    "p": 0.8845,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire FC Tokyo",
-     "market": "Résultat du match (t. rég)",
-     "sel": "FC Tokyo",
-     "odds": 1.55,
-     "p": 0.5818,
+     "label": "Kawasaki Frontale ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kawasaki Frontale ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.8845,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.12,
+     "p": 0.8659,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "FC Tokyo ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "FC Tokyo ou Nul",
+     "odds": 1.19,
+     "p": 0.7747,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Kawasaki Frontale ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kawasaki Frontale ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.12,
+     "p": 0.7729,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Marcelo R. ou D. C. Otani buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Marcelo R. / D. C. Otani",
+     "odds": 1.21,
+     "p": 0.7652,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Marcelo R.",
+       "D. C. Otani"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Marcelo R. ou D. Gomez Alcon buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Marcelo R. / D. Gomez Alcon",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Marcelo R.",
+       "D. Gomez Alcon"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Nagakura ou D. C. Otani buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Nagakura / D. C. Otani",
+     "odds": 1.23,
+     "p": 0.7528,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Nagakura",
+       "D. C. Otani"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Marcelo R. ou N. Vallys buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Marcelo R. / N. Vallys",
+     "odds": 1.24,
+     "p": 0.7467,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Marcelo R.",
+       "N. Vallys"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -25066,8 +25313,8 @@
      "label": "Victoire Urawa Red Diamonds",
      "market": "Résultat du match (t. rég)",
      "sel": "Urawa Red Diamonds",
-     "odds": 2.1,
-     "p": 0.4324,
+     "odds": 2.13,
+     "p": 0.4333,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25084,8 +25331,8 @@
      "label": "Victoire Nagoya Grampus",
      "market": "Résultat du match (t. rég)",
      "sel": "Nagoya Grampus",
-     "odds": 2.97,
-     "p": 0.3708,
+     "odds": 3.03,
+     "p": 0.3702,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -25234,8 +25481,8 @@
      "label": "Victoire Kashiwa Reysol",
      "market": "Résultat du match (t. rég)",
      "sel": "Kashiwa Reysol",
-     "odds": 1.48,
-     "p": 0.7201,
+     "odds": 1.41,
+     "p": 0.7236,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26965,20 +27212,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -26989,14 +27236,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
