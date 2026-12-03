@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T20:00:03.073331+00:00",
+ "generated": "2026-12-03T21:51:46.988197+00:00",
  "today": "2026-12-03",
  "coupons": [
   {
@@ -826,7 +826,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T20:00:03.073331+00:00",
+   "created": "2026-12-03T21:51:46.988197+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1536,7 +1536,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T20:00:03.073331+00:00",
+   "created": "2026-12-03T21:51:46.988197+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2218,7 +2218,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T20:00:03.073331+00:00",
+   "created": "2026-12-03T21:51:46.988197+00:00",
    "name": "Safe"
   },
   {
@@ -2912,7 +2912,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T20:00:03.073331+00:00",
+   "created": "2026-12-03T21:51:46.988197+00:00",
    "name": "Hard"
   },
   {
@@ -3068,7 +3068,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Örgryte ne perd pas ou perd de 2 buts ou moins",
-     "lg": "swe.1"
+     "lg": "swe.1",
+     "warned": true
     },
     {
      "event_id": "bc-1287130254958592",
@@ -3101,7 +3102,8 @@
       "id": "401878749",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "1-1 · 90'+4'"
     },
     {
      "event_id": "bc-1294357821952000",
@@ -3132,7 +3134,8 @@
       "id": "401936410",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "0-2 · 90'+2'"
     },
     {
      "event_id": "bc-1294409436004352",
@@ -3155,8 +3158,8 @@
      },
      "kind": "small_cap",
      "why": "proba 94 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "5-0",
      "evo": "repris",
      "lg": "esp.copa_del_rey",
      "espn": {
@@ -3185,8 +3188,8 @@
      },
      "kind": "other",
      "why": "proba 78 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "Malaga ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.copa_del_rey",
@@ -3226,7 +3229,8 @@
       "id": "401912261",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "2-1 · 90'+2'"
     }
    ],
    "odds": 5.21,
@@ -3388,7 +3392,8 @@
      "why": "proba 93 %",
      "result": null,
      "score": "",
-     "lg": "swe.1"
+     "lg": "swe.1",
+     "warned": true
     },
     {
      "event_id": "bc-1287130254958592",
@@ -3419,7 +3424,8 @@
       "id": "401878749",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "1-1 · 90'+4'"
     },
     {
      "event_id": "bc-1294357821952000",
@@ -3450,7 +3456,8 @@
       "id": "401936410",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "0-2 · 90'+2'"
     },
     {
      "event_id": "bc-1294409436004352",
@@ -3473,8 +3480,8 @@
      },
      "kind": "small_cap",
      "why": "proba 94 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "5-0",
      "lg": "esp.copa_del_rey",
      "espn": {
       "lg": "esp.copa_del_rey",
@@ -3504,8 +3511,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "proba 90 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "lg": "esp.copa_del_rey",
      "espn": {
       "lg": "esp.copa_del_rey",
@@ -3543,14 +3550,15 @@
       "id": "401912261",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "2-1 · 90'+2'"
     }
    ],
    "odds": 2.3,
    "p": 0.3989,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-03T13:36:57.251724+00:00",
    "name": "Safe"
   },
@@ -3705,7 +3713,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "swe.1"
+     "lg": "swe.1",
+     "warned": true
     },
     {
      "event_id": "bc-1287130254958592",
@@ -3737,7 +3746,8 @@
       "id": "401878749",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "1-1 · 90'+4'"
     },
     {
      "event_id": "bc-1294357821952000",
@@ -3767,7 +3777,8 @@
       "id": "401936410",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "0-2 · 90'+2'"
     },
     {
      "event_id": "bc-1294409436004352",
@@ -3788,8 +3799,8 @@
      },
      "kind": "other",
      "why": "proba 71 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "5-0",
      "evo": "modifié",
      "prev": "Real Burgos CF ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.copa_del_rey",
@@ -3819,8 +3830,8 @@
      },
      "kind": "other",
      "why": "proba 78 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "repris",
      "lg": "esp.copa_del_rey",
      "espn": {
@@ -3859,7 +3870,8 @@
       "id": "401912261",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "2-1 · 90'+2'"
     }
    ],
    "odds": 16.06,
@@ -27550,7 +27562,7 @@
    "home": "Abha",
    "away": "Al Kholood",
    "lg": "ksa.1",
-   "why": "Al Kholood 11e vs Abha 18e · forme 3/15 vs 1/15 · Abha : 1 défaites de suite · écart moyen en défaite 1.44",
+   "why": "Al Kholood 11e vs Abha 18e · forme 3/15 vs 1/15 · Abha : 2 défaites de suite · écart moyen en défaite 1.4",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -27560,7 +27572,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Al Kholood",
      "odds": 2.25,
-     "p": 0.5099,
+     "p": 0.5208,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30033,20 +30045,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -30057,14 +30069,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -32389,22 +32401,22 @@
  ],
  "stats": {
   "safe": {
-   "played": 2,
+   "played": 3,
    "won": 1,
-   "rate": 50,
-   "legs": 35,
-   "legs_won": 32,
-   "legs_rate": 91,
-   "roi": -23,
-   "pending": 4
+   "rate": 33,
+   "legs": 37,
+   "legs_won": 33,
+   "legs_rate": 89,
+   "roi": -49,
+   "pending": 3
   },
   "semi": {
    "played": 4,
    "won": 0,
    "rate": 0,
-   "legs": 37,
-   "legs_won": 28,
-   "legs_rate": 76,
+   "legs": 39,
+   "legs_won": 29,
+   "legs_rate": 74,
    "roi": -100,
    "pending": 2
   },
@@ -32412,9 +32424,9 @@
    "played": 5,
    "won": 0,
    "rate": 0,
-   "legs": 37,
-   "legs_won": 20,
-   "legs_rate": 54,
+   "legs": 39,
+   "legs_won": 22,
+   "legs_rate": 56,
    "roi": -100,
    "pending": 1
   },
@@ -32440,7 +32452,7 @@
   "events_upcoming": 271,
   "analysed": 269,
   "with_stats": 227,
-  "stats_calls": 118,
+  "stats_calls": 222,
   "stats_errors": 83,
   "settled": 6,
   "last_odds": "2026-12-03T10:32:34.181Z",
