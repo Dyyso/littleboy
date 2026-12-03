@@ -933,7 +933,13 @@
      "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : Gaziantep FK 14/15, Konyaspor 15/15",
      "result": null,
      "score": "",
-     "lg": "tur.1"
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888232",
+      "swap": false,
+      "day": "20261205"
+     }
     }
    ],
    "odds": 2.06,
@@ -1883,7 +1889,13 @@
      "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : Gaziantep FK 14/15, Konyaspor 15/15",
      "result": null,
      "score": "",
-     "lg": "tur.1"
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888232",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288754014728192",
@@ -4580,16 +4592,15 @@
      },
      "kind": "small_cap",
      "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 96 % · cote sous-estimée (Betclic 86 %) · historique compatible : Fulham 15/15, Tottenham Hotspur 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401878749",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "1-1 · 90'+4'"
+     }
     },
     {
      "event_id": "bc-1294357821952000",
@@ -4612,16 +4623,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "proba 91 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "lg": "esp.copa_del_rey",
      "espn": {
       "lg": "esp.copa_del_rey",
       "id": "401936410",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1294409436004352",
@@ -4706,16 +4716,15 @@
      },
      "kind": "small_cap",
      "why": "proba 86 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "ita.coppa_italia",
      "espn": {
       "lg": "ita.coppa_italia",
       "id": "401912261",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "2-1 · 90'+2'"
+     }
     }
    ],
    "odds": 2.3,
@@ -4902,8 +4911,8 @@
      },
      "kind": "small_cap",
      "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 70 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Fulham ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
@@ -4912,8 +4921,7 @@
       "id": "401878749",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "1-1 · 90'+4'"
+     }
     },
     {
      "event_id": "bc-1294357821952000",
@@ -4934,8 +4942,8 @@
      },
      "kind": "other",
      "why": "proba 80 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "Valence ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.copa_del_rey",
@@ -4944,8 +4952,7 @@
       "id": "401936410",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1294409436004352",
@@ -5029,8 +5036,8 @@
      },
      "kind": "other",
      "why": "proba 84 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Sassuolo ne perd pas ou perd de 3 buts ou moins",
      "lg": "ita.coppa_italia",
@@ -5039,8 +5046,7 @@
       "id": "401912261",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "2-1 · 90'+2'"
+     }
     }
    ],
    "odds": 5.21,
@@ -5226,8 +5232,8 @@
      },
      "kind": "small_cap",
      "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 70 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "repris",
      "lg": "eng.1",
      "espn": {
@@ -5235,8 +5241,7 @@
       "id": "401878749",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "1-1 · 90'+4'"
+     }
     },
     {
      "event_id": "bc-1294357821952000",
@@ -5257,8 +5262,8 @@
      },
      "kind": "other",
      "why": "proba 80 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "repris",
      "lg": "esp.copa_del_rey",
      "espn": {
@@ -5266,8 +5271,7 @@
       "id": "401936410",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1294409436004352",
@@ -5349,8 +5353,8 @@
      },
      "kind": "other",
      "why": "proba 63 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "ita.coppa_italia",
@@ -5359,8 +5363,7 @@
       "id": "401912261",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "2-1 · 90'+2'"
+     }
     }
    ],
    "odds": 16.06,
@@ -6226,7 +6229,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T21:51:46.988197+00:00"
+   "created": "2026-12-03T23:29:34.050607+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6934,7 +6937,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T21:51:46.988197+00:00"
+   "created": "2026-12-03T23:29:34.050607+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -7627,7 +7630,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T21:51:46.988197+00:00"
+   "created": "2026-12-03T23:29:34.050607+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7798,7 +7801,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T21:51:46.988197+00:00",
+   "created": "2026-12-03T23:29:34.050607+00:00",
    "single": true
   }
  },
@@ -7864,7 +7867,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T21:51:46.988197+00:00",
+ "last_run": "2026-12-03T23:29:34.050607+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -27626,20 +27629,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -27650,14 +27653,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -29338,72 +29341,6 @@
      },
      "kind": "player",
      "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1269609464365056": {
-   "id": "bc-1269609464365056",
-   "sport": "football",
-   "competition": "Allemagne Coupe",
-   "start": "2026-12-02T17:00:00.000Z",
-   "home": "Kaiserslautern",
-   "away": "Fribourg",
-   "lg": "ger.dfb_pokal",
-   "why": "proba 54 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Fribourg",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fribourg",
-     "odds": 1.76,
-     "p": 0.5384,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1269610369290240": {
-   "id": "bc-1269610369290240",
-   "sport": "football",
-   "competition": "Allemagne Coupe",
-   "start": "2026-12-02T17:00:00.000Z",
-   "home": "Bayer Leverkusen",
-   "away": "RB Leipzig",
-   "lg": "ger.dfb_pokal",
-   "why": "proba 50 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Bayer Leverkusen",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Bayer Leverkusen",
-     "odds": 1.89,
-     "p": 0.5002,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
