@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T23:29:58.732889+00:00",
- "today": "2026-12-02",
+ "generated": "2026-12-03T01:28:41.158446+00:00",
+ "today": "2026-12-03",
  "coupons": [
   {
    "cat": "long",
@@ -622,6 +622,669 @@
    "name": "Long safe"
   },
   {
+   "id": "2026-12-04-shots",
+   "cat": "shot",
+   "date": "2026-12-04",
+   "legs": [
+    {
+     "event_id": "bc-1288062687531008",
+     "sport": "football",
+     "competition": "Italie Serie A",
+     "start": "2026-12-04T19:45:00.000Z",
+     "home": "Bologne",
+     "away": "Roma",
+     "label": "Rod. Mora ou P. Dybala ou D. Malen buteur ou passeur décisif (au moins un)",
+     "market": "Triple chance - Passeur décisif",
+     "sel": "Rod. Mora / P. Dybala / D. Malen",
+     "odds": 1.83,
+     "p": 0.5889,
+     "p_market": 0.506,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Rod. Mora",
+       "P. Dybala",
+       "D. Malen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Roma 2e vs Bologne 9e · forme 15/15 vs 11/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 59 % · cote sous-estimée (Betclic 51 %) · Rodrigo Mora : 5 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 5) · Paulo Dybala : 0 but(s)/passe(s) déc. sur 5 matchs joués (5 derniers : 0) · Donyell Malen : 11 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 9)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "ita.1"
+    },
+    {
+     "event_id": "bc-1288754696302592",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Boulogne",
+     "away": "Pau FC",
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.87,
+     "p": 0.5782,
+     "p_market": 0.4808,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88 · proba 58 % · cote sous-estimée (Betclic 48 %)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288754014728192",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Montpellier",
+     "away": "FC Nantes",
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.9,
+     "p": 0.544,
+     "p_market": 0.479,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "why": "Montpellier 3e vs FC Nantes 12e · forme 9/15 vs 7/15 · écart moyen en défaite 1.33 · proba 54 % · cote sous-estimée (Betclic 48 %)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "fra.2"
+    }
+   ],
+   "status": "pending",
+   "created": "2026-12-03T01:28:41.158446+00:00",
+   "single": true,
+   "name": "Gros coup"
+  },
+  {
+   "cat": "semi",
+   "legs": [
+    {
+     "event_id": "bc-1292554768244736",
+     "sport": "football",
+     "competition": "Turquie Super Lig",
+     "start": "2026-12-04T17:00:00.000Z",
+     "home": "Galatasaray",
+     "away": "Caykur Rizespor",
+     "label": "Caykur Rizespor ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Caykur Rizespor ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.44,
+     "p": 0.8315,
+     "p_market": 0.7223,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 72 %) · historique compatible : Caykur Rizespor 14/15, Galatasaray 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
+     "lg": "tur.1"
+    },
+    {
+     "event_id": "bc-1288177174216704",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Telstar",
+     "away": "Groningen",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.39,
+     "p": 0.765,
+     "p_market": 0.6485,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Groningen 11e vs Telstar 16e · forme 2/15 vs 4/15 · Telstar : 2 défaites de suite · écart moyen en défaite 1.62 · proba 76 % · cote sous-estimée (Betclic 65 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Groningen ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288754014728192",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Montpellier",
+     "away": "FC Nantes",
+     "label": "FC Nantes ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Nantes ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.8925,
+     "p_market": 0.9409,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Montpellier 3e vs FC Nantes 12e · forme 9/15 vs 7/15 · écart moyen en défaite 1.33 · proba 89 % · historique compatible : Nantes 12/13, Montpellier 11/13",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288754565234688",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Dijon FCO",
+     "away": "FC Sochaux",
+     "label": "FC Sochaux ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Sochaux ne perd pas ou perd de 1 but exactement",
+     "odds": 1.28,
+     "p": 0.7581,
+     "p_market": 0.7197,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Dijon FCO 9e vs FC Sochaux 17e · forme 6/15 vs 0/15 · FC Sochaux : 5 défaites de suite · écart moyen en défaite 1.67 · proba 76 % · historique compatible : Sochaux 10/13, Dijon FCO 11/13",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FC Sochaux ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288754696302592",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Boulogne",
+     "away": "Pau FC",
+     "label": "Pau FC ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Pau FC ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9575,
+     "p_market": 0.9265,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88 · proba 96 % · historique compatible : Pau 15/15, Boulogne 12/13",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288754712018944",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "FC Annecy",
+     "away": "Laval MFC",
+     "label": "Laval MFC ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Laval MFC ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.7818,
+     "p_market": 0.7818,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Annecy 8e vs Laval MFC 15e · forme 9/15 vs 9/15 · Laval MFC : 1 défaites de suite · proba 78 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Laval MFC ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288062687531008",
+     "sport": "football",
+     "competition": "Italie Serie A",
+     "start": "2026-12-04T19:45:00.000Z",
+     "home": "Bologne",
+     "away": "Roma",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8302,
+     "p_market": 0.812,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Roma 2e vs Bologne 9e · forme 15/15 vs 11/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 83 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Roma ne perd pas ou perd de 1 but ou moins",
+     "lg": "ita.1"
+    }
+   ],
+   "odds": 3.65,
+   "p": 0.2675,
+   "based_on": "2026-12-04-safe",
+   "id": "2026-12-04-semi",
+   "date": "2026-12-04",
+   "status": "pending",
+   "created": "2026-12-03T01:28:41.158446+00:00",
+   "name": "Semi-safe"
+  },
+  {
+   "cat": "safe",
+   "legs": [
+    {
+     "event_id": "bc-1292554768244736",
+     "sport": "football",
+     "competition": "Turquie Super Lig",
+     "start": "2026-12-04T17:00:00.000Z",
+     "home": "Galatasaray",
+     "away": "Caykur Rizespor",
+     "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Caykur Rizespor ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.16,
+     "p": 0.9028,
+     "p_market": 0.8617,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 90 % · cote sous-estimée (Betclic 86 %) · historique compatible : Caykur Rizespor 15/15, Galatasaray 13/15",
+     "result": null,
+     "score": "",
+     "lg": "tur.1"
+    },
+    {
+     "event_id": "bc-1288177174216704",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Telstar",
+     "away": "Groningen",
+     "label": "Groningen ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Groningen ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9241,
+     "p_market": 0.942,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Groningen 11e vs Telstar 16e · forme 2/15 vs 4/15 · Telstar : 2 défaites de suite · écart moyen en défaite 1.62 · proba 92 % · historique compatible : FC Groningen 13/15, Telstar 14/14",
+     "result": null,
+     "score": "",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288754014728192",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Montpellier",
+     "away": "FC Nantes",
+     "label": "FC Nantes ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Nantes ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.8925,
+     "p_market": 0.9409,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Montpellier 3e vs FC Nantes 12e · forme 9/15 vs 7/15 · écart moyen en défaite 1.33 · proba 89 % · historique compatible : Nantes 12/13, Montpellier 11/13",
+     "result": null,
+     "score": "",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288754565234688",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Dijon FCO",
+     "away": "FC Sochaux",
+     "label": "FC Sochaux ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Sochaux ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.08,
+     "p": 0.92,
+     "p_market": 0.8769,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Dijon FCO 9e vs FC Sochaux 17e · forme 6/15 vs 0/15 · FC Sochaux : 5 défaites de suite · écart moyen en défaite 1.67 · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : Sochaux 12/13, Dijon FCO 13/13",
+     "result": null,
+     "score": "",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288754696302592",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Boulogne",
+     "away": "Pau FC",
+     "label": "Pau FC ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Pau FC ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9575,
+     "p_market": 0.9265,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88 · proba 96 % · historique compatible : Pau 15/15, Boulogne 12/13",
+     "result": null,
+     "score": "",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288754712018944",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "FC Annecy",
+     "away": "Laval MFC",
+     "label": "Laval MFC ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Laval MFC ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.9143,
+     "p_market": 0.9143,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Annecy 8e vs Laval MFC 15e · forme 9/15 vs 9/15 · Laval MFC : 1 défaites de suite · proba 91 %",
+     "result": null,
+     "score": "",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288062687531008",
+     "sport": "football",
+     "competition": "Italie Serie A",
+     "start": "2026-12-04T19:45:00.000Z",
+     "home": "Bologne",
+     "away": "Roma",
+     "label": "Roma ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Roma ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9334,
+     "p_market": 0.9236,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Roma 2e vs Bologne 9e · forme 15/15 vs 11/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 93 % · historique compatible : AS Roma 15/15, Bologna 13/15",
+     "result": null,
+     "score": "",
+     "lg": "ita.1"
+    }
+   ],
+   "odds": 1.42,
+   "p": 0.5598,
+   "id": "2026-12-04-safe",
+   "date": "2026-12-04",
+   "status": "pending",
+   "created": "2026-12-03T01:28:41.158446+00:00",
+   "name": "Safe"
+  },
+  {
+   "cat": "hard",
+   "legs": [
+    {
+     "event_id": "bc-1292554768244736",
+     "sport": "football",
+     "competition": "Turquie Super Lig",
+     "start": "2026-12-04T17:00:00.000Z",
+     "home": "Galatasaray",
+     "away": "Caykur Rizespor",
+     "label": "Caykur Rizespor ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Caykur Rizespor ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.44,
+     "p": 0.8315,
+     "p_market": 0.7223,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 72 %) · historique compatible : Caykur Rizespor 14/15, Galatasaray 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "tur.1"
+    },
+    {
+     "event_id": "bc-1288177174216704",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Telstar",
+     "away": "Groningen",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.39,
+     "p": 0.765,
+     "p_market": 0.6485,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Groningen 11e vs Telstar 16e · forme 2/15 vs 4/15 · Telstar : 2 défaites de suite · écart moyen en défaite 1.62 · proba 76 % · cote sous-estimée (Betclic 65 %)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288754014728192",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Montpellier",
+     "away": "FC Nantes",
+     "label": "Montpellier ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Montpellier ou Nul",
+     "odds": 1.42,
+     "p": 0.731,
+     "p_market": 0.6279,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Montpellier 3e vs FC Nantes 12e · forme 9/15 vs 7/15 · écart moyen en défaite 1.33 · proba 73 % · cote sous-estimée (Betclic 63 %) · historique compatible : Montpellier 10/13, Nantes 9/13",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FC Nantes ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288754565234688",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Dijon FCO",
+     "away": "FC Sochaux",
+     "label": "FC Sochaux ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Sochaux ne perd pas ou perd de 1 but exactement",
+     "odds": 1.28,
+     "p": 0.7581,
+     "p_market": 0.7197,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Dijon FCO 9e vs FC Sochaux 17e · forme 6/15 vs 0/15 · FC Sochaux : 5 défaites de suite · écart moyen en défaite 1.67 · proba 76 % · historique compatible : Sochaux 10/13, Dijon FCO 11/13",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288754696302592",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Boulogne",
+     "away": "Pau FC",
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.68,
+     "p": 0.6524,
+     "p_market": 0.5387,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88 · proba 65 % · cote sous-estimée (Betclic 54 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Pau FC ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288754712018944",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "FC Annecy",
+     "away": "Laval MFC",
+     "label": "Laval MFC ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Laval MFC ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.7818,
+     "p_market": 0.7818,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Annecy 8e vs Laval MFC 15e · forme 9/15 vs 9/15 · Laval MFC : 1 défaites de suite · proba 78 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288062687531008",
+     "sport": "football",
+     "competition": "Italie Serie A",
+     "start": "2026-12-04T19:45:00.000Z",
+     "home": "Bologne",
+     "away": "Roma",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8302,
+     "p_market": 0.812,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Roma 2e vs Bologne 9e · forme 15/15 vs 11/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 83 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ita.1"
+    }
+   ],
+   "odds": 8.37,
+   "p": 0.1493,
+   "based_on": "2026-12-04-semi",
+   "id": "2026-12-04-hard",
+   "date": "2026-12-04",
+   "status": "pending",
+   "created": "2026-12-03T01:28:41.158446+00:00",
+   "name": "Hard"
+  },
+  {
    "cat": "semi",
    "legs": [
     {
@@ -816,7 +1479,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T23:29:58.732889+00:00",
+   "created": "2026-12-03T01:28:41.158446+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1008,7 +1671,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T23:29:58.732889+00:00",
+   "created": "2026-12-03T01:28:41.158446+00:00",
    "name": "Safe"
   },
   {
@@ -1206,7 +1869,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-02T23:29:58.732889+00:00",
+   "created": "2026-12-03T01:28:41.158446+00:00",
    "name": "Hard"
   },
   {
@@ -11480,6 +12143,21 @@
      "cat": "long",
      "date": "2026-12-04",
      "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "Caykur Rizespor ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Caykur Rizespor ne perd pas ou perd de 2 buts ou moins"
     }
    ]
   },
@@ -11764,6 +12442,21 @@
      "cat": "long",
      "date": "2026-12-04",
      "label": "Groningen ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "Groningen ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Plus de 2.5 buts"
     }
    ]
   },
@@ -11942,6 +12635,26 @@
      "cat": "long",
      "date": "2026-12-04",
      "label": "FC Nantes ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "FC Nantes ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "FC Nantes ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Montpellier ou nul (VN)"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-04",
+     "label": "Moins de 2.5 buts"
     }
    ]
   },
@@ -12120,6 +12833,21 @@
      "cat": "long",
      "date": "2026-12-04",
      "label": "FC Sochaux ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "FC Sochaux ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "FC Sochaux ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "FC Sochaux ne perd pas ou perd de 1 but ou moins"
     }
    ]
   },
@@ -12448,6 +13176,26 @@
      "cat": "long",
      "date": "2026-12-04",
      "label": "Pau FC ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "Pau FC ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "Pau FC ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Moins de 2.5 buts"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-04",
+     "label": "Les deux équipes ne marquent pas toutes les deux"
     }
    ]
   },
@@ -12627,6 +13375,21 @@
      "cat": "long",
      "date": "2026-12-04",
      "label": "Laval MFC ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "Laval MFC ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "Laval MFC ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Laval MFC ne perd pas ou perd de 1 but ou moins"
     }
    ]
   },
@@ -13028,6 +13791,26 @@
      "cat": "long",
      "date": "2026-12-04",
      "label": "Roma ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "Roma ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-04",
+     "label": "Rod. Mora ou P. Dybala ou D. Malen buteur ou passeur décisif (au moins un)"
     }
    ]
   },
@@ -18376,7 +19159,7 @@
    "home": "Barcelone",
    "away": "Celta Vigo",
    "lg": "esp.1",
-   "why": "Barcelone 1e vs Celta Vigo 15e · forme 12/15 vs 2/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.43 · 2 confrontations",
+   "why": "Barcelone 1e vs Celta Vigo 15e · forme 15/15 vs 2/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.43 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -18386,7 +19169,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Barcelone",
      "odds": 1.1,
-     "p": 0.7043,
+     "p": 0.7073,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -21379,7 +22162,7 @@
    "home": "Atlético Madrid",
    "away": "Betis",
    "lg": "esp.1",
-   "why": "Atlético Madrid 3e vs Betis 4e · forme 12/15 vs 8/15 · Betis : 1 défaites de suite · écart moyen en défaite 2.5 · 2 confrontations",
+   "why": "Atlético Madrid 3e vs Betis 4e · forme 9/15 vs 8/15 · Betis : 1 défaites de suite · écart moyen en défaite 2.5 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -21389,7 +22172,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Atlético Madrid",
      "odds": 1.58,
-     "p": 0.5399,
+     "p": 0.5129,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -21397,6 +22180,24 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Betis",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Betis",
+     "odds": 4.5,
+     "p": 0.3026,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -24653,7 +25454,7 @@
    "legs_won": 28,
    "legs_rate": 90,
    "roi": -23,
-   "pending": 3
+   "pending": 4
   },
   "semi": {
    "played": 3,
@@ -24663,7 +25464,7 @@
    "legs_won": 25,
    "legs_rate": 76,
    "roi": -100,
-   "pending": 2
+   "pending": 3
   },
   "hard": {
    "played": 4,
@@ -24673,7 +25474,7 @@
    "legs_won": 19,
    "legs_rate": 58,
    "roi": -100,
-   "pending": 1
+   "pending": 2
   },
   "long": {
    "played": 0,
@@ -24689,7 +25490,7 @@
    "played": 8,
    "won": 4,
    "rate": 50,
-   "pending": 0
+   "pending": 3
   }
  },
  "diag": {
@@ -24697,9 +25498,9 @@
   "events_upcoming": 240,
   "analysed": 239,
   "with_stats": 192,
-  "stats_calls": 136,
+  "stats_calls": 265,
   "stats_errors": 76,
-  "settled": 13,
+  "settled": 0,
   "last_odds": "2026-12-02T14:32:02.440Z",
   "skipped": []
  },
