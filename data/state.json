@@ -4719,7 +4719,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:24:49.333887+00:00"
+   "created": "2026-12-03T10:28:28.841258+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -5042,7 +5042,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:24:49.333887+00:00"
+   "created": "2026-12-03T10:28:28.841258+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -5360,7 +5360,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:24:49.333887+00:00"
+   "created": "2026-12-03T10:28:28.841258+00:00"
   },
   "2026-12-02-shots": {
    "id": "2026-12-02-shots",
@@ -5633,6 +5633,31 @@
       "swap": false,
       "day": "20261204"
      }
+    },
+    {
+     "event_id": "bc-1296084003471360",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J12",
+     "start": "2026-12-04T14:30:00.000Z",
+     "home": "US Biskra",
+     "away": "USM Khenchela",
+     "label": "USM Khenchela ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "USM Khenchela ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9315,
+     "p_market": 0.9315,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "US Biskra 16e vs USM Khenchela 15e · forme 4/15 vs 3/15 · proba 93 %",
+     "result": null,
+     "score": "",
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1282239724793856",
@@ -6162,12 +6187,12 @@
      }
     }
    ],
-   "odds": 2.61,
-   "p": 0.1724,
+   "odds": 2.66,
+   "p": 0.1606,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:24:49.333887+00:00"
+   "created": "2026-12-03T10:28:28.841258+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6268,6 +6293,33 @@
       "swap": false,
       "day": "20261204"
      }
+    },
+    {
+     "event_id": "bc-1296084003471360",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J12",
+     "start": "2026-12-04T14:30:00.000Z",
+     "home": "US Biskra",
+     "away": "USM Khenchela",
+     "label": "US Biskra ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "US Biskra ou Nul",
+     "odds": 1.22,
+     "p": 0.7703,
+     "p_market": 0.7703,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "US Biskra 16e vs USM Khenchela 15e · forme 4/15 vs 3/15 · proba 77 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "USM Khenchela ne perd pas ou perd de 2 buts ou moins",
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1282239724793856",
@@ -6816,13 +6868,13 @@
      }
     }
    ],
-   "odds": 49.95,
-   "p": 0.0182,
+   "odds": 60.93,
+   "p": 0.014,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:24:49.333887+00:00"
+   "created": "2026-12-03T10:28:28.841258+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -6919,6 +6971,32 @@
       "swap": false,
       "day": "20261204"
      }
+    },
+    {
+     "event_id": "bc-1296084003471360",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J12",
+     "start": "2026-12-04T14:30:00.000Z",
+     "home": "US Biskra",
+     "away": "USM Khenchela",
+     "label": "US Biskra ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "US Biskra ou Nul",
+     "odds": 1.22,
+     "p": 0.7703,
+     "p_market": 0.7703,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "US Biskra 16e vs USM Khenchela 15e · forme 4/15 vs 3/15 · proba 77 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1282239724793856",
@@ -7458,13 +7536,13 @@
      }
     }
    ],
-   "odds": 594.68,
-   "p": 0.0026,
+   "odds": 725.51,
+   "p": 0.002,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:24:49.333887+00:00"
+   "created": "2026-12-03T10:28:28.841258+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7635,7 +7713,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T10:24:49.333887+00:00",
+   "created": "2026-12-03T10:28:28.841258+00:00",
    "single": true
   }
  },
@@ -7701,7 +7779,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T10:24:49.333887+00:00",
+ "last_run": "2026-12-03T10:28:28.841258+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -26381,7 +26459,7 @@
    "home": "Palmeiras",
    "away": "Deportivo Toluca",
    "lg": null,
-   "why": "proba 51 %",
+   "why": "proba 49 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -26390,8 +26468,8 @@
      "label": "Victoire Palmeiras",
      "market": "Résultat du match (t. rég)",
      "sel": "Palmeiras",
-     "odds": 1.78,
-     "p": 0.5099,
+     "odds": 1.87,
+     "p": 0.4864,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27463,20 +27541,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -27487,14 +27565,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -28421,96 +28499,341 @@
   "bc-1296084003471360": {
    "id": "bc-1296084003471360",
    "sport": "football",
-   "competition": "Algérie Ligue 1",
+   "competition": "Algérie Ligue 1 • J12",
    "start": "2026-12-04T14:30:00.000Z",
    "home": "US Biskra",
    "away": "USM Khenchela",
    "lg": "alg.1",
    "why": "US Biskra 16e vs USM Khenchela 15e · forme 4/15 vs 3/15",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 74,
+   "safe": {
+    "label": "USM Khenchela ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "USM Khenchela ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9315,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire US Biskra",
-     "market": "Résultat du match (t. rég)",
-     "sel": "US Biskra",
-     "odds": 1.91,
-     "p": 0.4685,
+     "label": "USM Khenchela ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "USM Khenchela ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9315,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.1,
+     "p": 0.8516,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 2.92,
-     "p": 0.3038,
+     "label": "USM Khenchela ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "USM Khenchela ne perd pas ou perd de 1 but exactement",
+     "odds": 1.14,
+     "p": 0.7973,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "US Biskra ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "US Biskra ou Nul",
+     "odds": 1.22,
+     "p": 0.7703,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.31,
+     "p": 0.6821,
+     "cond": {
+      "k": "total",
+      "under": 2.5
      },
      "kind": "other",
-     "cats": []
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.44,
+     "p": 0.6112,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.56,
+     "p": 0.5989,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "USM Khenchela ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou USM Khenchela",
+     "odds": 1.57,
+     "p": 0.5513,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   },
   "bc-1296168925544448": {
    "id": "bc-1296168925544448",
    "sport": "football",
-   "competition": "Algérie Ligue 1",
+   "competition": "Algérie Ligue 1 • J12",
    "start": "2026-12-04T16:45:00.000Z",
    "home": "MB Rouissat",
    "away": "Constantine",
    "lg": "alg.1",
    "why": "MB Rouissat 3e vs Constantine 13e · forme 7/15 vs 4/15",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 74,
+   "safe": {
+    "label": "Constantine ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Constantine ne perd pas ou perd de 1 but exactement",
+    "odds": 1.11,
+    "p": 0.8296,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": false
+   },
+   "reason": "Sous le seuil du Safe (83 % < 86 %)",
    "picks": [
     {
-     "label": "Victoire MB Rouissat",
-     "market": "Résultat du match (t. rég)",
-     "sel": "MB Rouissat",
-     "odds": 2.03,
-     "p": 0.4411,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.09,
+     "p": 0.854,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 2.87,
-     "p": 0.3099,
+     "label": "Constantine ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Constantine ne perd pas ou perd de 1 but exactement",
+     "odds": 1.11,
+     "p": 0.8296,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "MB Rouissat ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "MB Rouissat ou Nul",
+     "odds": 1.28,
+     "p": 0.7261,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.31,
+     "p": 0.6767,
+     "cond": {
+      "k": "total",
+      "under": 2.5
      },
      "kind": "other",
-     "cats": []
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.55,
+     "p": 0.6047,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Constantine ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Constantine",
+     "odds": 1.48,
+     "p": 0.6007,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.48,
+     "p": 0.5951,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 2.27,
+     "p": 0.4049,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   },
@@ -28531,8 +28854,8 @@
      "label": "Victoire Setif",
      "market": "Résultat du match (t. rég)",
      "sel": "Setif",
-     "odds": 1.58,
-     "p": 0.5667,
+     "odds": 1.68,
+     "p": 0.5393,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28564,8 +28887,8 @@
      "label": "Victoire Chlef",
      "market": "Résultat du match (t. rég)",
      "sel": "Chlef",
-     "odds": 2.43,
-     "p": 0.3683,
+     "odds": 2.52,
+     "p": 0.3535,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28579,29 +28902,11 @@
      ]
     },
     {
-     "label": "Victoire Olympique Akbou",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Olympique Akbou",
-     "odds": 2.8,
-     "p": 0.3178,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 2.85,
-     "p": 0.3139,
+     "odds": 2.58,
+     "p": 0.3475,
      "cond": {
       "k": "diff",
       "side": "home",
