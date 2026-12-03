@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:56:25.462585+00:00",
+ "generated": "2026-12-03T08:59:58.797860+00:00",
  "today": "2026-12-03",
  "coupons": [
   {
@@ -663,6 +663,38 @@
    "date": "2026-12-04",
    "legs": [
     {
+     "event_id": "bc-1282239724793856",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T15:15:00.000Z",
+     "home": "Al-Ahli",
+     "away": "Al Faisaly FC",
+     "label": "Ivan Toney buteur ou passeur décisif (2 fois ou +)",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
+     "sel": "Ivan Toney – 2 fois ou +",
+     "odds": 2.15,
+     "p": 0.6075,
+     "p_market": 0.4307,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Ivan Toney",
+      "min": 2
+     },
+     "kind": "player",
+     "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 61 % · cote sous-estimée (Betclic 43 %) · Ivan Toney : 16 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 12)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900869",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
      "event_id": "bc-1288062687531008",
      "sport": "football",
      "competition": "Italie Serie A • J14",
@@ -729,44 +761,175 @@
      }
     },
     {
-     "event_id": "bc-1288754014728192",
+     "event_id": "bc-1282239649284096",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
-     "start": "2026-12-04T19:00:00.000Z",
-     "home": "Montpellier",
-     "away": "FC Nantes",
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.9,
-     "p": 0.544,
-     "p_market": 0.479,
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T12:40:00.000Z",
+     "home": "Neom SC",
+     "away": "Al Kholood",
+     "label": "Said Benrahma buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "sel": "Said Benrahma – 1 fois ou +",
+     "odds": 1.85,
+     "p": 0.5559,
+     "p_market": 0.5005,
      "cond": {
-      "k": "total",
-      "under": 2.5
+      "k": "player",
+      "stat": "ga",
+      "player": "Said Benrahma",
+      "min": 1
      },
-     "kind": "other",
-     "why": "Montpellier 3e vs FC Nantes 12e · forme 9/15 vs 7/15 · écart moyen en défaite 1.33 · proba 54 % · cote sous-estimée (Betclic 48 %)",
+     "kind": "player",
+     "why": "Neom SC 6e vs Al Kholood 11e · forme 6/15 vs 3/15 · écart moyen en défaite 2.4 · proba 56 % · cote sous-estimée (Betclic 50 %) · Saïd Benrahma : 4 but(s)/passe(s) déc. sur 5 matchs joués (5 derniers : 4)",
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "fra.2",
+     "lg": "ksa.1",
      "espn": {
-      "lg": "fra.2",
-      "id": "401876676",
+      "lg": "ksa.1",
+      "id": "401900863",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
+     "event_id": "bc-1282239588470788",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T12:55:00.000Z",
+     "home": "Al-Khaleej",
+     "away": "Al-Ittihad",
+     "label": "George Ilenikhena buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "sel": "George Ilenikhena – 1 fois ou +",
+     "odds": 1.85,
+     "p": 0.554,
+     "p_market": 0.5005,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "George Ilenikhena",
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 55 % · cote sous-estimée (Betclic 50 %) · George Ilenikhena : 8 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 5)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900866",
       "swap": false,
       "day": "20261204"
      }
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T08:56:25.462585+00:00",
+   "created": "2026-12-03T08:59:58.797860+00:00",
    "single": true,
    "name": "Gros coup"
   },
   {
    "cat": "semi",
    "legs": [
+    {
+     "event_id": "bc-1282239649284096",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T12:40:00.000Z",
+     "home": "Neom SC",
+     "away": "Al Kholood",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.8224,
+     "p_market": 0.7969,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Neom SC 6e vs Al Kholood 11e · forme 6/15 vs 3/15 · écart moyen en défaite 2.4 · proba 82 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Al Kholood ne perd pas ou perd de 3 buts ou moins",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900863",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
+     "event_id": "bc-1282239588470788",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T12:55:00.000Z",
+     "home": "Al-Khaleej",
+     "away": "Al-Ittihad",
+     "label": "Al-Ittihad ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Al-Ittihad",
+     "odds": 1.21,
+     "p": 0.8469,
+     "p_market": 0.7754,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 78 %) · historique compatible : Al Ittihad 14/15, Al Khaleej 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Al-Ittihad ne perd pas ou perd de 1 but ou moins",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900866",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
+     "event_id": "bc-1282239724793856",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T15:15:00.000Z",
+     "home": "Al-Ahli",
+     "away": "Al Faisaly FC",
+     "label": "Ivan Toney buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
+     "sel": "Ivan Toney – 1 fois ou +",
+     "odds": 1.25,
+     "p": 0.8333,
+     "p_market": 0.7407,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Ivan Toney",
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 83 % · cote sous-estimée (Betclic 74 %) · Ivan Toney : 16 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 12)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Al Faisaly FC ne perd pas ou perd de 4 buts ou moins",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900869",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
     {
      "event_id": "bc-1292554768244736",
      "sport": "football",
@@ -1124,18 +1287,111 @@
      }
     }
    ],
-   "odds": 9.47,
-   "p": 0.1254,
+   "odds": 17.2,
+   "p": 0.0728,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T08:56:25.462585+00:00",
+   "created": "2026-12-03T08:59:58.797860+00:00",
    "name": "Semi-safe"
   },
   {
    "cat": "safe",
    "legs": [
+    {
+     "event_id": "bc-1282239649284096",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T12:40:00.000Z",
+     "home": "Neom SC",
+     "away": "Al Kholood",
+     "label": "Al Kholood ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al Kholood ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9414,
+     "p_market": 0.933,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Neom SC 6e vs Al Kholood 11e · forme 6/15 vs 3/15 · écart moyen en défaite 2.4 · proba 94 % · historique compatible : Al Kholood 14/15, Neom SC 13/13",
+     "result": null,
+     "score": "",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900863",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
+     "event_id": "bc-1282239588470788",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T12:55:00.000Z",
+     "home": "Al-Khaleej",
+     "away": "Al-Ittihad",
+     "label": "Al-Ittihad ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Ittihad ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.9309,
+     "p_market": 0.907,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 93 % · historique compatible : Al Ittihad 15/15, Al Khaleej 13/15",
+     "result": null,
+     "score": "",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900866",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
+     "event_id": "bc-1282239724793856",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T15:15:00.000Z",
+     "home": "Al-Ahli",
+     "away": "Al Faisaly FC",
+     "label": "Al Faisaly FC ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al Faisaly FC ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.04,
+     "p": 0.9239,
+     "p_market": 0.9274,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 92 % · historique compatible : Al Faisaly 13/13, Al Ahli 14/15",
+     "result": null,
+     "score": "",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900869",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
     {
      "event_id": "bc-1292554768244736",
      "sport": "football",
@@ -1478,17 +1734,111 @@
      }
     }
    ],
-   "odds": 1.81,
-   "p": 0.4033,
+   "odds": 2.04,
+   "p": 0.3265,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T08:56:25.462585+00:00",
+   "created": "2026-12-03T08:59:58.797860+00:00",
    "name": "Safe"
   },
   {
    "cat": "hard",
    "legs": [
+    {
+     "event_id": "bc-1282239649284096",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T12:40:00.000Z",
+     "home": "Neom SC",
+     "away": "Al Kholood",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.8224,
+     "p_market": 0.7969,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Neom SC 6e vs Al Kholood 11e · forme 6/15 vs 3/15 · écart moyen en défaite 2.4 · proba 82 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900863",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
+     "event_id": "bc-1282239588470788",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T12:55:00.000Z",
+     "home": "Al-Khaleej",
+     "away": "Al-Ittihad",
+     "label": "Al-Ittihad ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Al-Ittihad",
+     "odds": 1.21,
+     "p": 0.8469,
+     "p_market": 0.7754,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 78 %) · historique compatible : Al Ittihad 14/15, Al Khaleej 12/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900866",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
+     "event_id": "bc-1282239724793856",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T15:15:00.000Z",
+     "home": "Al-Ahli",
+     "away": "Al Faisaly FC",
+     "label": "Ivan Toney buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
+     "sel": "Ivan Toney – 1 fois ou +",
+     "odds": 1.25,
+     "p": 0.8333,
+     "p_market": 0.7407,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Ivan Toney",
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 83 % · cote sous-estimée (Betclic 74 %) · Ivan Toney : 16 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 12)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900869",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
     {
      "event_id": "bc-1292554768244736",
      "sport": "football",
@@ -1840,13 +2190,13 @@
      }
     }
    ],
-   "odds": 40.68,
-   "p": 0.0437,
+   "odds": 73.83,
+   "p": 0.0254,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T08:56:25.462585+00:00",
+   "created": "2026-12-03T08:59:58.797860+00:00",
    "name": "Hard"
   },
   {
@@ -1918,16 +2268,16 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J14",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
      "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Diriyah Club ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.2,
-     "p": 0.8772,
-     "p_market": 0.7975,
+     "odds": 1.19,
+     "p": 0.8769,
+     "p_market": 0.7963,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2038,13 +2388,13 @@
      }
     }
    ],
-   "odds": 3.09,
-   "p": 0.3519,
+   "odds": 3.06,
+   "p": 0.3518,
    "based_on": "2026-12-03-safe",
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T08:56:25.462585+00:00",
+   "created": "2026-12-03T08:59:58.797860+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2115,16 +2465,16 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J14",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
      "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Diriyah Club ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.2,
-     "p": 0.8772,
-     "p_market": 0.7975,
+     "odds": 1.19,
+     "p": 0.8769,
+     "p_market": 0.7963,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2231,12 +2581,12 @@
      }
     }
    ],
-   "odds": 1.93,
-   "p": 0.5907,
+   "odds": 1.91,
+   "p": 0.5905,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T08:56:25.462585+00:00",
+   "created": "2026-12-03T08:59:58.797860+00:00",
    "name": "Safe"
   },
   {
@@ -2306,24 +2656,24 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J14",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
-     "label": "Ollie Watkins buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
-     "sel": "Ollie Watkins – 1 fois ou +",
-     "odds": 1.38,
-     "p": 0.6966,
-     "p_market": 0.671,
+     "label": "Diriyah Club ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Diriyah Club ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.5,
+     "p": 0.7454,
+     "p_market": 0.6281,
      "cond": {
-      "k": "player",
-      "stat": "ga",
-      "player": "Ollie Watkins",
-      "min": 1
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
      },
-     "kind": "player",
-     "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 70 % · Ollie Watkins : 12 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 7)",
+     "kind": "small_cap",
+     "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 75 % · cote sous-estimée (Betclic 63 %) · historique compatible : Al Diriyah 12/13, Al Hilal 11/15",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2426,13 +2776,13 @@
      }
     }
    ],
-   "odds": 6.3,
-   "p": 0.1587,
+   "odds": 6.85,
+   "p": 0.1698,
    "based_on": "2026-12-03-semi",
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T08:56:25.462585+00:00",
+   "created": "2026-12-03T08:59:58.797860+00:00",
    "name": "Hard"
   },
   {
@@ -11226,19 +11576,19 @@
   {
    "id": "bc-1279834545209344",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J14",
    "start": "2026-12-03T17:30:00.000Z",
    "home": "Al-Hilal",
    "away": "Diriyah Club",
    "lg": "ksa.1",
    "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8",
-   "n_markets": 129,
+   "n_markets": 130,
    "safe": {
     "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Diriyah Club ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.2,
-    "p": 0.8772,
+    "odds": 1.19,
+    "p": 0.8769,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -11260,7 +11610,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Diriyah Club ne perd pas ou perd de 4 buts ou -",
      "odds": 1.06,
-     "p": 0.9404,
+     "p": 0.9402,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11299,8 +11649,8 @@
      "label": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Diriyah Club ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.2,
-     "p": 0.8772,
+     "odds": 1.19,
+     "p": 0.8769,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11315,32 +11665,11 @@
      ]
     },
     {
-     "label": "O. Watkins ou G. Martinelli buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "O. Watkins / G. Martinelli",
-     "odds": 1.09,
-     "p": 0.8717,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "O. Watkins",
-       "G. Martinelli"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.08,
-     "p": 0.8702,
+     "p": 0.8722,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -11377,7 +11706,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Al-Hilal ou Nul",
      "odds": 1.05,
-     "p": 0.8621,
+     "p": 0.8618,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11410,6 +11739,27 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "O. Watkins ou N. Al-Habashi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "O. Watkins / N. Al-Habashi",
+     "odds": 1.09,
+     "p": 0.8495,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "O. Watkins",
+       "N. Al-Habashi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
    "in": [
@@ -11426,7 +11776,7 @@
     {
      "cat": "hard",
      "date": "2026-12-03",
-     "label": "Ollie Watkins buteur ou passeur décisif"
+     "label": "Diriyah Club ne perd pas ou perd de 2 buts ou moins"
     }
    ]
   },
@@ -12279,88 +12629,417 @@
   {
    "id": "bc-1282239649284096",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J14",
    "start": "2026-12-04T12:40:00.000Z",
    "home": "Neom SC",
    "away": "Al Kholood",
    "lg": "ksa.1",
    "why": "Neom SC 6e vs Al Kholood 11e · forme 6/15 vs 3/15 · écart moyen en défaite 2.4",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 85,
+   "safe": {
+    "label": "Al Kholood ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Al Kholood ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.03,
+    "p": 0.9414,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Neom SC",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Neom SC",
-     "odds": 1.59,
-     "p": 0.5266,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9473,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Al Kholood",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al Kholood",
-     "odds": 4.95,
-     "p": 0.3084,
+     "label": "Al Kholood ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al Kholood ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9414,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -3,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Al Kholood ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al Kholood ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.14,
+     "p": 0.8292,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.8224,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "S. Benrahma ou A. Lacazette buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Benrahma / A. Lacazette",
+     "odds": 1.21,
+     "p": 0.7973,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Benrahma",
+       "A. Lacazette"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Lacazette ou A. Al-Othman buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Lacazette / A. Al-Othman",
+     "odds": 1.27,
+     "p": 0.7291,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Lacazette",
+       "A. Al-Othman"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Masouras ou S. Benrahma buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Masouras / S. Benrahma",
+     "odds": 1.28,
+     "p": 0.7284,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Masouras",
+       "S. Benrahma"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Masouras ou A. Lacazette buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Masouras / A. Lacazette",
+     "odds": 1.23,
+     "p": 0.7103,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Masouras",
+       "A. Lacazette"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "Al Kholood ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-04",
+     "label": "Said Benrahma buteur ou passeur décisif"
+    }
+   ]
   },
   {
    "id": "bc-1282239588470788",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J14",
    "start": "2026-12-04T12:55:00.000Z",
    "home": "Al-Khaleej",
    "away": "Al-Ittihad",
    "lg": "ksa.1",
    "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 27,
+   "safe": {
+    "label": "Al-Ittihad ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Al-Ittihad ne perd pas ou perd de 1 but exactement",
+    "odds": 1.05,
+    "p": 0.9309,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Al-Ittihad",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al-Ittihad",
-     "odds": 1.71,
-     "p": 0.5695,
+     "label": "Al-Ittihad ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Ittihad ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.9309,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Al-Ittihad ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Al-Ittihad",
+     "odds": 1.21,
+     "p": 0.8469,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.14,
+     "p": 0.8098,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. En-Nesyri ou G. Ilenikhena buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. En-Nesyri / G. Ilenikhena",
+     "odds": 1.21,
+     "p": 0.7934,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. En-Nesyri",
+       "G. Ilenikhena"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Bergwijn ou G. Ilenikhena buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Bergwijn / G. Ilenikhena",
+     "odds": 1.26,
+     "p": 0.751,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Bergwijn",
+       "G. Ilenikhena"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. En-Nesyri ou H. Aouar buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. En-Nesyri / H. Aouar",
+     "odds": 1.26,
+     "p": 0.7436,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. En-Nesyri",
+       "H. Aouar"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. En-Nesyri ou S. Bergwijn buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. En-Nesyri / S. Bergwijn",
+     "odds": 1.23,
+     "p": 0.7412,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. En-Nesyri",
+       "S. Bergwijn"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. En-Nesyri ou J. King marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "Y. En-Nesyri / J. King",
+     "odds": 1.45,
+     "p": 0.6858,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Y. En-Nesyri",
+       "J. King"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "Al-Ittihad ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "Al-Ittihad ou nul (VN)"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Al-Ittihad ou nul (VN)"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-04",
+     "label": "George Ilenikhena buteur ou passeur décisif"
+    }
+   ]
   },
   {
    "id": "bc-1296084003471360",
@@ -12414,36 +13093,217 @@
   {
    "id": "bc-1282239724793856",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J14",
    "start": "2026-12-04T15:15:00.000Z",
    "home": "Al-Ahli",
    "away": "Al Faisaly FC",
    "lg": "ksa.1",
    "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "Al Faisaly FC ne perd pas ou perd de 4 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Al Faisaly FC ne perd pas ou perd de 4 buts ou -",
+    "odds": 1.04,
+    "p": 0.9239,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -4,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Al-Ahli",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al-Ahli",
-     "odds": 1.25,
-     "p": 0.6499,
+     "label": "Al Faisaly FC ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al Faisaly FC ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.04,
+     "p": 0.9239,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -4,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
      "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Trincao ou I. Toney buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Trincao / I. Toney",
+     "odds": 1.06,
+     "p": 0.9193,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Trincao",
+       "I. Toney"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.1,
+     "p": 0.9147,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Toney ou E. Spertsyan buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Toney / E. Spertsyan",
+     "odds": 1.07,
+     "p": 0.9145,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Toney",
+       "E. Spertsyan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Toney ou F. Al-Buraikan buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Toney / F. Al-Buraikan",
+     "odds": 1.07,
+     "p": 0.8654,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Toney",
+       "F. Al-Buraikan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Toney ou A. Hadji Radif buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Toney / A. Hadji Radif",
+     "odds": 1.08,
+     "p": 0.8573,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Toney",
+       "A. Hadji Radif"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Trincao ou I. Toney marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "F. Trincao / I. Toney",
+     "odds": 1.21,
+     "p": 0.8394,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "F. Trincao",
+       "I. Toney"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Al Faisaly FC ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al Faisaly FC ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.14,
+     "p": 0.8362,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "Al Faisaly FC ne perd pas ou perd de 4 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "Ivan Toney buteur ou passeur décisif"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Ivan Toney buteur ou passeur décisif"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-04",
+     "label": "Ivan Toney buteur ou passeur décisif (2 fois ou +)"
+    }
+   ]
   },
   {
    "id": "bc-1296168925544448",
@@ -13214,11 +14074,6 @@
      "cat": "hard",
      "date": "2026-12-04",
      "label": "Montpellier ou nul (VN)"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-04",
-     "label": "Moins de 2.5 buts"
     }
    ]
   },
@@ -25605,20 +26460,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 2.97,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.02,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -25629,14 +26484,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.02,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 2.97,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -27440,7 +28295,7 @@
    "played": 8,
    "won": 4,
    "rate": 50,
-   "pending": 3
+   "pending": 5
   }
  },
  "diag": {
@@ -27448,10 +28303,10 @@
   "events_upcoming": 257,
   "analysed": 256,
   "with_stats": 209,
-  "stats_calls": 87,
+  "stats_calls": 117,
   "stats_errors": 76,
   "settled": 0,
-  "last_odds": "2026-12-03T08:56:08.010Z",
+  "last_odds": "2026-12-03T08:59:48.255Z",
   "skipped": []
  },
  "log": [
