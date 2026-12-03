@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:52:27.963406+00:00",
+ "generated": "2026-12-03T08:56:25.462585+00:00",
  "today": "2026-12-03",
  "coupons": [
   {
@@ -760,7 +760,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T08:52:27.963406+00:00",
+   "created": "2026-12-03T08:56:25.462585+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1130,7 +1130,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T08:52:27.963406+00:00",
+   "created": "2026-12-03T08:56:25.462585+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1483,7 +1483,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T08:52:27.963406+00:00",
+   "created": "2026-12-03T08:56:25.462585+00:00",
    "name": "Safe"
   },
   {
@@ -1846,7 +1846,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T08:52:27.963406+00:00",
+   "created": "2026-12-03T08:56:25.462585+00:00",
    "name": "Hard"
   },
   {
@@ -1863,8 +1863,8 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8505,
-     "p_market": 0.8263,
+     "p": 0.8549,
+     "p_market": 0.8343,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -1893,9 +1893,9 @@
      "label": "Abha ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Abha ne perd pas ou perd de 1 but exactement",
-     "odds": 1.33,
-     "p": 0.8747,
-     "p_market": 0.697,
+     "odds": 1.3,
+     "p": 0.878,
+     "p_market": 0.7133,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -1903,7 +1903,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Al-Taawoun 17e vs Abha 18e · forme 2/15 vs 1/15 · Abha : 1 défaites de suite · écart moyen en défaite 1.44 · proba 87 % · cote sous-estimée (Betclic 70 %) · historique compatible : Abha 10/12, Al Taawoun 15/15",
+     "why": "Al-Taawoun 17e vs Abha 18e · forme 2/15 vs 1/15 · Abha : 1 défaites de suite · écart moyen en défaite 1.44 · proba 88 % · cote sous-estimée (Betclic 71 %) · historique compatible : Abha 10/12, Al Taawoun 15/15",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -1918,7 +1918,7 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
@@ -2038,13 +2038,13 @@
      }
     }
    ],
-   "odds": 3.16,
-   "p": 0.3488,
+   "odds": 3.09,
+   "p": 0.3519,
    "based_on": "2026-12-03-safe",
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T08:52:27.963406+00:00",
+   "created": "2026-12-03T08:56:25.462585+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2061,8 +2061,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al Ettifaq ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9533,
-     "p_market": 0.9464,
+     "p": 0.9537,
+     "p_market": 0.9485,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2091,9 +2091,9 @@
      "label": "Abha ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Abha ne perd pas ou perd de 1 but exactement",
-     "odds": 1.33,
-     "p": 0.8747,
-     "p_market": 0.697,
+     "odds": 1.3,
+     "p": 0.878,
+     "p_market": 0.7133,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2101,7 +2101,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Al-Taawoun 17e vs Abha 18e · forme 2/15 vs 1/15 · Abha : 1 défaites de suite · écart moyen en défaite 1.44 · proba 87 % · cote sous-estimée (Betclic 70 %) · historique compatible : Abha 10/12, Al Taawoun 15/15",
+     "why": "Al-Taawoun 17e vs Abha 18e · forme 2/15 vs 1/15 · Abha : 1 défaites de suite · écart moyen en défaite 1.44 · proba 88 % · cote sous-estimée (Betclic 71 %) · historique compatible : Abha 10/12, Al Taawoun 15/15",
      "result": null,
      "score": "",
      "lg": "ksa.1",
@@ -2115,7 +2115,7 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
@@ -2231,12 +2231,12 @@
      }
     }
    ],
-   "odds": 1.97,
-   "p": 0.5883,
+   "odds": 1.93,
+   "p": 0.5907,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T08:52:27.963406+00:00",
+   "created": "2026-12-03T08:56:25.462585+00:00",
    "name": "Safe"
   },
   {
@@ -2253,8 +2253,8 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8505,
-     "p_market": 0.8263,
+     "p": 0.8549,
+     "p_market": 0.8343,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -2279,20 +2279,18 @@
      "start": "2026-12-03T14:45:00.000Z",
      "home": "Al-Taawoun",
      "away": "Abha",
-     "label": "Abha ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Abha",
-     "odds": 1.98,
-     "p": 0.6026,
-     "p_market": 0.4615,
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.87,
+     "p": 0.6304,
+     "p_market": 0.4936,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
+      "k": "total",
+      "under": 2.5
      },
-     "kind": "small_bet",
-     "why": "Al-Taawoun 17e vs Abha 18e · forme 2/15 vs 1/15 · Abha : 1 défaites de suite · écart moyen en défaite 1.44 · proba 60 % · cote sous-estimée (Betclic 46 %) · historique compatible : Abha 3/12, Al Taawoun 14/15",
+     "kind": "other",
+     "why": "Al-Taawoun 17e vs Abha 18e · forme 2/15 vs 1/15 · Abha : 1 défaites de suite · écart moyen en défaite 1.44 · proba 63 % · cote sous-estimée (Betclic 49 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2308,7 +2306,7 @@
     {
      "event_id": "bc-1279834545209344",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-03T17:30:00.000Z",
      "home": "Al-Hilal",
      "away": "Diriyah Club",
@@ -2428,13 +2426,13 @@
      }
     }
    ],
-   "odds": 6.67,
-   "p": 0.1509,
+   "odds": 6.3,
+   "p": 0.1587,
    "based_on": "2026-12-03-semi",
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T08:52:27.963406+00:00",
+   "created": "2026-12-03T08:56:25.462585+00:00",
    "name": "Hard"
   },
   {
@@ -10829,13 +10827,13 @@
    "away": "Al Ettifaq",
    "lg": "ksa.1",
    "why": "Al-Shabab 8e vs Al Ettifaq 7e · forme 13/15 vs 7/15 · Al Ettifaq : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations",
-   "n_markets": 131,
+   "n_markets": 132,
    "safe": {
     "label": "Al Ettifaq ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Al Ettifaq ne perd pas ou perd de 3 buts ou -",
     "odds": 1.02,
-    "p": 0.9533,
+    "p": 0.9537,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -10857,7 +10855,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9559,
+     "p": 0.9573,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -10873,7 +10871,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al Ettifaq ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9533,
+     "p": 0.9537,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -10888,11 +10886,27 @@
      ]
     },
     {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8549,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Al Ettifaq ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al Ettifaq ne perd pas ou perd de 2 buts ou -",
      "odds": 1.1,
-     "p": 0.8538,
+     "p": 0.8547,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -10902,22 +10916,6 @@
      "kind": "small_cap",
      "cats": [
       "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.8505,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
       "semi",
       "hard"
      ]
@@ -11031,13 +11029,13 @@
    "away": "Abha",
    "lg": "ksa.1",
    "why": "Al-Taawoun 17e vs Abha 18e · forme 2/15 vs 1/15 · Abha : 1 défaites de suite · écart moyen en défaite 1.44",
-   "n_markets": 131,
+   "n_markets": 132,
    "safe": {
     "label": "Abha ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Abha ne perd pas ou perd de 1 but exactement",
-    "odds": 1.33,
-    "p": 0.8747,
+    "odds": 1.3,
+    "p": 0.878,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -11055,30 +11053,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Abha ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Abha ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9657,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Abha ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Abha ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.09,
-     "p": 0.9454,
+     "odds": 1.08,
+     "p": 0.9473,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11096,8 +11075,8 @@
      "label": "Abha ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Abha ne perd pas ou perd de 1 but exactement",
-     "odds": 1.33,
-     "p": 0.8747,
+     "odds": 1.3,
+     "p": 0.878,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11115,7 +11094,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
+     "odds": 1.04,
      "p": 0.8574,
      "cond": {
       "k": "total",
@@ -11131,8 +11110,8 @@
      "label": "A. Hamdallah ou Saif Rajab buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Hamdallah / Saif Rajab",
-     "odds": 1.29,
-     "p": 0.7178,
+     "odds": 1.27,
+     "p": 0.7291,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -11148,11 +11127,31 @@
      ]
     },
     {
+     "label": "A. Hamdallah ou P. Samb buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Hamdallah / P. Samb",
+     "odds": 1.32,
+     "p": 0.7015,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Hamdallah",
+       "P. Samb"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Al-Taawoun ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Al-Taawoun ou Nul",
-     "odds": 1.18,
-     "p": 0.6994,
+     "odds": 1.21,
+     "p": 0.6964,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11166,9 +11165,9 @@
      ]
     },
     {
-     "label": "A. Hamdallah ou M.Petkov buteur ou passeur décisif (au moins un)",
+     "label": "A. Hamdallah ou M. Al-Kuwaykibi buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Hamdallah / M.Petkov",
+     "sel": "A. Hamdallah / M. Al-Kuwaykibi",
      "odds": 1.33,
      "p": 0.6962,
      "cond": {
@@ -11176,7 +11175,7 @@
       "stat": "ga",
       "players": [
        "A. Hamdallah",
-       "M.Petkov"
+       "M. Al-Kuwaykibi"
       ],
       "min": 1
      },
@@ -11186,17 +11185,17 @@
      ]
     },
     {
-     "label": "A. Hamdallah ou P. Samb buteur ou passeur décisif (au moins un)",
+     "label": "Saif Rajab ou Y. El Bahraoui buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Hamdallah / P. Samb",
-     "odds": 1.33,
-     "p": 0.6962,
+     "sel": "Saif Rajab / Y. El Bahraoui",
+     "odds": 1.38,
+     "p": 0.671,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "A. Hamdallah",
-       "P. Samb"
+       "Saif Rajab",
+       "Y. El Bahraoui"
       ],
       "min": 1
      },
@@ -11220,14 +11219,14 @@
     {
      "cat": "hard",
      "date": "2026-12-03",
-     "label": "Abha ou nul (VN)"
+     "label": "Moins de 2.5 buts"
     }
    ]
   },
   {
    "id": "bc-1279834545209344",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J14",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-03T17:30:00.000Z",
    "home": "Al-Hilal",
    "away": "Diriyah Club",
@@ -12294,8 +12293,8 @@
      "label": "Victoire Neom SC",
      "market": "Résultat du match (t. rég)",
      "sel": "Neom SC",
-     "odds": 1.6,
-     "p": 0.5232,
+     "odds": 1.59,
+     "p": 0.5266,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -12312,8 +12311,8 @@
      "label": "Victoire Al Kholood",
      "market": "Résultat du match (t. rég)",
      "sel": "Al Kholood",
-     "odds": 4.6,
-     "p": 0.3106,
+     "odds": 4.95,
+     "p": 0.3084,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -12346,7 +12345,7 @@
      "label": "Victoire Al-Ittihad",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Ittihad",
-     "odds": 1.68,
+     "odds": 1.71,
      "p": 0.5695,
      "cond": {
       "k": "diff",
@@ -12429,8 +12428,8 @@
      "label": "Victoire Al-Ahli",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Ahli",
-     "odds": 1.24,
-     "p": 0.6478,
+     "odds": 1.25,
+     "p": 0.6499,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -12743,7 +12742,7 @@
      "label": "Victoire Al-Qadisiyah",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Qadisiyah",
-     "odds": 2.55,
+     "odds": 2.58,
      "p": 0.4418,
      "cond": {
       "k": "diff",
@@ -12761,7 +12760,7 @@
      "label": "Victoire Al-Nassr",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Nassr",
-     "odds": 2.27,
+     "odds": 2.32,
      "p": 0.4347,
      "cond": {
       "k": "diff",
@@ -27449,10 +27448,10 @@
   "events_upcoming": 257,
   "analysed": 256,
   "with_stats": 209,
-  "stats_calls": 129,
+  "stats_calls": 87,
   "stats_errors": 76,
   "settled": 0,
-  "last_odds": "2026-12-03T08:52:15.808Z",
+  "last_odds": "2026-12-03T08:56:08.010Z",
   "skipped": []
  },
  "log": [
