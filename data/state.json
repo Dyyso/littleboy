@@ -4569,8 +4569,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Fulham ne perd pas ou perd de 2 buts ou -",
      "odds": 1.1,
-     "p": 0.9628,
-     "p_market": 0.8605,
+     "p": 0.9633,
+     "p_market": 0.8638,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -4715,11 +4715,11 @@
     }
    ],
    "odds": 2.26,
-   "p": 0.4151,
+   "p": 0.4153,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:31:34.740444+00:00"
+   "created": "2026-12-03T09:32:58.414251+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -4887,8 +4887,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Fulham ne perd pas ou perd de 1 but exactement",
      "odds": 1.34,
-     "p": 0.7547,
-     "p_market": 0.6925,
+     "p": 0.7552,
+     "p_market": 0.6955,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -4896,7 +4896,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 69 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
+     "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 70 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -5037,12 +5037,12 @@
     }
    ],
    "odds": 4.8,
-   "p": 0.186,
+   "p": 0.1862,
    "based_on": "2026-12-03-safe",
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:31:34.740444+00:00"
+   "created": "2026-12-03T09:32:58.414251+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -5208,8 +5208,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Fulham ne perd pas ou perd de 1 but exactement",
      "odds": 1.34,
-     "p": 0.7547,
-     "p_market": 0.6925,
+     "p": 0.7552,
+     "p_market": 0.6955,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -5217,7 +5217,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 69 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
+     "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 70 %) · historique compatible : Fulham 13/15, Tottenham Hotspur 10/15",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -5360,7 +5360,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:31:34.740444+00:00"
+   "created": "2026-12-03T09:32:58.414251+00:00"
   },
   "2026-12-02-shots": {
    "id": "2026-12-02-shots",
@@ -6012,7 +6012,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:31:34.740444+00:00"
+   "created": "2026-12-03T09:32:58.414251+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6510,7 +6510,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:31:34.740444+00:00"
+   "created": "2026-12-03T09:32:58.414251+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -6997,7 +6997,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:31:34.740444+00:00"
+   "created": "2026-12-03T09:32:58.414251+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7168,7 +7168,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T09:31:34.740444+00:00",
+   "created": "2026-12-03T09:32:58.414251+00:00",
    "single": true
   }
  },
@@ -7234,7 +7234,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T09:31:34.740444+00:00",
+ "last_run": "2026-12-03T09:32:58.414251+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -8325,13 +8325,13 @@
    "away": "Fulham",
    "lg": "eng.1",
    "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations",
-   "n_markets": 107,
+   "n_markets": 109,
    "safe": {
     "label": "Fulham ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Fulham ne perd pas ou perd de 2 buts ou -",
     "odds": 1.1,
-    "p": 0.9628,
+    "p": 0.9633,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -8353,7 +8353,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Fulham ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9872,
+     "p": 0.9875,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8372,7 +8372,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Fulham ne perd pas ou perd de 2 buts ou -",
      "odds": 1.1,
-     "p": 0.9628,
+     "p": 0.9633,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8391,7 +8391,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.8949,
+     "p": 0.8921,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -8407,7 +8407,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Fulham ne perd pas ou perd de 1 but exactement",
      "odds": 1.34,
-     "p": 0.7547,
+     "p": 0.7552,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8425,7 +8425,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Tottenham ou Nul",
      "odds": 1.18,
-     "p": 0.7082,
+     "p": 0.709,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -8442,8 +8442,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.6974,
+     "odds": 1.25,
+     "p": 0.6899,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -8451,26 +8451,6 @@
      "kind": "other",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Solanke ou J. Maddison buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Solanke / J. Maddison",
-     "odds": 1.41,
-     "p": 0.5979,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Solanke",
-       "J. Maddison"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -8486,6 +8466,26 @@
       "players": [
        "Tête",
        "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Solanke ou J. Maddison buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Solanke / J. Maddison",
+     "odds": 1.43,
+     "p": 0.5924,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Solanke",
+       "J. Maddison"
       ],
       "min": 1
      },
@@ -8855,8 +8855,8 @@
      "label": "Victoire Liverpool",
      "market": "Résultat du match (t. rég)",
      "sel": "Liverpool",
-     "odds": 2.03,
-     "p": 0.4445,
+     "odds": 1.97,
+     "p": 0.4468,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8874,7 +8874,7 @@
      "market": "Chelsea - Liverpool",
      "sel": "Liverpool",
      "odds": 1.96,
-     "p": 0.4445,
+     "p": 0.4468,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -8891,8 +8891,8 @@
      "label": "Victoire Chelsea",
      "market": "Résultat du match (t. rég)",
      "sel": "Chelsea",
-     "odds": 2.98,
-     "p": 0.3413,
+     "odds": 3.15,
+     "p": 0.3388,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -8910,7 +8910,7 @@
      "market": "Chelsea - Liverpool",
      "sel": "Chelsea",
      "odds": 3.13,
-     "p": 0.3413,
+     "p": 0.3388,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -8942,8 +8942,8 @@
      "label": "Victoire Bournemouth",
      "market": "Résultat du match (t. rég)",
      "sel": "Bournemouth",
-     "odds": 1.35,
-     "p": 0.4365,
+     "odds": 1.34,
+     "p": 0.4374,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -8961,7 +8961,7 @@
      "market": "Bournemouth - Hull",
      "sel": "Bournemouth",
      "odds": 1.36,
-     "p": 0.4365,
+     "p": 0.4374,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -8978,8 +8978,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 4.75,
-     "p": 0.3131,
+     "odds": 4.8,
+     "p": 0.3129,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -8994,7 +8994,7 @@
      "market": "Bournemouth - Hull",
      "sel": "Nul",
      "odds": 4.5,
-     "p": 0.3131,
+     "p": 0.3129,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9023,8 +9023,8 @@
      "label": "Victoire Aston Villa",
      "market": "Résultat du match (t. rég)",
      "sel": "Aston Villa",
-     "odds": 1.56,
-     "p": 0.5421,
+     "odds": 1.62,
+     "p": 0.5381,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9042,7 +9042,7 @@
      "market": "Aston Villa - Crystal Palace",
      "sel": "Aston Villa",
      "odds": 1.55,
-     "p": 0.5421,
+     "p": 0.5381,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9074,8 +9074,8 @@
      "label": "Victoire Leeds",
      "market": "Résultat du match (t. rég)",
      "sel": "Leeds",
-     "odds": 1.42,
-     "p": 0.5609,
+     "odds": 1.41,
+     "p": 0.5622,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9093,7 +9093,7 @@
      "market": "Leeds - Ipswich",
      "sel": "Leeds",
      "odds": 1.4,
-     "p": 0.5609,
+     "p": 0.5622,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9125,8 +9125,8 @@
      "label": "Victoire Manchester United",
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester United",
-     "odds": 1.41,
-     "p": 0.4095,
+     "odds": 1.43,
+     "p": 0.4071,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9144,7 +9144,7 @@
      "market": "Manchester United - Coventry",
      "sel": "Manchester United",
      "odds": 1.55,
-     "p": 0.4095,
+     "p": 0.4071,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9176,8 +9176,8 @@
      "label": "Victoire Arsenal",
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
-     "odds": 1.98,
-     "p": 0.5383,
+     "odds": 1.96,
+     "p": 0.54,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9195,7 +9195,7 @@
      "market": "Tottenham - Arsenal",
      "sel": "Arsenal",
      "odds": 1.74,
-     "p": 0.5383,
+     "p": 0.54,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9227,8 +9227,8 @@
      "label": "Victoire Manchester City",
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester City",
-     "odds": 1.87,
-     "p": 0.4065,
+     "odds": 1.93,
+     "p": 0.4041,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9246,7 +9246,7 @@
      "market": "Brentford - Manchester City",
      "sel": "Manchester City",
      "odds": 2.08,
-     "p": 0.4065,
+     "p": 0.4041,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9263,8 +9263,8 @@
      "label": "Victoire Brentford",
      "market": "Résultat du match (t. rég)",
      "sel": "Brentford",
-     "odds": 3.35,
-     "p": 0.3153,
+     "odds": 3.2,
+     "p": 0.3176,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9282,7 +9282,7 @@
      "market": "Brentford - Manchester City",
      "sel": "Brentford",
      "odds": 2.88,
-     "p": 0.3153,
+     "p": 0.3176,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9315,7 +9315,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Brighton",
      "odds": 2.33,
-     "p": 0.4987,
+     "p": 0.4983,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9333,7 +9333,7 @@
      "market": "Nottingham Forest - Brighton",
      "sel": "Brighton",
      "odds": 2.35,
-     "p": 0.4987,
+     "p": 0.4983,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9365,8 +9365,8 @@
      "label": "Victoire Newcastle",
      "market": "Résultat du match (t. rég)",
      "sel": "Newcastle",
-     "odds": 1.73,
-     "p": 0.5031,
+     "odds": 1.68,
+     "p": 0.5067,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9384,7 +9384,7 @@
      "market": "Newcastle - Sunderland",
      "sel": "Newcastle",
      "odds": 1.93,
-     "p": 0.5031,
+     "p": 0.5067,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9416,8 +9416,8 @@
      "label": "Victoire Everton",
      "market": "Résultat du match (t. rég)",
      "sel": "Everton",
-     "odds": 2.23,
-     "p": 0.4295,
+     "odds": 2.25,
+     "p": 0.4284,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9435,7 +9435,7 @@
      "market": "Everton - Fulham",
      "sel": "Everton",
      "odds": 2.15,
-     "p": 0.4295,
+     "p": 0.4284,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9452,8 +9452,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.28,
-     "p": 0.3206,
+     "odds": 3.23,
+     "p": 0.3214,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -9468,7 +9468,7 @@
      "market": "Everton - Fulham",
      "sel": "Nul",
      "odds": 3.3,
-     "p": 0.3206,
+     "p": 0.3214,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26256,20 +26256,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.02,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 2.97,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -26280,14 +26280,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 2.97,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.02,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -28641,6 +28641,189 @@
      "sel": "Daegu",
      "odds": 2.65,
      "p": 0.3483,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294253580914688": {
+   "id": "bc-1294253580914688",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-12T15:00:00.000Z",
+   "home": "Ipswich",
+   "away": "Newcastle",
+   "lg": "eng.1",
+   "why": "Newcastle 9e vs Ipswich 16e · forme 8/15 vs 2/15 · Ipswich : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Newcastle",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Newcastle",
+     "odds": 2.08,
+     "p": 0.4755,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294253593485320": {
+   "id": "bc-1294253593485320",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-12T15:00:00.000Z",
+   "home": "Fulham",
+   "away": "Brentford",
+   "lg": "eng.1",
+   "why": "Brentford 6e vs Fulham 17e · forme 10/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Brentford",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Brentford",
+     "odds": 2.48,
+     "p": 0.4095,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.37,
+     "p": 0.3568,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294255129661440": {
+   "id": "bc-1294255129661440",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-12T15:00:00.000Z",
+   "home": "Liverpool",
+   "away": "Leeds",
+   "lg": "eng.1",
+   "why": "Liverpool 3e vs Leeds 7e · forme 10/15 vs 9/15 · Leeds : 1 défaites de suite · écart moyen en défaite 1.67",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Liverpool",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Liverpool",
+     "odds": 1.61,
+     "p": 0.4042,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.7,
+     "p": 0.3301,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ]
+  },
+  "bc-1294255255490560": {
+   "id": "bc-1294255255490560",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-12T17:30:00.000Z",
+   "home": "Manchester City",
+   "away": "Chelsea",
+   "lg": "eng.1",
+   "why": "Manchester City 2e vs Chelsea 8e · forme 5/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Manchester City",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Manchester City",
+     "odds": 1.44,
+     "p": 0.5707,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Chelsea",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Chelsea",
+     "odds": 4.95,
+     "p": 0.301,
      "cond": {
       "k": "diff",
       "side": "away",
