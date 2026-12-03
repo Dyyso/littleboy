@@ -4492,16 +4492,15 @@
      },
      "kind": "small_cap",
      "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 88 % · cote sous-estimée (Betclic 80 %) · historique compatible : Al Diriyah 13/13, Al Hilal 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-0",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900867",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-0 · 33'"
+     }
     },
     {
      "event_id": "bc-1294472442834944",
@@ -4524,16 +4523,15 @@
      },
      "kind": "vn",
      "why": "proba 91 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-8",
      "lg": "esp.copa_del_rey",
      "espn": {
       "lg": "esp.copa_del_rey",
       "id": "401936409",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-1 · 5'"
+     }
     },
     {
      "event_id": "bc-1294358480453632",
@@ -4810,8 +4808,8 @@
      },
      "kind": "small_cap",
      "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 88 % · cote sous-estimée (Betclic 80 %) · historique compatible : Al Diriyah 13/13, Al Hilal 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-0",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -4819,8 +4817,7 @@
       "id": "401900867",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-0 · 33'"
+     }
     },
     {
      "event_id": "bc-1294472442834944",
@@ -4843,8 +4840,8 @@
      },
      "kind": "vn",
      "why": "proba 91 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-8",
      "evo": "repris",
      "lg": "esp.copa_del_rey",
      "espn": {
@@ -4852,8 +4849,7 @@
       "id": "401936409",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-1 · 5'"
+     }
     },
     {
      "event_id": "bc-1294358480453632",
@@ -5132,8 +5128,8 @@
      },
      "kind": "small_cap",
      "why": "Al-Hilal 1e vs Diriyah Club 9e · forme 15/15 vs 5/15 · écart moyen en défaite 1.8 · proba 75 % · cote sous-estimée (Betclic 63 %) · historique compatible : Al Diriyah 12/13, Al Hilal 11/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-0",
      "evo": "modifié",
      "prev": "Diriyah Club ne perd pas ou perd de 3 buts ou moins",
      "lg": "ksa.1",
@@ -5142,8 +5138,7 @@
       "id": "401900867",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-0 · 33'"
+     }
     },
     {
      "event_id": "bc-1294472442834944",
@@ -5166,8 +5161,8 @@
      },
      "kind": "vn",
      "why": "proba 91 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-8",
      "evo": "repris",
      "lg": "esp.copa_del_rey",
      "espn": {
@@ -5175,8 +5170,7 @@
       "id": "401936409",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-1 · 5'"
+     }
     },
     {
      "event_id": "bc-1294358480453632",
@@ -6220,7 +6214,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T18:03:26.174384+00:00"
+   "created": "2026-12-03T20:00:03.073331+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6928,7 +6922,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T18:03:26.174384+00:00"
+   "created": "2026-12-03T20:00:03.073331+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -7621,7 +7615,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T18:03:26.174384+00:00"
+   "created": "2026-12-03T20:00:03.073331+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7792,7 +7786,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T18:03:26.174384+00:00",
+   "created": "2026-12-03T20:00:03.073331+00:00",
    "single": true
   }
  },
@@ -7858,7 +7852,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T18:03:26.174384+00:00",
+ "last_run": "2026-12-03T20:00:03.073331+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -28392,184 +28386,6 @@
      "kind": "small_bet",
      "cats": [
       "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1295227555971072": {
-   "id": "bc-1295227555971072",
-   "sport": "football",
-   "competition": "Ligue des Champions Asiatique • Gr. East, J6",
-   "start": "2026-12-02T12:15:00.000Z",
-   "home": "Port FC",
-   "away": "Kashima Antlers",
-   "lg": "afc.champions",
-   "why": "Kashima Antlers 2e vs Port FC 15e · forme 13/15 vs 3/15 · Port FC : 1 défaites de suite · écart moyen en défaite 2.5",
-   "n_markets": 26,
-   "safe": {
-    "label": "Kashima Antlers ou nul (VN)",
-    "market": "Double chance (t. rég)",
-    "odds": 1.13,
-    "p": 0.9053,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": 0,
-     "max": null
-    },
-    "kind": "vn",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Kashima Antlers ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "odds": 1.02,
-     "p": 0.966,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Kashima Antlers ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "odds": 1.13,
-     "p": 0.9053,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "odds": 1.13,
-     "p": 0.9025,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "K. Tagawa ou Haruto Matsumoto buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "odds": 1.15,
-     "p": 0.8052,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "K. Tagawa",
-       "Haruto Matsumoto"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Ceará ou K. Tagawa marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "odds": 1.17,
-     "p": 0.7914,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "L. Ceará",
-       "K. Tagawa"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Ceará ou Mi. Yoshida marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "odds": 1.17,
-     "p": 0.7914,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "L. Ceará",
-       "Mi. Yoshida"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Kashima Antlers",
-     "market": "Résultat du match (t. rég)",
-     "odds": 1.47,
-     "p": 0.7711,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Ceará ou Haruto Matsumoto marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "odds": 1.22,
-     "p": 0.759,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "L. Ceará",
-       "Haruto Matsumoto"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
