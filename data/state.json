@@ -4503,6 +4503,37 @@
      }
     },
     {
+     "event_id": "bc-1294472442834944",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-03T18:00:00.000Z",
+     "home": "CD Atletico Paso",
+     "away": "Séville",
+     "label": "Séville ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Séville",
+     "odds": 1.06,
+     "p": 0.9067,
+     "p_market": 0.9067,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "proba 91 %",
+     "result": null,
+     "score": "",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936409",
+      "swap": false,
+      "day": "20261203"
+     }
+    },
+    {
      "event_id": "bc-1294358480453632",
      "sport": "football",
      "competition": "Suède Allsvenskan • Finale",
@@ -4559,6 +4590,68 @@
      }
     },
     {
+     "event_id": "bc-1294357821952000",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Real Jaen",
+     "away": "Valence",
+     "label": "Valence ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Valence ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.914,
+     "p_market": 0.914,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "proba 91 %",
+     "result": null,
+     "score": "",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936410",
+      "swap": false,
+      "day": "20261203"
+     }
+    },
+    {
+     "event_id": "bc-1294409436004352",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Saragosse",
+     "away": "Real Burgos CF",
+     "label": "Real Burgos CF ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Burgos CF ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9403,
+     "p_market": 0.9403,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 94 %",
+     "result": null,
+     "score": "",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936419",
+      "swap": false,
+      "day": "20261203"
+     }
+    },
+    {
      "event_id": "bc-1279597528227840",
      "sport": "football",
      "competition": "Italie Coupe • 1/8e",
@@ -4590,12 +4683,12 @@
      }
     }
    ],
-   "odds": 1.91,
-   "p": 0.5905,
+   "odds": 2.15,
+   "p": 0.4602,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:22:57.525266+00:00"
+   "created": "2026-12-03T09:26:47.976864+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -4696,6 +4789,38 @@
      }
     },
     {
+     "event_id": "bc-1294472442834944",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-03T18:00:00.000Z",
+     "home": "CD Atletico Paso",
+     "away": "Séville",
+     "label": "Séville ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Séville",
+     "odds": 1.06,
+     "p": 0.9067,
+     "p_market": 0.9067,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "proba 91 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936409",
+      "swap": false,
+      "day": "20261203"
+     }
+    },
+    {
      "event_id": "bc-1294358480453632",
      "sport": "football",
      "competition": "Suède Allsvenskan • Finale",
@@ -4754,6 +4879,69 @@
      }
     },
     {
+     "event_id": "bc-1294357821952000",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Real Jaen",
+     "away": "Valence",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.7972,
+     "p_market": 0.7972,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 80 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Valence ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936410",
+      "swap": false,
+      "day": "20261203"
+     }
+    },
+    {
+     "event_id": "bc-1294409436004352",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Saragosse",
+     "away": "Real Burgos CF",
+     "label": "Real Burgos CF ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Burgos CF ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9403,
+     "p_market": 0.9403,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 94 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936419",
+      "swap": false,
+      "day": "20261203"
+     }
+    },
+    {
      "event_id": "bc-1279597528227840",
      "sport": "football",
      "competition": "Italie Coupe • 1/8e",
@@ -4786,13 +4974,13 @@
      }
     }
    ],
-   "odds": 3.06,
-   "p": 0.3518,
+   "odds": 3.94,
+   "p": 0.2391,
    "based_on": "2026-12-03-safe",
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:22:57.525266+00:00"
+   "created": "2026-12-03T09:26:47.976864+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -4892,6 +5080,38 @@
      }
     },
     {
+     "event_id": "bc-1294472442834944",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-03T18:00:00.000Z",
+     "home": "CD Atletico Paso",
+     "away": "Séville",
+     "label": "Séville ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Séville",
+     "odds": 1.06,
+     "p": 0.9067,
+     "p_market": 0.9067,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "proba 91 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936409",
+      "swap": false,
+      "day": "20261203"
+     }
+    },
+    {
      "event_id": "bc-1294358480453632",
      "sport": "football",
      "competition": "Suède Allsvenskan • Finale",
@@ -4948,6 +5168,67 @@
      }
     },
     {
+     "event_id": "bc-1294357821952000",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Real Jaen",
+     "away": "Valence",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.7972,
+     "p_market": 0.7972,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 80 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936410",
+      "swap": false,
+      "day": "20261203"
+     }
+    },
+    {
+     "event_id": "bc-1294409436004352",
+     "sport": "football",
+     "competition": "Espagne Coupe du Roi • 2ème tour",
+     "start": "2026-12-03T20:00:00.000Z",
+     "home": "Saragosse",
+     "away": "Real Burgos CF",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.33,
+     "p": 0.7147,
+     "p_market": 0.7147,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 71 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Real Burgos CF ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.copa_del_rey",
+     "espn": {
+      "lg": "esp.copa_del_rey",
+      "id": "401936419",
+      "swap": false,
+      "day": "20261203"
+     }
+    },
+    {
      "event_id": "bc-1279597528227840",
      "sport": "football",
      "competition": "Italie Coupe • 1/8e",
@@ -4981,13 +5262,13 @@
      }
     }
    ],
-   "odds": 6.85,
-   "p": 0.1698,
+   "odds": 11.49,
+   "p": 0.0877,
    "based_on": "2026-12-03-semi",
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:22:57.525266+00:00"
+   "created": "2026-12-03T09:26:47.976864+00:00"
   },
   "2026-12-02-shots": {
    "id": "2026-12-02-shots",
@@ -5639,7 +5920,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:22:57.525266+00:00"
+   "created": "2026-12-03T09:26:47.976864+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6137,7 +6418,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:22:57.525266+00:00"
+   "created": "2026-12-03T09:26:47.976864+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -6624,7 +6905,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:22:57.525266+00:00"
+   "created": "2026-12-03T09:26:47.976864+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -6795,7 +7076,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T09:22:57.525266+00:00",
+   "created": "2026-12-03T09:26:47.976864+00:00",
    "single": true
   }
  },
@@ -6861,7 +7142,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T09:22:57.525266+00:00",
+ "last_run": "2026-12-03T09:26:47.976864+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -18472,22 +18753,142 @@
   "bc-1294357821952000": {
    "id": "bc-1294357821952000",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-03T20:00:00.000Z",
    "home": "Real Jaen",
    "away": "Valence",
    "lg": "esp.copa_del_rey",
-   "why": "proba 54 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 91 %",
+   "n_markets": 70,
+   "safe": {
+    "label": "Valence ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Valence ne perd pas ou perd de 1 but exactement",
+    "odds": 1.04,
+    "p": 0.914,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9374,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Valence ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Valence ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.914,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.7972,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Valence ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Valence",
+     "odds": 1.19,
+     "p": 0.7804,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.64,
+     "p": 0.5677,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.64,
+     "p": 0.5586,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire Valence",
      "market": "Résultat du match (t. rég)",
      "sel": "Valence",
      "odds": 1.73,
-     "p": 0.538,
+     "p": 0.5336,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18495,6 +18896,24 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Real Jaen ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Real Jaen ou Nul",
+     "odds": 1.91,
+     "p": 0.4664,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -18622,47 +19041,168 @@
   "bc-1294409436004352": {
    "id": "bc-1294409436004352",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-03T20:00:00.000Z",
    "home": "Saragosse",
    "away": "Real Burgos CF",
    "lg": "esp.copa_del_rey",
-   "why": "proba 38 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 94 %",
+   "n_markets": 39,
+   "safe": {
+    "label": "Real Burgos CF ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Real Burgos CF ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9403,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Saragosse",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Saragosse",
-     "odds": 2.43,
-     "p": 0.3788,
+     "label": "Real Burgos CF ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Burgos CF ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9403,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.9042,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Real Burgos CF",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Real Burgos CF",
-     "odds": 2.8,
-     "p": 0.3311,
+     "label": "Real Burgos CF ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Burgos CF ne perd pas ou perd de 1 but exactement",
+     "odds": 1.12,
+     "p": 0.8277,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.33,
+     "p": 0.7147,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Saragosse ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Saragosse ou Nul",
+     "odds": 1.37,
+     "p": 0.6704,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Real Burgos CF ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Real Burgos CF",
+     "odds": 1.45,
+     "p": 0.6224,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.64,
+     "p": 0.5541,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.82,
+     "p": 0.5104,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -18886,22 +19426,76 @@
   "bc-1294472442834944": {
    "id": "bc-1294472442834944",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-03T18:00:00.000Z",
    "home": "CD Atletico Paso",
    "away": "Séville",
    "lg": "esp.copa_del_rey",
-   "why": "proba 74 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 91 %",
+   "n_markets": 70,
+   "safe": {
+    "label": "Séville ou nul (VN)",
+    "market": "Double chance (t. rég)",
+    "sel": "Nul ou Séville",
+    "odds": 1.06,
+    "p": 0.9067,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": 0,
+     "max": null
+    },
+    "kind": "vn",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Séville ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Séville",
+     "odds": 1.06,
+     "p": 0.9067,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.11,
+     "p": 0.8543,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire Séville",
      "market": "Résultat du match (t. rég)",
      "sel": "Séville",
      "odds": 1.25,
-     "p": 0.7424,
+     "p": 0.7404,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18909,6 +19503,88 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.4,
+     "p": 0.6525,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.67,
+     "p": 0.5672,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Séville gagne de 2 buts ou +",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Séville gagne de 2 buts ou +",
+     "odds": 1.66,
+     "p": 0.5281,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 2,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.77,
+     "p": 0.5212,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.87,
+     "p": 0.4788,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -25236,20 +25912,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.02,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 2.97,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -25260,14 +25936,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 2.97,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.02,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
