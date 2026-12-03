@@ -1,8 +1,14 @@
 {
  "notifs": [
   {
-   "id": 1796287564312,
+   "id": 1796288389604,
+   "at": "2026-12-03T08:59:49.604Z",
+   "kind": "stop",
+   "text": "Collecte arrêtée manuellement après 14 min (11 matchs collectés)."
+  },
+  {
    "at": "2026-12-03T08:46:04.312Z",
+   "id": 1796287564312,
    "kind": "start",
    "text": "Collecte lancée (programmée à 08:00) : 32 compétitions à parcourir."
   },
