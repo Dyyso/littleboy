@@ -4719,7 +4719,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:04:49.665267+00:00"
+   "created": "2026-12-03T10:05:54.929896+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -5042,7 +5042,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:04:49.665267+00:00"
+   "created": "2026-12-03T10:05:54.929896+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -5360,7 +5360,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:04:49.665267+00:00"
+   "created": "2026-12-03T10:05:54.929896+00:00"
   },
   "2026-12-02-shots": {
    "id": "2026-12-02-shots",
@@ -5823,7 +5823,7 @@
     {
      "event_id": "bc-1288754712018944",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "FC Annecy",
      "away": "Laval MFC",
@@ -5831,8 +5831,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Laval MFC ne perd pas ou perd de 2 buts ou -",
      "odds": 1.04,
-     "p": 0.9143,
-     "p_market": 0.9143,
+     "p": 0.9128,
+     "p_market": 0.9128,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6101,11 +6101,11 @@
     }
    ],
    "odds": 2.6,
-   "p": 0.2132,
+   "p": 0.2129,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:04:49.665267+00:00"
+   "created": "2026-12-03T10:05:54.929896+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6405,24 +6405,22 @@
     {
      "event_id": "bc-1288754712018944",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "FC Annecy",
      "away": "Laval MFC",
-     "label": "Laval MFC ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Laval MFC ne perd pas ou perd de 1 but exactement",
-     "odds": 1.18,
-     "p": 0.7818,
-     "p_market": 0.7818,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.7681,
+     "p_market": 0.7681,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "small_cap",
-     "why": "FC Annecy 8e vs Laval MFC 15e · forme 9/15 vs 9/15 · Laval MFC : 1 défaites de suite · proba 78 %",
+     "kind": "other",
+     "why": "FC Annecy 8e vs Laval MFC 15e · forme 9/15 vs 9/15 · Laval MFC : 1 défaites de suite · proba 77 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -6692,13 +6690,13 @@
      }
     }
    ],
-   "odds": 35.45,
-   "p": 0.0293,
+   "odds": 37.26,
+   "p": 0.0287,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:04:49.665267+00:00"
+   "created": "2026-12-03T10:05:54.929896+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -6993,24 +6991,22 @@
     {
      "event_id": "bc-1288754712018944",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "FC Annecy",
      "away": "Laval MFC",
-     "label": "Laval MFC ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Laval MFC ne perd pas ou perd de 1 but exactement",
-     "odds": 1.18,
-     "p": 0.7818,
-     "p_market": 0.7818,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.7681,
+     "p_market": 0.7681,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "small_cap",
-     "why": "FC Annecy 8e vs Laval MFC 15e · forme 9/15 vs 9/15 · Laval MFC : 1 défaites de suite · proba 78 %",
+     "kind": "other",
+     "why": "FC Annecy 8e vs Laval MFC 15e · forme 9/15 vs 9/15 · Laval MFC : 1 défaites de suite · proba 77 %",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -7275,13 +7271,13 @@
      }
     }
    ],
-   "odds": 346.45,
-   "p": 0.0048,
+   "odds": 364.07,
+   "p": 0.0047,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:04:49.665267+00:00"
+   "created": "2026-12-03T10:05:54.929896+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7450,7 +7446,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T10:04:49.665267+00:00",
+   "created": "2026-12-03T10:05:54.929896+00:00",
    "single": true
   }
  },
@@ -7516,7 +7512,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T10:04:49.665267+00:00",
+ "last_run": "2026-12-03T10:05:54.929896+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -24410,19 +24406,19 @@
   "bc-1288754712018944": {
    "id": "bc-1288754712018944",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "FC Annecy",
    "away": "Laval MFC",
    "lg": "fra.2",
    "why": "FC Annecy 8e vs Laval MFC 15e · forme 9/15 vs 9/15 · Laval MFC : 1 défaites de suite",
-   "n_markets": 71,
+   "n_markets": 84,
    "safe": {
     "label": "Laval MFC ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Laval MFC ne perd pas ou perd de 2 buts ou -",
     "odds": 1.04,
-    "p": 0.9143,
+    "p": 0.9128,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -24444,7 +24440,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9231,
+     "p": 0.9259,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -24460,7 +24456,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Laval MFC ne perd pas ou perd de 2 buts ou -",
      "odds": 1.04,
-     "p": 0.9143,
+     "p": 0.9128,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24478,8 +24474,8 @@
      "label": "Laval MFC ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Laval MFC ne perd pas ou perd de 1 but exactement",
-     "odds": 1.18,
-     "p": 0.7818,
+     "odds": 1.19,
+     "p": 0.78,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24497,8 +24493,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.23,
-     "p": 0.761,
+     "odds": 1.24,
+     "p": 0.7681,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -24513,8 +24509,8 @@
      "label": "FC Annecy ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "FC Annecy ou Nul",
-     "odds": 1.28,
-     "p": 0.706,
+     "odds": 1.31,
+     "p": 0.7044,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24528,52 +24524,62 @@
      ]
     },
     {
-     "label": "Laval MFC ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Laval MFC",
-     "odds": 1.58,
-     "p": 0.5682,
+     "label": "Zepiqueno Redmond ou Thibault Rambaud buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Zepiqueno Redmond / Thibault Rambaud",
+     "odds": 1.45,
+     "p": 0.6386,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Zepiqueno Redmond",
+       "Thibault Rambaud"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.66,
-     "p": 0.5526,
+     "label": "Ant. Larose ou Thibault Rambaud buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Ant. Larose / Thibault Rambaud",
+     "odds": 1.49,
+     "p": 0.6214,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Ant. Larose",
+       "Thibault Rambaud"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.78,
-     "p": 0.5064,
+     "label": "Zepiqueno Redmond ou Ant. Larose buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Zepiqueno Redmond / Ant. Larose",
+     "odds": 1.49,
+     "p": 0.6214,
      "cond": {
-      "k": "total",
-      "over": 2.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Zepiqueno Redmond",
+       "Ant. Larose"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -24582,13 +24588,13 @@
   "bc-1288754859880448": {
    "id": "bc-1288754859880448",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Clermont",
    "away": "FC Metz",
    "lg": "fra.2",
    "why": "Clermont 3e vs FC Metz 5e · forme 9/15 vs 10/15 · écart moyen en défaite 1.5 · 1 confrontations",
-   "n_markets": 71,
+   "n_markets": 85,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -24612,7 +24618,7 @@
      "label": "FC Metz ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "FC Metz ne perd pas ou perd de 1 but exactement",
-     "odds": 1.07,
+     "odds": 1.08,
      "p": 0.8156,
      "cond": {
       "k": "diff",
@@ -24630,7 +24636,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
+     "odds": 1.23,
      "p": 0.7619,
      "cond": {
       "k": "total",
@@ -24646,7 +24652,7 @@
      "label": "Clermont ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Clermont ou Nul",
-     "odds": 1.56,
+     "odds": 1.58,
      "p": 0.6729,
      "cond": {
       "k": "diff",
@@ -24661,10 +24667,50 @@
      ]
     },
     {
+     "label": "P.M. Fall ou A. Ba buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P.M. Fall / A. Ba",
+     "odds": 1.45,
+     "p": 0.6386,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P.M. Fall",
+       "A. Ba"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Savanier ou P.M. Fall buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Savanier / P.M. Fall",
+     "odds": 1.41,
+     "p": 0.6357,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Savanier",
+       "P.M. Fall"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "FC Metz ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou FC Metz",
-     "odds": 1.29,
+     "odds": 1.31,
      "p": 0.6302,
      "cond": {
       "k": "diff",
@@ -24679,50 +24725,22 @@
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.62,
-     "p": 0.5455,
+     "label": "P.M. Fall ou A. Hunou buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P.M. Fall / A. Hunou",
+     "odds": 1.47,
+     "p": 0.6299,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P.M. Fall",
+       "A. Hunou"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.74,
-     "p": 0.508,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.91,
-     "p": 0.492,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -26947,20 +26965,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -26971,14 +26989,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
