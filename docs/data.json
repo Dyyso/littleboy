@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:20:14.954297+00:00",
+ "generated": "2026-12-03T10:24:49.333887+00:00",
  "today": "2026-12-03",
  "coupons": [
   {
@@ -826,7 +826,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T10:20:14.954297+00:00",
+   "created": "2026-12-03T10:24:49.333887+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -966,16 +966,16 @@
     {
      "event_id": "bc-1292554768244736",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J14",
      "start": "2026-12-04T17:00:00.000Z",
      "home": "Galatasaray",
      "away": "Caykur Rizespor",
      "label": "Caykur Rizespor ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Caykur Rizespor ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.44,
-     "p": 0.8315,
-     "p_market": 0.7223,
+     "odds": 1.32,
+     "p": 0.8302,
+     "p_market": 0.7155,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -1477,13 +1477,13 @@
      }
     }
    ],
-   "odds": 54.49,
+   "odds": 49.95,
    "p": 0.0182,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:20:14.954297+00:00",
+   "created": "2026-12-03T10:24:49.333887+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1616,16 +1616,16 @@
     {
      "event_id": "bc-1292554768244736",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J14",
      "start": "2026-12-04T17:00:00.000Z",
      "home": "Galatasaray",
      "away": "Caykur Rizespor",
      "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Caykur Rizespor ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.16,
-     "p": 0.9028,
-     "p_market": 0.8617,
+     "odds": 1.11,
+     "p": 0.902,
+     "p_market": 0.8573,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2110,12 +2110,12 @@
      }
     }
    ],
-   "odds": 2.73,
-   "p": 0.1726,
+   "odds": 2.61,
+   "p": 0.1724,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:20:14.954297+00:00",
+   "created": "2026-12-03T10:24:49.333887+00:00",
    "name": "Safe"
   },
   {
@@ -2249,16 +2249,16 @@
     {
      "event_id": "bc-1292554768244736",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J14",
      "start": "2026-12-04T17:00:00.000Z",
      "home": "Galatasaray",
      "away": "Caykur Rizespor",
      "label": "Caykur Rizespor ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Caykur Rizespor ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.44,
-     "p": 0.8315,
-     "p_market": 0.7223,
+     "odds": 1.32,
+     "p": 0.8302,
+     "p_market": 0.7155,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2752,13 +2752,13 @@
      }
     }
    ],
-   "odds": 648.74,
+   "odds": 594.68,
    "p": 0.0026,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:20:14.954297+00:00",
+   "created": "2026-12-03T10:24:49.333887+00:00",
    "name": "Hard"
   },
   {
@@ -2894,7 +2894,7 @@
     {
      "event_id": "bc-1294358480453632",
      "sport": "football",
-     "competition": "Suède Allsvenskan",
+     "competition": "Suède Allsvenskan • Finale",
      "start": "2026-12-03T18:00:00.000Z",
      "home": "Varbergs BoIS",
      "away": "Örgryte",
@@ -2913,7 +2913,7 @@
      "result": null,
      "score": "",
      "evo": "modifié",
-     "prev": "Varbergs BoIS ne perd pas ou perd de 2 buts ou moins",
+     "prev": "Örgryte ne perd pas ou perd de 2 buts ou moins",
      "lg": "swe.1"
     },
     {
@@ -3082,7 +3082,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:20:14.954297+00:00",
+   "created": "2026-12-03T10:24:49.333887+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3215,24 +3215,24 @@
     {
      "event_id": "bc-1294358480453632",
      "sport": "football",
-     "competition": "Suède Allsvenskan",
+     "competition": "Suède Allsvenskan • Finale",
      "start": "2026-12-03T18:00:00.000Z",
      "home": "Varbergs BoIS",
      "away": "Örgryte",
-     "label": "Varbergs BoIS ne perd pas ou perd de 2 buts ou moins",
+     "label": "Örgryte ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "sel": "Varbergs BoIS ne perd pas ou perd de 2 buts ou -",
+     "sel": "Örgryte ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9413,
-     "p_market": 0.9413,
+     "p": 0.9289,
+     "p_market": 0.9289,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": -2,
       "max": null
      },
-     "kind": "big_not_lose_by",
-     "why": "proba 94 %",
+     "kind": "small_cap",
+     "why": "proba 93 %",
      "result": null,
      "score": "",
      "lg": "swe.1"
@@ -3394,11 +3394,11 @@
     }
    ],
    "odds": 2.24,
-   "p": 0.4204,
+   "p": 0.4149,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:20:14.954297+00:00",
+   "created": "2026-12-03T10:24:49.333887+00:00",
    "name": "Safe"
   },
   {
@@ -3533,26 +3533,25 @@
     {
      "event_id": "bc-1294358480453632",
      "sport": "football",
-     "competition": "Suède Allsvenskan",
+     "competition": "Suède Allsvenskan • Finale",
      "start": "2026-12-03T18:00:00.000Z",
      "home": "Varbergs BoIS",
      "away": "Örgryte",
-     "label": "Moins de 3.5 buts",
+     "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.38,
-     "p": 0.683,
-     "p_market": 0.683,
+     "sel": "+ de 1,5",
+     "odds": 1.21,
+     "p": 0.7851,
+     "p_market": 0.7851,
      "cond": {
       "k": "total",
-      "under": 3.5
+      "over": 1.5
      },
      "kind": "other",
-     "why": "proba 68 %",
+     "why": "proba 79 %",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Plus de 1.5 buts",
+     "evo": "repris",
      "lg": "swe.1"
     },
     {
@@ -3712,13 +3711,13 @@
      }
     }
    ],
-   "odds": 16.12,
-   "p": 0.0592,
+   "odds": 14.13,
+   "p": 0.068,
    "based_on": "2026-12-03-semi",
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:20:14.954297+00:00",
+   "created": "2026-12-03T10:24:49.333887+00:00",
    "name": "Hard"
   },
   {
@@ -13053,26 +13052,26 @@
   {
    "id": "bc-1294358480453632",
    "sport": "football",
-   "competition": "Suède Allsvenskan",
+   "competition": "Suède Allsvenskan • Finale",
    "start": "2026-12-03T18:00:00.000Z",
    "home": "Varbergs BoIS",
    "away": "Örgryte",
    "lg": "swe.1",
-   "why": "proba 94 %",
+   "why": "proba 93 %",
    "n_markets": 72,
    "safe": {
-    "label": "Varbergs BoIS ne perd pas ou perd de 2 buts ou moins",
+    "label": "Örgryte ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
-    "sel": "Varbergs BoIS ne perd pas ou perd de 2 buts ou -",
+    "sel": "Örgryte ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9413,
+    "p": 0.9289,
     "cond": {
      "k": "diff",
-     "side": "home",
+     "side": "away",
      "min": -2,
      "max": null
     },
-    "kind": "big_not_lose_by",
+    "kind": "small_cap",
     "cats": [
      "safe",
      "semi",
@@ -13083,25 +13082,6 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Varbergs BoIS ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Varbergs BoIS ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9413,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
@@ -13110,22 +13090,6 @@
      "cond": {
       "k": "total",
       "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.04,
-     "p": 0.9313,
-     "cond": {
-      "k": "total",
-      "under": 5.5
      },
      "kind": "other",
      "cats": [
@@ -13146,41 +13110,6 @@
       "max": null
      },
      "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.13,
-     "p": 0.8414,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Varbergs BoIS ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Varbergs BoIS ne perd pas ou perd de 1 but exactement",
-     "odds": 1.11,
-     "p": 0.8375,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
      "cats": [
       "safe",
       "semi",
@@ -13221,13 +13150,81 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Varbergs BoIS ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Varbergs BoIS ou Nul",
+     "odds": 1.41,
+     "p": 0.6527,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Örgryte ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Örgryte",
+     "odds": 1.46,
+     "p": 0.6167,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.6,
+     "p": 0.584,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.7,
+     "p": 0.54,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
    "in": [
     {
      "cat": "safe",
      "date": "2026-12-03",
-     "label": "Varbergs BoIS ne perd pas ou perd de 2 buts ou moins"
+     "label": "Örgryte ne perd pas ou perd de 2 buts ou moins"
     },
     {
      "cat": "semi",
@@ -13237,7 +13234,7 @@
     {
      "cat": "hard",
      "date": "2026-12-03",
-     "label": "Moins de 3.5 buts"
+     "label": "Plus de 1.5 buts"
     }
    ]
   },
@@ -15312,19 +15309,19 @@
   {
    "id": "bc-1292554768244736",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J14",
    "start": "2026-12-04T17:00:00.000Z",
    "home": "Galatasaray",
    "away": "Caykur Rizespor",
    "lg": "tur.1",
    "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations",
-   "n_markets": 13,
+   "n_markets": 91,
    "safe": {
     "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Caykur Rizespor ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.16,
-    "p": 0.9028,
+    "odds": 1.11,
+    "p": 0.902,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -15345,8 +15342,8 @@
      "label": "Caykur Rizespor ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Caykur Rizespor ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.05,
-     "p": 0.9764,
+     "odds": 1.03,
+     "p": 0.976,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -15364,8 +15361,8 @@
      "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Caykur Rizespor ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.16,
-     "p": 0.9028,
+     "odds": 1.11,
+     "p": 0.902,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -15383,7 +15380,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.07,
+     "odds": 1.08,
      "p": 0.8919,
      "cond": {
       "k": "total",
@@ -15399,8 +15396,8 @@
      "label": "Caykur Rizespor ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Caykur Rizespor ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.44,
-     "p": 0.8315,
+     "odds": 1.32,
+     "p": 0.8302,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -15415,11 +15412,31 @@
      ]
     },
     {
+     "label": "D. Gul ou V. Osimhen marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "D. Gul / V. Osimhen",
+     "odds": 1.19,
+     "p": 0.7781,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "D. Gul",
+       "V. Osimhen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Galatasaray ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Galatasaray ou Nul",
-     "odds": 1.05,
-     "p": 0.7593,
+     "odds": 1.1,
+     "p": 0.7602,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -15433,52 +15450,42 @@
      ]
     },
     {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.29,
-     "p": 0.7197,
+     "label": "L. Sane ou D. Gul buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Sane / D. Gul",
+     "odds": 1.22,
+     "p": 0.759,
      "cond": {
-      "k": "total",
-      "over": 2.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Sane",
+       "D. Gul"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Galatasaray",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Galatasaray",
-     "odds": 1.32,
-     "p": 0.6141,
+     "label": "Y. Akgün ou D. Gul buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Akgün / D. Gul",
+     "odds": 1.22,
+     "p": 0.759,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Akgün",
+       "D. Gul"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
+     "kind": "player",
      "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.66,
-     "p": 0.6135,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -19904,7 +19911,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Alanyaspor ne perd pas ou perd de 3 buts ou -",
     "odds": 1.04,
-    "p": 0.8696,
+    "p": 0.87,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -19926,7 +19933,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9564,
+     "p": 0.9558,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -19942,7 +19949,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Alanyaspor ne perd pas ou perd de 3 buts ou -",
      "odds": 1.04,
-     "p": 0.8696,
+     "p": 0.87,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19961,7 +19968,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.19,
-     "p": 0.8489,
+     "p": 0.8472,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -19977,7 +19984,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Amed Sportif Faaliyetler ou Nul",
      "odds": 1.11,
-     "p": 0.7765,
+     "p": 0.776,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19995,7 +20002,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Alanyaspor ne perd pas ou perd de 2 buts ou -",
      "odds": 1.15,
-     "p": 0.772,
+     "p": 0.7727,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20013,7 +20020,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Alanyaspor ne perd pas ou perd de 1 but exactement",
      "odds": 1.48,
-     "p": 0.6797,
+     "p": 0.6806,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20031,7 +20038,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
      "odds": 1.63,
-     "p": 0.65,
+     "p": 0.6475,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -20046,8 +20053,8 @@
      "label": "Victoire Amed Sportif Faaliyetler",
      "market": "Résultat du match (t. rég)",
      "sel": "Amed Sportif Faaliyetler",
-     "odds": 1.46,
-     "p": 0.6006,
+     "odds": 1.48,
+     "p": 0.5998,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31805,10 +31812,10 @@
   "events_upcoming": 275,
   "analysed": 274,
   "with_stats": 224,
-  "stats_calls": 118,
+  "stats_calls": 107,
   "stats_errors": 77,
   "settled": 0,
-  "last_odds": "2026-12-03T10:20:02.636Z",
+  "last_odds": "2026-12-03T10:24:36.794Z",
   "skipped": []
  },
  "log": [
