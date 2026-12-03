@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T09:42:46.291047+00:00",
+ "generated": "2026-12-03T09:46:48.359286+00:00",
  "today": "2026-12-03",
  "coupons": [
   {
@@ -826,7 +826,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T09:42:46.291047+00:00",
+   "created": "2026-12-03T09:46:48.359286+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1350,6 +1350,37 @@
      }
     },
     {
+     "event_id": "bc-1292672213995520",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-04T20:00:00.000Z",
+     "home": "Sheffield United",
+     "away": "West Ham",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.8052,
+     "p_market": 0.761,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "West Ham 10e vs Sheffield United 11e · forme 5/15 vs 8/15 · écart moyen en défaite 1.17 · proba 81 % · cote sous-estimée (Betclic 76 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "West Ham ne perd pas ou perd de 1 but ou moins",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880116",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
      "event_id": "bc-1292693727641600",
      "sport": "football",
      "competition": "Liga Betclic • J13",
@@ -1383,13 +1414,13 @@
      }
     }
    ],
-   "odds": 25.16,
-   "p": 0.0422,
+   "odds": 31.2,
+   "p": 0.034,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:42:46.291047+00:00",
+   "created": "2026-12-03T09:46:48.359286+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1892,6 +1923,37 @@
      }
     },
     {
+     "event_id": "bc-1292672213995520",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-04T20:00:00.000Z",
+     "home": "Sheffield United",
+     "away": "West Ham",
+     "label": "West Ham ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "West Ham ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8752,
+     "p_market": 0.8695,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "West Ham 10e vs Sheffield United 11e · forme 5/15 vs 8/15 · écart moyen en défaite 1.17 · proba 88 % · historique compatible : West Ham United 14/15, Sheffield United 13/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880116",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
      "event_id": "bc-1292693727641600",
      "sport": "football",
      "competition": "Liga Betclic • J13",
@@ -1923,12 +1985,12 @@
      }
     }
    ],
-   "odds": 2.38,
-   "p": 0.2437,
+   "odds": 2.57,
+   "p": 0.2133,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:42:46.291047+00:00",
+   "created": "2026-12-03T09:46:48.359286+00:00",
    "name": "Safe"
   },
   {
@@ -2440,6 +2502,36 @@
      }
     },
     {
+     "event_id": "bc-1292672213995520",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-04T20:00:00.000Z",
+     "home": "Sheffield United",
+     "away": "West Ham",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.8052,
+     "p_market": 0.761,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "West Ham 10e vs Sheffield United 11e · forme 5/15 vs 8/15 · écart moyen en défaite 1.17 · proba 81 % · cote sous-estimée (Betclic 76 %)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880116",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
      "event_id": "bc-1292693727641600",
      "sport": "football",
      "competition": "Liga Betclic • J13",
@@ -2472,13 +2564,13 @@
      }
     }
    ],
-   "odds": 226.04,
-   "p": 0.0069,
+   "odds": 280.29,
+   "p": 0.0056,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:42:46.291047+00:00",
+   "created": "2026-12-03T09:46:48.359286+00:00",
    "name": "Hard"
   },
   {
@@ -2802,7 +2894,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:42:46.291047+00:00",
+   "created": "2026-12-03T09:46:48.359286+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3118,7 +3210,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:42:46.291047+00:00",
+   "created": "2026-12-03T09:46:48.359286+00:00",
    "name": "Safe"
   },
   {
@@ -3437,7 +3529,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:42:46.291047+00:00",
+   "created": "2026-12-03T09:46:48.359286+00:00",
    "name": "Hard"
   },
   {
@@ -17782,44 +17874,130 @@
   {
    "id": "bc-1292672213995520",
    "sport": "football",
-   "competition": "Angl. Championship",
+   "competition": "Angl. Championship • J19",
    "start": "2026-12-04T20:00:00.000Z",
    "home": "Sheffield United",
    "away": "West Ham",
    "lg": "eng.2",
    "why": "West Ham 10e vs Sheffield United 11e · forme 5/15 vs 8/15 · écart moyen en défaite 1.17",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 85,
+   "safe": {
+    "label": "West Ham ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "West Ham ne perd pas ou perd de 1 but exactement",
+    "odds": 1.08,
+    "p": 0.8752,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire West Ham",
-     "market": "Résultat du match (t. rég)",
-     "sel": "West Ham",
-     "odds": 2.13,
-     "p": 0.3968,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.939,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Sheffield United",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Sheffield United",
-     "odds": 3.12,
-     "p": 0.362,
+     "label": "West Ham ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "West Ham ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8752,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.8052,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "West Ham ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou West Ham",
+     "odds": 1.31,
+     "p": 0.637,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.66,
+     "p": 0.6069,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sheffield United ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Sheffield United ou Nul",
+     "odds": 1.55,
+     "p": 0.6052,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -17827,9 +18005,65 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "T. Campbell ou J. Ajala buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Campbell / J. Ajala",
+     "odds": 1.54,
+     "p": 0.6013,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Campbell",
+       "J. Ajala"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "P. Bamford ou V. 'Taty' Castellanos buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. Bamford / V. 'Taty' Castellanos",
+     "odds": 1.55,
+     "p": 0.5986,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. Bamford",
+       "V. 'Taty' Castellanos"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "West Ham ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1292693727641600",
@@ -18912,8 +19146,8 @@
      "label": "Victoire Middlesbrough",
      "market": "Résultat du match (t. rég)",
      "sel": "Middlesbrough",
-     "odds": 1.22,
-     "p": 0.6401,
+     "odds": 1.23,
+     "p": 0.6389,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20705,8 +20939,8 @@
      "label": "Victoire Wolverhampton",
      "market": "Résultat du match (t. rég)",
      "sel": "Wolverhampton",
-     "odds": 1.74,
-     "p": 0.3743,
+     "odds": 1.78,
+     "p": 0.3717,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20723,8 +20957,8 @@
      "label": "Victoire Southampton",
      "market": "Résultat du match (t. rég)",
      "sel": "Southampton",
-     "odds": 4.15,
-     "p": 0.3386,
+     "odds": 4.0,
+     "p": 0.3402,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27903,6 +28137,107 @@
    "in": []
   },
   {
+   "id": "bc-1297190739775488",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-09T19:45:00.000Z",
+   "home": "Derby",
+   "away": "Bristol City",
+   "lg": "eng.2",
+   "why": "Bristol City 17e vs Derby 24e · forme 1/15 vs 4/15 · écart moyen en défaite 2.27 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Bristol City",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Bristol City",
+     "odds": 2.35,
+     "p": 0.408,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Derby",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Derby",
+     "odds": 2.82,
+     "p": 0.3386,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1297192473075712",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-09T19:45:00.000Z",
+   "home": "Lincoln",
+   "away": "Stoke",
+   "lg": "eng.2",
+   "why": "Stoke 4e vs Lincoln 21e · forme 12/15 vs 1/15 · écart moyen en défaite 2.2",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [],
+   "in": []
+  },
+  {
+   "id": "bc-1297198190964736",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-09T19:45:00.000Z",
+   "home": "Preston North End",
+   "away": "Portsmouth",
+   "lg": "eng.2",
+   "why": "Portsmouth 13e vs Preston North End 23e · forme 7/15 vs 8/15 · écart moyen en défaite 1.67 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Portsmouth",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Portsmouth",
+     "odds": 2.3,
+     "p": 0.4534,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1290932461785088",
    "sport": "football",
    "competition": "Ligue des Champions",
@@ -28364,6 +28699,55 @@
       "semi",
       "hard"
      ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1297201960599556",
+   "sport": "football",
+   "competition": "Angl. Championship",
+   "start": "2026-12-09T20:00:00.000Z",
+   "home": "Southampton",
+   "away": "Burnley",
+   "lg": "eng.2",
+   "why": "Southampton 6e vs Burnley 22e · forme 8/15 vs 5/15 · écart moyen en défaite 1.88",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Southampton",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Southampton",
+     "odds": 1.66,
+     "p": 0.5332,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 4.1,
+     "p": 0.3277,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
     }
    ],
    "in": []
@@ -29923,6 +30307,58 @@
    "in": []
   },
   {
+   "id": "bc-1295044378136576",
+   "sport": "football",
+   "competition": "Belgique Division 1A",
+   "start": "2026-12-12T15:00:00.000Z",
+   "home": "Courtrai",
+   "away": "Lommel United",
+   "lg": "bel.1",
+   "why": "Courtrai 18e vs Lommel United 8e · forme 2/15 vs 5/15 · Lommel United : 2 défaites de suite",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Courtrai",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Courtrai",
+     "odds": 2.25,
+     "p": 0.405,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Lommel United",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Lommel United",
+     "odds": 2.8,
+     "p": 0.3232,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1294192982650880",
    "sport": "football",
    "competition": "Espagne LaLiga",
@@ -30045,6 +30481,58 @@
      "sel": "Sassuolo",
      "odds": 2.37,
      "p": 0.3799,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1295045664722944",
+   "sport": "football",
+   "competition": "Belgique Division 1A",
+   "start": "2026-12-12T17:15:00.000Z",
+   "home": "Raal La Louviere",
+   "away": "Anvers",
+   "lg": "bel.1",
+   "why": "Raal La Louviere 17e vs Anvers 15e · forme 6/15 vs 5/15 · Anvers : 1 défaites de suite",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Raal La Louviere",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Raal La Louviere",
+     "odds": 2.43,
+     "p": 0.3721,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Anvers",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Anvers",
+     "odds": 2.58,
+     "p": 0.3538,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30387,6 +30875,55 @@
    "in": []
   },
   {
+   "id": "bc-1295045726593024",
+   "sport": "football",
+   "competition": "Belgique Division 1A",
+   "start": "2026-12-12T19:45:00.000Z",
+   "home": "Zulte Waregem",
+   "away": "Standard Liège",
+   "lg": "bel.1",
+   "why": "Standard Liège 6e vs Zulte Waregem 10e · forme 10/15 vs 4/15 · écart moyen en défaite 2.33",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Standard Liège",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Standard Liège",
+     "odds": 2.7,
+     "p": 0.4276,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1295047589916672",
+   "sport": "football",
+   "competition": "Belgique Division 1A",
+   "start": "2026-12-12T19:45:00.000Z",
+   "home": "SK Beveren",
+   "away": "Cercle Bruges",
+   "lg": "bel.1",
+   "why": "Cercle Bruges 2e vs SK Beveren 12e · forme 10/15 vs 5/15 · écart moyen en défaite 2.29",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [],
+   "in": []
+  },
+  {
    "id": "bc-1294192624033792",
    "sport": "football",
    "competition": "Espagne LaLiga",
@@ -30470,14 +31007,14 @@
   }
  },
  "diag": {
-  "events_received": 379,
-  "events_upcoming": 262,
-  "analysed": 261,
-  "with_stats": 213,
-  "stats_calls": 93,
+  "events_received": 387,
+  "events_upcoming": 270,
+  "analysed": 269,
+  "with_stats": 219,
+  "stats_calls": 107,
   "stats_errors": 77,
   "settled": 0,
-  "last_odds": "2026-12-03T09:42:33.595Z",
+  "last_odds": "2026-12-03T09:46:36.290Z",
   "skipped": []
  },
  "log": [
