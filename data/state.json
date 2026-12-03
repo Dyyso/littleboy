@@ -4719,7 +4719,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:51:40.557931+00:00"
+   "created": "2026-12-03T10:01:54.248409+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -5042,7 +5042,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:51:40.557931+00:00"
+   "created": "2026-12-03T10:01:54.248409+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -5360,7 +5360,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:51:40.557931+00:00"
+   "created": "2026-12-03T10:01:54.248409+00:00"
   },
   "2026-12-02-shots": {
    "id": "2026-12-02-shots",
@@ -5730,7 +5730,7 @@
     {
      "event_id": "bc-1288754014728192",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Montpellier",
      "away": "FC Nantes",
@@ -5738,8 +5738,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "FC Nantes ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.8925,
-     "p_market": 0.9409,
+     "p": 0.8923,
+     "p_market": 0.9396,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -5761,7 +5761,7 @@
     {
      "event_id": "bc-1288754565234688",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Dijon FCO",
      "away": "FC Sochaux",
@@ -5769,8 +5769,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "FC Sochaux ne perd pas ou perd de 2 buts ou -",
      "odds": 1.08,
-     "p": 0.92,
-     "p_market": 0.8769,
+     "p": 0.9194,
+     "p_market": 0.8737,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -5778,7 +5778,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Dijon FCO 9e vs FC Sochaux 17e · forme 6/15 vs 0/15 · FC Sochaux : 5 défaites de suite · écart moyen en défaite 1.67 · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : Sochaux 12/13, Dijon FCO 13/13",
+     "why": "Dijon FCO 9e vs FC Sochaux 17e · forme 6/15 vs 0/15 · FC Sochaux : 5 défaites de suite · écart moyen en défaite 1.67 · proba 92 % · cote sous-estimée (Betclic 87 %) · historique compatible : Sochaux 12/13, Dijon FCO 13/13",
      "result": null,
      "score": "",
      "lg": "fra.2",
@@ -6101,11 +6101,11 @@
     }
    ],
    "odds": 2.57,
-   "p": 0.2133,
+   "p": 0.2131,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:51:40.557931+00:00"
+   "created": "2026-12-03T10:01:54.248409+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6307,7 +6307,7 @@
     {
      "event_id": "bc-1288754014728192",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Montpellier",
      "away": "FC Nantes",
@@ -6315,8 +6315,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "FC Nantes ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.8925,
-     "p_market": 0.9409,
+     "p": 0.8923,
+     "p_market": 0.9396,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6339,16 +6339,16 @@
     {
      "event_id": "bc-1288754565234688",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Dijon FCO",
      "away": "FC Sochaux",
      "label": "FC Sochaux ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "FC Sochaux ne perd pas ou perd de 1 but exactement",
-     "odds": 1.28,
-     "p": 0.7581,
-     "p_market": 0.7197,
+     "odds": 1.29,
+     "p": 0.7572,
+     "p_market": 0.7151,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6356,7 +6356,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Dijon FCO 9e vs FC Sochaux 17e · forme 6/15 vs 0/15 · FC Sochaux : 5 défaites de suite · écart moyen en défaite 1.67 · proba 76 % · historique compatible : Sochaux 10/13, Dijon FCO 11/13",
+     "why": "Dijon FCO 9e vs FC Sochaux 17e · forme 6/15 vs 0/15 · FC Sochaux : 5 défaites de suite · écart moyen en défaite 1.67 · proba 76 % · cote sous-estimée (Betclic 72 %) · historique compatible : Sochaux 10/13, Dijon FCO 11/13",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -6691,13 +6691,13 @@
      }
     }
    ],
-   "odds": 31.2,
-   "p": 0.034,
+   "odds": 31.45,
+   "p": 0.0339,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:51:40.557931+00:00"
+   "created": "2026-12-03T10:01:54.248409+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -6892,16 +6892,16 @@
     {
      "event_id": "bc-1288754014728192",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Montpellier",
      "away": "FC Nantes",
      "label": "Montpellier ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Montpellier ou Nul",
-     "odds": 1.42,
-     "p": 0.731,
-     "p_market": 0.6279,
+     "odds": 1.43,
+     "p": 0.7344,
+     "p_market": 0.6447,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -6909,7 +6909,7 @@
       "max": null
      },
      "kind": "vn",
-     "why": "Montpellier 3e vs FC Nantes 12e · forme 9/15 vs 7/15 · écart moyen en défaite 1.33 · proba 73 % · cote sous-estimée (Betclic 63 %) · historique compatible : Montpellier 10/13, Nantes 9/13",
+     "why": "Montpellier 3e vs FC Nantes 12e · forme 9/15 vs 7/15 · écart moyen en défaite 1.33 · proba 73 % · cote sous-estimée (Betclic 64 %) · historique compatible : Montpellier 10/13, Nantes 9/13",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -6925,27 +6925,31 @@
     {
      "event_id": "bc-1288754565234688",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Dijon FCO",
      "away": "FC Sochaux",
-     "label": "FC Sochaux ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "FC Sochaux ne perd pas ou perd de 1 but exactement",
-     "odds": 1.28,
-     "p": 0.7581,
-     "p_market": 0.7197,
+     "label": "J. Tavares ou Y. Barka marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "J. Tavares / Y. Barka",
+     "odds": 1.59,
+     "p": 0.6368,
+     "p_market": 0.5823,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "J. Tavares",
+       "Y. Barka"
+      ],
+      "min": 1
      },
-     "kind": "small_cap",
-     "why": "Dijon FCO 9e vs FC Sochaux 17e · forme 6/15 vs 0/15 · FC Sochaux : 5 défaites de suite · écart moyen en défaite 1.67 · proba 76 % · historique compatible : Sochaux 10/13, Dijon FCO 11/13",
+     "kind": "player",
+     "why": "Dijon FCO 9e vs FC Sochaux 17e · forme 6/15 vs 0/15 · FC Sochaux : 5 défaites de suite · écart moyen en défaite 1.67 · proba 64 % · cote sous-estimée (Betclic 58 %) · Júlio Tavares : 5 but(s) sur 9 matchs joués (5 derniers : 1) · Yanis Barka : 4 but(s) sur 6 matchs joués (5 derniers : 4)",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "FC Sochaux ne perd pas ou perd de 1 but ou moins",
      "lg": "fra.2",
      "espn": {
       "lg": "fra.2",
@@ -7270,13 +7274,13 @@
      }
     }
    ],
-   "odds": 280.29,
-   "p": 0.0056,
+   "odds": 350.63,
+   "p": 0.0047,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:51:40.557931+00:00"
+   "created": "2026-12-03T10:01:54.248409+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7382,6 +7386,36 @@
      }
     },
     {
+     "event_id": "bc-1288754014728192",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J14",
+     "start": "2026-12-04T19:00:00.000Z",
+     "home": "Montpellier",
+     "away": "FC Nantes",
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.85,
+     "p": 0.5574,
+     "p_market": 0.5035,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "why": "Montpellier 3e vs FC Nantes 12e · forme 9/15 vs 7/15 · écart moyen en défaite 1.33 · proba 56 % · cote sous-estimée (Betclic 50 %)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876676",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
      "event_id": "bc-1282239649284096",
      "sport": "football",
      "competition": "Arabie Saoudite PL • J14",
@@ -7412,42 +7446,10 @@
       "swap": false,
       "day": "20261204"
      }
-    },
-    {
-     "event_id": "bc-1282239588470788",
-     "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
-     "start": "2026-12-04T12:55:00.000Z",
-     "home": "Al-Khaleej",
-     "away": "Al-Ittihad",
-     "label": "George Ilenikhena buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
-     "sel": "George Ilenikhena – 1 fois ou +",
-     "odds": 1.85,
-     "p": 0.554,
-     "p_market": 0.5005,
-     "cond": {
-      "k": "player",
-      "stat": "ga",
-      "player": "George Ilenikhena",
-      "min": 1
-     },
-     "kind": "player",
-     "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 55 % · cote sous-estimée (Betclic 50 %) · George Ilenikhena : 8 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 5)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "ksa.1",
-     "espn": {
-      "lg": "ksa.1",
-      "id": "401900866",
-      "swap": false,
-      "day": "20261204"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T09:51:40.557931+00:00",
+   "created": "2026-12-03T10:01:54.248409+00:00",
    "single": true
   }
  },
@@ -7513,7 +7515,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T09:51:40.557931+00:00",
+ "last_run": "2026-12-03T10:01:54.248409+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -21696,8 +21698,8 @@
      "label": "Victoire Bayern Munich",
      "market": "Résultat du match (t. rég)",
      "sel": "Bayern Munich",
-     "odds": 1.14,
-     "p": 0.6706,
+     "odds": 1.12,
+     "p": 0.6744,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -21720,7 +21722,7 @@
    "home": "Aston Villa",
    "away": "Paris SG",
    "lg": "uefa.champions",
-   "why": "Paris SG 2e vs Aston Villa 11e · forme 13/15 vs 3/15",
+   "why": "Paris SG 2e vs Aston Villa 11e · forme 13/15 vs 6/15",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -21897,8 +21899,8 @@
      "label": "Victoire Viking FK",
      "market": "Résultat du match (t. rég)",
      "sel": "Viking FK",
-     "odds": 2.62,
-     "p": 0.5194,
+     "odds": 2.55,
+     "p": 0.5217,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -21915,8 +21917,8 @@
      "label": "Victoire Feyenoord",
      "market": "Résultat du match (t. rég)",
      "sel": "Feyenoord",
-     "odds": 2.2,
-     "p": 0.312,
+     "odds": 2.25,
+     "p": 0.3097,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22101,8 +22103,8 @@
      "label": "Victoire Villarreal",
      "market": "Résultat du match (t. rég)",
      "sel": "Villarreal",
-     "odds": 1.16,
-     "p": 0.74,
+     "odds": 1.15,
+     "p": 0.7425,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -22353,8 +22355,8 @@
      "label": "Victoire Barcelone",
      "market": "Résultat du match (t. rég)",
      "sel": "Barcelone",
-     "odds": 1.66,
-     "p": 0.5633,
+     "odds": 1.71,
+     "p": 0.5604,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23203,19 +23205,19 @@
   "bc-1288754014728192": {
    "id": "bc-1288754014728192",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Montpellier",
    "away": "FC Nantes",
    "lg": "fra.2",
    "why": "Montpellier 3e vs FC Nantes 12e · forme 9/15 vs 7/15 · écart moyen en défaite 1.33",
-   "n_markets": 70,
+   "n_markets": 88,
    "safe": {
     "label": "FC Nantes ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "FC Nantes ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.8925,
+    "p": 0.8923,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -23236,8 +23238,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9059,
+     "odds": 1.04,
+     "p": 0.9021,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23253,7 +23255,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "FC Nantes ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.8925,
+     "p": 0.8923,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23272,7 +23274,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "FC Nantes ne perd pas ou perd de 1 but exactement",
      "odds": 1.12,
-     "p": 0.8162,
+     "p": 0.8153,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23289,8 +23291,8 @@
      "label": "Montpellier ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Montpellier ou Nul",
-     "odds": 1.42,
-     "p": 0.731,
+     "odds": 1.43,
+     "p": 0.7344,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23307,8 +23309,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.7186,
+     "odds": 1.26,
+     "p": 0.7088,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23323,8 +23325,8 @@
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
-     "odds": 1.9,
-     "p": 0.544,
+     "odds": 1.85,
+     "p": 0.5574,
      "cond": {
       "k": "total",
       "under": 2.5
@@ -23336,36 +23338,42 @@
      ]
     },
     {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 2.07,
-     "p": 0.5151,
+     "label": "Mam. Camara ou D. Benlahlou buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Mam. Camara / D. Benlahlou",
+     "odds": 1.55,
+     "p": 0.5508,
      "cond": {
-      "k": "btts",
-      "yes": false
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Mam. Camara",
+       "D. Benlahlou"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "FC Nantes ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou FC Nantes",
-     "odds": 1.42,
-     "p": 0.5149,
+     "label": "K. Corredor ou Mam. Camara buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Corredor / Mam. Camara",
+     "odds": 1.57,
+     "p": 0.5439,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Corredor",
+       "Mam. Camara"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -23890,19 +23898,19 @@
   "bc-1288754565234688": {
    "id": "bc-1288754565234688",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Dijon FCO",
    "away": "FC Sochaux",
    "lg": "fra.2",
    "why": "Dijon FCO 9e vs FC Sochaux 17e · forme 6/15 vs 0/15 · FC Sochaux : 5 défaites de suite · écart moyen en défaite 1.67",
-   "n_markets": 71,
+   "n_markets": 88,
    "safe": {
     "label": "FC Sochaux ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "FC Sochaux ne perd pas ou perd de 2 buts ou -",
     "odds": 1.08,
-    "p": 0.92,
+    "p": 0.9194,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -23924,7 +23932,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9271,
+     "p": 0.9278,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23940,7 +23948,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "FC Sochaux ne perd pas ou perd de 2 buts ou -",
      "odds": 1.08,
-     "p": 0.92,
+     "p": 0.9194,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23958,8 +23966,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.7681,
+     "odds": 1.21,
+     "p": 0.7699,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23974,8 +23982,8 @@
      "label": "Dijon FCO ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Dijon FCO ou Nul",
-     "odds": 1.2,
-     "p": 0.7591,
+     "odds": 1.22,
+     "p": 0.7597,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23992,8 +24000,8 @@
      "label": "FC Sochaux ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "FC Sochaux ne perd pas ou perd de 1 but exactement",
-     "odds": 1.28,
-     "p": 0.7581,
+     "odds": 1.29,
+     "p": 0.7572,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24007,52 +24015,62 @@
      ]
     },
     {
-     "label": "FC Sochaux ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou FC Sochaux",
-     "odds": 1.8,
-     "p": 0.5257,
+     "label": "J. Tavares ou Y. Barka buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Tavares / Y. Barka",
+     "odds": 1.34,
+     "p": 0.702,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Tavares",
+       "Y. Barka"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.67,
-     "p": 0.518,
+     "label": "Y. Barka ou A. Lago buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Barka / A. Lago",
+     "odds": 1.34,
+     "p": 0.6897,
      "cond": {
-      "k": "total",
-      "over": 2.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Barka",
+       "A. Lago"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.63,
-     "p": 0.5148,
+     "label": "J. Tavares ou Y. Barka marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "J. Tavares / Y. Barka",
+     "odds": 1.59,
+     "p": 0.6368,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "J. Tavares",
+       "Y. Barka"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -24061,13 +24079,13 @@
   "bc-1288754592485376": {
    "id": "bc-1288754592485376",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Grenoble",
    "away": "EA Guingamp",
    "lg": "fra.2",
    "why": "EA Guingamp 13e vs Grenoble 18e · forme 6/15 vs 3/15 · Grenoble : 1 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
-   "n_markets": 71,
+   "n_markets": 85,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -24091,7 +24109,7 @@
      "label": "EA Guingamp ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "EA Guingamp ne perd pas ou perd de 1 but exactement",
-     "odds": 1.07,
+     "odds": 1.08,
      "p": 0.8496,
      "cond": {
       "k": "diff",
@@ -24109,7 +24127,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.24,
+     "odds": 1.25,
      "p": 0.7743,
      "cond": {
       "k": "total",
@@ -24125,7 +24143,7 @@
      "label": "EA Guingamp ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou EA Guingamp",
-     "odds": 1.3,
+     "odds": 1.31,
      "p": 0.6624,
      "cond": {
       "k": "diff",
@@ -24140,64 +24158,74 @@
      ]
     },
     {
+     "label": "G. Ott ou B. Bokangu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Ott / B. Bokangu",
+     "odds": 1.44,
+     "p": 0.643,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Ott",
+       "B. Bokangu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Ott ou A. Hemia buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Ott / A. Hemia",
+     "odds": 1.48,
+     "p": 0.6256,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Ott",
+       "A. Hemia"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Brahim ou B. Bokangu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Brahim / B. Bokangu",
+     "odds": 1.52,
+     "p": 0.5851,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Brahim",
+       "B. Bokangu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.67,
+     "odds": 1.7,
      "p": 0.5631,
      "cond": {
       "k": "btts",
       "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Grenoble ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Grenoble ou Nul",
-     "odds": 1.58,
-     "p": 0.5378,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.81,
-     "p": 0.5253,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.82,
-     "p": 0.4747,
-     "cond": {
-      "k": "total",
-      "under": 2.5
      },
      "kind": "other",
      "cats": [
@@ -26762,7 +26790,7 @@
      "label": "Victoire Salzbourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Salzbourg",
-     "odds": 1.87,
+     "odds": 1.9,
      "p": 0.6638,
      "cond": {
       "k": "diff",
@@ -26795,8 +26823,8 @@
      "label": "Victoire Milan AC",
      "market": "Résultat du match (t. rég)",
      "sel": "Milan AC",
-     "odds": 1.75,
-     "p": 0.4594,
+     "odds": 1.78,
+     "p": 0.4593,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26828,8 +26856,8 @@
      "label": "Victoire Real Sociedad",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Sociedad",
-     "odds": 1.17,
-     "p": 0.6041,
+     "odds": 1.19,
+     "p": 0.605,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26861,8 +26889,8 @@
      "label": "Victoire Juventus",
      "market": "Résultat du match (t. rég)",
      "sel": "Juventus",
-     "odds": 1.25,
-     "p": 0.7784,
+     "odds": 1.27,
+     "p": 0.7802,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26894,7 +26922,7 @@
      "label": "Victoire Rennes",
      "market": "Résultat du match (t. rég)",
      "sel": "Rennes",
-     "odds": 1.67,
+     "odds": 1.7,
      "p": 0.4712,
      "cond": {
       "k": "diff",
@@ -26918,20 +26946,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 2.97,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -26942,14 +26970,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.02,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -26978,8 +27006,8 @@
      "label": "Victoire Marseille",
      "market": "Résultat du match (t. rég)",
      "sel": "Marseille",
-     "odds": 2.2,
-     "p": 0.3869,
+     "odds": 2.28,
+     "p": 0.3817,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26996,8 +27024,8 @@
      "label": "Victoire Celta Vigo",
      "market": "Résultat du match (t. rég)",
      "sel": "Celta Vigo",
-     "odds": 2.83,
-     "p": 0.3089,
+     "odds": 2.8,
+     "p": 0.3138,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27014,8 +27042,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.22,
-     "p": 0.3042,
+     "odds": 3.27,
+     "p": 0.3045,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27044,8 +27072,8 @@
      "label": "Victoire Bayer Leverkusen",
      "market": "Résultat du match (t. rég)",
      "sel": "Bayer Leverkusen",
-     "odds": 1.48,
-     "p": 0.5729,
+     "odds": 1.5,
+     "p": 0.5742,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27077,8 +27105,8 @@
      "label": "Victoire Union Saint-Gilloise",
      "market": "Résultat du match (t. rég)",
      "sel": "Union Saint-Gilloise",
-     "odds": 3.08,
-     "p": 0.365,
+     "odds": 3.15,
+     "p": 0.3644,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27095,8 +27123,8 @@
      "label": "Victoire Lyon",
      "market": "Résultat du match (t. rég)",
      "sel": "Lyon",
-     "odds": 2.0,
-     "p": 0.3297,
+     "odds": 2.03,
+     "p": 0.3306,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27113,8 +27141,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.38,
-     "p": 0.3053,
+     "odds": 3.45,
+     "p": 0.305,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27146,7 +27174,7 @@
      "label": "Victoire Anderlecht",
      "market": "Résultat du match (t. rég)",
      "sel": "Anderlecht",
-     "odds": 2.47,
+     "odds": 2.52,
      "p": 0.4317,
      "cond": {
       "k": "diff",
@@ -27164,7 +27192,7 @@
      "label": "Victoire Hoffenheim",
      "market": "Résultat du match (t. rég)",
      "sel": "Hoffenheim",
-     "odds": 2.32,
+     "odds": 2.37,
      "p": 0.3186,
      "cond": {
       "k": "diff",
@@ -27197,8 +27225,8 @@
      "label": "Victoire Olympiakos",
      "market": "Résultat du match (t. rég)",
      "sel": "Olympiakos",
-     "odds": 1.51,
-     "p": 0.5309,
+     "odds": 1.53,
+     "p": 0.5308,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27230,8 +27258,8 @@
      "label": "Victoire Benfica",
      "market": "Résultat du match (t. rég)",
      "sel": "Benfica",
-     "odds": 1.08,
-     "p": 0.7622,
+     "odds": 1.09,
+     "p": 0.7661,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27263,7 +27291,7 @@
      "label": "Victoire Levski Sofia",
      "market": "Résultat du match (t. rég)",
      "sel": "Levski Sofia",
-     "odds": 1.62,
+     "odds": 1.64,
      "p": 0.5836,
      "cond": {
       "k": "diff",
@@ -27296,8 +27324,8 @@
      "label": "Victoire NEC Nimègue",
      "market": "Résultat du match (t. rég)",
      "sel": "NEC Nimègue",
-     "odds": 1.34,
-     "p": 0.7117,
+     "odds": 1.36,
+     "p": 0.7136,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27343,8 +27371,8 @@
      "label": "Victoire Crystal Palace",
      "market": "Résultat du match (t. rég)",
      "sel": "Crystal Palace",
-     "odds": 1.58,
-     "p": 0.5544,
+     "odds": 1.6,
+     "p": 0.5567,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27376,8 +27404,8 @@
      "label": "Victoire Bournemouth",
      "market": "Résultat du match (t. rég)",
      "sel": "Bournemouth",
-     "odds": 1.15,
-     "p": 0.6191,
+     "odds": 1.17,
+     "p": 0.6206,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29792,6 +29820,141 @@
      },
      "kind": "other",
      "cats": []
+    }
+   ]
+  },
+  "bc-1294288031875072": {
+   "id": "bc-1294288031875072",
+   "sport": "football",
+   "competition": "Ligue 2 BKT®",
+   "start": "2026-12-12T13:00:00.000Z",
+   "home": "Red Star FC",
+   "away": "Grenoble",
+   "lg": "fra.2",
+   "why": "Red Star FC 7e vs Grenoble 18e · forme 3/15 vs 3/15 · Grenoble : 1 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Red Star FC",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Red Star FC",
+     "odds": 1.46,
+     "p": 0.53,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294288169226240": {
+   "id": "bc-1294288169226240",
+   "sport": "football",
+   "competition": "Ligue 2 BKT®",
+   "start": "2026-12-12T13:00:00.000Z",
+   "home": "Pau FC",
+   "away": "ASSE",
+   "lg": "fra.2",
+   "why": "ASSE 1e vs Pau FC 6e · forme 12/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire ASSE",
+     "market": "Résultat du match (t. rég)",
+     "sel": "ASSE",
+     "odds": 1.6,
+     "p": 0.5788,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294288363212832": {
+   "id": "bc-1294288363212832",
+   "sport": "football",
+   "competition": "Ligue 2 BKT®",
+   "start": "2026-12-12T19:00:00.000Z",
+   "home": "FC Metz",
+   "away": "Reims",
+   "lg": "fra.2",
+   "why": "Reims 4e vs FC Metz 5e · forme 7/15 vs 10/15 · écart moyen en défaite 1.5",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.32,
+     "p": 0.3673,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Reims",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Reims",
+     "odds": 2.35,
+     "p": 0.3176,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire FC Metz",
+     "market": "Résultat du match (t. rég)",
+     "sel": "FC Metz",
+     "odds": 2.55,
+     "p": 0.3152,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   }
