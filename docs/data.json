@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:17:04.040231+00:00",
+ "generated": "2026-12-03T10:20:14.954297+00:00",
  "today": "2026-12-03",
  "coupons": [
   {
@@ -695,6 +695,38 @@
      }
     },
     {
+     "event_id": "bc-1292593495310336",
+     "sport": "football",
+     "competition": "Norvège Eliteserien • J29",
+     "start": "2026-12-04T18:00:00.000Z",
+     "home": "Molde",
+     "away": "Viking FK",
+     "label": "Kristian Lonebu buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
+     "sel": "Kristian Lonebu – 1 fois ou +",
+     "odds": 1.82,
+     "p": 0.5948,
+     "p_market": 0.5088,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Kristian Lonebu",
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Viking FK 2e vs Molde 5e · forme 9/15 vs 4/15 · Molde : 2 défaites de suite · écart moyen en défaite 1.14 · 3 confrontations · proba 59 % · cote sous-estimée (Betclic 51 %) · Kristian Lonebu : 11 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 8)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "nor.1",
+     "espn": {
+      "lg": "nor.1",
+      "id": "401843502",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
      "event_id": "bc-1288062687531008",
      "sport": "football",
      "competition": "Italie Serie A • J14",
@@ -761,70 +793,40 @@
      }
     },
     {
-     "event_id": "bc-1288754014728192",
+     "event_id": "bc-1288177174216704",
      "sport": "football",
-     "competition": "Ligue 2 BKT® • J14",
+     "competition": "Pays-Bas Eredivisie • J15",
      "start": "2026-12-04T19:00:00.000Z",
-     "home": "Montpellier",
-     "away": "FC Nantes",
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.85,
-     "p": 0.5574,
-     "p_market": 0.5035,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "why": "Montpellier 3e vs FC Nantes 12e · forme 9/15 vs 7/15 · écart moyen en défaite 1.33 · proba 56 % · cote sous-estimée (Betclic 50 %)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "fra.2",
-     "espn": {
-      "lg": "fra.2",
-      "id": "401876676",
-      "swap": false,
-      "day": "20261204"
-     }
-    },
-    {
-     "event_id": "bc-1282239649284096",
-     "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
-     "start": "2026-12-04T12:40:00.000Z",
-     "home": "Neom SC",
-     "away": "Al Kholood",
-     "label": "Said Benrahma buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
-     "sel": "Said Benrahma – 1 fois ou +",
-     "odds": 1.85,
-     "p": 0.5559,
-     "p_market": 0.5005,
+     "home": "Telstar",
+     "away": "Groningen",
+     "label": "Thom Van Bergen buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
+     "sel": "Thom Van Bergen – 1 fois ou +",
+     "odds": 1.9,
+     "p": 0.5715,
+     "p_market": 0.4873,
      "cond": {
       "k": "player",
       "stat": "ga",
-      "player": "Said Benrahma",
+      "player": "Thom Van Bergen",
       "min": 1
      },
      "kind": "player",
-     "why": "Neom SC 6e vs Al Kholood 11e · forme 6/15 vs 3/15 · écart moyen en défaite 2.4 · proba 56 % · cote sous-estimée (Betclic 50 %) · Saïd Benrahma : 4 but(s)/passe(s) déc. sur 5 matchs joués (5 derniers : 4)",
+     "why": "Groningen 11e vs Telstar 16e · forme 2/15 vs 4/15 · Telstar : 2 défaites de suite · écart moyen en défaite 1.62 · proba 57 % · cote sous-estimée (Betclic 49 %) · Thom Van Bergen : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 5)",
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "ksa.1",
+     "lg": "ned.1",
      "espn": {
-      "lg": "ksa.1",
-      "id": "401900863",
+      "lg": "ned.1",
+      "id": "401875522",
       "swap": false,
       "day": "20261204"
      }
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T10:17:04.040231+00:00",
+   "created": "2026-12-03T10:20:14.954297+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1028,24 +1030,55 @@
      }
     },
     {
+     "event_id": "bc-1292593495310336",
+     "sport": "football",
+     "competition": "Norvège Eliteserien • J29",
+     "start": "2026-12-04T18:00:00.000Z",
+     "home": "Molde",
+     "away": "Viking FK",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.17,
+     "p": 0.8286,
+     "p_market": 0.7648,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Viking FK 2e vs Molde 5e · forme 9/15 vs 4/15 · Molde : 2 défaites de suite · écart moyen en défaite 1.14 · 3 confrontations · proba 83 % · cote sous-estimée (Betclic 76 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Viking FK ne perd pas ou perd de 2 buts ou moins",
+     "lg": "nor.1",
+     "espn": {
+      "lg": "nor.1",
+      "id": "401843502",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
      "event_id": "bc-1288177174216704",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J15",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Telstar",
      "away": "Groningen",
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.39,
-     "p": 0.765,
-     "p_market": 0.6485,
+     "odds": 1.46,
+     "p": 0.7561,
+     "p_market": 0.6325,
      "cond": {
       "k": "total",
       "over": 2.5
      },
      "kind": "other",
-     "why": "Groningen 11e vs Telstar 16e · forme 2/15 vs 4/15 · Telstar : 2 défaites de suite · écart moyen en défaite 1.62 · proba 76 % · cote sous-estimée (Betclic 65 %)",
+     "why": "Groningen 11e vs Telstar 16e · forme 2/15 vs 4/15 · Telstar : 2 défaites de suite · écart moyen en défaite 1.62 · proba 76 % · cote sous-estimée (Betclic 63 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -1444,13 +1477,13 @@
      }
     }
    ],
-   "odds": 44.34,
-   "p": 0.0223,
+   "odds": 54.49,
+   "p": 0.0182,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:17:04.040231+00:00",
+   "created": "2026-12-03T10:20:14.954297+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1643,9 +1676,40 @@
      }
     },
     {
+     "event_id": "bc-1292593495310336",
+     "sport": "football",
+     "competition": "Norvège Eliteserien • J29",
+     "start": "2026-12-04T18:00:00.000Z",
+     "home": "Molde",
+     "away": "Viking FK",
+     "label": "Viking FK ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Viking FK ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9161,
+     "p_market": 0.9428,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Viking FK 2e vs Molde 5e · forme 9/15 vs 4/15 · Molde : 2 défaites de suite · écart moyen en défaite 1.14 · 3 confrontations · proba 92 % · historique compatible : Viking FK 15/15, Molde 12/15",
+     "result": null,
+     "score": "",
+     "lg": "nor.1",
+     "espn": {
+      "lg": "nor.1",
+      "id": "401843502",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
      "event_id": "bc-1288177174216704",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J15",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Telstar",
      "away": "Groningen",
@@ -1653,8 +1717,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Groningen ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9241,
-     "p_market": 0.942,
+     "p": 0.9245,
+     "p_market": 0.9442,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2046,12 +2110,12 @@
      }
     }
    ],
-   "odds": 2.68,
-   "p": 0.1883,
+   "odds": 2.73,
+   "p": 0.1726,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:17:04.040231+00:00",
+   "created": "2026-12-03T10:20:14.954297+00:00",
    "name": "Safe"
   },
   {
@@ -2246,24 +2310,54 @@
      }
     },
     {
+     "event_id": "bc-1292593495310336",
+     "sport": "football",
+     "competition": "Norvège Eliteserien • J29",
+     "start": "2026-12-04T18:00:00.000Z",
+     "home": "Molde",
+     "away": "Viking FK",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.17,
+     "p": 0.8286,
+     "p_market": 0.7648,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Viking FK 2e vs Molde 5e · forme 9/15 vs 4/15 · Molde : 2 défaites de suite · écart moyen en défaite 1.14 · 3 confrontations · proba 83 % · cote sous-estimée (Betclic 76 %)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "nor.1",
+     "espn": {
+      "lg": "nor.1",
+      "id": "401843502",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
      "event_id": "bc-1288177174216704",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J15",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Telstar",
      "away": "Groningen",
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.39,
-     "p": 0.765,
-     "p_market": 0.6485,
+     "odds": 1.46,
+     "p": 0.7561,
+     "p_market": 0.6325,
      "cond": {
       "k": "total",
       "over": 2.5
      },
      "kind": "other",
-     "why": "Groningen 11e vs Telstar 16e · forme 2/15 vs 4/15 · Telstar : 2 défaites de suite · écart moyen en défaite 1.62 · proba 76 % · cote sous-estimée (Betclic 65 %)",
+     "why": "Groningen 11e vs Telstar 16e · forme 2/15 vs 4/15 · Telstar : 2 défaites de suite · écart moyen en défaite 1.62 · proba 76 % · cote sous-estimée (Betclic 63 %)",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -2658,13 +2752,13 @@
      }
     }
    ],
-   "odds": 527.9,
-   "p": 0.0032,
+   "odds": 648.74,
+   "p": 0.0026,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:17:04.040231+00:00",
+   "created": "2026-12-03T10:20:14.954297+00:00",
    "name": "Hard"
   },
   {
@@ -2800,16 +2894,16 @@
     {
      "event_id": "bc-1294358480453632",
      "sport": "football",
-     "competition": "Suède Allsvenskan • Finale",
+     "competition": "Suède Allsvenskan",
      "start": "2026-12-03T18:00:00.000Z",
      "home": "Varbergs BoIS",
      "away": "Örgryte",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.7883,
-     "p_market": 0.7883,
+     "odds": 1.21,
+     "p": 0.7851,
+     "p_market": 0.7851,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -2819,7 +2913,7 @@
      "result": null,
      "score": "",
      "evo": "modifié",
-     "prev": "Örgryte ne perd pas ou perd de 2 buts ou moins",
+     "prev": "Varbergs BoIS ne perd pas ou perd de 2 buts ou moins",
      "lg": "swe.1"
     },
     {
@@ -2982,13 +3076,13 @@
      }
     }
    ],
-   "odds": 4.8,
-   "p": 0.1862,
+   "odds": 4.84,
+   "p": 0.1854,
    "based_on": "2026-12-03-safe",
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:17:04.040231+00:00",
+   "created": "2026-12-03T10:20:14.954297+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3121,24 +3215,24 @@
     {
      "event_id": "bc-1294358480453632",
      "sport": "football",
-     "competition": "Suède Allsvenskan • Finale",
+     "competition": "Suède Allsvenskan",
      "start": "2026-12-03T18:00:00.000Z",
      "home": "Varbergs BoIS",
      "away": "Örgryte",
-     "label": "Örgryte ne perd pas ou perd de 2 buts ou moins",
+     "label": "Varbergs BoIS ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "sel": "Örgryte ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9298,
-     "p_market": 0.9298,
+     "sel": "Varbergs BoIS ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9413,
+     "p_market": 0.9413,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": -2,
       "max": null
      },
-     "kind": "small_cap",
-     "why": "proba 93 %",
+     "kind": "big_not_lose_by",
+     "why": "proba 94 %",
      "result": null,
      "score": "",
      "lg": "swe.1"
@@ -3299,12 +3393,12 @@
      }
     }
    ],
-   "odds": 2.26,
-   "p": 0.4153,
+   "odds": 2.24,
+   "p": 0.4204,
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:17:04.040231+00:00",
+   "created": "2026-12-03T10:20:14.954297+00:00",
    "name": "Safe"
   },
   {
@@ -3439,25 +3533,26 @@
     {
      "event_id": "bc-1294358480453632",
      "sport": "football",
-     "competition": "Suède Allsvenskan • Finale",
+     "competition": "Suède Allsvenskan",
      "start": "2026-12-03T18:00:00.000Z",
      "home": "Varbergs BoIS",
      "away": "Örgryte",
-     "label": "Plus de 1.5 buts",
+     "label": "Moins de 3.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.7883,
-     "p_market": 0.7883,
+     "sel": "- de 3,5",
+     "odds": 1.38,
+     "p": 0.683,
+     "p_market": 0.683,
      "cond": {
       "k": "total",
-      "over": 1.5
+      "under": 3.5
      },
      "kind": "other",
-     "why": "proba 79 %",
+     "why": "proba 68 %",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
      "lg": "swe.1"
     },
     {
@@ -3617,13 +3712,13 @@
      }
     }
    ],
-   "odds": 14.01,
-   "p": 0.0683,
+   "odds": 16.12,
+   "p": 0.0592,
    "based_on": "2026-12-03-semi",
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:17:04.040231+00:00",
+   "created": "2026-12-03T10:20:14.954297+00:00",
    "name": "Hard"
   },
   {
@@ -12958,26 +13053,26 @@
   {
    "id": "bc-1294358480453632",
    "sport": "football",
-   "competition": "Suède Allsvenskan • Finale",
+   "competition": "Suède Allsvenskan",
    "start": "2026-12-03T18:00:00.000Z",
    "home": "Varbergs BoIS",
    "away": "Örgryte",
    "lg": "swe.1",
-   "why": "proba 93 %",
+   "why": "proba 94 %",
    "n_markets": 72,
    "safe": {
-    "label": "Örgryte ne perd pas ou perd de 2 buts ou moins",
+    "label": "Varbergs BoIS ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
-    "sel": "Örgryte ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.03,
-    "p": 0.9298,
+    "sel": "Varbergs BoIS ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9413,
     "cond": {
      "k": "diff",
-     "side": "away",
+     "side": "home",
      "min": -2,
      "max": null
     },
-    "kind": "small_cap",
+    "kind": "big_not_lose_by",
     "cats": [
      "safe",
      "semi",
@@ -12988,11 +13083,30 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Varbergs BoIS ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Varbergs BoIS ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9413,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9334,
+     "p": 0.9322,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -13004,11 +13118,27 @@
      ]
     },
     {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.04,
+     "p": 0.9313,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Örgryte ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Örgryte ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9298,
+     "odds": 1.02,
+     "p": 0.9289,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13023,11 +13153,46 @@
      ]
     },
     {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.13,
+     "p": 0.8414,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Varbergs BoIS ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Varbergs BoIS ne perd pas ou perd de 1 but exactement",
+     "odds": 1.11,
+     "p": 0.8375,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Örgryte ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Örgryte ne perd pas ou perd de 1 but exactement",
      "odds": 1.13,
-     "p": 0.815,
+     "p": 0.8127,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13045,79 +13210,11 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.7883,
+     "odds": 1.21,
+     "p": 0.7851,
      "cond": {
       "k": "total",
       "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Varbergs BoIS ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Varbergs BoIS ou Nul",
-     "odds": 1.41,
-     "p": 0.6476,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Örgryte ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Örgryte",
-     "odds": 1.46,
-     "p": 0.6207,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.58,
-     "p": 0.5878,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.67,
-     "p": 0.5447,
-     "cond": {
-      "k": "total",
-      "over": 2.5
      },
      "kind": "other",
      "cats": [
@@ -13130,7 +13227,7 @@
     {
      "cat": "safe",
      "date": "2026-12-03",
-     "label": "Örgryte ne perd pas ou perd de 2 buts ou moins"
+     "label": "Varbergs BoIS ne perd pas ou perd de 2 buts ou moins"
     },
     {
      "cat": "semi",
@@ -13140,7 +13237,7 @@
     {
      "cat": "hard",
      "date": "2026-12-03",
-     "label": "Plus de 1.5 buts"
+     "label": "Moins de 3.5 buts"
     }
    ]
   },
@@ -14658,11 +14755,6 @@
      "cat": "hard",
      "date": "2026-12-04",
      "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-04",
-     "label": "Said Benrahma buteur ou passeur décisif"
     }
    ]
   },
@@ -15621,71 +15713,233 @@
   {
    "id": "bc-1292593495310336",
    "sport": "football",
-   "competition": "Norvège Eliteserien",
+   "competition": "Norvège Eliteserien • J29",
    "start": "2026-12-04T18:00:00.000Z",
    "home": "Molde",
    "away": "Viking FK",
    "lg": "nor.1",
    "why": "Viking FK 2e vs Molde 5e · forme 9/15 vs 4/15 · Molde : 2 défaites de suite · écart moyen en défaite 1.14 · 3 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 92,
+   "safe": {
+    "label": "Viking FK ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Viking FK ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9161,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Viking FK",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Viking FK",
-     "odds": 1.76,
-     "p": 0.5214,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.04,
+     "p": 0.9419,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Molde",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Molde",
-     "odds": 3.07,
-     "p": 0.307,
+     "label": "Viking FK ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Viking FK ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9161,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "P. B. Christiansen ou Z. Tripic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. B. Christiansen / Z. Tripic",
+     "odds": 1.1,
+     "p": 0.852,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. B. Christiansen",
+       "Z. Tripic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Berisha ou Z. Tripic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Berisha / Z. Tripic",
+     "odds": 1.09,
+     "p": 0.8495,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Berisha",
+       "Z. Tripic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Viking FK ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Viking FK ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8472,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Botheim ou Z. Tripic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Botheim / Z. Tripic",
+     "odds": 1.11,
+     "p": 0.8468,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Botheim",
+       "Z. Tripic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. D'Agostino ou Z. Tripic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. D'Agostino / Z. Tripic",
+     "odds": 1.1,
+     "p": 0.8418,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. D'Agostino",
+       "Z. Tripic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Gosik ou Z. Tripic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Gosik / Z. Tripic",
+     "odds": 1.11,
+     "p": 0.8342,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Gosik",
+       "Z. Tripic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "Viking FK ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-04",
+     "label": "Kristian Lonebu buteur ou passeur décisif"
+    }
+   ]
   },
   {
    "id": "bc-1288177174216704",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J15",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Telstar",
    "away": "Groningen",
    "lg": "ned.1",
    "why": "Groningen 11e vs Telstar 16e · forme 2/15 vs 4/15 · Telstar : 2 défaites de suite · écart moyen en défaite 1.62",
-   "n_markets": 13,
+   "n_markets": 91,
    "safe": {
     "label": "Groningen ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Groningen ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9241,
+    "p": 0.9245,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -15707,7 +15961,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Groningen ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9241,
+     "p": 0.9245,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -15725,8 +15979,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.1,
-     "p": 0.9082,
+     "odds": 1.13,
+     "p": 0.903,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -15741,8 +15995,8 @@
      "label": "Groningen ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Groningen ne perd pas ou perd de 1 but exactement",
-     "odds": 1.12,
-     "p": 0.8209,
+     "odds": 1.11,
+     "p": 0.8215,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -15756,11 +16010,51 @@
      ]
     },
     {
+     "label": "P. Brouwer ou T. Van Bergen buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. Brouwer / T. Van Bergen",
+     "odds": 1.35,
+     "p": 0.7693,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. Brouwer",
+       "T. Van Bergen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Van Bergen ou B. Willumsson buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Van Bergen / B. Willumsson",
+     "odds": 1.34,
+     "p": 0.7677,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Van Bergen",
+       "B. Willumsson"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.39,
-     "p": 0.765,
+     "odds": 1.46,
+     "p": 0.7561,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -15775,8 +16069,8 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.38,
-     "p": 0.7579,
+     "odds": 1.44,
+     "p": 0.7511,
      "cond": {
       "k": "btts",
       "yes": true
@@ -15788,56 +16082,22 @@
      ]
     },
     {
-     "label": "Groningen ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Groningen",
-     "odds": 1.38,
-     "p": 0.6757,
+     "label": "P. Brouwer ou B. Willumsson buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. Brouwer / B. Willumsson",
+     "odds": 1.39,
+     "p": 0.7455,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. Brouwer",
+       "B. Willumsson"
+      ],
+      "min": 1
      },
-     "kind": "vn",
+     "kind": "player",
      "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Telstar ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Telstar ou Nul",
-     "odds": 1.53,
-     "p": 0.5792,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Groningen",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Groningen",
-     "odds": 2.07,
-     "p": 0.4208,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -15862,6 +16122,11 @@
      "cat": "hard",
      "date": "2026-12-04",
      "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-04",
+     "label": "Thom Van Bergen buteur ou passeur décisif"
     }
    ]
   },
@@ -16061,11 +16326,6 @@
      "cat": "hard",
      "date": "2026-12-04",
      "label": "Montpellier ou nul (VN)"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-04",
-     "label": "Moins de 2.5 buts"
     }
    ]
   },
@@ -22310,8 +22570,8 @@
      "label": "Victoire Rosenborg BK",
      "market": "Résultat du match (t. rég)",
      "sel": "Rosenborg BK",
-     "odds": 1.6,
-     "p": 0.6109,
+     "odds": 1.57,
+     "p": 0.6126,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24823,8 +25083,8 @@
      "label": "Victoire Twente",
      "market": "Résultat du match (t. rég)",
      "sel": "Twente",
-     "odds": 1.47,
-     "p": 0.5685,
+     "odds": 1.49,
+     "p": 0.567,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26487,8 +26747,8 @@
      "label": "Victoire Sandefjord",
      "market": "Résultat du match (t. rég)",
      "sel": "Sandefjord",
-     "odds": 2.47,
-     "p": 0.3653,
+     "odds": 2.55,
+     "p": 0.3624,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26505,8 +26765,8 @@
      "label": "Victoire Ham-Kam",
      "market": "Résultat du match (t. rég)",
      "sel": "Ham-Kam",
-     "odds": 2.45,
-     "p": 0.3262,
+     "odds": 2.33,
+     "p": 0.3299,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26523,8 +26783,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.28,
-     "p": 0.3085,
+     "odds": 3.32,
+     "p": 0.3077,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31047,6 +31307,40 @@
    "in": []
   },
   {
+   "id": "bc-1294133699309568",
+   "sport": "football",
+   "competition": "Pays-Bas Eredivisie",
+   "start": "2026-12-12T17:45:00.000Z",
+   "home": "Heerenveen",
+   "away": "Go Ahead Eagles",
+   "lg": "ned.1",
+   "why": "Heerenveen 5e vs Go Ahead Eagles 9e · forme 15/15 vs 6/15 · Go Ahead Eagles : 2 défaites de suite · écart moyen en défaite 2.86 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Heerenveen",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Heerenveen",
+     "odds": 1.64,
+     "p": 0.5372,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1294288363212832",
    "sport": "football",
    "competition": "Ligue 2 BKT®",
@@ -31404,6 +31698,58 @@
     }
    ],
    "in": []
+  },
+  {
+   "id": "bc-1294133508476931",
+   "sport": "football",
+   "competition": "Pays-Bas Eredivisie",
+   "start": "2026-12-12T20:00:00.000Z",
+   "home": "Zwolle",
+   "away": "SBV Excelsior",
+   "lg": "ned.1",
+   "why": "Zwolle 12e vs SBV Excelsior 10e · forme 9/15 vs 6/15 · écart moyen en défaite 3.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Zwolle",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Zwolle",
+     "odds": 2.27,
+     "p": 0.4265,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire SBV Excelsior",
+     "market": "Résultat du match (t. rég)",
+     "sel": "SBV Excelsior",
+     "odds": 2.55,
+     "p": 0.3571,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
   }
  ],
  "stats": {
@@ -31455,14 +31801,14 @@
   }
  },
  "diag": {
-  "events_received": 390,
-  "events_upcoming": 273,
-  "analysed": 272,
-  "with_stats": 222,
-  "stats_calls": 119,
+  "events_received": 392,
+  "events_upcoming": 275,
+  "analysed": 274,
+  "with_stats": 224,
+  "stats_calls": 118,
   "stats_errors": 77,
   "settled": 0,
-  "last_odds": "2026-12-03T10:16:49.924Z",
+  "last_odds": "2026-12-03T10:20:02.636Z",
   "skipped": []
  },
  "log": [
