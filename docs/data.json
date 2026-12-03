@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:59:58.797860+00:00",
+ "generated": "2026-12-03T09:06:44.930735+00:00",
  "today": "2026-12-03",
  "coupons": [
   {
@@ -826,7 +826,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T08:59:58.797860+00:00",
+   "created": "2026-12-03T09:06:44.930735+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1127,7 +1127,7 @@
     {
      "event_id": "bc-1288177402806272",
      "sport": "football",
-     "competition": "Allemagne Bundesliga • J12",
+     "competition": "Allemagne Bundesliga",
      "start": "2026-12-04T19:30:00.000Z",
      "home": "Bayern Munich",
      "away": "SC Paderborn 07",
@@ -1293,7 +1293,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T08:59:58.797860+00:00",
+   "created": "2026-12-03T09:06:44.930735+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1581,7 +1581,7 @@
     {
      "event_id": "bc-1288177402806272",
      "sport": "football",
-     "competition": "Allemagne Bundesliga • J12",
+     "competition": "Allemagne Bundesliga",
      "start": "2026-12-04T19:30:00.000Z",
      "home": "Bayern Munich",
      "away": "SC Paderborn 07",
@@ -1739,7 +1739,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T08:59:58.797860+00:00",
+   "created": "2026-12-03T09:06:44.930735+00:00",
    "name": "Safe"
   },
   {
@@ -2032,7 +2032,7 @@
     {
      "event_id": "bc-1288177402806272",
      "sport": "football",
-     "competition": "Allemagne Bundesliga • J12",
+     "competition": "Allemagne Bundesliga",
      "start": "2026-12-04T19:30:00.000Z",
      "home": "Bayern Munich",
      "away": "SC Paderborn 07",
@@ -2196,7 +2196,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T08:59:58.797860+00:00",
+   "created": "2026-12-03T09:06:44.930735+00:00",
    "name": "Hard"
   },
   {
@@ -2394,7 +2394,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T08:59:58.797860+00:00",
+   "created": "2026-12-03T09:06:44.930735+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2586,7 +2586,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T08:59:58.797860+00:00",
+   "created": "2026-12-03T09:06:44.930735+00:00",
    "name": "Safe"
   },
   {
@@ -2782,7 +2782,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T08:59:58.797860+00:00",
+   "created": "2026-12-03T09:06:44.930735+00:00",
    "name": "Hard"
   },
   {
@@ -14965,7 +14965,7 @@
   {
    "id": "bc-1288177402806272",
    "sport": "football",
-   "competition": "Allemagne Bundesliga • J12",
+   "competition": "Allemagne Bundesliga",
    "start": "2026-12-04T19:30:00.000Z",
    "home": "Bayern Munich",
    "away": "SC Paderborn 07",
@@ -15048,6 +15048,22 @@
      ]
     },
     {
+     "label": "Moins de 6.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 6,5",
+     "odds": 1.13,
+     "p": 0.8829,
+     "cond": {
+      "k": "total",
+      "under": 6.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "M. Olise ou L. Díaz buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Olise / L. Díaz",
@@ -15123,26 +15139,6 @@
      "kind": "small_cap",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Bischof ou M. Olise buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Bischof / M. Olise",
-     "odds": 1.11,
-     "p": 0.7768,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Bischof",
-       "M. Olise"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
@@ -15678,7 +15674,7 @@
    "away": "Espanyol",
    "lg": "esp.1",
    "why": "Alaves 9e vs Espanyol 11e · forme 8/15 vs 8/15 · écart moyen en défaite 1.27 · 2 confrontations",
-   "n_markets": 52,
+   "n_markets": 106,
    "safe": {
     "label": "Espanyol ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -21252,7 +21248,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Barcelone",
      "odds": 1.12,
-     "p": 0.7045,
+     "p": 0.7042,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26460,20 +26456,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.02,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 2.97,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -26484,14 +26480,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 2.97,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.02,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -28303,10 +28299,10 @@
   "events_upcoming": 257,
   "analysed": 256,
   "with_stats": 209,
-  "stats_calls": 117,
+  "stats_calls": 91,
   "stats_errors": 76,
   "settled": 0,
-  "last_odds": "2026-12-03T08:59:48.255Z",
+  "last_odds": "2026-12-03T09:06:33.626Z",
   "skipped": []
  },
  "log": [
