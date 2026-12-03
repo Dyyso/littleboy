@@ -4595,7 +4595,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:21:26.543309+00:00"
+   "created": "2026-12-03T09:22:57.525266+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -4792,7 +4792,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:21:26.543309+00:00"
+   "created": "2026-12-03T09:22:57.525266+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -4987,7 +4987,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:21:26.543309+00:00"
+   "created": "2026-12-03T09:22:57.525266+00:00"
   },
   "2026-12-02-shots": {
    "id": "2026-12-02-shots",
@@ -5639,7 +5639,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:21:26.543309+00:00"
+   "created": "2026-12-03T09:22:57.525266+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6137,7 +6137,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:21:26.543309+00:00"
+   "created": "2026-12-03T09:22:57.525266+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -6624,7 +6624,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:21:26.543309+00:00"
+   "created": "2026-12-03T09:22:57.525266+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -6795,7 +6795,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T09:21:26.543309+00:00",
+   "created": "2026-12-03T09:22:57.525266+00:00",
    "single": true
   }
  },
@@ -6810,6 +6810,7 @@
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
@@ -6858,10 +6859,9 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T09:21:26.543309+00:00",
+ "last_run": "2026-12-03T09:22:57.525266+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -16283,8 +16283,8 @@
      "label": "Victoire Jeju United",
      "market": "Résultat du match (t. rég)",
      "sel": "Jeju United",
-     "odds": 1.8,
-     "p": 0.5043,
+     "odds": 1.83,
+     "p": 0.5041,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -16316,8 +16316,8 @@
      "label": "Victoire Gimcheon Sangmu",
      "market": "Résultat du match (t. rég)",
      "sel": "Gimcheon Sangmu",
-     "odds": 2.35,
-     "p": 0.3864,
+     "odds": 2.4,
+     "p": 0.3853,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -16334,8 +16334,8 @@
      "label": "Victoire Pohang Steelers",
      "market": "Résultat du match (t. rég)",
      "sel": "Pohang Steelers",
-     "odds": 2.77,
-     "p": 0.3302,
+     "odds": 2.82,
+     "p": 0.3287,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -16367,8 +16367,8 @@
      "label": "Victoire FC Anyang",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Anyang",
-     "odds": 1.82,
-     "p": 0.5009,
+     "odds": 1.86,
+     "p": 0.4959,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -16568,8 +16568,8 @@
      "label": "Victoire Tenerife",
      "market": "Résultat du match (t. rég)",
      "sel": "Tenerife",
-     "odds": 1.91,
-     "p": 0.3874,
+     "odds": 1.95,
+     "p": 0.3861,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -16587,7 +16587,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Club Deportivo Eldense",
      "odds": 3.78,
-     "p": 0.3136,
+     "p": 0.3133,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -16599,6 +16599,21 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 2.92,
+     "p": 0.3006,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
     }
    ]
   },
@@ -18008,7 +18023,7 @@
    "home": "Celta Fortuna",
    "away": "Majorque",
    "lg": "esp.2",
-   "why": "Majorque 9e vs Celta Fortuna 18e · forme 9/15 vs 3/15",
+   "why": "Majorque 9e vs Celta Fortuna 18e · forme 6/15 vs 3/15",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -18017,8 +18032,8 @@
      "label": "Victoire Majorque",
      "market": "Résultat du match (t. rég)",
      "sel": "Majorque",
-     "odds": 1.72,
-     "p": 0.5199,
+     "odds": 1.64,
+     "p": 0.5425,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18420,8 +18435,8 @@
      "label": "Victoire CD Castellon",
      "market": "Résultat du match (t. rég)",
      "sel": "CD Castellon",
-     "odds": 1.59,
-     "p": 0.4719,
+     "odds": 1.61,
+     "p": 0.4712,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18438,8 +18453,8 @@
      "label": "Victoire Almeria",
      "market": "Résultat du match (t. rég)",
      "sel": "Almeria",
-     "odds": 4.3,
-     "p": 0.3112,
+     "odds": 4.35,
+     "p": 0.3107,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18471,8 +18486,8 @@
      "label": "Victoire Valence",
      "market": "Résultat du match (t. rég)",
      "sel": "Valence",
-     "odds": 1.71,
-     "p": 0.5424,
+     "odds": 1.73,
+     "p": 0.538,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18495,7 +18510,7 @@
    "home": "AC Horsens",
    "away": "Copenhague",
    "lg": "den.1",
-   "why": "Copenhague 2e vs AC Horsens 8e · forme 7/15 vs 3/15 · AC Horsens : 1 défaites de suite",
+   "why": "Copenhague 2e vs AC Horsens 8e · forme 4/15 vs 3/15 · AC Horsens : 1 défaites de suite",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -18537,8 +18552,8 @@
      "label": "Victoire Albacete Balompie",
      "market": "Résultat du match (t. rég)",
      "sel": "Albacete Balompie",
-     "odds": 2.48,
-     "p": 0.5369,
+     "odds": 2.5,
+     "p": 0.5365,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18555,8 +18570,8 @@
      "label": "Victoire Ceuta",
      "market": "Résultat du match (t. rég)",
      "sel": "Ceuta",
-     "odds": 2.32,
-     "p": 0.3166,
+     "odds": 2.33,
+     "p": 0.3162,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18621,8 +18636,8 @@
      "label": "Victoire Saragosse",
      "market": "Résultat du match (t. rég)",
      "sel": "Saragosse",
-     "odds": 2.47,
-     "p": 0.3757,
+     "odds": 2.43,
+     "p": 0.3788,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18639,8 +18654,8 @@
      "label": "Victoire Real Burgos CF",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Burgos CF",
-     "odds": 2.75,
-     "p": 0.338,
+     "odds": 2.8,
+     "p": 0.3311,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18663,7 +18678,7 @@
    "home": "CD Coria",
    "away": "Malaga",
    "lg": "esp.copa_del_rey",
-   "why": "proba 51 %",
+   "why": "proba 50 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -18672,8 +18687,8 @@
      "label": "Victoire Malaga",
      "market": "Résultat du match (t. rég)",
      "sel": "Malaga",
-     "odds": 1.8,
-     "p": 0.5149,
+     "odds": 1.87,
+     "p": 0.4961,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18706,7 +18721,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Osasuna",
      "odds": 1.45,
-     "p": 0.6384,
+     "p": 0.6409,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18724,22 +18739,72 @@
   "bc-1294472370483200": {
    "id": "bc-1294472370483200",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-03T18:00:00.000Z",
    "home": "Real Ávila CF",
    "away": "Getafe",
    "lg": "esp.copa_del_rey",
-   "why": "proba 60 %",
-   "n_markets": 1,
+   "why": "proba 93 %",
+   "n_markets": 70,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
    "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9271,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Getafe ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Getafe",
+     "odds": 1.12,
+     "p": 0.8419,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.7669,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire Getafe",
      "market": "Résultat du match (t. rég)",
      "sel": "Getafe",
-     "odds": 1.55,
-     "p": 0.5961,
+     "odds": 1.52,
+     "p": 0.6056,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18747,6 +18812,70 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.77,
+     "p": 0.5161,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.76,
+     "p": 0.5028,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.88,
+     "p": 0.4972,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.87,
+     "p": 0.4839,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -18772,7 +18901,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Séville",
      "odds": 1.25,
-     "p": 0.7405,
+     "p": 0.7424,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24418,8 +24547,8 @@
      "label": "Victoire CD Castellon",
      "market": "Résultat du match (t. rég)",
      "sel": "CD Castellon",
-     "odds": 1.48,
-     "p": 0.5286,
+     "odds": 1.49,
+     "p": 0.5293,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24451,8 +24580,8 @@
      "label": "Victoire Grenade",
      "market": "Résultat du match (t. rég)",
      "sel": "Grenade",
-     "odds": 1.71,
-     "p": 0.4925,
+     "odds": 1.72,
+     "p": 0.4916,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24475,7 +24604,7 @@
    "home": "FC Andorra",
    "away": "Majorque",
    "lg": "esp.2",
-   "why": "Majorque 9e vs FC Andorra 21e · forme 9/15 vs 6/15 · FC Andorra : 1 défaites de suite",
+   "why": "Majorque 9e vs FC Andorra 21e · forme 6/15 vs 6/15 · FC Andorra : 1 défaites de suite",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -24484,8 +24613,8 @@
      "label": "Victoire Majorque",
      "market": "Résultat du match (t. rég)",
      "sel": "Majorque",
-     "odds": 2.1,
-     "p": 0.426,
+     "odds": 2.12,
+     "p": 0.421,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24502,8 +24631,8 @@
      "label": "Victoire FC Andorra",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Andorra",
-     "odds": 2.87,
-     "p": 0.3102,
+     "odds": 2.85,
+     "p": 0.3137,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25107,20 +25236,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 2.97,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.02,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -25131,14 +25260,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.02,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 2.97,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -27448,6 +27577,57 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1297344034246656": {
+   "id": "bc-1297344034246656",
+   "sport": "football",
+   "competition": "Corée du Sud K-League",
+   "start": "2026-12-05T07:30:00.000Z",
+   "home": "Seoul E-Land FC",
+   "away": "Daegu",
+   "lg": "kor.1",
+   "why": "proba 39 %",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Seoul E-Land FC",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Seoul E-Land FC",
+     "odds": 2.37,
+     "p": 0.3921,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Daegu",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Daegu",
+     "odds": 2.65,
+     "p": 0.3483,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
