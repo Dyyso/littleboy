@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T09:29:50.283371+00:00",
+ "generated": "2026-12-03T09:31:34.740444+00:00",
  "today": "2026-12-03",
  "coupons": [
   {
@@ -826,7 +826,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T09:29:50.283371+00:00",
+   "created": "2026-12-03T09:31:34.740444+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1326,7 +1326,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:29:50.283371+00:00",
+   "created": "2026-12-03T09:31:34.740444+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1803,7 +1803,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:29:50.283371+00:00",
+   "created": "2026-12-03T09:31:34.740444+00:00",
    "name": "Safe"
   },
   {
@@ -2291,7 +2291,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:29:50.283371+00:00",
+   "created": "2026-12-03T09:31:34.740444+00:00",
    "name": "Hard"
   },
   {
@@ -2615,7 +2615,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:29:50.283371+00:00",
+   "created": "2026-12-03T09:31:34.740444+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2931,7 +2931,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:29:50.283371+00:00",
+   "created": "2026-12-03T09:31:34.740444+00:00",
    "name": "Safe"
   },
   {
@@ -3250,7 +3250,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:29:50.283371+00:00",
+   "created": "2026-12-03T09:31:34.740444+00:00",
    "name": "Hard"
   },
   {
@@ -13536,22 +13536,72 @@
   {
    "id": "bc-1294472304422912",
    "sport": "football",
-   "competition": "Espagne Coupe du Roi",
+   "competition": "Espagne Coupe du Roi • 2ème tour",
    "start": "2026-12-03T20:00:00.000Z",
    "home": "Amorebieta",
    "away": "Osasuna",
    "lg": "esp.copa_del_rey",
-   "why": "proba 64 %",
-   "n_markets": 1,
+   "why": "proba 95 %",
+   "n_markets": 70,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
    "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9456,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Osasuna ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Osasuna",
+     "odds": 1.11,
+     "p": 0.8507,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8171,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire Osasuna",
      "market": "Résultat du match (t. rég)",
      "sel": "Osasuna",
      "odds": 1.45,
-     "p": 0.6409,
+     "p": 0.6371,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13559,6 +13609,70 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.54,
+     "p": 0.5901,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.7,
+     "p": 0.5437,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.95,
+     "p": 0.4563,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 2.23,
+     "p": 0.4099,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -29697,10 +29811,10 @@
   "events_upcoming": 258,
   "analysed": 257,
   "with_stats": 209,
-  "stats_calls": 260,
+  "stats_calls": 77,
   "stats_errors": 77,
   "settled": 0,
-  "last_odds": "2026-12-03T09:29:37.647Z",
+  "last_odds": "2026-12-03T09:31:23.429Z",
   "skipped": []
  },
  "log": [
