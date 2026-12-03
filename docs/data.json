@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T09:19:52.789990+00:00",
+ "generated": "2026-12-03T09:21:26.543309+00:00",
  "today": "2026-12-03",
  "coupons": [
   {
@@ -826,7 +826,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T09:19:52.789990+00:00",
+   "created": "2026-12-03T09:21:26.543309+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -959,6 +959,39 @@
      "espn": {
       "lg": "tur.1",
       "id": "401888231",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
+     "event_id": "bc-1282239522414592",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T17:30:00.000Z",
+     "home": "Al-Nassr",
+     "away": "Al-Qadisiyah",
+     "label": "Al-Qadisiyah ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Qadisiyah ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.7794,
+     "p_market": 0.7848,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Al-Qadisiyah 2e vs Al-Nassr 3e · forme 12/15 vs 12/15 · écart moyen en défaite 1.2 · 2 confrontations · proba 78 % · historique compatible : Al Qadsiah 14/15, Al Nassr 9/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900441",
       "swap": false,
       "day": "20261204"
      }
@@ -1287,13 +1320,13 @@
      }
     }
    ],
-   "odds": 17.2,
-   "p": 0.0728,
+   "odds": 20.29,
+   "p": 0.0567,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:19:52.789990+00:00",
+   "created": "2026-12-03T09:21:26.543309+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1419,6 +1452,37 @@
      "espn": {
       "lg": "tur.1",
       "id": "401888231",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
+     "event_id": "bc-1282239522414592",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T17:30:00.000Z",
+     "home": "Al-Nassr",
+     "away": "Al-Qadisiyah",
+     "label": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9058,
+     "p_market": 0.9069,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Al-Qadisiyah 2e vs Al-Nassr 3e · forme 12/15 vs 12/15 · écart moyen en défaite 1.2 · 2 confrontations · proba 91 % · historique compatible : Al Qadsiah 15/15, Al Nassr 12/15",
+     "result": null,
+     "score": "",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900441",
       "swap": false,
       "day": "20261204"
      }
@@ -1734,12 +1798,12 @@
      }
     }
    ],
-   "odds": 2.04,
-   "p": 0.3265,
+   "odds": 2.14,
+   "p": 0.2958,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:19:52.789990+00:00",
+   "created": "2026-12-03T09:21:26.543309+00:00",
    "name": "Safe"
   },
   {
@@ -1867,6 +1931,37 @@
      "espn": {
       "lg": "tur.1",
       "id": "401888231",
+      "swap": false,
+      "day": "20261204"
+     }
+    },
+    {
+     "event_id": "bc-1282239522414592",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J14",
+     "start": "2026-12-04T17:30:00.000Z",
+     "home": "Al-Nassr",
+     "away": "Al-Qadisiyah",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.38,
+     "p": 0.6934,
+     "p_market": 0.6839,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "Al-Qadisiyah 2e vs Al-Nassr 3e · forme 12/15 vs 12/15 · écart moyen en défaite 1.2 · 2 confrontations · proba 69 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Al-Qadisiyah ne perd pas ou perd de 1 but ou moins",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900441",
       "swap": false,
       "day": "20261204"
      }
@@ -2190,13 +2285,13 @@
      }
     }
    ],
-   "odds": 73.83,
-   "p": 0.0254,
+   "odds": 101.89,
+   "p": 0.0176,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:19:52.789990+00:00",
+   "created": "2026-12-03T09:21:26.543309+00:00",
    "name": "Hard"
   },
   {
@@ -2394,7 +2489,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:19:52.789990+00:00",
+   "created": "2026-12-03T09:21:26.543309+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2586,7 +2681,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:19:52.789990+00:00",
+   "created": "2026-12-03T09:21:26.543309+00:00",
    "name": "Safe"
   },
   {
@@ -2782,7 +2877,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:19:52.789990+00:00",
+   "created": "2026-12-03T09:21:26.543309+00:00",
    "name": "Hard"
   },
   {
@@ -13588,54 +13683,206 @@
   {
    "id": "bc-1282239522414592",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J14",
    "start": "2026-12-04T17:30:00.000Z",
    "home": "Al-Nassr",
    "away": "Al-Qadisiyah",
    "lg": "ksa.1",
    "why": "Al-Qadisiyah 2e vs Al-Nassr 3e · forme 12/15 vs 12/15 · écart moyen en défaite 1.2 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 86,
+   "safe": {
+    "label": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.05,
+    "p": 0.9058,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Al-Qadisiyah",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al-Qadisiyah",
-     "odds": 2.58,
-     "p": 0.4418,
+     "label": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9058,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.1,
+     "p": 0.8748,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Al-Nassr",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al-Nassr",
-     "odds": 2.32,
-     "p": 0.4347,
+     "label": "Al-Qadisiyah ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Qadisiyah ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.7794,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "J. Quiñones ou C. Ronaldo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Quiñones / C. Ronaldo",
+     "odds": 1.17,
+     "p": 0.7765,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Quiñones",
+       "C. Ronaldo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Sangaré ou C. Ronaldo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Sangaré / C. Ronaldo",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Sangaré",
+       "C. Ronaldo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Quiñones ou J. Félix buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Quiñones / J. Félix",
+     "odds": 1.22,
+     "p": 0.7649,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Quiñones",
+       "J. Félix"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Ronaldo ou M. Retegui buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Ronaldo / M. Retegui",
+     "odds": 1.22,
+     "p": 0.7516,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Ronaldo",
+       "M. Retegui"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Félix ou C. Ronaldo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Félix / C. Ronaldo",
+     "odds": 1.19,
+     "p": 0.7364,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Félix",
+       "C. Ronaldo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-04",
+     "label": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-04",
+     "label": "Al-Qadisiyah ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-04",
+     "label": "Les deux équipes marquent"
+    }
+   ]
   },
   {
    "id": "bc-1292593495310336",
@@ -26456,20 +26703,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.02,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 2.97,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -26480,14 +26727,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 2.97,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.02,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -28299,10 +28546,10 @@
   "events_upcoming": 257,
   "analysed": 256,
   "with_stats": 209,
-  "stats_calls": 91,
+  "stats_calls": 81,
   "stats_errors": 76,
   "settled": 0,
-  "last_odds": "2026-12-03T09:19:39.707Z",
+  "last_odds": "2026-12-03T09:21:13.657Z",
   "skipped": []
  },
  "log": [
