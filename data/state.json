@@ -4595,7 +4595,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00"
+   "created": "2026-12-03T09:09:52.705414+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -4792,7 +4792,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00"
+   "created": "2026-12-03T09:09:52.705414+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -4987,7 +4987,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00"
+   "created": "2026-12-03T09:09:52.705414+00:00"
   },
   "2026-12-02-shots": {
    "id": "2026-12-02-shots",
@@ -5608,7 +5608,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00"
+   "created": "2026-12-03T09:09:52.705414+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6073,7 +6073,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00"
+   "created": "2026-12-03T09:09:52.705414+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -6529,7 +6529,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00"
+   "created": "2026-12-03T09:09:52.705414+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -6700,7 +6700,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00",
+   "created": "2026-12-03T09:09:52.705414+00:00",
    "single": true
   }
  },
@@ -6766,7 +6766,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T09:06:44.930735+00:00",
+ "last_run": "2026-12-03T09:09:52.705414+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -13815,7 +13815,7 @@
    "away": "Maritimo",
    "lg": "por.1",
    "why": "Sporting Portugal 3e vs Maritimo 16e · forme 9/15 vs 1/15 · Maritimo : 4 défaites de suite · écart moyen en défaite 2.14",
-   "n_markets": 50,
+   "n_markets": 104,
    "safe": {
     "label": "Maritimo ne perd pas ou perd de 4 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -15553,7 +15553,7 @@
    "away": "Paris SG",
    "lg": "fra.1",
    "why": "Paris SG 2e vs Toulouse FC 10e · forme 9/15 vs 8/15 · écart moyen en défaite 1.43",
-   "n_markets": 51,
+   "n_markets": 105,
    "safe": {
     "label": "Paris SG ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",

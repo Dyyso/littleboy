@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T09:06:44.930735+00:00",
+ "generated": "2026-12-03T09:09:52.705414+00:00",
  "today": "2026-12-03",
  "coupons": [
   {
@@ -826,7 +826,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00",
+   "created": "2026-12-03T09:09:52.705414+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1293,7 +1293,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00",
+   "created": "2026-12-03T09:09:52.705414+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1739,7 +1739,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00",
+   "created": "2026-12-03T09:09:52.705414+00:00",
    "name": "Safe"
   },
   {
@@ -2196,7 +2196,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00",
+   "created": "2026-12-03T09:09:52.705414+00:00",
    "name": "Hard"
   },
   {
@@ -2394,7 +2394,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00",
+   "created": "2026-12-03T09:09:52.705414+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2586,7 +2586,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00",
+   "created": "2026-12-03T09:09:52.705414+00:00",
    "name": "Safe"
   },
   {
@@ -2782,7 +2782,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T09:06:44.930735+00:00",
+   "created": "2026-12-03T09:09:52.705414+00:00",
    "name": "Hard"
   },
   {
@@ -15414,7 +15414,7 @@
    "away": "Paris SG",
    "lg": "fra.1",
    "why": "Paris SG 2e vs Toulouse FC 10e · forme 9/15 vs 8/15 · écart moyen en défaite 1.43",
-   "n_markets": 51,
+   "n_markets": 105,
    "safe": {
     "label": "Paris SG ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -15919,7 +15919,7 @@
    "away": "Maritimo",
    "lg": "por.1",
    "why": "Sporting Portugal 3e vs Maritimo 16e · forme 9/15 vs 1/15 · Maritimo : 4 défaites de suite · écart moyen en défaite 2.14",
-   "n_markets": 50,
+   "n_markets": 104,
    "safe": {
     "label": "Maritimo ne perd pas ou perd de 4 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -28299,10 +28299,10 @@
   "events_upcoming": 257,
   "analysed": 256,
   "with_stats": 209,
-  "stats_calls": 91,
+  "stats_calls": 76,
   "stats_errors": 76,
   "settled": 0,
-  "last_odds": "2026-12-03T09:06:33.626Z",
+  "last_odds": "2026-12-03T09:09:35.687Z",
   "skipped": []
  },
  "log": [
