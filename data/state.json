@@ -4719,7 +4719,7 @@
    "id": "2026-12-03-safe",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:01:54.248409+00:00"
+   "created": "2026-12-03T10:04:49.665267+00:00"
   },
   "2026-12-03-semi": {
    "cat": "semi",
@@ -5042,7 +5042,7 @@
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:01:54.248409+00:00"
+   "created": "2026-12-03T10:04:49.665267+00:00"
   },
   "2026-12-03-hard": {
    "cat": "hard",
@@ -5360,7 +5360,7 @@
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
    "status": "pending",
-   "created": "2026-12-03T10:01:54.248409+00:00"
+   "created": "2026-12-03T10:04:49.665267+00:00"
   },
   "2026-12-02-shots": {
    "id": "2026-12-02-shots",
@@ -5792,16 +5792,16 @@
     {
      "event_id": "bc-1288754696302592",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Boulogne",
      "away": "Pau FC",
      "label": "Pau FC ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Pau FC ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9575,
-     "p_market": 0.9265,
+     "odds": 1.03,
+     "p": 0.9581,
+     "p_market": 0.9294,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -6100,12 +6100,12 @@
      }
     }
    ],
-   "odds": 2.57,
-   "p": 0.2131,
+   "odds": 2.6,
+   "p": 0.2132,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:01:54.248409+00:00"
+   "created": "2026-12-03T10:04:49.665267+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6372,27 +6372,28 @@
     {
      "event_id": "bc-1288754696302592",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Boulogne",
      "away": "Pau FC",
-     "label": "Pau FC ne perd pas ou perd de 2 buts ou moins",
+     "label": "Pau FC ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
-     "sel": "Pau FC ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9575,
-     "p_market": 0.9265,
+     "sel": "Pau FC ne perd pas ou perd de 1 but exactement",
+     "odds": 1.15,
+     "p": 0.8262,
+     "p_market": 0.8049,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": -2,
+      "min": -1,
       "max": null
      },
      "kind": "small_cap",
-     "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88 · proba 96 % · historique compatible : Pau 15/15, Boulogne 12/13",
+     "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88 · proba 83 % · historique compatible : Pau 12/15, Boulogne 11/13",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "Pau FC ne perd pas ou perd de 2 buts ou moins",
      "lg": "fra.2",
      "espn": {
       "lg": "fra.2",
@@ -6691,13 +6692,13 @@
      }
     }
    ],
-   "odds": 31.45,
-   "p": 0.0339,
+   "odds": 35.45,
+   "p": 0.0293,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:01:54.248409+00:00"
+   "created": "2026-12-03T10:04:49.665267+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -6961,26 +6962,26 @@
     {
      "event_id": "bc-1288754696302592",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Boulogne",
      "away": "Pau FC",
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
-     "odds": 1.68,
-     "p": 0.6524,
-     "p_market": 0.5387,
+     "odds": 1.66,
+     "p": 0.6637,
+     "p_market": 0.5593,
      "cond": {
       "k": "total",
       "under": 2.5
      },
      "kind": "other",
-     "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88 · proba 65 % · cote sous-estimée (Betclic 54 %)",
+     "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88 · proba 66 % · cote sous-estimée (Betclic 56 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
-     "prev": "Pau FC ne perd pas ou perd de 2 buts ou moins",
+     "prev": "Pau FC ne perd pas ou perd de 1 but ou moins",
      "lg": "fra.2",
      "espn": {
       "lg": "fra.2",
@@ -7274,13 +7275,13 @@
      }
     }
    ],
-   "odds": 350.63,
-   "p": 0.0047,
+   "odds": 346.45,
+   "p": 0.0048,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T10:01:54.248409+00:00"
+   "created": "2026-12-03T10:04:49.665267+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7358,22 +7359,22 @@
     {
      "event_id": "bc-1288754696302592",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-04T19:00:00.000Z",
      "home": "Boulogne",
      "away": "Pau FC",
      "label": "Les deux équipes ne marquent pas toutes les deux",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Non",
-     "odds": 1.87,
-     "p": 0.5782,
-     "p_market": 0.4808,
+     "odds": 1.81,
+     "p": 0.5873,
+     "p_market": 0.4973,
      "cond": {
       "k": "btts",
       "yes": false
      },
      "kind": "other",
-     "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88 · proba 58 % · cote sous-estimée (Betclic 48 %)",
+     "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88 · proba 59 % · cote sous-estimée (Betclic 50 %)",
      "result": null,
      "score": "",
      "surprise": true,
@@ -7449,7 +7450,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T10:01:54.248409+00:00",
+   "created": "2026-12-03T10:04:49.665267+00:00",
    "single": true
   }
  },
@@ -7515,7 +7516,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T10:01:54.248409+00:00",
+ "last_run": "2026-12-03T10:04:49.665267+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
@@ -24085,7 +24086,7 @@
    "away": "EA Guingamp",
    "lg": "fra.2",
    "why": "EA Guingamp 13e vs Grenoble 18e · forme 6/15 vs 3/15 · Grenoble : 1 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
-   "n_markets": 85,
+   "n_markets": 88,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -24238,19 +24239,19 @@
   "bc-1288754696302592": {
    "id": "bc-1288754696302592",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Boulogne",
    "away": "Pau FC",
    "lg": "fra.2",
    "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88",
-   "n_markets": 71,
+   "n_markets": 88,
    "safe": {
     "label": "Pau FC ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Pau FC ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9575,
+    "odds": 1.03,
+    "p": 0.9581,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -24271,8 +24272,8 @@
      "label": "Pau FC ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Pau FC ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9575,
+     "odds": 1.03,
+     "p": 0.9581,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24290,8 +24291,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.05,
-     "p": 0.8519,
+     "odds": 1.06,
+     "p": 0.8481,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -24306,8 +24307,8 @@
      "label": "Pau FC ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Pau FC ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.8254,
+     "odds": 1.15,
+     "p": 0.8262,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24324,8 +24325,8 @@
      "label": "Boulogne ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Boulogne ou Nul",
-     "odds": 1.32,
-     "p": 0.6683,
+     "odds": 1.33,
+     "p": 0.669,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24339,11 +24340,27 @@
      ]
     },
     {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.66,
+     "p": 0.6637,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Pau FC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Pau FC",
-     "odds": 1.48,
-     "p": 0.655,
+     "odds": 1.55,
+     "p": 0.6554,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24357,27 +24374,11 @@
      ]
     },
     {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.68,
-     "p": 0.6524,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.3,
-     "p": 0.6136,
+     "odds": 1.35,
+     "p": 0.6045,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -24392,8 +24393,8 @@
      "label": "Les deux équipes ne marquent pas toutes les deux",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Non",
-     "odds": 1.87,
-     "p": 0.5782,
+     "odds": 1.81,
+     "p": 0.5873,
      "cond": {
       "k": "btts",
       "yes": false
@@ -26946,20 +26947,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -26970,14 +26971,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
