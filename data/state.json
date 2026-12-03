@@ -4430,16 +4430,15 @@
      },
      "kind": "small_cap",
      "why": "Al-Shabab 8e vs Al Ettifaq 7e · forme 13/15 vs 7/15 · Al Ettifaq : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations · proba 95 % · historique compatible : Al Ettifaq 15/15, Al Shabab 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900440",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-0 · 66'"
+     }
     },
     {
      "event_id": "bc-1282239810768899",
@@ -4462,16 +4461,15 @@
      },
      "kind": "small_cap",
      "why": "Al-Taawoun 17e vs Abha 18e · forme 2/15 vs 1/15 · Abha : 1 défaites de suite · écart moyen en défaite 1.44 · proba 88 % · cote sous-estimée (Betclic 71 %) · historique compatible : Abha 10/12, Al Taawoun 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900864",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "1-0 · 62'"
+     }
     },
     {
      "event_id": "bc-1279834545209344",
@@ -4502,7 +4500,8 @@
       "id": "401900867",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "0-0 · 33'"
     },
     {
      "event_id": "bc-1294472442834944",
@@ -4533,7 +4532,8 @@
       "id": "401936409",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "0-1 · 5'"
     },
     {
      "event_id": "bc-1294358480453632",
@@ -4745,8 +4745,8 @@
      },
      "kind": "other",
      "why": "Al-Shabab 8e vs Al Ettifaq 7e · forme 13/15 vs 7/15 · Al Ettifaq : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations · proba 85 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Al Ettifaq ne perd pas ou perd de 3 buts ou moins",
      "lg": "ksa.1",
@@ -4755,8 +4755,7 @@
       "id": "401900440",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-0 · 66'"
+     }
     },
     {
      "event_id": "bc-1282239810768899",
@@ -4779,8 +4778,8 @@
      },
      "kind": "small_cap",
      "why": "Al-Taawoun 17e vs Abha 18e · forme 2/15 vs 1/15 · Abha : 1 défaites de suite · écart moyen en défaite 1.44 · proba 88 % · cote sous-estimée (Betclic 71 %) · historique compatible : Abha 10/12, Al Taawoun 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -4788,8 +4787,7 @@
       "id": "401900864",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "1-0 · 62'"
+     }
     },
     {
      "event_id": "bc-1279834545209344",
@@ -4821,7 +4819,8 @@
       "id": "401900867",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "0-0 · 33'"
     },
     {
      "event_id": "bc-1294472442834944",
@@ -4853,7 +4852,8 @@
       "id": "401936409",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "0-1 · 5'"
     },
     {
      "event_id": "bc-1294358480453632",
@@ -5044,7 +5044,7 @@
    "based_on": "2026-12-03-safe",
    "id": "2026-12-03-semi",
    "date": "2026-12-03",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-03T13:36:57.251724+00:00"
   },
   "2026-12-03-hard": {
@@ -5069,8 +5069,8 @@
      },
      "kind": "other",
      "why": "Al-Shabab 8e vs Al Ettifaq 7e · forme 13/15 vs 7/15 · Al Ettifaq : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations · proba 85 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-0",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -5078,8 +5078,7 @@
       "id": "401900440",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "0-0 · 66'"
+     }
     },
     {
      "event_id": "bc-1282239810768899",
@@ -5100,8 +5099,8 @@
      },
      "kind": "other",
      "why": "Al-Taawoun 17e vs Abha 18e · forme 2/15 vs 1/15 · Abha : 1 défaites de suite · écart moyen en défaite 1.44 · proba 63 % · cote sous-estimée (Betclic 49 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Abha ne perd pas ou perd de 1 but ou moins",
      "lg": "ksa.1",
@@ -5110,8 +5109,7 @@
       "id": "401900864",
       "swap": false,
       "day": "20261203"
-     },
-     "live": "1-0 · 62'"
+     }
     },
     {
      "event_id": "bc-1279834545209344",
@@ -5144,7 +5142,8 @@
       "id": "401900867",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "0-0 · 33'"
     },
     {
      "event_id": "bc-1294472442834944",
@@ -5176,7 +5175,8 @@
       "id": "401936409",
       "swap": false,
       "day": "20261203"
-     }
+     },
+     "live": "0-1 · 5'"
     },
     {
      "event_id": "bc-1294358480453632",
@@ -5362,7 +5362,7 @@
    "based_on": "2026-12-03-semi",
    "id": "2026-12-03-hard",
    "date": "2026-12-03",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-03T13:36:57.251724+00:00"
   },
   "2026-12-02-shots": {
@@ -6220,7 +6220,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T16:05:18.036244+00:00"
+   "created": "2026-12-03T18:03:26.174384+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6928,7 +6928,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T16:05:18.036244+00:00"
+   "created": "2026-12-03T18:03:26.174384+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -7621,7 +7621,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T16:05:18.036244+00:00"
+   "created": "2026-12-03T18:03:26.174384+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7792,7 +7792,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T16:05:18.036244+00:00",
+   "created": "2026-12-03T18:03:26.174384+00:00",
    "single": true
   }
  },
@@ -7858,7 +7858,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T16:05:18.036244+00:00",
+ "last_run": "2026-12-03T18:03:26.174384+00:00",
  "analysed": {
   "bc-1287129641541632": {
    "id": "bc-1287129641541632",
