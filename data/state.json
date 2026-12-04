@@ -5616,16 +5616,15 @@
      },
      "kind": "small_cap",
      "why": "FC Tokyo 1e vs Kawasaki Frontale 6e · forme 11/15 vs 6/15 · Kawasaki Frontale : 1 défaites de suite · écart moyen en défaite 1.14 · 4 confrontations · proba 88 % · historique compatible : Kawasaki Frontale 15/15, FC Tokyo 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877522",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-0 · 90'"
+     }
     },
     {
      "event_id": "bc-1282239649284096",
@@ -6298,8 +6297,8 @@
      },
      "kind": "vn",
      "why": "FC Tokyo 1e vs Kawasaki Frontale 6e · forme 11/15 vs 6/15 · Kawasaki Frontale : 1 défaites de suite · écart moyen en défaite 1.14 · 4 confrontations · proba 77 % · historique compatible : FC Tokyo 15/15, Kawasaki Frontale 7/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Kawasaki Frontale ne perd pas ou perd de 3 buts ou moins",
      "lg": "jpn.1",
@@ -6308,8 +6307,7 @@
       "id": "401877522",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-0 · 90'"
+     }
     },
     {
      "event_id": "bc-1282239649284096",
@@ -7007,8 +7005,8 @@
      },
      "kind": "other",
      "why": "FC Tokyo 1e vs Kawasaki Frontale 6e · forme 11/15 vs 6/15 · Kawasaki Frontale : 1 défaites de suite · écart moyen en défaite 1.14 · 4 confrontations · proba 67 % · cote sous-estimée (Betclic 62 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "FC Tokyo ou nul (VN)",
      "lg": "jpn.1",
@@ -7017,8 +7015,7 @@
       "id": "401877522",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-0 · 90'"
+     }
     },
     {
      "event_id": "bc-1282239649284096",
@@ -7676,7 +7673,7 @@
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-04T09:28:06.838633+00:00"
   },
   "2026-12-04-shots": {
@@ -8192,7 +8189,7 @@
     {
      "event_id": "bc-1293309735636992",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J14",
      "start": "2026-12-05T13:00:00.000Z",
      "home": "Amed Sportif Faaliyetler",
      "away": "Alanyaspor",
@@ -8200,8 +8197,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Alanyaspor ne perd pas ou perd de 3 buts ou -",
      "odds": 1.04,
-     "p": 0.87,
-     "p_market": 0.9207,
+     "p": 0.8702,
+     "p_market": 0.9219,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9683,7 +9680,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:22:53.500802+00:00"
+   "created": "2026-12-04T11:26:10.484404+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -10036,22 +10033,22 @@
     {
      "event_id": "bc-1293309735636992",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J14",
      "start": "2026-12-05T13:00:00.000Z",
      "home": "Amed Sportif Faaliyetler",
      "away": "Alanyaspor",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.8472,
-     "p_market": 0.7965,
+     "odds": 1.22,
+     "p": 0.8437,
+     "p_market": 0.7902,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Amed Sportif Faaliyetler 4e vs Alanyaspor 14e · forme 9/15 vs 0/15 · Alanyaspor : 6 défaites de suite · écart moyen en défaite 1.88 · proba 85 % · cote sous-estimée (Betclic 80 %)",
+     "why": "Amed Sportif Faaliyetler 4e vs Alanyaspor 14e · forme 9/15 vs 0/15 · Alanyaspor : 6 défaites de suite · écart moyen en défaite 1.88 · proba 84 % · cote sous-estimée (Betclic 79 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -11616,13 +11613,13 @@
      }
     }
    ],
-   "odds": 18480.8,
+   "odds": 18946.7,
    "p": 0.0,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:22:53.500802+00:00"
+   "created": "2026-12-04T11:26:10.484404+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -11984,26 +11981,25 @@
     {
      "event_id": "bc-1293309735636992",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J14",
      "start": "2026-12-05T13:00:00.000Z",
      "home": "Amed Sportif Faaliyetler",
      "away": "Alanyaspor",
-     "label": "Plus de 2.5 buts",
+     "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.63,
-     "p": 0.6475,
-     "p_market": 0.5586,
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8437,
+     "p_market": 0.7902,
      "cond": {
       "k": "total",
-      "over": 2.5
+      "over": 1.5
      },
      "kind": "other",
-     "why": "Amed Sportif Faaliyetler 4e vs Alanyaspor 14e · forme 9/15 vs 0/15 · Alanyaspor : 6 défaites de suite · écart moyen en défaite 1.88 · proba 65 % · cote sous-estimée (Betclic 56 %)",
+     "why": "Amed Sportif Faaliyetler 4e vs Alanyaspor 14e · forme 9/15 vs 0/15 · Alanyaspor : 6 défaites de suite · écart moyen en défaite 1.88 · proba 84 % · cote sous-estimée (Betclic 79 %)",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Plus de 1.5 buts",
+     "evo": "repris",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
@@ -12989,14 +12985,14 @@
     {
      "event_id": "bc-1293423058391040",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J14",
      "start": "2026-12-05T16:00:00.000Z",
      "home": "Istanbul Basaksehir",
      "away": "Fenerbahçe",
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.44,
+     "odds": 1.45,
      "p": 0.7066,
      "p_market": 0.6365,
      "cond": {
@@ -13626,13 +13622,13 @@
      }
     }
    ],
-   "odds": 6437183290.62,
+   "odds": 4851472921.4,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:22:53.500802+00:00"
+   "created": "2026-12-04T11:26:10.484404+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -13705,6 +13701,39 @@
      }
     },
     {
+     "event_id": "bc-1293309735636992",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J14",
+     "start": "2026-12-05T13:00:00.000Z",
+     "home": "Amed Sportif Faaliyetler",
+     "away": "Alanyaspor",
+     "label": "Gift Orban marque",
+     "market": "Buteur (t. rég) - Extra gains à chaque but du joueur",
+     "sel": "Gift Orban",
+     "odds": 1.8,
+     "p": 0.6149,
+     "p_market": 0.5144,
+     "cond": {
+      "k": "player",
+      "stat": "goals",
+      "player": "Gift Orban",
+      "min": 1,
+      "sub": false
+     },
+     "kind": "player",
+     "why": "Amed Sportif Faaliyetler 4e vs Alanyaspor 14e · forme 9/15 vs 0/15 · Alanyaspor : 6 défaites de suite · écart moyen en défaite 1.88 · proba 61 % · cote sous-estimée (Betclic 51 %) · Gift Orban : 11 but(s) sur 10 matchs joués (5 derniers : 5)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888365",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288177776091136",
      "sport": "football",
      "competition": "Pays-Bas Eredivisie • J15",
@@ -13763,42 +13792,10 @@
       "swap": false,
       "day": "20261205"
      }
-    },
-    {
-     "event_id": "bc-1288182766264326",
-     "sport": "football",
-     "competition": "Allemagne Bundesliga • J12",
-     "start": "2026-12-05T14:30:00.000Z",
-     "home": "Fribourg",
-     "away": "Hoffenheim",
-     "label": "Victoire Fribourg",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fribourg",
-     "odds": 1.82,
-     "p": 0.612,
-     "p_market": 0.5111,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "why": "Fribourg 3e vs Hoffenheim 15e · forme 10/15 vs 6/15 · Hoffenheim : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 51 %) · historique compatible : SC Freiburg 9/15, TSG Hoffenheim 9/15",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "ger.1",
-     "espn": {
-      "lg": "ger.1",
-      "id": "401884715",
-      "swap": false,
-      "day": "20261205"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T11:22:53.500802+00:00",
+   "created": "2026-12-04T11:26:10.484404+00:00",
    "single": true
   }
  },
@@ -13864,7 +13861,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T11:22:53.500802+00:00",
+ "last_run": "2026-12-04T11:26:10.484404+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -16040,19 +16037,19 @@
   "bc-1293309735636992": {
    "id": "bc-1293309735636992",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J14",
    "start": "2026-12-05T13:00:00.000Z",
    "home": "Amed Sportif Faaliyetler",
    "away": "Alanyaspor",
    "lg": "tur.1",
    "why": "Amed Sportif Faaliyetler 4e vs Alanyaspor 14e · forme 9/15 vs 0/15 · Alanyaspor : 6 défaites de suite · écart moyen en défaite 1.88",
-   "n_markets": 13,
+   "n_markets": 90,
    "safe": {
     "label": "Alanyaspor ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Alanyaspor ne perd pas ou perd de 3 buts ou -",
     "odds": 1.04,
-    "p": 0.87,
+    "p": 0.8702,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -16073,8 +16070,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9558,
+     "odds": 1.03,
+     "p": 0.9545,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -16090,7 +16087,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Alanyaspor ne perd pas ou perd de 3 buts ou -",
      "odds": 1.04,
-     "p": 0.87,
+     "p": 0.8702,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -16108,8 +16105,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.8472,
+     "odds": 1.22,
+     "p": 0.8437,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -16121,11 +16118,53 @@
      ]
     },
     {
+     "label": "D. Saba ou G. Orban buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Saba / G. Orban",
+     "odds": 1.25,
+     "p": 0.8199,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Saba",
+       "G. Orban"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Orban ou S. Ballet buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Orban / S. Ballet",
+     "odds": 1.29,
+     "p": 0.8096,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Orban",
+       "S. Ballet"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Amed Sportif Faaliyetler ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Amed Sportif Faaliyetler ou Nul",
-     "odds": 1.11,
-     "p": 0.776,
+     "odds": 1.12,
+     "p": 0.7764,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -16142,8 +16181,8 @@
      "label": "Alanyaspor ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Alanyaspor ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.15,
-     "p": 0.7727,
+     "odds": 1.16,
+     "p": 0.773,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -16157,54 +16196,22 @@
      ]
     },
     {
-     "label": "Alanyaspor ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Alanyaspor ne perd pas ou perd de 1 but exactement",
-     "odds": 1.48,
-     "p": 0.6806,
+     "label": "G. Orban ou S. Ballet marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "G. Orban / S. Ballet",
+     "odds": 1.47,
+     "p": 0.7431,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "G. Orban",
+       "S. Ballet"
+      ],
+      "min": 1
      },
-     "kind": "small_cap",
+     "kind": "player",
      "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.63,
-     "p": 0.6475,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Amed Sportif Faaliyetler",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Amed Sportif Faaliyetler",
-     "odds": 1.5,
-     "p": 0.5998,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -16213,13 +16220,13 @@
   "bc-1293423058391040": {
    "id": "bc-1293423058391040",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J14",
    "start": "2026-12-05T16:00:00.000Z",
    "home": "Istanbul Basaksehir",
    "away": "Fenerbahçe",
    "lg": "tur.1",
    "why": "Fenerbahçe 5e vs Istanbul Basaksehir 6e · forme 7/15 vs 12/15 · écart moyen en défaite 2.25 · 2 confrontations",
-   "n_markets": 13,
+   "n_markets": 90,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -16227,7 +16234,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.11,
+     "odds": 1.12,
      "p": 0.8834,
      "cond": {
       "k": "total",
@@ -16243,7 +16250,7 @@
      "label": "Fenerbahçe ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Fenerbahçe ne perd pas ou perd de 1 but exactement",
-     "odds": 1.06,
+     "odds": 1.07,
      "p": 0.83,
      "cond": {
       "k": "diff",
@@ -16258,106 +16265,122 @@
      ]
     },
     {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.44,
-     "p": 0.7066,
+     "label": "A. Ekici ou M. Greenwood buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Ekici / M. Greenwood",
+     "odds": 1.17,
+     "p": 0.7914,
      "cond": {
-      "k": "total",
-      "over": 2.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Ekici",
+       "M. Greenwood"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.44,
-     "p": 0.6881,
+     "label": "A. Ekici ou V. Muriqi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Ekici / V. Muriqi",
+     "odds": 1.19,
+     "p": 0.7781,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Ekici",
+       "V. Muriqi"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Fenerbahçe ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Fenerbahçe",
+     "label": "M. Greenwood ou V. Muriqi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Greenwood / V. Muriqi",
+     "odds": 1.16,
+     "p": 0.7723,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Greenwood",
+       "V. Muriqi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Greenwood ou K. Akturkoglu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Greenwood / K. Akturkoglu",
      "odds": 1.23,
-     "p": 0.6523,
+     "p": 0.7711,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Greenwood",
+       "K. Akturkoglu"
+      ],
+      "min": 1
      },
-     "kind": "vn",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Istanbul Basaksehir ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Istanbul Basaksehir ou Nul",
-     "odds": 1.78,
-     "p": 0.5087,
+     "label": "M. Greenwood ou E. Shomurodov buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Greenwood / E. Shomurodov",
+     "odds": 1.22,
+     "p": 0.7666,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Greenwood",
+       "E. Shomurodov"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Fenerbahçe",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fenerbahçe",
-     "odds": 1.86,
-     "p": 0.4913,
+     "label": "M. Greenwood ou N. Dorgeles buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Greenwood / N. Dorgeles",
+     "odds": 1.23,
+     "p": 0.7227,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Greenwood",
+       "N. Dorgeles"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
+     "kind": "player",
      "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Istanbul Basaksehir",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Istanbul Basaksehir",
-     "odds": 3.48,
-     "p": 0.3477,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -37356,20 +37379,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -37380,14 +37403,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
