@@ -5625,7 +5625,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 31'"
+     "live": "0-0 · 37'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -6309,7 +6309,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 31'"
+     "live": "0-0 · 37'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -7018,7 +7018,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 31'"
+     "live": "0-0 · 37'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -8593,6 +8593,37 @@
      }
     },
     {
+     "event_id": "bc-1278862974521344",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Exeter",
+     "away": "Stevenage",
+     "label": "Stevenage ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Stevenage ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8789,
+     "p_market": 0.8789,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "proba 88 %",
+     "result": null,
+     "score": "",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933816",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132439855104",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -9213,12 +9244,12 @@
      }
     }
    ],
-   "odds": 19.12,
-   "p": 0.014,
+   "odds": 20.64,
+   "p": 0.0123,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:07:54.480506+00:00"
+   "created": "2026-12-04T10:10:58.723969+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -9982,6 +10013,38 @@
      }
     },
     {
+     "event_id": "bc-1278862974521344",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Exeter",
+     "away": "Stevenage",
+     "label": "Stevenage ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Stevenage ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8789,
+     "p_market": 0.8789,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "proba 88 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933816",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132439855104",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -10663,13 +10726,13 @@
      }
     }
    ],
-   "odds": 2589.35,
+   "odds": 2796.5,
    "p": 0.0002,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:07:54.480506+00:00"
+   "created": "2026-12-04T10:10:58.723969+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -11446,6 +11509,37 @@
      }
     },
     {
+     "event_id": "bc-1278862974521344",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Exeter",
+     "away": "Stevenage",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.3,
+     "p": 0.7348,
+     "p_market": 0.7348,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 73 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Stevenage ne perd pas ou perd de 1 but ou moins",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933816",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132439855104",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -12180,13 +12274,13 @@
      }
     }
    ],
-   "odds": 29901311.41,
+   "odds": 38871704.83,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:07:54.480506+00:00"
+   "created": "2026-12-04T10:10:58.723969+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -12355,7 +12449,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:07:54.480506+00:00",
+   "created": "2026-12-04T10:10:58.723969+00:00",
    "single": true
   }
  },
@@ -12421,7 +12515,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T10:07:54.480506+00:00",
+ "last_run": "2026-12-04T10:10:58.723969+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -27024,7 +27118,7 @@
    "away": "Mansfield",
    "lg": "eng.fa",
    "why": "proba 88 %",
-   "n_markets": 41,
+   "n_markets": 73,
    "safe": {
     "label": "Mansfield ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -27255,29 +27349,165 @@
   "bc-1278862974521344": {
    "id": "bc-1278862974521344",
    "sport": "football",
-   "competition": "Angleterre FA Cup",
+   "competition": "Angleterre FA Cup • 2ème tour",
    "start": "2026-12-05T15:00:00.000Z",
    "home": "Exeter",
    "away": "Stevenage",
    "lg": "eng.fa",
-   "why": "proba 43 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 88 %",
+   "n_markets": 73,
+   "safe": {
+    "label": "Stevenage ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Stevenage ne perd pas ou perd de 1 but exactement",
+    "odds": 1.08,
+    "p": 0.8789,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Stevenage",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Stevenage",
-     "odds": 2.18,
-     "p": 0.4258,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.9127,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Stevenage ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Stevenage ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8789,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.3,
+     "p": 0.7348,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Stevenage ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Stevenage",
+     "odds": 1.32,
+     "p": 0.7074,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Exeter ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Exeter ou Nul",
+     "odds": 1.59,
+     "p": 0.5758,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.76,
+     "p": 0.5285,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.8,
+     "p": 0.5258,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.9,
+     "p": 0.4742,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
