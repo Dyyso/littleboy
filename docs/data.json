@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:55:20.269343+00:00",
+ "generated": "2026-12-04T18:57:18.009891+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -167,7 +167,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T17:55:20.269343+00:00",
+   "created": "2026-12-04T18:57:18.009891+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -2134,7 +2134,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T17:55:20.269343+00:00",
+   "created": "2026-12-04T18:57:18.009891+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3994,7 +3994,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T17:55:20.269343+00:00",
+   "created": "2026-12-04T18:57:18.009891+00:00",
    "name": "Safe"
   },
   {
@@ -6031,7 +6031,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T17:55:20.269343+00:00",
+   "created": "2026-12-04T18:57:18.009891+00:00",
    "name": "Hard"
   },
   {
@@ -6252,16 +6252,15 @@
      },
      "kind": "small_cap",
      "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 15/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 90 % · cote sous-estimée (Betclic 84 %) · historique compatible : Caykur Rizespor 15/15, Galatasaray 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "2-0 · HT"
+     }
     },
     {
      "event_id": "bc-1288177174216704",
@@ -7119,8 +7118,8 @@
      },
      "kind": "small_cap",
      "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 72 %) · historique compatible : Caykur Rizespor 14/15, Galatasaray 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "modifié",
      "prev": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
      "lg": "tur.1",
@@ -7129,8 +7128,7 @@
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "2-0 · HT"
+     }
     },
     {
      "event_id": "bc-1282239522414592",
@@ -7164,7 +7162,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 26'"
+     "live": "1-0 · 70'"
     },
     {
      "event_id": "bc-1292593495310336",
@@ -7195,7 +7193,8 @@
       "id": "401843502",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "2-2 · HT"
     },
     {
      "event_id": "bc-1288177174216704",
@@ -7824,16 +7823,15 @@
      },
      "kind": "small_cap",
      "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 90 % · cote sous-estimée (Betclic 86 %) · historique compatible : Caykur Rizespor 15/15, Galatasaray 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "2-0 · HT"
+     }
     },
     {
      "event_id": "bc-1282239522414592",
@@ -7865,7 +7863,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 26'"
+     "live": "1-0 · 70'"
     },
     {
      "event_id": "bc-1292593495310336",
@@ -7896,7 +7894,8 @@
       "id": "401843502",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "2-2 · HT"
     },
     {
      "event_id": "bc-1288177174216704",
@@ -8511,8 +8510,8 @@
      },
      "kind": "small_cap",
      "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 72 %) · historique compatible : Caykur Rizespor 14/15, Galatasaray 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "repris",
      "lg": "tur.1",
      "espn": {
@@ -8520,8 +8519,7 @@
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "2-0 · HT"
+     }
     },
     {
      "event_id": "bc-1282239522414592",
@@ -8553,7 +8551,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 26'"
+     "live": "1-0 · 70'"
     },
     {
      "event_id": "bc-1292593495310336",
@@ -8583,7 +8581,8 @@
       "id": "401843502",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "2-2 · HT"
     },
     {
      "event_id": "bc-1288177174216704",
@@ -44119,8 +44118,8 @@
    "played": 3,
    "won": 1,
    "rate": 33,
-   "legs": 44,
-   "legs_won": 40,
+   "legs": 45,
+   "legs_won": 41,
    "legs_rate": 91,
    "roi": -49,
    "pending": 4
@@ -44129,9 +44128,9 @@
    "played": 4,
    "won": 0,
    "rate": 0,
-   "legs": 46,
-   "legs_won": 36,
-   "legs_rate": 78,
+   "legs": 47,
+   "legs_won": 37,
+   "legs_rate": 79,
    "roi": -100,
    "pending": 3
   },
@@ -44139,9 +44138,9 @@
    "played": 6,
    "won": 0,
    "rate": 0,
-   "legs": 46,
-   "legs_won": 28,
-   "legs_rate": 61,
+   "legs": 47,
+   "legs_won": 29,
+   "legs_rate": 62,
    "roi": -100,
    "pending": 1
   },
@@ -44149,8 +44148,8 @@
    "played": 0,
    "won": 0,
    "rate": null,
-   "legs": 13,
-   "legs_won": 13,
+   "legs": 14,
+   "legs_won": 14,
    "legs_rate": 100,
    "roi": null,
    "pending": 2
@@ -44164,11 +44163,11 @@
  },
  "diag": {
   "events_received": 431,
-  "events_upcoming": 289,
-  "analysed": 287,
-  "with_stats": 248,
-  "stats_calls": 87,
-  "stats_errors": 65,
+  "events_upcoming": 288,
+  "analysed": 286,
+  "with_stats": 247,
+  "stats_calls": 89,
+  "stats_errors": 62,
   "settled": 4,
   "last_odds": "2026-12-04T11:31:41.648Z",
   "skipped": []
