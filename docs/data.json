@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:59:11.046851+00:00",
+ "generated": "2026-12-04T16:56:40.992179+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -167,7 +167,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T15:59:11.046851+00:00",
+   "created": "2026-12-04T16:56:40.992179+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -2134,7 +2134,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T15:59:11.046851+00:00",
+   "created": "2026-12-04T16:56:40.992179+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3994,7 +3994,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T15:59:11.046851+00:00",
+   "created": "2026-12-04T16:56:40.992179+00:00",
    "name": "Safe"
   },
   {
@@ -6031,7 +6031,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T15:59:11.046851+00:00",
+   "created": "2026-12-04T16:56:40.992179+00:00",
    "name": "Hard"
   },
   {
@@ -7772,7 +7772,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "2-0 · 44'"
+     "live": "2-0 · 80'"
     },
     {
      "event_id": "bc-1296168926593041",
@@ -40497,20 +40497,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -40521,14 +40521,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -44155,11 +44155,11 @@
  },
  "diag": {
   "events_received": 431,
-  "events_upcoming": 293,
-  "analysed": 291,
+  "events_upcoming": 291,
+  "analysed": 289,
   "with_stats": 250,
-  "stats_calls": 75,
-  "stats_errors": 55,
+  "stats_calls": 82,
+  "stats_errors": 62,
   "settled": 0,
   "last_odds": "2026-12-04T11:31:41.648Z",
   "skipped": []
@@ -44169,8 +44169,6 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
@@ -44179,6 +44177,8 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ]
 }
