@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:16:50.712677+00:00",
+ "generated": "2026-12-04T08:31:26.264408+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -133,7 +133,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T08:16:50.712677+00:00",
+   "created": "2026-12-04T08:31:26.264408+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -307,8 +307,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Frosinone ne perd pas ou perd de 2 buts ou -",
      "odds": 1.25,
-     "p": 0.8126,
-     "p_market": 0.7529,
+     "p": 0.8121,
+     "p_market": 0.7504,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -402,8 +402,8 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8324,
-     "p_market": 0.8246,
+     "p": 0.8339,
+     "p_market": 0.8274,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -490,12 +490,12 @@
     }
    ],
    "odds": 10.71,
-   "p": 0.0879,
+   "p": 0.088,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T08:16:50.712677+00:00",
+   "created": "2026-12-04T08:31:26.264408+00:00",
    "name": "Semi-safe"
   },
   {
@@ -636,8 +636,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Frosinone ne perd pas ou perd de 3 buts ou -",
      "odds": 1.08,
-     "p": 0.9191,
-     "p_market": 0.8783,
+     "p": 0.9188,
+     "p_market": 0.8769,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -729,8 +729,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Lecce ne perd pas ou perd de 3 buts ou -",
      "odds": 1.08,
-     "p": 0.9025,
-     "p_market": 0.8722,
+     "p": 0.9028,
+     "p_market": 0.8737,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -817,7 +817,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T08:16:50.712677+00:00",
+   "created": "2026-12-04T08:31:26.264408+00:00",
    "name": "Safe"
   },
   {
@@ -1022,8 +1022,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Frosinone ne perd pas ou perd de 1 but exactement",
      "odds": 1.62,
-     "p": 0.6408,
-     "p_market": 0.5702,
+     "p": 0.6401,
+     "p_market": 0.5666,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -1118,8 +1118,8 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
      "odds": 1.51,
-     "p": 0.6167,
-     "p_market": 0.6031,
+     "p": 0.619,
+     "p_market": 0.6074,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -1208,7 +1208,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T08:16:50.712677+00:00",
+   "created": "2026-12-04T08:31:26.264408+00:00",
    "name": "Hard"
   },
   {
@@ -2083,7 +2083,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T08:16:50.712677+00:00",
+   "created": "2026-12-04T08:31:26.264408+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -2602,18 +2602,20 @@
      "start": "2026-12-04T19:45:00.000Z",
      "home": "Bologne",
      "away": "Roma",
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.8286,
-     "p_market": 0.8091,
+     "label": "Roma ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Roma",
+     "odds": 1.19,
+     "p": 0.8284,
+     "p_market": 0.7928,
      "cond": {
-      "k": "total",
-      "over": 1.5
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
      },
-     "kind": "other",
-     "why": "Roma 2e vs Bologne 9e · forme 15/15 vs 11/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 83 %",
+     "kind": "vn",
+     "why": "Roma 2e vs Bologne 9e · forme 15/15 vs 11/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 83 % · historique compatible : AS Roma 15/15, Bologna 10/15",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2787,13 +2789,13 @@
      }
     }
    ],
-   "odds": 63.98,
+   "odds": 64.52,
    "p": 0.0125,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T08:16:50.712677+00:00",
+   "created": "2026-12-04T08:31:26.264408+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3293,9 +3295,9 @@
      "label": "Roma ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Roma ne perd pas ou perd de 1 but exactement",
-     "odds": 1.03,
-     "p": 0.9332,
-     "p_market": 0.9225,
+     "odds": 1.04,
+     "p": 0.9333,
+     "p_market": 0.9234,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -3470,12 +3472,12 @@
      }
     }
    ],
-   "odds": 2.8,
+   "odds": 2.82,
    "p": 0.1427,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T08:16:50.712677+00:00",
+   "created": "2026-12-04T08:31:26.264408+00:00",
    "name": "Safe"
   },
   {
@@ -3981,18 +3983,20 @@
      "start": "2026-12-04T19:45:00.000Z",
      "home": "Bologne",
      "away": "Roma",
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.8286,
-     "p_market": 0.8091,
+     "label": "Roma ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Roma",
+     "odds": 1.19,
+     "p": 0.8284,
+     "p_market": 0.7928,
      "cond": {
-      "k": "total",
-      "over": 1.5
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
      },
-     "kind": "other",
-     "why": "Roma 2e vs Bologne 9e · forme 15/15 vs 11/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 83 %",
+     "kind": "vn",
+     "why": "Roma 2e vs Bologne 9e · forme 15/15 vs 11/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 83 % · historique compatible : AS Roma 15/15, Bologna 10/15",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -4163,13 +4167,13 @@
      }
     }
    ],
-   "odds": 1059.25,
+   "odds": 1068.23,
    "p": 0.0013,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T08:16:50.712677+00:00",
+   "created": "2026-12-04T08:31:26.264408+00:00",
    "name": "Hard"
   },
   {
@@ -15052,13 +15056,13 @@
    "away": "Roma",
    "lg": "ita.1",
    "why": "Roma 2e vs Bologne 9e · forme 15/15 vs 11/15 · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 132,
+   "n_markets": 133,
    "safe": {
     "label": "Roma ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Roma ne perd pas ou perd de 1 but exactement",
-    "odds": 1.03,
-    "p": 0.9332,
+    "odds": 1.04,
+    "p": 0.9333,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -15079,8 +15083,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.949,
+     "odds": 1.03,
+     "p": 0.9405,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -15095,8 +15099,8 @@
      "label": "Roma ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Roma ne perd pas ou perd de 1 but exactement",
-     "odds": 1.03,
-     "p": 0.9332,
+     "odds": 1.04,
+     "p": 0.9333,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -15114,8 +15118,8 @@
      "label": "Roma ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Roma",
-     "odds": 1.17,
-     "p": 0.8294,
+     "odds": 1.19,
+     "p": 0.8284,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -15132,8 +15136,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.8286,
+     "odds": 1.25,
+     "p": 0.8057,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -15148,8 +15152,8 @@
      "label": "D. Malen ou M. Soulé buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "D. Malen / M. Soulé",
-     "odds": 1.2,
-     "p": 0.7885,
+     "odds": 1.24,
+     "p": 0.7736,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -15168,8 +15172,8 @@
      "label": "D. Malen ou Rod. Mora buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "D. Malen / Rod. Mora",
-     "odds": 1.26,
-     "p": 0.7753,
+     "odds": 1.28,
+     "p": 0.7684,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -15185,17 +15189,17 @@
      ]
     },
     {
-     "label": "S. Castro ou D. Malen buteur ou passeur décisif (au moins un)",
+     "label": "D. Malen ou P. Dybala buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Castro / D. Malen",
-     "odds": 1.21,
-     "p": 0.7652,
+     "sel": "D. Malen / P. Dybala",
+     "odds": 1.22,
+     "p": 0.7426,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "S. Castro",
-       "D. Malen"
+       "D. Malen",
+       "P. Dybala"
       ],
       "min": 1
      },
@@ -15205,17 +15209,17 @@
      ]
     },
     {
-     "label": "D. Malen ou P. Dybala buteur ou passeur décisif (au moins un)",
+     "label": "S. Castro ou D. Malen buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Malen / P. Dybala",
-     "odds": 1.18,
-     "p": 0.7619,
+     "sel": "S. Castro / D. Malen",
+     "odds": 1.25,
+     "p": 0.7407,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "D. Malen",
-       "P. Dybala"
+       "S. Castro",
+       "D. Malen"
       ],
       "min": 1
      },
@@ -15239,12 +15243,12 @@
     {
      "cat": "semi",
      "date": "2026-12-04",
-     "label": "Plus de 1.5 buts"
+     "label": "Roma ou nul (VN)"
     },
     {
      "cat": "hard",
      "date": "2026-12-04",
-     "label": "Plus de 1.5 buts"
+     "label": "Roma ou nul (VN)"
     },
     {
      "cat": "shot",
@@ -17823,19 +17827,19 @@
   {
    "id": "bc-1288067679805440",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J14",
    "start": "2026-12-05T14:00:00.000Z",
    "home": "Monza",
    "away": "Côme",
    "lg": "ita.1",
    "why": "Côme 5e vs Monza 14e · forme 12/15 vs 3/15 · Monza : 1 défaites de suite · écart moyen en défaite 1.93 · 2 confrontations",
-   "n_markets": 101,
+   "n_markets": 112,
    "safe": {
     "label": "Côme ou nul (VN)",
     "market": "Double chance (t. rég)",
     "sel": "Nul ou Côme",
-    "odds": 1.08,
-    "p": 0.8273,
+    "odds": 1.09,
+    "p": 0.8289,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -17853,27 +17857,11 @@
    "reason": "Sous le seuil du Safe (83 % < 86 %)",
    "picks": [
     {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.09,
-     "p": 0.8683,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.12,
-     "p": 0.8595,
+     "odds": 1.13,
+     "p": 0.8621,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -17888,8 +17876,8 @@
      "label": "Côme ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Côme",
-     "odds": 1.08,
-     "p": 0.8273,
+     "odds": 1.09,
+     "p": 0.8289,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17904,84 +17892,123 @@
      ]
     },
     {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.25,
-     "p": 0.7416,
+     "label": "A. Douvikas ou N. Paz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Douvikas / N. Paz",
+     "odds": 1.14,
+     "p": 0.8122,
      "cond": {
-      "k": "total",
-      "under": 4.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Douvikas",
+       "N. Paz"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Côme",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Côme",
-     "odds": 1.36,
-     "p": 0.6785,
+     "label": "M. Baturina ou N. Paz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Baturina / N. Paz",
+     "odds": 1.18,
+     "p": 0.7847,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Baturina",
+       "N. Paz"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.44,
-     "p": 0.6614,
+     "label": "Mattia Liberali ou N. Paz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Mattia Liberali / N. Paz",
+     "odds": 1.2,
+     "p": 0.7716,
      "cond": {
-      "k": "total",
-      "over": 2.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Mattia Liberali",
+       "N. Paz"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.69,
-     "p": 0.562,
+     "label": "L. Da Cunha ou N. Paz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Da Cunha / N. Paz",
+     "odds": 1.26,
+     "p": 0.7349,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Da Cunha",
+       "N. Paz"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.61,
-     "p": 0.5562,
+     "label": "A. Douvikas ou Mattia Liberali buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Douvikas / Mattia Liberali",
+     "odds": 1.24,
+     "p": 0.7156,
      "cond": {
-      "k": "total",
-      "under": 3.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Douvikas",
+       "Mattia Liberali"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Douvikas ou M. Baturina buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Douvikas / M. Baturina",
+     "odds": 1.2,
+     "p": 0.7034,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Douvikas",
+       "M. Baturina"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -19873,7 +19900,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Frosinone ne perd pas ou perd de 3 buts ou -",
     "odds": 1.08,
-    "p": 0.9191,
+    "p": 0.9188,
     "cond": {
      "k": "diff",
      "side": "home",
@@ -19895,7 +19922,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Frosinone ne perd pas ou perd de 4 buts ou -",
      "odds": 1.02,
-     "p": 0.9855,
+     "p": 0.9854,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19914,7 +19941,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.04,
-     "p": 0.933,
+     "p": 0.9322,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -19930,7 +19957,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Frosinone ne perd pas ou perd de 3 buts ou -",
      "odds": 1.08,
-     "p": 0.9191,
+     "p": 0.9188,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19949,7 +19976,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 6,5",
      "odds": 1.09,
-     "p": 0.8375,
+     "p": 0.8387,
      "cond": {
       "k": "total",
       "under": 6.5
@@ -19965,7 +19992,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Frosinone ne perd pas ou perd de 2 buts ou -",
      "odds": 1.25,
-     "p": 0.8126,
+     "p": 0.8121,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19983,7 +20010,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
      "odds": 1.21,
-     "p": 0.8069,
+     "p": 0.8052,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -19999,7 +20026,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Inter Milan ne perd pas ou perd de 1 but exactement",
      "odds": 1.03,
-     "p": 0.7899,
+     "p": 0.7903,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20017,7 +20044,7 @@
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
      "odds": 1.35,
-     "p": 0.7599,
+     "p": 0.7573,
      "cond": {
       "k": "btts",
       "yes": true
@@ -20763,7 +20790,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Lecce ne perd pas ou perd de 3 buts ou -",
     "odds": 1.08,
-    "p": 0.9025,
+    "p": 0.9028,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -20785,7 +20812,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Lecce ne perd pas ou perd de 4 buts ou -",
      "odds": 1.02,
-     "p": 0.9771,
+     "p": 0.9773,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20804,7 +20831,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Lecce ne perd pas ou perd de 3 buts ou -",
      "odds": 1.08,
-     "p": 0.9025,
+     "p": 0.9028,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20823,7 +20850,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8324,
+     "p": 0.8339,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -20839,7 +20866,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Naples ou Nul",
      "odds": 1.06,
-     "p": 0.7719,
+     "p": 0.7713,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20857,7 +20884,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Lecce ne perd pas ou perd de 2 buts ou -",
      "odds": 1.28,
-     "p": 0.761,
+     "p": 0.7615,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20875,7 +20902,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
      "odds": 1.51,
-     "p": 0.6167,
+     "p": 0.619,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -20890,8 +20917,8 @@
      "label": "Victoire Naples",
      "market": "Résultat du match (t. rég)",
      "sel": "Naples",
-     "odds": 1.28,
-     "p": 0.5833,
+     "odds": 1.31,
+     "p": 0.5825,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -22143,7 +22170,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Torino ne perd pas ou perd de 2 buts ou -",
     "odds": 1.03,
-    "p": 0.9741,
+    "p": 0.9739,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -22165,7 +22192,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Torino ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.9741,
+     "p": 0.9739,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22184,7 +22211,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 5,5",
      "odds": 1.02,
-     "p": 0.9593,
+     "p": 0.96,
      "cond": {
       "k": "total",
       "under": 5.5
@@ -22200,7 +22227,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.05,
-     "p": 0.9057,
+     "p": 0.9047,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -22216,7 +22243,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 4,5",
      "odds": 1.07,
-     "p": 0.894,
+     "p": 0.8954,
      "cond": {
       "k": "total",
       "under": 4.5
@@ -22232,7 +22259,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Genoa ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.851,
+     "p": 0.8516,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -22250,7 +22277,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Torino ne perd pas ou perd de 1 but exactement",
      "odds": 1.16,
-     "p": 0.7749,
+     "p": 0.7745,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22268,7 +22295,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 3,5",
      "odds": 1.22,
-     "p": 0.7623,
+     "p": 0.7646,
      "cond": {
       "k": "total",
       "under": 3.5
@@ -22284,7 +22311,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.34,
-     "p": 0.718,
+     "p": 0.7156,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -22875,7 +22902,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Atalanta ne perd pas ou perd de 3 buts ou -",
     "odds": 1.02,
-    "p": 0.9225,
+    "p": 0.9223,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -22897,7 +22924,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Atalanta ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9225,
+     "p": 0.9223,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22916,7 +22943,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.13,
-     "p": 0.8797,
+     "p": 0.8812,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -22932,7 +22959,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Atalanta ne perd pas ou perd de 2 buts ou -",
      "odds": 1.08,
-     "p": 0.815,
+     "p": 0.8145,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22951,7 +22978,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Lazio ou Nul",
      "odds": 1.23,
-     "p": 0.7843,
+     "p": 0.7849,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -22969,7 +22996,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
      "odds": 1.48,
-     "p": 0.7046,
+     "p": 0.7069,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -22985,7 +23012,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Atalanta ne perd pas ou perd de 1 but exactement",
      "odds": 1.28,
-     "p": 0.6929,
+     "p": 0.6921,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23003,7 +23030,7 @@
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
      "odds": 1.49,
-     "p": 0.6092,
+     "p": 0.6105,
      "cond": {
       "k": "btts",
       "yes": true
@@ -23018,8 +23045,8 @@
      "label": "Victoire Lazio",
      "market": "Résultat du match (t. rég)",
      "sel": "Lazio",
-     "odds": 1.93,
-     "p": 0.5906,
+     "odds": 1.92,
+     "p": 0.5915,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24386,7 +24413,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Parme ne perd pas ou perd de 3 buts ou -",
     "odds": 1.14,
-    "p": 0.8716,
+    "p": 0.8725,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -24408,7 +24435,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Parme ne perd pas ou perd de 4 buts ou -",
      "odds": 1.03,
-     "p": 0.957,
+     "p": 0.9575,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24423,30 +24450,11 @@
      ]
     },
     {
-     "label": "Milan AC ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Milan AC ou Nul",
-     "odds": 1.04,
-     "p": 0.8716,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Parme ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Parme ne perd pas ou perd de 3 buts ou -",
      "odds": 1.14,
-     "p": 0.8716,
+     "p": 0.8725,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24461,11 +24469,30 @@
      ]
     },
     {
+     "label": "Milan AC ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Milan AC ou Nul",
+     "odds": 1.04,
+     "p": 0.8709,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.13,
-     "p": 0.8695,
+     "p": 0.8696,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -24497,7 +24524,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Parme ne perd pas ou perd de 2 buts ou -",
      "odds": 1.41,
-     "p": 0.7228,
+     "p": 0.7242,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24530,8 +24557,8 @@
      "label": "Victoire Milan AC",
      "market": "Résultat du match (t. rég)",
      "sel": "Milan AC",
-     "odds": 1.17,
-     "p": 0.6975,
+     "odds": 1.18,
+     "p": 0.6961,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25424,8 +25451,8 @@
      "label": "Victoire Fiorentina",
      "market": "Résultat du match (t. rég)",
      "sel": "Fiorentina",
-     "odds": 1.59,
-     "p": 0.4501,
+     "odds": 1.6,
+     "p": 0.4493,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28212,7 +28239,7 @@
      "label": "Victoire Frosinone",
      "market": "Résultat du match (t. rég)",
      "sel": "Frosinone",
-     "odds": 2.13,
+     "odds": 2.17,
      "p": 0.5768,
      "cond": {
       "k": "diff",
@@ -29598,6 +29625,196 @@
     }
    ],
    "in": []
+  },
+  {
+   "id": "bc-1294258440015872",
+   "sport": "football",
+   "competition": "Italie Serie A",
+   "start": "2026-12-13T11:30:00.000Z",
+   "home": "Lazio",
+   "away": "Roma",
+   "lg": "ita.1",
+   "why": "Roma 2e vs Lazio 1e · forme 15/15 vs 13/15 · écart moyen en défaite 1.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Roma",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Roma",
+     "odds": 1.92,
+     "p": 0.4381,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Lazio",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Lazio",
+     "odds": 3.27,
+     "p": 0.3432,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1294235179442176",
+   "sport": "football",
+   "competition": "Italie Serie A",
+   "start": "2026-12-13T14:00:00.000Z",
+   "home": "Inter Milan",
+   "away": "Torino",
+   "lg": "ita.1",
+   "why": "Inter Milan 3e vs Torino 13e · forme 10/15 vs 1/15 · Torino : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Inter Milan",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Inter Milan",
+     "odds": 1.18,
+     "p": 0.711,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1294237224161284",
+   "sport": "football",
+   "competition": "Italie Serie A",
+   "start": "2026-12-13T17:00:00.000Z",
+   "home": "Parme",
+   "away": "Fiorentina",
+   "lg": "ita.1",
+   "why": "Fiorentina 16e vs Parme 19e · forme 5/15 vs 4/15 · Parme : 3 défaites de suite · écart moyen en défaite 1.91 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Fiorentina",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Fiorentina",
+     "odds": 1.59,
+     "p": 0.4553,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Parme",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Parme",
+     "odds": 4.35,
+     "p": 0.3307,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1294236532113408",
+   "sport": "football",
+   "competition": "Italie Serie A",
+   "start": "2026-12-13T19:45:00.000Z",
+   "home": "Naples",
+   "away": "Milan AC",
+   "lg": "ita.1",
+   "why": "Naples 8e vs Milan AC 4e · forme 8/15 vs 12/15 · écart moyen en défaite 1.67 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Milan AC",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Milan AC",
+     "odds": 2.92,
+     "p": 0.4228,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Naples",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Naples",
+     "odds": 2.12,
+     "p": 0.3097,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
   }
  ],
  "stats": {
@@ -29649,14 +29866,14 @@
   }
  },
  "diag": {
-  "events_received": 400,
-  "events_upcoming": 271,
-  "analysed": 269,
-  "with_stats": 227,
-  "stats_calls": 105,
+  "events_received": 404,
+  "events_upcoming": 275,
+  "analysed": 273,
+  "with_stats": 231,
+  "stats_calls": 104,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-03T10:32:34.181Z",
+  "last_odds": "2026-12-04T08:31:15.531Z",
   "skipped": []
  },
  "log": [
