@@ -5625,7 +5625,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "1-0 · 55'"
+     "live": "1-0 · 61'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -6309,7 +6309,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "1-0 · 55'"
+     "live": "1-0 · 61'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -7018,7 +7018,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "1-0 · 55'"
+     "live": "1-0 · 61'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -9559,7 +9559,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:47:51.746616+00:00"
+   "created": "2026-12-04T10:51:09.737339+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -11365,7 +11365,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:47:51.746616+00:00"
+   "created": "2026-12-04T10:51:09.737339+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -13244,7 +13244,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:47:51.746616+00:00"
+   "created": "2026-12-04T10:51:09.737339+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -13412,7 +13412,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:47:51.746616+00:00",
+   "created": "2026-12-04T10:51:09.737339+00:00",
    "single": true
   }
  },
@@ -13478,7 +13478,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T10:47:51.746616+00:00",
+ "last_run": "2026-12-04T10:51:09.737339+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -33238,13 +33238,13 @@
   "bc-1288754712018944": {
    "id": "bc-1288754712018944",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "FC Annecy",
    "away": "Laval MFC",
    "lg": "fra.2",
-   "why": "proba 92 %",
-   "n_markets": 84,
+   "why": "FC Annecy 8e vs Laval MFC 15e · forme 9/15 vs 9/15 · Laval MFC : 1 défaites de suite",
+   "n_markets": 88,
    "safe": {
     "label": "Laval MFC ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -33271,7 +33271,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
+     "odds": 1.04,
      "p": 0.9258,
      "cond": {
       "k": "total",
@@ -33306,7 +33306,7 @@
      "label": "Laval MFC ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Laval MFC ne perd pas ou perd de 1 but exactement",
-     "odds": 1.19,
+     "odds": 1.18,
      "p": 0.7939,
      "cond": {
       "k": "diff",
@@ -33325,7 +33325,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.24,
+     "odds": 1.25,
      "p": 0.7681,
      "cond": {
       "k": "total",
@@ -33341,7 +33341,7 @@
      "label": "FC Annecy ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "FC Annecy ou Nul",
-     "odds": 1.31,
+     "odds": 1.35,
      "p": 0.687,
      "cond": {
       "k": "diff",
@@ -33359,13 +33359,33 @@
      "label": "Zepiqueno Redmond ou Thibault Rambaud buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Zepiqueno Redmond / Thibault Rambaud",
-     "odds": 1.45,
-     "p": 0.6386,
+     "odds": 1.54,
+     "p": 0.6013,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "Zepiqueno Redmond",
+       "Thibault Rambaud"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Kante ou Thibault Rambaud buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Kante / Thibault Rambaud",
+     "odds": 1.55,
+     "p": 0.5974,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Kante",
        "Thibault Rambaud"
       ],
       "min": 1
@@ -33379,8 +33399,8 @@
      "label": "Ant. Larose ou Thibault Rambaud buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Ant. Larose / Thibault Rambaud",
-     "odds": 1.49,
-     "p": 0.6214,
+     "odds": 1.56,
+     "p": 0.5935,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -33394,39 +33414,19 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "Zepiqueno Redmond ou Ant. Larose buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Zepiqueno Redmond / Ant. Larose",
-     "odds": 1.49,
-     "p": 0.6214,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Zepiqueno Redmond",
-       "Ant. Larose"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ]
   },
   "bc-1288754859880448": {
    "id": "bc-1288754859880448",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Clermont",
    "away": "FC Metz",
    "lg": "fra.2",
    "why": "Clermont 3e vs FC Metz 5e · forme 9/15 vs 10/15 · écart moyen en défaite 1.5 · 1 confrontations",
-   "n_markets": 85,
+   "n_markets": 89,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -33450,7 +33450,7 @@
      "label": "FC Metz ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "FC Metz ne perd pas ou perd de 1 but exactement",
-     "odds": 1.08,
+     "odds": 1.09,
      "p": 0.8146,
      "cond": {
       "k": "diff",
@@ -33468,7 +33468,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.23,
+     "odds": 1.24,
      "p": 0.762,
      "cond": {
       "k": "total",
@@ -33499,36 +33499,16 @@
      ]
     },
     {
-     "label": "P.M. Fall ou A. Ba buteur ou passeur décisif (au moins un)",
+     "label": "F. Bianchini ou P.M. Fall buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "P.M. Fall / A. Ba",
-     "odds": 1.45,
-     "p": 0.6386,
+     "sel": "F. Bianchini / P.M. Fall",
+     "odds": 1.39,
+     "p": 0.6661,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "P.M. Fall",
-       "A. Ba"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Savanier ou P.M. Fall buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Savanier / P.M. Fall",
-     "odds": 1.41,
-     "p": 0.6357,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Savanier",
+       "F. Bianchini",
        "P.M. Fall"
       ],
       "min": 1
@@ -33542,8 +33522,8 @@
      "label": "P.M. Fall ou A. Hunou buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "P.M. Fall / A. Hunou",
-     "odds": 1.47,
-     "p": 0.6299,
+     "odds": 1.43,
+     "p": 0.6475,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -33559,20 +33539,42 @@
      ]
     },
     {
-     "label": "FC Metz ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou FC Metz",
-     "odds": 1.31,
-     "p": 0.6286,
+     "label": "T. Savanier ou P.M. Fall buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Savanier / P.M. Fall",
+     "odds": 1.37,
+     "p": 0.6472,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Savanier",
+       "P.M. Fall"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "P.M. Fall ou E. Cantero buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P.M. Fall / E. Cantero",
+     "odds": 1.46,
+     "p": 0.6342,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P.M. Fall",
+       "E. Cantero"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
