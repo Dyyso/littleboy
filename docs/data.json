@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:18:50.563243+00:00",
+ "generated": "2026-12-04T09:21:26.501146+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -169,7 +169,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:18:50.563243+00:00",
+   "created": "2026-12-04T09:21:26.501146+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -819,7 +819,7 @@
     {
      "event_id": "bc-1287941988044800",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J13",
      "start": "2026-12-05T19:45:00.000Z",
      "home": "RC Lens",
      "away": "Havre AC",
@@ -845,6 +845,39 @@
      "espn": {
       "lg": "fra.1",
       "id": "401876385",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1287942575247360",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "Strasbourg",
+     "away": "FC Lorient",
+     "label": "FC Lorient ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Lorient ne perd pas ou perd de 1 but exactement",
+     "odds": 1.21,
+     "p": 0.8009,
+     "p_market": 0.7635,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Strasbourg 14e vs FC Lorient 12e · forme 6/15 vs 5/15 · FC Lorient : 1 défaites de suite · écart moyen en défaite 1.5 · proba 80 % · historique compatible : Lorient 10/12, Strasbourg 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FC Lorient ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876379",
       "swap": false,
       "day": "20261205"
      }
@@ -981,13 +1014,13 @@
      }
     }
    ],
-   "odds": 139.25,
-   "p": 0.0071,
+   "odds": 168.5,
+   "p": 0.0057,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:18:50.563243+00:00",
+   "created": "2026-12-04T09:21:26.501146+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1585,7 +1618,7 @@
     {
      "event_id": "bc-1287941988044800",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J13",
      "start": "2026-12-05T19:45:00.000Z",
      "home": "RC Lens",
      "away": "Havre AC",
@@ -1609,6 +1642,37 @@
      "espn": {
       "lg": "fra.1",
       "id": "401876385",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1287942575247360",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "Strasbourg",
+     "away": "FC Lorient",
+     "label": "FC Lorient ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Lorient ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9213,
+     "p_market": 0.9054,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Strasbourg 14e vs FC Lorient 12e · forme 6/15 vs 5/15 · FC Lorient : 1 défaites de suite · écart moyen en défaite 1.5 · proba 92 % · historique compatible : Lorient 12/12, Strasbourg 13/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876379",
       "swap": false,
       "day": "20261205"
      }
@@ -1738,12 +1802,12 @@
      }
     }
    ],
-   "odds": 4.43,
-   "p": 0.096,
+   "odds": 4.65,
+   "p": 0.0884,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:18:50.563243+00:00",
+   "created": "2026-12-04T09:21:26.501146+00:00",
    "name": "Safe"
   },
   {
@@ -2456,7 +2520,7 @@
     {
      "event_id": "bc-1287941988044800",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J13",
      "start": "2026-12-05T19:45:00.000Z",
      "home": "RC Lens",
      "away": "Havre AC",
@@ -2481,6 +2545,39 @@
      "espn": {
       "lg": "fra.1",
       "id": "401876385",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1287942575247360",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "Strasbourg",
+     "away": "FC Lorient",
+     "label": "FC Lorient ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou FC Lorient",
+     "odds": 1.68,
+     "p": 0.6266,
+     "p_market": 0.5404,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Strasbourg 14e vs FC Lorient 12e · forme 6/15 vs 5/15 · FC Lorient : 1 défaites de suite · écart moyen en défaite 1.5 · proba 63 % · cote sous-estimée (Betclic 54 %) · historique compatible : Lorient 8/12, Strasbourg 10/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FC Lorient ne perd pas ou perd de 1 but ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876379",
       "swap": false,
       "day": "20261205"
      }
@@ -2614,13 +2711,13 @@
      }
     }
    ],
-   "odds": 29195.82,
-   "p": 0.0001,
+   "odds": 49048.97,
+   "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:18:50.563243+00:00",
+   "created": "2026-12-04T09:21:26.501146+00:00",
    "name": "Hard"
   },
   {
@@ -3495,7 +3592,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:18:50.563243+00:00",
+   "created": "2026-12-04T09:21:26.501146+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -4207,7 +4304,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:18:50.563243+00:00",
+   "created": "2026-12-04T09:21:26.501146+00:00",
    "name": "Semi-safe"
   },
   {
@@ -4889,7 +4986,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:18:50.563243+00:00",
+   "created": "2026-12-04T09:21:26.501146+00:00",
    "name": "Safe"
   },
   {
@@ -5583,7 +5680,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:18:50.563243+00:00",
+   "created": "2026-12-04T09:21:26.501146+00:00",
    "name": "Hard"
   },
   {
@@ -24614,13 +24711,13 @@
   {
    "id": "bc-1287941988044800",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J13",
    "start": "2026-12-05T19:45:00.000Z",
    "home": "RC Lens",
    "away": "Havre AC",
    "lg": "fra.1",
    "why": "RC Lens 9e vs Havre AC 18e · forme 7/15 vs 0/15 · Havre AC : 8 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations",
-   "n_markets": 21,
+   "n_markets": 103,
    "safe": {
     "label": "Havre AC ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -24761,27 +24858,6 @@
      ]
     },
     {
-     "label": "A. Sima ou F. Sotoca buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Sima / F. Sotoca",
-     "odds": 1.19,
-     "p": 0.8174,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Sima",
-       "F. Sotoca"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "RC Lens ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "RC Lens ou Nul",
@@ -24794,6 +24870,27 @@
       "max": null
      },
      "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Sima ou F. Ivanovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Sima / F. Ivanovic",
+     "odds": 1.18,
+     "p": 0.8056,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Sima",
+       "F. Ivanovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
@@ -24821,26 +24918,154 @@
   {
    "id": "bc-1287942575247360",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J13",
    "start": "2026-12-05T19:45:00.000Z",
    "home": "Strasbourg",
    "away": "FC Lorient",
    "lg": "fra.1",
    "why": "Strasbourg 14e vs FC Lorient 12e · forme 6/15 vs 5/15 · FC Lorient : 1 défaites de suite · écart moyen en défaite 1.5",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 104,
+   "safe": {
+    "label": "FC Lorient ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "FC Lorient ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.05,
+    "p": 0.9213,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire FC Lorient",
-     "market": "Résultat du match (t. rég)",
-     "sel": "FC Lorient",
-     "odds": 3.5,
-     "p": 0.4069,
+     "label": "FC Lorient ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Lorient ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9213,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.9126,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "FC Lorient ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Lorient ne perd pas ou perd de 1 but exactement",
+     "odds": 1.21,
+     "p": 0.8009,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.28,
+     "p": 0.7345,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Diémé ou J. Ortega buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Diémé / J. Ortega",
+     "odds": 1.46,
+     "p": 0.6342,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Diémé",
+       "J. Ortega"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Ortega ou C. Harder buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Ortega / C. Harder",
+     "odds": 1.47,
+     "p": 0.6299,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Ortega",
+       "C. Harder"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "FC Lorient ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou FC Lorient",
+     "odds": 1.68,
+     "p": 0.6266,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -24850,25 +25075,43 @@
      ]
     },
     {
-     "label": "Victoire Strasbourg",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Strasbourg",
-     "odds": 2.02,
-     "p": 0.3733,
+     "label": "M. Godo ou J. Ortega buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Godo / J. Ortega",
+     "odds": 1.48,
+     "p": 0.6256,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Godo",
+       "J. Ortega"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "FC Lorient ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "FC Lorient ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "FC Lorient ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1288754122735616",
@@ -31355,20 +31598,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -31379,14 +31622,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -34400,10 +34643,10 @@
   "events_upcoming": 285,
   "analysed": 283,
   "with_stats": 240,
-  "stats_calls": 102,
+  "stats_calls": 91,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T09:18:36.964Z",
+  "last_odds": "2026-12-04T09:21:13.929Z",
   "skipped": []
  },
  "log": [
