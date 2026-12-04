@@ -9151,6 +9151,37 @@
      }
     },
     {
+     "event_id": "bc-1293473717190656",
+     "sport": "football",
+     "competition": "Norvège Eliteserien • J29",
+     "start": "2026-12-05T17:00:00.000Z",
+     "home": "Vålerenga",
+     "away": "Rosenborg BK",
+     "label": "Rosenborg BK ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Rosenborg BK ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.897,
+     "p_market": 0.8979,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Rosenborg BK 4e vs Vålerenga 9e · forme 13/15 vs 6/15 · Vålerenga : 3 défaites de suite · écart moyen en défaite 2.1 · 1 confrontations · proba 90 % · historique compatible : Rosenborg 14/15, Vålerenga 13/15",
+     "result": null,
+     "score": "",
+     "lg": "nor.1",
+     "espn": {
+      "lg": "nor.1",
+      "id": "401843500",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1293465705025536",
      "sport": "football",
      "competition": "Angl. Premier League • J14",
@@ -9647,12 +9678,12 @@
      }
     }
    ],
-   "odds": 65.37,
-   "p": 0.0032,
+   "odds": 68.64,
+   "p": 0.0028,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:06:11.809837+00:00"
+   "created": "2026-12-04T11:10:11.586157+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -10868,6 +10899,41 @@
      }
     },
     {
+     "event_id": "bc-1293401304621056",
+     "sport": "football",
+     "competition": "Norvège Eliteserien • J29",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Aalesund",
+     "away": "Bodø/Glimt",
+     "label": "O. Blomberg ou A. Helmersen marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "O. Blomberg / A. Helmersen",
+     "odds": 1.15,
+     "p": 0.8377,
+     "p_market": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "O. Blomberg",
+       "A. Helmersen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Bodø/Glimt 1e vs Aalesund 15e · forme 12/15 vs 1/15 · Aalesund : 1 défaites de suite · écart moyen en défaite 1.89 · 1 confrontations · proba 84 % · Ole Didrik Blomberg : 7 but(s) sur 10 matchs joués (5 derniers : 5) · Andreas Helmersen : 6 but(s) sur 10 matchs joués (5 derniers : 2)",
+     "result": null,
+     "score": "",
+     "evo": "ajouté",
+     "lg": "nor.1",
+     "espn": {
+      "lg": "nor.1",
+      "id": "401843506",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132439855104",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -11022,6 +11088,39 @@
      "espn": {
       "lg": "fra.1",
       "id": "401876384",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293473717190656",
+     "sport": "football",
+     "competition": "Norvège Eliteserien • J29",
+     "start": "2026-12-05T17:00:00.000Z",
+     "home": "Vålerenga",
+     "away": "Rosenborg BK",
+     "label": "Rosenborg BK ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Rosenborg BK",
+     "odds": 1.21,
+     "p": 0.789,
+     "p_market": 0.7718,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Rosenborg BK 4e vs Vålerenga 9e · forme 13/15 vs 6/15 · Vålerenga : 3 défaites de suite · écart moyen en défaite 2.1 · 1 confrontations · proba 79 % · historique compatible : Rosenborg 13/15, Vålerenga 11/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Rosenborg BK ne perd pas ou perd de 1 but ou moins",
+     "lg": "nor.1",
+     "espn": {
+      "lg": "nor.1",
+      "id": "401843500",
       "swap": false,
       "day": "20261205"
      }
@@ -11549,13 +11648,13 @@
      }
     }
    ],
-   "odds": 15289.91,
+   "odds": 21275.91,
    "p": 0.0,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:06:11.809837+00:00"
+   "created": "2026-12-04T11:10:11.586157+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -12791,6 +12890,41 @@
      }
     },
     {
+     "event_id": "bc-1293401304621056",
+     "sport": "football",
+     "competition": "Norvège Eliteserien • J29",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Aalesund",
+     "away": "Bodø/Glimt",
+     "label": "O. Blomberg ou A. Helmersen marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "O. Blomberg / A. Helmersen",
+     "odds": 1.15,
+     "p": 0.8377,
+     "p_market": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "O. Blomberg",
+       "A. Helmersen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Bodø/Glimt 1e vs Aalesund 15e · forme 12/15 vs 1/15 · Aalesund : 1 défaites de suite · écart moyen en défaite 1.89 · 1 confrontations · proba 84 % · Ole Didrik Blomberg : 7 but(s) sur 10 matchs joués (5 derniers : 5) · Andreas Helmersen : 6 but(s) sur 10 matchs joués (5 derniers : 2)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "nor.1",
+     "espn": {
+      "lg": "nor.1",
+      "id": "401843506",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132439855104",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -12977,6 +13111,40 @@
      "espn": {
       "lg": "fra.1",
       "id": "401876384",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293473717190656",
+     "sport": "football",
+     "competition": "Norvège Eliteserien • J29",
+     "start": "2026-12-05T17:00:00.000Z",
+     "home": "Vålerenga",
+     "away": "Rosenborg BK",
+     "label": "Amin Chiakha marque",
+     "market": "Buteur (t. rég)",
+     "sel": "Amin Chiakha",
+     "odds": 1.75,
+     "p": 0.6403,
+     "p_market": 0.5291,
+     "cond": {
+      "k": "player",
+      "stat": "goals",
+      "player": "Amin Chiakha",
+      "min": 1,
+      "sub": false
+     },
+     "kind": "player",
+     "why": "Rosenborg BK 4e vs Vålerenga 9e · forme 13/15 vs 6/15 · Vålerenga : 3 défaites de suite · écart moyen en défaite 2.1 · 1 confrontations · proba 64 % · cote sous-estimée (Betclic 53 %) · Amin Chiakha : 11 but(s) sur 9 matchs joués (5 derniers : 6)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Rosenborg BK ou nul (VN)",
+     "lg": "nor.1",
+     "espn": {
+      "lg": "nor.1",
+      "id": "401843500",
       "swap": false,
       "day": "20261205"
      }
@@ -13525,13 +13693,13 @@
      }
     }
    ],
-   "odds": 5559530010.73,
+   "odds": 11188554146.6,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:06:11.809837+00:00"
+   "created": "2026-12-04T11:10:11.586157+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -13699,7 +13867,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T11:06:11.809837+00:00",
+   "created": "2026-12-04T11:10:11.586157+00:00",
    "single": true
   }
  },
@@ -13765,7 +13933,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T11:06:11.809837+00:00",
+ "last_run": "2026-12-04T11:10:11.586157+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -33878,13 +34046,13 @@
    "away": "Viking FK",
    "lg": "nor.1",
    "why": "Viking FK 2e vs Molde 5e · forme 9/15 vs 4/15 · Molde : 2 défaites de suite · écart moyen en défaite 1.14 · 3 confrontations",
-   "n_markets": 92,
+   "n_markets": 97,
    "safe": {
     "label": "Viking FK ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Viking FK ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9161,
+    "p": 0.9169,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -33905,8 +34073,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.04,
-     "p": 0.9419,
+     "odds": 1.03,
+     "p": 0.9527,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -33922,7 +34090,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Viking FK ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9161,
+     "p": 0.9169,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33937,32 +34105,11 @@
      ]
     },
     {
-     "label": "P. B. Christiansen ou Z. Tripic buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "P. B. Christiansen / Z. Tripic",
-     "odds": 1.1,
-     "p": 0.852,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "P. B. Christiansen",
-       "Z. Tripic"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "V. Berisha ou Z. Tripic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "V. Berisha / Z. Tripic",
-     "odds": 1.09,
-     "p": 0.8495,
+     "odds": 1.08,
+     "p": 0.8573,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -33979,18 +34126,37 @@
      ]
     },
     {
-     "label": "Viking FK ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Viking FK ne perd pas ou perd de 1 but exactement",
-     "odds": 1.08,
-     "p": 0.8472,
+     "label": "P. B. Christiansen ou Z. Tripic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. B. Christiansen / Z. Tripic",
+     "odds": 1.09,
+     "p": 0.8567,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. B. Christiansen",
+       "Z. Tripic"
+      ],
+      "min": 1
      },
-     "kind": "big_not_lose_by",
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.13,
+     "p": 0.8522,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -34000,8 +34166,8 @@
      "label": "E. Botheim ou Z. Tripic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "E. Botheim / Z. Tripic",
-     "odds": 1.11,
-     "p": 0.8468,
+     "odds": 1.1,
+     "p": 0.8514,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -34021,8 +34187,8 @@
      "label": "N. D'Agostino ou Z. Tripic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "N. D'Agostino / Z. Tripic",
-     "odds": 1.1,
-     "p": 0.8418,
+     "odds": 1.09,
+     "p": 0.8495,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -34039,17 +34205,193 @@
      ]
     },
     {
-     "label": "I. Gosik ou Z. Tripic buteur ou passeur décisif (au moins un)",
+     "label": "Viking FK ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Viking FK ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8494,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1293401304621056": {
+   "id": "bc-1293401304621056",
+   "sport": "football",
+   "competition": "Norvège Eliteserien • J29",
+   "start": "2026-12-05T15:00:00.000Z",
+   "home": "Aalesund",
+   "away": "Bodø/Glimt",
+   "lg": "nor.1",
+   "why": "Bodø/Glimt 1e vs Aalesund 15e · forme 12/15 vs 1/15 · Aalesund : 1 défaites de suite · écart moyen en défaite 1.89 · 1 confrontations",
+   "n_markets": 107,
+   "safe": null,
+   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
+   "picks": [
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.03,
+     "p": 0.9463,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Helmersen ou O. Blomberg buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Gosik / Z. Tripic",
-     "odds": 1.11,
-     "p": 0.8342,
+     "sel": "A. Helmersen / O. Blomberg",
+     "odds": 1.05,
+     "p": 0.9052,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "I. Gosik",
-       "Z. Tripic"
+       "A. Helmersen",
+       "O. Blomberg"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "O. Brynhildsen ou O. Blomberg ou A. Helmersen marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "O. Brynhildsen / O. Blomberg / A. Helmersen",
+     "odds": 1.06,
+     "p": 0.9044,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "O. Brynhildsen",
+       "O. Blomberg",
+       "A. Helmersen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "O. Brynhildsen ou A. Helmersen buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "O. Brynhildsen / A. Helmersen",
+     "odds": 1.05,
+     "p": 0.8916,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "O. Brynhildsen",
+       "A. Helmersen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "O. Brynhildsen ou O. Blomberg buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "O. Brynhildsen / O. Blomberg",
+     "odds": 1.08,
+     "p": 0.8854,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "O. Brynhildsen",
+       "O. Blomberg"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Hauge ou A. Helmersen buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Hauge / A. Helmersen",
+     "odds": 1.06,
+     "p": 0.8842,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Hauge",
+       "A. Helmersen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Nul ou Bodø ou Glimt marque (au moins un)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Bodø/Glimt",
+     "odds": 1.06,
+     "p": 0.8735,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Nul ou Bodø",
+       "Glimt"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Mikkelsen ou A. Helmersen buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Mikkelsen / A. Helmersen",
+     "odds": 1.06,
+     "p": 0.8735,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Mikkelsen",
+       "A. Helmersen"
       ],
       "min": 1
      },
@@ -34061,65 +34403,191 @@
     }
    ]
   },
-  "bc-1293401304621056": {
-   "id": "bc-1293401304621056",
-   "sport": "football",
-   "competition": "Norvège Eliteserien",
-   "start": "2026-12-05T15:00:00.000Z",
-   "home": "Aalesund",
-   "away": "Bodø/Glimt",
-   "lg": "nor.1",
-   "why": "Bodø/Glimt 1e vs Aalesund 15e · forme 12/15 vs 1/15 · Aalesund : 1 défaites de suite · écart moyen en défaite 1.89 · 1 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Bodø/Glimt",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Bodø/Glimt",
-     "odds": 1.17,
-     "p": 0.7422,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1293473717190656": {
    "id": "bc-1293473717190656",
    "sport": "football",
-   "competition": "Norvège Eliteserien",
+   "competition": "Norvège Eliteserien • J29",
    "start": "2026-12-05T17:00:00.000Z",
    "home": "Vålerenga",
    "away": "Rosenborg BK",
    "lg": "nor.1",
    "why": "Rosenborg BK 4e vs Vålerenga 9e · forme 13/15 vs 6/15 · Vålerenga : 3 défaites de suite · écart moyen en défaite 2.1 · 1 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "Rosenborg BK ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Rosenborg BK ne perd pas ou perd de 1 but exactement",
+    "odds": 1.05,
+    "p": 0.897,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Rosenborg BK",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Rosenborg BK",
-     "odds": 1.57,
-     "p": 0.6126,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.06,
+     "p": 0.9175,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Rosenborg BK ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Rosenborg BK ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.897,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Nordli ou Amin Chiakha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Nordli / Amin Chiakha",
+     "odds": 1.11,
+     "p": 0.8397,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Nordli",
+       "Amin Chiakha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Amin Chiakha ou M. Soboczynski buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Amin Chiakha / M. Soboczynski",
+     "odds": 1.13,
+     "p": 0.8341,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Amin Chiakha",
+       "M. Soboczynski"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Amin Chiakha ou D. Islamovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Amin Chiakha / D. Islamovic",
+     "odds": 1.12,
+     "p": 0.8267,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Amin Chiakha",
+       "D. Islamovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Nordli ou D. Islamovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Nordli / D. Islamovic",
+     "odds": 1.14,
+     "p": 0.8122,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Nordli",
+       "D. Islamovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Konradsen ou Amin Chiakha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Konradsen / Amin Chiakha",
+     "odds": 1.14,
+     "p": 0.8122,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Konradsen",
+       "Amin Chiakha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Rosenborg BK ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Rosenborg BK",
+     "odds": 1.21,
+     "p": 0.789,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
@@ -35179,7 +35647,7 @@
      "label": "Victoire Brann-Bergen",
      "market": "Résultat du match (t. rég)",
      "sel": "Brann-Bergen",
-     "odds": 2.87,
+     "odds": 2.75,
      "p": 0.4684,
      "cond": {
       "k": "diff",
@@ -35197,7 +35665,7 @@
      "label": "Victoire Sarpsborg",
      "market": "Résultat du match (t. rég)",
      "sel": "Sarpsborg",
-     "odds": 2.08,
+     "odds": 2.02,
      "p": 0.323,
      "cond": {
       "k": "diff",
@@ -35230,8 +35698,8 @@
      "label": "Victoire Tromsø IL",
      "market": "Résultat du match (t. rég)",
      "sel": "Tromsø IL",
-     "odds": 1.45,
-     "p": 0.5236,
+     "odds": 1.46,
+     "p": 0.5235,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35248,8 +35716,8 @@
      "label": "Victoire Start",
      "market": "Résultat du match (t. rég)",
      "sel": "Start",
-     "odds": 5.1,
-     "p": 0.3223,
+     "odds": 5.0,
+     "p": 0.3226,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35281,8 +35749,8 @@
      "label": "Victoire Fredrikstad",
      "market": "Résultat du match (t. rég)",
      "sel": "Fredrikstad",
-     "odds": 2.48,
-     "p": 0.3737,
+     "odds": 2.43,
+     "p": 0.3753,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35299,8 +35767,8 @@
      "label": "Victoire KFUM Oslo",
      "market": "Résultat du match (t. rég)",
      "sel": "KFUM Oslo",
-     "odds": 2.33,
-     "p": 0.3436,
+     "odds": 2.37,
+     "p": 0.342,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35365,8 +35833,8 @@
      "label": "Victoire Lillestrøm SK",
      "market": "Résultat du match (t. rég)",
      "sel": "Lillestrøm SK",
-     "odds": 2.28,
-     "p": 0.5109,
+     "odds": 2.3,
+     "p": 0.5104,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35384,7 +35852,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Kristiansund BK",
      "odds": 2.33,
-     "p": 0.3034,
+     "p": 0.3029,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35588,7 +36056,7 @@
      "label": "Victoire Sandefjord",
      "market": "Résultat du match (t. rég)",
      "sel": "Sandefjord",
-     "odds": 2.55,
+     "odds": 2.57,
      "p": 0.3624,
      "cond": {
       "k": "diff",
@@ -35606,8 +36074,8 @@
      "label": "Victoire Ham-Kam",
      "market": "Résultat du match (t. rég)",
      "sel": "Ham-Kam",
-     "odds": 2.33,
-     "p": 0.3299,
+     "odds": 2.37,
+     "p": 0.3284,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35624,8 +36092,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.32,
-     "p": 0.3077,
+     "odds": 3.23,
+     "p": 0.3091,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35654,8 +36122,8 @@
      "label": "Victoire Stabæk",
      "market": "Résultat du match (t. rég)",
      "sel": "Stabæk",
-     "odds": 2.13,
-     "p": 0.4203,
+     "odds": 2.12,
+     "p": 0.4218,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35672,8 +36140,8 @@
      "label": "Victoire Kongsvinger IL",
      "market": "Résultat du match (t. rég)",
      "sel": "Kongsvinger IL",
-     "odds": 2.43,
-     "p": 0.3674,
+     "odds": 2.47,
+     "p": 0.3601,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -36918,20 +37386,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -36942,14 +37410,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
