@@ -8035,6 +8035,37 @@
      }
     },
     {
+     "event_id": "bc-1293310126755840",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J17",
+     "start": "2026-12-05T13:00:00.000Z",
+     "home": "Real Sociedad B",
+     "away": "Leganes",
+     "label": "Leganes ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Leganes ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9291,
+     "p_market": 0.9162,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Real Sociedad B 20e vs Leganes 16e · forme 5/15 vs 7/15 · écart moyen en défaite 2.14 · proba 93 % · historique compatible : Leganés 13/15, Real Sociedad II 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883096",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288754096521216",
      "sport": "football",
      "competition": "Ligue 2 BKT®",
@@ -8278,6 +8309,37 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882779",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293406242369538",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J17",
+     "start": "2026-12-05T15:15:00.000Z",
+     "home": "Sabadell",
+     "away": "Eibar",
+     "label": "Eibar ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eibar ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8712,
+     "p_market": 0.8488,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Eibar 5e vs Sabadell 13e · forme 5/15 vs 3/15 · écart moyen en défaite 1.5 · proba 87 % · historique compatible : Eibar 12/15, CD Sabadell 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401882291",
       "swap": false,
       "day": "20261205"
      }
@@ -8748,12 +8810,12 @@
      }
     }
    ],
-   "odds": 6.43,
-   "p": 0.0578,
+   "odds": 7.15,
+   "p": 0.0468,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:40:05.175133+00:00"
+   "created": "2026-12-04T09:41:49.520457+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -8938,6 +9000,39 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882780",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293310126755840",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J17",
+     "start": "2026-12-05T13:00:00.000Z",
+     "home": "Real Sociedad B",
+     "away": "Leganes",
+     "label": "Leganes ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Leganes ne perd pas ou perd de 1 but exactement",
+     "odds": 1.15,
+     "p": 0.7987,
+     "p_market": 0.7878,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Real Sociedad B 20e vs Leganes 16e · forme 5/15 vs 7/15 · écart moyen en défaite 2.14 · proba 80 % · historique compatible : Leganés 10/15, Real Sociedad II 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Leganes ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883096",
       "swap": false,
       "day": "20261205"
      }
@@ -9192,6 +9287,38 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882779",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293406242369538",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J17",
+     "start": "2026-12-05T15:15:00.000Z",
+     "home": "Sabadell",
+     "away": "Eibar",
+     "label": "Eibar ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eibar ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8712,
+     "p_market": 0.8488,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Eibar 5e vs Sabadell 13e · forme 5/15 vs 3/15 · écart moyen en défaite 1.5 · proba 87 % · historique compatible : Eibar 12/15, CD Sabadell 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401882291",
       "swap": false,
       "day": "20261205"
      }
@@ -9717,13 +9844,13 @@
      }
     }
    ],
-   "odds": 334.75,
-   "p": 0.0027,
+   "odds": 415.76,
+   "p": 0.0019,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:40:05.175133+00:00"
+   "created": "2026-12-04T09:41:49.520457+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -9907,6 +10034,39 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882780",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293310126755840",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J17",
+     "start": "2026-12-05T13:00:00.000Z",
+     "home": "Real Sociedad B",
+     "away": "Leganes",
+     "label": "Leganes ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Leganes",
+     "odds": 1.48,
+     "p": 0.6419,
+     "p_market": 0.5805,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Real Sociedad B 20e vs Leganes 16e · forme 5/15 vs 7/15 · écart moyen en défaite 2.14 · proba 64 % · cote sous-estimée (Betclic 58 %) · historique compatible : Leganés 8/15, Real Sociedad II 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Leganes ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883096",
       "swap": false,
       "day": "20261205"
      }
@@ -10166,6 +10326,37 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882779",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293406242369538",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J17",
+     "start": "2026-12-05T15:15:00.000Z",
+     "home": "Sabadell",
+     "away": "Eibar",
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.59,
+     "p": 0.6504,
+     "p_market": 0.5645,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "why": "Eibar 5e vs Sabadell 13e · forme 5/15 vs 3/15 · écart moyen en défaite 1.5 · proba 65 % · cote sous-estimée (Betclic 56 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Eibar ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401882291",
       "swap": false,
       "day": "20261205"
      }
@@ -10747,13 +10938,13 @@
      }
     }
    ],
-   "odds": 227357.61,
+   "odds": 535017.93,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:40:05.175133+00:00"
+   "created": "2026-12-04T09:41:49.520457+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -10922,7 +11113,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:40:05.175133+00:00",
+   "created": "2026-12-04T09:41:49.520457+00:00",
    "single": true
   }
  },
@@ -10988,7 +11179,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T09:40:05.175133+00:00",
+ "last_run": "2026-12-04T09:41:49.520457+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -21430,26 +21621,154 @@
   "bc-1293310126755840": {
    "id": "bc-1293310126755840",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J17",
    "start": "2026-12-05T13:00:00.000Z",
    "home": "Real Sociedad B",
    "away": "Leganes",
    "lg": "esp.2",
    "why": "Real Sociedad B 20e vs Leganes 16e · forme 5/15 vs 7/15 · écart moyen en défaite 2.14",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 87,
+   "safe": {
+    "label": "Leganes ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Leganes ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.9291,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Leganes",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Leganes",
-     "odds": 2.82,
-     "p": 0.3978,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9301,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Leganes ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Leganes ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9291,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Leganes ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Leganes ne perd pas ou perd de 1 but exactement",
+     "odds": 1.15,
+     "p": 0.7987,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.7795,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Osazuwa ou S. Javier buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Osazuwa / S. Javier",
+     "odds": 1.35,
+     "p": 0.6859,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Osazuwa",
+       "S. Javier"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Carrera ou S. Javier buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Carrera / S. Javier",
+     "odds": 1.38,
+     "p": 0.671,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Carrera",
+       "S. Javier"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Leganes ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Leganes",
+     "odds": 1.48,
+     "p": 0.6419,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -21459,20 +21778,22 @@
      ]
     },
     {
-     "label": "Victoire Real Sociedad B",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Real Sociedad B",
-     "odds": 2.13,
-     "p": 0.3576,
+     "label": "A. Millan ou S. Osazuwa buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Millan / S. Osazuwa",
+     "odds": 1.37,
+     "p": 0.6347,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Millan",
+       "S. Osazuwa"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -21481,47 +21802,169 @@
   "bc-1293406242369538": {
    "id": "bc-1293406242369538",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J17",
    "start": "2026-12-05T15:15:00.000Z",
    "home": "Sabadell",
    "away": "Eibar",
    "lg": "esp.2",
    "why": "Eibar 5e vs Sabadell 13e · forme 5/15 vs 3/15 · écart moyen en défaite 1.5",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 52,
+   "safe": {
+    "label": "Eibar ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Eibar ne perd pas ou perd de 1 but exactement",
+    "odds": 1.08,
+    "p": 0.8712,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Eibar",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Eibar",
-     "odds": 2.83,
-     "p": 0.382,
+     "label": "Eibar ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eibar ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8712,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.859,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.23,
-     "p": 0.3263,
+     "label": "Eibar ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Eibar",
+     "odds": 1.39,
+     "p": 0.7195,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.59,
+     "p": 0.6504,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.36,
+     "p": 0.6221,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sabadell ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Sabadell ou Nul",
+     "odds": 1.41,
+     "p": 0.6107,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Bautista ou N. Obolskiy buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Bautista / N. Obolskiy",
+     "odds": 1.57,
+     "p": 0.5898,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Bautista",
+       "N. Obolskiy"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.74,
+     "p": 0.5727,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -21728,8 +22171,8 @@
      "label": "Victoire FC Andorra",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Andorra",
-     "odds": 2.0,
-     "p": 0.3301,
+     "odds": 2.02,
+     "p": 0.3293,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -21761,8 +22204,8 @@
      "label": "Victoire Tenerife",
      "market": "Résultat du match (t. rég)",
      "sel": "Tenerife",
-     "odds": 1.95,
-     "p": 0.3861,
+     "odds": 2.0,
+     "p": 0.3835,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -21779,8 +22222,8 @@
      "label": "Victoire Club Deportivo Eldense",
      "market": "Résultat du match (t. rég)",
      "sel": "Club Deportivo Eldense",
-     "odds": 3.78,
-     "p": 0.3133,
+     "odds": 3.8,
+     "p": 0.3131,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21797,8 +22240,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 2.92,
-     "p": 0.3006,
+     "odds": 2.8,
+     "p": 0.3034,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -22028,8 +22471,8 @@
      "label": "Victoire Majorque",
      "market": "Résultat du match (t. rég)",
      "sel": "Majorque",
-     "odds": 1.64,
-     "p": 0.5425,
+     "odds": 1.66,
+     "p": 0.5381,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22112,8 +22555,8 @@
      "label": "Victoire CD Castellon",
      "market": "Résultat du match (t. rég)",
      "sel": "CD Castellon",
-     "odds": 1.61,
-     "p": 0.4712,
+     "odds": 1.59,
+     "p": 0.4722,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -22130,8 +22573,8 @@
      "label": "Victoire Almeria",
      "market": "Résultat du match (t. rég)",
      "sel": "Almeria",
-     "odds": 4.35,
-     "p": 0.3107,
+     "odds": 4.65,
+     "p": 0.3085,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22367,8 +22810,8 @@
      "label": "Victoire Albacete Balompie",
      "market": "Résultat du match (t. rég)",
      "sel": "Albacete Balompie",
-     "odds": 2.5,
-     "p": 0.5365,
+     "odds": 2.38,
+     "p": 0.5402,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22385,8 +22828,8 @@
      "label": "Victoire Ceuta",
      "market": "Résultat du match (t. rég)",
      "sel": "Ceuta",
-     "odds": 2.33,
-     "p": 0.3162,
+     "odds": 2.47,
+     "p": 0.3119,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -22418,8 +22861,8 @@
      "label": "Victoire Sporting Gijon",
      "market": "Résultat du match (t. rég)",
      "sel": "Sporting Gijon",
-     "odds": 2.13,
-     "p": 0.3207,
+     "odds": 2.18,
+     "p": 0.3185,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23258,7 +23701,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Gérone",
      "odds": 1.59,
-     "p": 0.4702,
+     "p": 0.4703,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23275,8 +23718,8 @@
      "label": "Victoire Real Valladolid",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Valladolid",
-     "odds": 4.4,
-     "p": 0.3174,
+     "odds": 4.55,
+     "p": 0.3163,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29332,8 +29775,8 @@
      "label": "Victoire Cordoue",
      "market": "Résultat du match (t. rég)",
      "sel": "Cordoue",
-     "odds": 1.64,
-     "p": 0.4871,
+     "odds": 1.62,
+     "p": 0.488,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29350,8 +29793,8 @@
      "label": "Victoire Las Palmas",
      "market": "Résultat du match (t. rég)",
      "sel": "Las Palmas",
-     "odds": 3.93,
-     "p": 0.3513,
+     "odds": 4.05,
+     "p": 0.3502,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29549,7 +29992,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Majorque",
      "odds": 2.12,
-     "p": 0.421,
+     "p": 0.4217,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29566,8 +30009,8 @@
      "label": "Victoire FC Andorra",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Andorra",
-     "odds": 2.85,
-     "p": 0.3137,
+     "odds": 2.82,
+     "p": 0.3152,
      "cond": {
       "k": "diff",
       "side": "home",
