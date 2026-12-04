@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:16:17.308273+00:00",
+ "generated": "2026-12-04T11:19:28.989629+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -166,7 +166,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T11:16:17.308273+00:00",
+   "created": "2026-12-04T11:19:28.989629+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1744,22 +1744,22 @@
     {
      "event_id": "bc-1288187783696384",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J15",
      "start": "2026-12-05T19:00:00.000Z",
      "home": "AZ",
      "away": "PSV Eindhoven",
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.24,
-     "p": 0.7906,
-     "p_market": 0.7246,
+     "odds": 1.34,
+     "p": 0.7697,
+     "p_market": 0.6865,
      "cond": {
       "k": "total",
       "over": 2.5
      },
      "kind": "other",
-     "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 72 %)",
+     "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 77 % · cote sous-estimée (Betclic 69 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -1974,24 +1974,22 @@
     {
      "event_id": "bc-1288187784761350",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J15",
      "start": "2026-12-05T20:00:00.000Z",
      "home": "Fortuna Sittard",
      "away": "Zwolle",
-     "label": "Zwolle ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Zwolle ne perd pas ou perd de 1 but exactement",
-     "odds": 1.23,
-     "p": 0.7781,
-     "p_market": 0.7608,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.8447,
+     "p_market": 0.8097,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "small_cap",
-     "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 78 % · historique compatible : PEC Zwolle 10/15, Fortuna Sittard 14/15",
+     "kind": "other",
+     "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 84 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2103,13 +2101,13 @@
      }
     }
    ],
-   "odds": 17408.47,
+   "odds": 18047.65,
    "p": 0.0,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:16:17.308273+00:00",
+   "created": "2026-12-04T11:19:28.989629+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3600,16 +3598,16 @@
     {
      "event_id": "bc-1288187783696384",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J15",
      "start": "2026-12-05T19:00:00.000Z",
      "home": "AZ",
      "away": "PSV Eindhoven",
      "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "PSV Eindhoven ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9137,
-     "p_market": 0.9263,
+     "odds": 1.03,
+     "p": 0.9146,
+     "p_market": 0.9308,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -3817,16 +3815,16 @@
     {
      "event_id": "bc-1288187784761350",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J15",
      "start": "2026-12-05T20:00:00.000Z",
      "home": "Fortuna Sittard",
      "away": "Zwolle",
      "label": "Zwolle ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Zwolle ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.06,
-     "p": 0.9146,
-     "p_market": 0.8971,
+     "odds": 1.05,
+     "p": 0.9154,
+     "p_market": 0.9014,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -3834,7 +3832,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 91 % · historique compatible : PEC Zwolle 13/15, Fortuna Sittard 15/15",
+     "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 92 % · historique compatible : PEC Zwolle 13/15, Fortuna Sittard 15/15",
      "result": null,
      "score": "",
      "lg": "ned.1",
@@ -3939,12 +3937,12 @@
      }
     }
    ],
-   "odds": 67.97,
+   "odds": 67.99,
    "p": 0.0028,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:16:17.308273+00:00",
+   "created": "2026-12-04T11:19:28.989629+00:00",
    "name": "Safe"
   },
   {
@@ -5601,28 +5599,25 @@
     {
      "event_id": "bc-1288187783696384",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J15",
      "start": "2026-12-05T19:00:00.000Z",
      "home": "AZ",
      "away": "PSV Eindhoven",
-     "label": "PSV Eindhoven ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou PSV Eindhoven",
-     "odds": 1.31,
-     "p": 0.6624,
-     "p_market": 0.6605,
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.34,
+     "p": 0.7697,
+     "p_market": 0.6865,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
+      "k": "total",
+      "over": 2.5
      },
-     "kind": "vn",
-     "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 66 % · historique compatible : PSV Eindhoven 13/15, AZ Alkmaar 6/15",
+     "kind": "other",
+     "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 77 % · cote sous-estimée (Betclic 69 %)",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Plus de 2.5 buts",
+     "evo": "repris",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
@@ -5828,26 +5823,25 @@
     {
      "event_id": "bc-1288187784761350",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J15",
      "start": "2026-12-05T20:00:00.000Z",
      "home": "Fortuna Sittard",
      "away": "Zwolle",
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.47,
-     "p": 0.66,
-     "p_market": 0.627,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.8447,
+     "p_market": 0.8097,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "total",
+      "over": 1.5
      },
      "kind": "other",
-     "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 66 %",
+     "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 84 %",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Zwolle ne perd pas ou perd de 1 but ou moins",
+     "evo": "repris",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
@@ -5953,13 +5947,13 @@
      }
     }
    ],
-   "odds": 7655926288.4,
+   "odds": 6286311807.25,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:16:17.308273+00:00",
+   "created": "2026-12-04T11:19:28.989629+00:00",
    "name": "Hard"
   },
   {
@@ -6873,7 +6867,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "1-0 · 83'"
+     "live": "1-0 · 90'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -7583,7 +7577,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "1-0 · 83'"
+     "live": "1-0 · 90'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -8266,7 +8260,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "1-0 · 83'"
+     "live": "1-0 · 90'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -32306,19 +32300,19 @@
   {
    "id": "bc-1288187783696384",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J15",
    "start": "2026-12-05T19:00:00.000Z",
    "home": "AZ",
    "away": "PSV Eindhoven",
    "lg": "ned.1",
    "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations",
-   "n_markets": 13,
+   "n_markets": 91,
    "safe": {
     "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "PSV Eindhoven ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9137,
+    "odds": 1.03,
+    "p": 0.9146,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -32336,27 +32330,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.05,
-     "p": 0.9252,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "PSV Eindhoven ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9137,
+     "odds": 1.03,
+     "p": 0.9146,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32371,11 +32349,27 @@
      ]
     },
     {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.08,
+     "p": 0.9141,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "PSV Eindhoven ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "PSV Eindhoven ne perd pas ou perd de 1 but exactement",
-     "odds": 1.1,
-     "p": 0.8417,
+     "odds": 1.13,
+     "p": 0.8426,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32392,8 +32386,8 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.24,
-     "p": 0.7906,
+     "odds": 1.34,
+     "p": 0.7697,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -32408,8 +32402,8 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.27,
-     "p": 0.7608,
+     "odds": 1.35,
+     "p": 0.7449,
      "cond": {
       "k": "btts",
       "yes": true
@@ -32421,56 +32415,62 @@
      ]
     },
     {
-     "label": "PSV Eindhoven ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou PSV Eindhoven",
-     "odds": 1.31,
-     "p": 0.6624,
+     "label": "M. Meerdink ou S. Mijnans buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Meerdink / S. Mijnans",
+     "odds": 1.28,
+     "p": 0.7234,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Meerdink",
+       "S. Mijnans"
+      ],
+      "min": 1
      },
-     "kind": "vn",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "AZ ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "AZ ou Nul",
-     "odds": 1.68,
-     "p": 0.515,
+     "label": "M. Meerdink ou M. Bro Hansen buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Meerdink / M. Bro Hansen",
+     "odds": 1.29,
+     "p": 0.7178,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Meerdink",
+       "M. Bro Hansen"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire PSV Eindhoven",
-     "market": "Résultat du match (t. rég)",
-     "sel": "PSV Eindhoven",
-     "odds": 2.17,
-     "p": 0.485,
+     "label": "M. Meerdink ou G. Til buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Meerdink / G. Til",
+     "odds": 1.3,
+     "p": 0.7123,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Meerdink",
+       "G. Til"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -32494,7 +32494,7 @@
     {
      "cat": "hard",
      "date": "2026-12-05",
-     "label": "PSV Eindhoven ou nul (VN)"
+     "label": "Plus de 2.5 buts"
     }
    ]
   },
@@ -33879,19 +33879,19 @@
   {
    "id": "bc-1288187784761350",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J15",
    "start": "2026-12-05T20:00:00.000Z",
    "home": "Fortuna Sittard",
    "away": "Zwolle",
    "lg": "ned.1",
    "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations",
-   "n_markets": 13,
+   "n_markets": 91,
    "safe": {
     "label": "Zwolle ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Zwolle ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.06,
-    "p": 0.9146,
+    "odds": 1.05,
+    "p": 0.9154,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -33909,11 +33909,27 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9532,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Zwolle ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Zwolle ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.06,
-     "p": 0.9146,
+     "odds": 1.05,
+     "p": 0.9154,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33931,8 +33947,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.13,
-     "p": 0.854,
+     "odds": 1.18,
+     "p": 0.8447,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -33947,8 +33963,8 @@
      "label": "Zwolle ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Zwolle ne perd pas ou perd de 1 but exactement",
-     "odds": 1.23,
-     "p": 0.7781,
+     "odds": 1.21,
+     "p": 0.7789,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33965,8 +33981,8 @@
      "label": "Fortuna Sittard ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Fortuna Sittard ou Nul",
-     "odds": 1.28,
-     "p": 0.7244,
+     "odds": 1.33,
+     "p": 0.7252,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33980,68 +33996,56 @@
      ]
     },
     {
+     "label": "A. Descotte ou M. Ihattaren buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Descotte / M. Ihattaren",
+     "odds": 1.41,
+     "p": 0.7013,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Descotte",
+       "M. Ihattaren"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Hooijdonk ou M. Ihattaren buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Hooijdonk / M. Ihattaren",
+     "odds": 1.47,
+     "p": 0.6741,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Hooijdonk",
+       "M. Ihattaren"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.47,
-     "p": 0.66,
+     "odds": 1.56,
+     "p": 0.6488,
      "cond": {
       "k": "btts",
       "yes": true
      },
      "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.49,
-     "p": 0.6508,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Zwolle ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Zwolle",
-     "odds": 1.66,
-     "p": 0.5774,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Fortuna Sittard",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fortuna Sittard",
-     "odds": 2.1,
-     "p": 0.4226,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
@@ -34062,12 +34066,12 @@
     {
      "cat": "semi",
      "date": "2026-12-05",
-     "label": "Zwolle ne perd pas ou perd de 1 but ou moins"
+     "label": "Plus de 1.5 buts"
     },
     {
      "cat": "hard",
      "date": "2026-12-05",
-     "label": "Les deux équipes marquent"
+     "label": "Plus de 1.5 buts"
     }
    ]
   },
@@ -40208,20 +40212,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -40232,14 +40236,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -43835,10 +43839,10 @@
   "events_upcoming": 295,
   "analysed": 293,
   "with_stats": 252,
-  "stats_calls": 112,
+  "stats_calls": 125,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T11:16:04.639Z",
+  "last_odds": "2026-12-04T11:19:15.389Z",
   "skipped": []
  },
  "log": [
