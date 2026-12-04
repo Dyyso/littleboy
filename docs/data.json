@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:58:43.850786+00:00",
+ "generated": "2026-12-04T14:59:54.007486+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -167,7 +167,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T13:58:43.850786+00:00",
+   "created": "2026-12-04T14:59:54.007486+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -2134,7 +2134,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T13:58:43.850786+00:00",
+   "created": "2026-12-04T14:59:54.007486+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3994,7 +3994,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T13:58:43.850786+00:00",
+   "created": "2026-12-04T14:59:54.007486+00:00",
    "name": "Safe"
   },
   {
@@ -6031,7 +6031,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T13:58:43.850786+00:00",
+   "created": "2026-12-04T14:59:54.007486+00:00",
    "name": "Hard"
   },
   {
@@ -6965,8 +6965,8 @@
      },
      "kind": "other",
      "why": "Neom SC 6e vs Al Kholood 11e · forme 6/15 vs 3/15 · écart moyen en défaite 2.4 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-3",
      "evo": "modifié",
      "prev": "Al Kholood ne perd pas ou perd de 3 buts ou moins",
      "lg": "ksa.1",
@@ -6975,8 +6975,7 @@
       "id": "401900863",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "0-1 · 59'"
+     }
     },
     {
      "event_id": "bc-1282239588470788",
@@ -6999,8 +6998,8 @@
      },
      "kind": "vn",
      "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 79 %) · historique compatible : Al Ittihad 14/15, Al Khaleej 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Al-Ittihad ne perd pas ou perd de 1 but ou moins",
      "lg": "ksa.1",
@@ -7009,8 +7008,7 @@
       "id": "401900866",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1296084003471360",
@@ -7678,16 +7676,15 @@
      },
      "kind": "small_cap",
      "why": "Neom SC 6e vs Al Kholood 11e · forme 6/15 vs 3/15 · écart moyen en défaite 2.4 · proba 94 % · historique compatible : Al Kholood 14/15, Neom SC 13/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-3",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900863",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "0-1 · 59'"
+     }
     },
     {
      "event_id": "bc-1282239588470788",
@@ -7710,16 +7707,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 93 % · historique compatible : Al Ittihad 15/15, Al Khaleej 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900866",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1296084003471360",
@@ -8360,8 +8356,8 @@
      },
      "kind": "other",
      "why": "Neom SC 6e vs Al Kholood 11e · forme 6/15 vs 3/15 · écart moyen en défaite 2.4 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-3",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -8369,8 +8365,7 @@
       "id": "401900863",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "0-1 · 59'"
+     }
     },
     {
      "event_id": "bc-1282239588470788",
@@ -8393,8 +8388,8 @@
      },
      "kind": "vn",
      "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 79 %) · historique compatible : Al Ittihad 14/15, Al Khaleej 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -8402,8 +8397,7 @@
       "id": "401900866",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1296084003471360",
@@ -16962,7 +16956,7 @@
    "home": "Al-Ahli",
    "away": "Al Faisaly FC",
    "lg": "ksa.1",
-   "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17",
+   "why": "Al-Ahli 5e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17",
    "n_markets": 88,
    "safe": {
     "label": "Al Faisaly FC ne perd pas ou perd de 4 buts ou moins",
@@ -38019,7 +38013,7 @@
    "home": "Abha",
    "away": "Al Kholood",
    "lg": "ksa.1",
-   "why": "Al Kholood 11e vs Abha 18e · forme 3/15 vs 1/15 · Abha : 2 défaites de suite · écart moyen en défaite 1.4",
+   "why": "Al Kholood 9e vs Abha 18e · forme 6/15 vs 1/15 · Abha : 2 défaites de suite · écart moyen en défaite 1.4",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -38029,7 +38023,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Al Kholood",
      "odds": 2.25,
-     "p": 0.5208,
+     "p": 0.5549,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -44115,9 +44109,9 @@
    "played": 3,
    "won": 1,
    "rate": 33,
-   "legs": 41,
-   "legs_won": 37,
-   "legs_rate": 90,
+   "legs": 43,
+   "legs_won": 39,
+   "legs_rate": 91,
    "roi": -49,
    "pending": 4
   },
@@ -44125,9 +44119,9 @@
    "played": 4,
    "won": 0,
    "rate": 0,
-   "legs": 43,
-   "legs_won": 33,
-   "legs_rate": 77,
+   "legs": 45,
+   "legs_won": 35,
+   "legs_rate": 78,
    "roi": -100,
    "pending": 3
   },
@@ -44135,9 +44129,9 @@
    "played": 6,
    "won": 0,
    "rate": 0,
-   "legs": 43,
-   "legs_won": 25,
-   "legs_rate": 58,
+   "legs": 45,
+   "legs_won": 27,
+   "legs_rate": 60,
    "roi": -100,
    "pending": 1
   },
@@ -44160,12 +44154,12 @@
  },
  "diag": {
   "events_received": 431,
-  "events_upcoming": 295,
-  "analysed": 293,
+  "events_upcoming": 294,
+  "analysed": 292,
   "with_stats": 251,
-  "stats_calls": 112,
-  "stats_errors": 77,
-  "settled": 0,
+  "stats_calls": 191,
+  "stats_errors": 55,
+  "settled": 6,
   "last_odds": "2026-12-04T11:31:41.648Z",
   "skipped": []
  },
@@ -44176,14 +44170,14 @@
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ]
 }
