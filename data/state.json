@@ -9559,7 +9559,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:37:51.166891+00:00"
+   "created": "2026-12-04T10:39:52.431533+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -11365,7 +11365,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:37:51.166891+00:00"
+   "created": "2026-12-04T10:39:52.431533+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -13244,7 +13244,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:37:51.166891+00:00"
+   "created": "2026-12-04T10:39:52.431533+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -13412,7 +13412,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:37:51.166891+00:00",
+   "created": "2026-12-04T10:39:52.431533+00:00",
    "single": true
   }
  },
@@ -13478,7 +13478,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T10:37:51.166891+00:00",
+ "last_run": "2026-12-04T10:39:52.431533+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -29242,8 +29242,8 @@
      "label": "Victoire Shakhtar Donetsk",
      "market": "Résultat du match (t. rég)",
      "sel": "Shakhtar Donetsk",
-     "odds": 1.62,
-     "p": 0.6236,
+     "odds": 1.6,
+     "p": 0.6254,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29326,8 +29326,8 @@
      "label": "Victoire Bayern Munich",
      "market": "Résultat du match (t. rég)",
      "sel": "Bayern Munich",
-     "odds": 1.12,
-     "p": 0.6744,
+     "odds": 1.13,
+     "p": 0.6725,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29527,8 +29527,8 @@
      "label": "Victoire Viking FK",
      "market": "Résultat du match (t. rég)",
      "sel": "Viking FK",
-     "odds": 2.55,
-     "p": 0.5217,
+     "odds": 2.5,
+     "p": 0.5242,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29545,8 +29545,8 @@
      "label": "Victoire Feyenoord",
      "market": "Résultat du match (t. rég)",
      "sel": "Feyenoord",
-     "odds": 2.25,
-     "p": 0.3097,
+     "odds": 2.28,
+     "p": 0.3076,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29950,8 +29950,8 @@
      "label": "Victoire Manchester United",
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester United",
-     "odds": 1.87,
-     "p": 0.655,
+     "odds": 1.95,
+     "p": 0.6487,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29983,8 +29983,8 @@
      "label": "Victoire Barcelone",
      "market": "Résultat du match (t. rég)",
      "sel": "Barcelone",
-     "odds": 1.71,
-     "p": 0.5604,
+     "odds": 1.78,
+     "p": 0.5559,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35705,8 +35705,8 @@
      "label": "Victoire Genk",
      "market": "Résultat du match (t. rég)",
      "sel": "Genk",
-     "odds": 1.53,
-     "p": 0.5362,
+     "odds": 1.55,
+     "p": 0.5369,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40410,6 +40410,174 @@
       "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1295048165576704": {
+   "id": "bc-1295048165576704",
+   "sport": "football",
+   "competition": "Belgique Division 1A",
+   "start": "2026-12-13T12:30:00.000Z",
+   "home": "Anderlecht",
+   "away": "Royal Charleroi SC",
+   "lg": "bel.1",
+   "why": "Anderlecht 5e vs Royal Charleroi SC 3e · forme 10/15 vs 8/15 · écart moyen en défaite 1.67 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Royal Charleroi SC",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Royal Charleroi SC",
+     "odds": 3.2,
+     "p": 0.4586,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Anderlecht",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Anderlecht",
+     "odds": 2.02,
+     "p": 0.3599,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1295048176070656": {
+   "id": "bc-1295048176070656",
+   "sport": "football",
+   "competition": "Belgique Division 1A",
+   "start": "2026-12-13T15:00:00.000Z",
+   "home": "Club Bruges",
+   "away": "Westerlo",
+   "lg": "bel.1",
+   "why": "Club Bruges 2e vs Westerlo 11e · forme 10/15 vs 1/15 · Westerlo : 4 défaites de suite · écart moyen en défaite 2.5 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Club Bruges",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Club Bruges",
+     "odds": 1.25,
+     "p": 0.6726,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1295049429127168": {
+   "id": "bc-1295049429127168",
+   "sport": "football",
+   "competition": "Belgique Division 1A",
+   "start": "2026-12-13T17:30:00.000Z",
+   "home": "Malines",
+   "away": "Union Saint-Gilloise",
+   "lg": "bel.1",
+   "why": "Union Saint-Gilloise 1e vs Malines 16e · forme 13/15 vs 6/15 · Malines : 3 défaites de suite",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Union Saint-Gilloise",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Union Saint-Gilloise",
+     "odds": 1.45,
+     "p": 0.6264,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1295050759757824": {
+   "id": "bc-1295050759757824",
+   "sport": "football",
+   "competition": "Belgique Division 1A",
+   "start": "2026-12-13T18:15:00.000Z",
+   "home": "La Gantoise",
+   "away": "Sint-Truidense VV",
+   "lg": "bel.1",
+   "why": "La Gantoise 15e vs Sint-Truidense VV 13e · forme 5/15 vs 5/15 · écart moyen en défaite 1.78 · 3 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Sint-Truidense VV",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Sint-Truidense VV",
+     "odds": 3.37,
+     "p": 0.3785,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire La Gantoise",
+     "market": "Résultat du match (t. rég)",
+     "sel": "La Gantoise",
+     "odds": 1.9,
+     "p": 0.3478,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
