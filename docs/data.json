@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:12:06.878398+00:00",
+ "generated": "2026-12-04T09:15:46.951186+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -166,7 +166,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:12:06.878398+00:00",
+   "created": "2026-12-04T09:15:46.951186+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -554,6 +554,39 @@
      }
     },
     {
+     "event_id": "bc-1287941925130240",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-05T16:15:00.000Z",
+     "home": "Lille",
+     "away": "AJ Auxerre",
+     "label": "AJ Auxerre ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "AJ Auxerre ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.17,
+     "p": 0.851,
+     "p_market": 0.8015,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Lille 5e vs AJ Auxerre 16e · forme 7/15 vs 2/15 · AJ Auxerre : 1 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 80 %) · historique compatible : AJ Auxerre 12/15, Lille 15/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "AJ Auxerre ne perd pas ou perd de 3 buts ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876384",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132639096832",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -712,6 +745,39 @@
      }
     },
     {
+     "event_id": "bc-1287941803495424",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "AS Monaco",
+     "away": "Angers SCO",
+     "label": "Angers SCO ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Angers SCO ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.38,
+     "p": 0.7981,
+     "p_market": 0.6788,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "AS Monaco 8e vs Angers SCO 17e · forme 6/15 vs 1/15 · Angers SCO : 4 défaites de suite · écart moyen en défaite 2.31 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 68 %) · historique compatible : Angers 11/15, AS Monaco 15/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Angers SCO ne perd pas ou perd de 3 buts ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876382",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288754122735616",
      "sport": "football",
      "competition": "Ligue 2 BKT®",
@@ -843,13 +909,13 @@
      }
     }
    ],
-   "odds": 56.33,
-   "p": 0.0156,
+   "odds": 90.94,
+   "p": 0.0106,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:12:06.878398+00:00",
+   "created": "2026-12-04T09:15:46.951186+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1197,6 +1263,37 @@
      }
     },
     {
+     "event_id": "bc-1287941925130240",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-05T16:15:00.000Z",
+     "home": "Lille",
+     "away": "AJ Auxerre",
+     "label": "AJ Auxerre ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "AJ Auxerre ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.9406,
+     "p_market": 0.9178,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Lille 5e vs AJ Auxerre 16e · forme 7/15 vs 2/15 · AJ Auxerre : 1 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 94 % · historique compatible : AJ Auxerre 14/15, Lille 15/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876384",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132639096832",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -1352,6 +1449,37 @@
      }
     },
     {
+     "event_id": "bc-1287941803495424",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "AS Monaco",
+     "away": "Angers SCO",
+     "label": "Angers SCO ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Angers SCO ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.13,
+     "p": 0.8974,
+     "p_market": 0.8373,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "AS Monaco 8e vs Angers SCO 17e · forme 6/15 vs 1/15 · Angers SCO : 4 défaites de suite · écart moyen en défaite 2.31 · 2 confrontations · proba 90 % · cote sous-estimée (Betclic 84 %) · historique compatible : Angers 13/15, AS Monaco 15/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876382",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288754122735616",
      "sport": "football",
      "competition": "Ligue 2 BKT®",
@@ -1476,12 +1604,12 @@
      }
     }
    ],
-   "odds": 3.2,
-   "p": 0.1386,
+   "odds": 3.76,
+   "p": 0.117,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:12:06.878398+00:00",
+   "created": "2026-12-04T09:15:46.951186+00:00",
    "name": "Safe"
   },
   {
@@ -1903,6 +2031,42 @@
      }
     },
     {
+     "event_id": "bc-1287941925130240",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-05T16:15:00.000Z",
+     "home": "Lille",
+     "away": "AJ Auxerre",
+     "label": "O. Giroud ou A. Ueda marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "O. Giroud / A. Ueda",
+     "odds": 1.41,
+     "p": 0.6771,
+     "p_market": 0.6567,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "O. Giroud",
+       "A. Ueda"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Lille 5e vs AJ Auxerre 16e · forme 7/15 vs 2/15 · AJ Auxerre : 1 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 68 % · Olivier Giroud : 2 but(s) sur 9 matchs joués (5 derniers : 2) · Ayase Ueda : 3 but(s) sur 6 matchs joués (5 derniers : 2)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "AJ Auxerre ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876384",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288068194660353",
      "sport": "football",
      "competition": "Italie Serie A • J14",
@@ -2090,6 +2254,38 @@
      }
     },
     {
+     "event_id": "bc-1287941803495424",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "AS Monaco",
+     "away": "Angers SCO",
+     "label": "Angers SCO ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Angers SCO ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.38,
+     "p": 0.7981,
+     "p_market": 0.6788,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "AS Monaco 8e vs Angers SCO 17e · forme 6/15 vs 1/15 · Angers SCO : 4 défaites de suite · écart moyen en défaite 2.31 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 68 %) · historique compatible : Angers 11/15, AS Monaco 15/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876382",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288754122735616",
      "sport": "football",
      "competition": "Ligue 2 BKT®",
@@ -2218,13 +2414,13 @@
      }
     }
    ],
-   "odds": 6495.47,
-   "p": 0.0003,
+   "odds": 12638.88,
+   "p": 0.0001,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:12:06.878398+00:00",
+   "created": "2026-12-04T09:15:46.951186+00:00",
    "name": "Hard"
   },
   {
@@ -3099,7 +3295,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:12:06.878398+00:00",
+   "created": "2026-12-04T09:15:46.951186+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -3647,7 +3843,7 @@
     {
      "event_id": "bc-1287941176451072",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J13",
      "start": "2026-12-04T19:45:00.000Z",
      "home": "Toulouse FC",
      "away": "Paris SG",
@@ -3655,8 +3851,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Paris SG ne perd pas ou perd de 1 but exactement",
      "odds": 1.02,
-     "p": 0.9214,
-     "p_market": 0.9482,
+     "p": 0.9207,
+     "p_market": 0.9446,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -3811,7 +4007,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:12:06.878398+00:00",
+   "created": "2026-12-04T09:15:46.951186+00:00",
    "name": "Semi-safe"
   },
   {
@@ -4335,7 +4531,7 @@
     {
      "event_id": "bc-1287941176451072",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J13",
      "start": "2026-12-04T19:45:00.000Z",
      "home": "Toulouse FC",
      "away": "Paris SG",
@@ -4343,8 +4539,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Paris SG ne perd pas ou perd de 1 but exactement",
      "odds": 1.02,
-     "p": 0.9214,
-     "p_market": 0.9482,
+     "p": 0.9207,
+     "p_market": 0.9446,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -4489,11 +4685,11 @@
     }
    ],
    "odds": 2.93,
-   "p": 0.1421,
+   "p": 0.1419,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:12:06.878398+00:00",
+   "created": "2026-12-04T09:15:46.951186+00:00",
    "name": "Safe"
   },
   {
@@ -5026,31 +5222,27 @@
     {
      "event_id": "bc-1287941176451072",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J13",
      "start": "2026-12-04T19:45:00.000Z",
      "home": "Toulouse FC",
      "away": "Paris SG",
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.3,
-     "p": 0.7123,
-     "p_market": 0.7123,
+     "label": "Paris SG ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Paris SG ne perd pas ou perd de 1 but exactement",
+     "odds": 1.02,
+     "p": 0.9207,
+     "p_market": 0.9446,
      "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Tête",
-       "Pénalty"
-      ],
-      "min": 1
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
      },
-     "kind": "player",
-     "why": "Paris SG 2e vs Toulouse FC 10e · forme 9/15 vs 8/15 · écart moyen en défaite 1.43 · proba 71 %",
+     "kind": "big_not_lose_by",
+     "why": "Paris SG 2e vs Toulouse FC 10e · forme 9/15 vs 8/15 · écart moyen en défaite 1.43 · proba 92 % · historique compatible : Paris FC 12/12, Toulouse 13/15",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Paris SG ne perd pas ou perd de 1 but ou moins",
+     "evo": "repris",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
@@ -5185,13 +5377,13 @@
      }
     }
    ],
-   "odds": 1017.41,
-   "p": 0.001,
+   "odds": 798.27,
+   "p": 0.0013,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:12:06.878398+00:00",
+   "created": "2026-12-04T09:15:46.951186+00:00",
    "name": "Hard"
   },
   {
@@ -16285,19 +16477,19 @@
   {
    "id": "bc-1287941176451072",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J13",
    "start": "2026-12-04T19:45:00.000Z",
    "home": "Toulouse FC",
    "away": "Paris SG",
    "lg": "fra.1",
    "why": "Paris SG 2e vs Toulouse FC 10e · forme 9/15 vs 8/15 · écart moyen en défaite 1.43",
-   "n_markets": 105,
+   "n_markets": 106,
    "safe": {
     "label": "Paris SG ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Paris SG ne perd pas ou perd de 1 but exactement",
     "odds": 1.02,
-    "p": 0.9214,
+    "p": 0.9207,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -16319,7 +16511,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Paris SG ne perd pas ou perd de 1 but exactement",
      "odds": 1.02,
-     "p": 0.9214,
+     "p": 0.9207,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -16337,8 +16529,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.11,
-     "p": 0.8279,
+     "odds": 1.1,
+     "p": 0.8348,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -16353,8 +16545,8 @@
      "label": "O. Dembélé ou F. Torres buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "O. Dembélé / F. Torres",
-     "odds": 1.13,
-     "p": 0.8194,
+     "odds": 1.12,
+     "p": 0.8267,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -16395,8 +16587,8 @@
      "label": "M. Akliouche ou O. Dembélé buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Akliouche / O. Dembélé",
-     "odds": 1.19,
-     "p": 0.7781,
+     "odds": 1.17,
+     "p": 0.7914,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -16415,8 +16607,8 @@
      "label": "S. Mayulu ou O. Dembélé buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Mayulu / O. Dembélé",
-     "odds": 1.19,
-     "p": 0.7781,
+     "odds": 1.18,
+     "p": 0.7847,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -16435,8 +16627,8 @@
      "label": "M. Godts ou F. Torres buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Godts / F. Torres",
-     "odds": 1.2,
-     "p": 0.7716,
+     "odds": 1.19,
+     "p": 0.7781,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -16455,8 +16647,8 @@
      "label": "Dro Fernandez ou O. Dembélé buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Dro Fernandez / O. Dembélé",
-     "odds": 1.21,
-     "p": 0.7652,
+     "odds": 1.2,
+     "p": 0.7716,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -16486,7 +16678,7 @@
     {
      "cat": "hard",
      "date": "2026-12-04",
-     "label": "Tête ou Pénalty marque (au moins un)"
+     "label": "Paris SG ne perd pas ou perd de 1 but ou moins"
     }
    ]
   },
@@ -22063,36 +22255,201 @@
   {
    "id": "bc-1287941925130240",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J13",
    "start": "2026-12-05T16:15:00.000Z",
    "home": "Lille",
    "away": "AJ Auxerre",
    "lg": "fra.1",
    "why": "Lille 5e vs AJ Auxerre 16e · forme 7/15 vs 2/15 · AJ Auxerre : 1 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 104,
+   "safe": {
+    "label": "AJ Auxerre ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "AJ Auxerre ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.04,
+    "p": 0.9406,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Lille",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Lille",
-     "odds": 1.45,
-     "p": 0.5865,
+     "label": "AJ Auxerre ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "AJ Auxerre ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.9406,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9352,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "AJ Auxerre ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "AJ Auxerre ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.17,
+     "p": 0.851,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Lille ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Lille ou Nul",
+     "odds": 1.11,
+     "p": 0.8084,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.23,
+     "p": 0.7846,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Soriba Diaoune ou A. Ueda buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Soriba Diaoune / A. Ueda",
+     "odds": 1.26,
+     "p": 0.7602,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Soriba Diaoune",
+       "A. Ueda"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Soriba Diaoune ou O. Giroud buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Soriba Diaoune / O. Giroud",
+     "odds": 1.26,
+     "p": 0.7444,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Soriba Diaoune",
+       "O. Giroud"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Ueda ou O. Giroud buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Ueda / O. Giroud",
+     "odds": 1.24,
+     "p": 0.7311,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Ueda",
+       "O. Giroud"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "AJ Auxerre ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "AJ Auxerre ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "O. Giroud ou A. Ueda marque (au moins un)"
+    }
+   ]
   },
   {
    "id": "bc-1296657863950336",
@@ -23648,36 +24005,206 @@
   {
    "id": "bc-1287941803495424",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J13",
    "start": "2026-12-05T19:45:00.000Z",
    "home": "AS Monaco",
    "away": "Angers SCO",
    "lg": "fra.1",
    "why": "AS Monaco 8e vs Angers SCO 17e · forme 6/15 vs 1/15 · Angers SCO : 4 défaites de suite · écart moyen en défaite 2.31 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "Angers SCO ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Angers SCO ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.13,
+    "p": 0.8974,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire AS Monaco",
-     "market": "Résultat du match (t. rég)",
-     "sel": "AS Monaco",
-     "odds": 1.24,
-     "p": 0.6111,
+     "label": "Angers SCO ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Angers SCO ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.03,
+     "p": 0.9743,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -4,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Angers SCO ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Angers SCO ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.13,
+     "p": 0.8974,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.13,
+     "p": 0.8461,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "M. Biereth ou F. Balogun buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Biereth / F. Balogun",
+     "odds": 1.12,
+     "p": 0.8267,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Biereth",
+       "F. Balogun"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "AS Monaco ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "AS Monaco ou Nul",
+     "odds": 1.06,
+     "p": 0.8189,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Biereth ou M. Abline buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Biereth / M. Abline",
+     "odds": 1.15,
+     "p": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Biereth",
+       "M. Abline"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Angers SCO ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Angers SCO ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.38,
+     "p": 0.7981,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Balogun ou S. Benzahra buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Balogun / S. Benzahra",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Balogun",
+       "S. Benzahra"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Angers SCO ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Angers SCO ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Angers SCO ne perd pas ou perd de 2 buts ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1287941811884032",
@@ -30284,20 +30811,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -30308,14 +30835,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -33329,10 +33856,10 @@
   "events_upcoming": 285,
   "analysed": 283,
   "with_stats": 240,
-  "stats_calls": 104,
+  "stats_calls": 144,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T09:11:55.772Z",
+  "last_odds": "2026-12-04T09:15:35.417Z",
   "skipped": []
  },
  "log": [
