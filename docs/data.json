@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:46:43.301507+00:00",
+ "generated": "2026-12-04T22:40:42.773596+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -167,7 +167,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T21:46:43.301507+00:00",
+   "created": "2026-12-04T22:40:42.773596+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -2134,7 +2134,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T21:46:43.301507+00:00",
+   "created": "2026-12-04T22:40:42.773596+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3994,7 +3994,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T21:46:43.301507+00:00",
+   "created": "2026-12-04T22:40:42.773596+00:00",
    "name": "Safe"
   },
   {
@@ -6031,7 +6031,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T21:46:43.301507+00:00",
+   "created": "2026-12-04T22:40:42.773596+00:00",
    "name": "Hard"
   },
   {
@@ -7537,8 +7537,8 @@
      },
      "kind": "small_cap",
      "why": "Alaves 9e vs Espanyol 11e · forme 8/15 vs 8/15 · écart moyen en défaite 1.27 · 2 confrontations · proba 84 % · cote sous-estimée (Betclic 74 %) · historique compatible : Espanyol 14/15, Alavés 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Espanyol ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.1",
@@ -7547,8 +7547,7 @@
       "id": "401882786",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-2 · 83'"
+     }
     },
     {
      "event_id": "bc-1292672213995520",
@@ -7569,8 +7568,8 @@
      },
      "kind": "other",
      "why": "West Ham 10e vs Sheffield United 11e · forme 5/15 vs 8/15 · écart moyen en défaite 1.17 · proba 81 % · cote sous-estimée (Betclic 76 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "West Ham ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.2",
@@ -7579,8 +7578,7 @@
       "id": "401880116",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-1 · 89'"
+     }
     },
     {
      "event_id": "bc-1292693727641600",
@@ -7603,8 +7601,8 @@
      },
      "kind": "small_cap",
      "why": "Sporting Portugal 3e vs Maritimo 16e · forme 9/15 vs 1/15 · Maritimo : 4 défaites de suite · écart moyen en défaite 2.14 · proba 85 % · cote sous-estimée (Betclic 77 %) · historique compatible : Maritimo 10/11, Sporting CP 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "modifié",
      "prev": "Maritimo ne perd pas ou perd de 4 buts ou moins",
      "lg": "por.1",
@@ -7613,8 +7611,7 @@
       "id": "401885376",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "3-2 · 66'"
+     }
     }
    ],
    "odds": 53.14,
@@ -8229,16 +8226,15 @@
      },
      "kind": "small_cap",
      "why": "Alaves 9e vs Espanyol 11e · forme 8/15 vs 8/15 · écart moyen en défaite 1.27 · 2 confrontations · proba 93 % · historique compatible : Espanyol 15/15, Alavés 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882786",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-2 · 83'"
+     }
     },
     {
      "event_id": "bc-1292672213995520",
@@ -8261,16 +8257,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "West Ham 10e vs Sheffield United 11e · forme 5/15 vs 8/15 · écart moyen en défaite 1.17 · proba 88 % · historique compatible : West Ham United 14/15, Sheffield United 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "eng.2",
      "espn": {
       "lg": "eng.2",
       "id": "401880116",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-1 · 89'"
+     }
     },
     {
      "event_id": "bc-1292693727641600",
@@ -8293,16 +8288,15 @@
      },
      "kind": "small_cap",
      "why": "Sporting Portugal 3e vs Maritimo 16e · forme 9/15 vs 1/15 · Maritimo : 4 défaites de suite · écart moyen en défaite 2.14 · proba 93 % · historique compatible : Maritimo 10/11, Sporting CP 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885376",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "3-2 · 66'"
+     }
     }
    ],
    "odds": 2.95,
@@ -8926,8 +8920,8 @@
      },
      "kind": "small_bet",
      "why": "Alaves 9e vs Espanyol 11e · forme 8/15 vs 8/15 · écart moyen en défaite 1.27 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 51 %) · historique compatible : Espanyol 9/15, Alavés 10/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Espanyol ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.1",
@@ -8936,8 +8930,7 @@
       "id": "401882786",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-2 · 83'"
+     }
     },
     {
      "event_id": "bc-1292672213995520",
@@ -8958,8 +8951,8 @@
      },
      "kind": "other",
      "why": "West Ham 10e vs Sheffield United 11e · forme 5/15 vs 8/15 · écart moyen en défaite 1.17 · proba 81 % · cote sous-estimée (Betclic 76 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "repris",
      "lg": "eng.2",
      "espn": {
@@ -8967,8 +8960,7 @@
       "id": "401880116",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-1 · 89'"
+     }
     },
     {
      "event_id": "bc-1292693727641600",
@@ -8989,8 +8981,8 @@
      },
      "kind": "other",
      "why": "Sporting Portugal 3e vs Maritimo 16e · forme 9/15 vs 1/15 · Maritimo : 4 défaites de suite · écart moyen en défaite 2.14 · proba 69 % · cote sous-estimée (Betclic 64 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "modifié",
      "prev": "Maritimo ne perd pas ou perd de 3 buts ou moins",
      "lg": "por.1",
@@ -8999,8 +8991,7 @@
       "id": "401885376",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "3-2 · 66'"
+     }
     }
    ],
    "odds": 790.77,
@@ -40106,20 +40097,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -40130,14 +40121,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -43719,8 +43710,8 @@
    "played": 4,
    "won": 2,
    "rate": 50,
-   "legs": 57,
-   "legs_won": 53,
+   "legs": 60,
+   "legs_won": 56,
    "legs_rate": 93,
    "roi": -25,
    "pending": 3
@@ -43729,9 +43720,9 @@
    "played": 5,
    "won": 0,
    "rate": 0,
-   "legs": 59,
-   "legs_won": 47,
-   "legs_rate": 80,
+   "legs": 62,
+   "legs_won": 50,
+   "legs_rate": 81,
    "roi": -100,
    "pending": 2
   },
@@ -43739,9 +43730,9 @@
    "played": 6,
    "won": 0,
    "rate": 0,
-   "legs": 59,
-   "legs_won": 34,
-   "legs_rate": 58,
+   "legs": 62,
+   "legs_won": 37,
+   "legs_rate": 60,
    "roi": -100,
    "pending": 1
   },
@@ -43767,9 +43758,9 @@
   "events_upcoming": 273,
   "analysed": 271,
   "with_stats": 235,
-  "stats_calls": 74,
+  "stats_calls": 84,
   "stats_errors": 47,
-  "settled": 17,
+  "settled": 9,
   "last_odds": "2026-12-04T11:31:41.648Z",
   "skipped": []
  },
