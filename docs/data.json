@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:26:51.613857+00:00",
+ "generated": "2026-12-04T10:30:08.643784+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -7,6 +7,38 @@
    "cat": "shot",
    "date": "2026-12-05",
    "legs": [
+    {
+     "event_id": "bc-1293386194653184",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Wolverhampton",
+     "away": "Southampton",
+     "label": "Southampton ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Southampton",
+     "odds": 1.83,
+     "p": 0.63,
+     "p_market": 0.4899,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Wolverhampton 2e vs Southampton 6e · forme 11/15 vs 8/15 · écart moyen en défaite 1.0 · proba 63 % · cote sous-estimée (Betclic 49 %) · historique compatible : Southampton 13/15, Wolverhampton Wanderers 7/15",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880113",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
     {
      "event_id": "bc-1293500042727427",
      "sport": "football",
@@ -133,43 +165,10 @@
       "swap": false,
       "day": "20261205"
      }
-    },
-    {
-     "event_id": "bc-1287941811884032",
-     "sport": "football",
-     "competition": "Ligue 1 McDonald’s® • J13",
-     "start": "2026-12-05T19:45:00.000Z",
-     "home": "Paris FC",
-     "away": "Le Mans",
-     "label": "Lassine Sinayoko marque",
-     "market": "Buteur (t. rég)",
-     "sel": "Lassine Sinayoko",
-     "odds": 1.82,
-     "p": 0.602,
-     "p_market": 0.5088,
-     "cond": {
-      "k": "player",
-      "stat": "goals",
-      "player": "Lassine Sinayoko",
-      "min": 1,
-      "sub": false
-     },
-     "kind": "player",
-     "why": "Paris FC 2e vs Le Mans 13e · forme 9/15 vs 8/15 · écart moyen en défaite 2.0 · proba 60 % · cote sous-estimée (Betclic 51 %) · Lassine Sinayoko : 8 but(s) sur 9 matchs joués (5 derniers : 5)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "fra.1",
-     "espn": {
-      "lg": "fra.1",
-      "id": "401876381",
-      "swap": false,
-      "day": "20261205"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:26:51.613857+00:00",
+   "created": "2026-12-04T10:30:08.643784+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -388,6 +387,38 @@
      "espn": {
       "lg": "eng.2",
       "id": "401880123",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293293297106944",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Bolton",
+     "away": "Blackburn",
+     "label": "Blackburn ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Blackburn ne perd pas ou perd de 1 but exactement",
+     "odds": 1.16,
+     "p": 0.8702,
+     "p_market": 0.7919,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Blackburn 9e vs Bolton 15e · forme 10/15 vs 7/15 · écart moyen en défaite 1.89 · proba 87 % · cote sous-estimée (Betclic 79 %) · historique compatible : Blackburn Rovers 14/15, Bolton Wanderers 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880124",
       "swap": false,
       "day": "20261205"
      }
@@ -1095,6 +1126,70 @@
      }
     },
     {
+     "event_id": "bc-1293386194653184",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Wolverhampton",
+     "away": "Southampton",
+     "label": "Southampton ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Southampton ne perd pas ou perd de 1 but exactement",
+     "odds": 1.28,
+     "p": 0.8782,
+     "p_market": 0.7136,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Wolverhampton 2e vs Southampton 6e · forme 11/15 vs 8/15 · écart moyen en défaite 1.0 · proba 88 % · cote sous-estimée (Betclic 71 %) · historique compatible : Southampton 15/15, Wolverhampton Wanderers 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880113",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293388828659718",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Stoke",
+     "away": "QPR",
+     "label": "QPR ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "QPR ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9066,
+     "p_market": 0.9343,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Stoke 4e vs QPR 8e · forme 12/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 91 % · historique compatible : Queens Park Rangers 13/15, Stoke City 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880115",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132439855104",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -1776,13 +1871,13 @@
      }
     }
    ],
-   "odds": 4760.58,
+   "odds": 7209.88,
    "p": 0.0001,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:26:51.613857+00:00",
+   "created": "2026-12-04T10:30:08.643784+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1995,6 +2090,37 @@
      "espn": {
       "lg": "eng.2",
       "id": "401880123",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293293297106944",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Bolton",
+     "away": "Blackburn",
+     "label": "Blackburn ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Blackburn ne perd pas ou perd de 1 but exactement",
+     "odds": 1.16,
+     "p": 0.8702,
+     "p_market": 0.7919,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Blackburn 9e vs Bolton 15e · forme 10/15 vs 7/15 · écart moyen en défaite 1.89 · proba 87 % · cote sous-estimée (Betclic 79 %) · historique compatible : Blackburn Rovers 14/15, Bolton Wanderers 13/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880124",
       "swap": false,
       "day": "20261205"
      }
@@ -2682,6 +2808,68 @@
      }
     },
     {
+     "event_id": "bc-1293386194653184",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Wolverhampton",
+     "away": "Southampton",
+     "label": "Southampton ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Southampton ne perd pas ou perd de 1 but exactement",
+     "odds": 1.28,
+     "p": 0.8782,
+     "p_market": 0.7136,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Wolverhampton 2e vs Southampton 6e · forme 11/15 vs 8/15 · écart moyen en défaite 1.0 · proba 88 % · cote sous-estimée (Betclic 71 %) · historique compatible : Southampton 15/15, Wolverhampton Wanderers 13/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880113",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293388828659718",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Stoke",
+     "away": "QPR",
+     "label": "QPR ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "QPR ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9066,
+     "p_market": 0.9343,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Stoke 4e vs QPR 8e · forme 12/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 91 % · historique compatible : Queens Park Rangers 13/15, Stoke City 14/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880115",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132439855104",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -3302,12 +3490,12 @@
      }
     }
    ],
-   "odds": 28.55,
-   "p": 0.0079,
+   "odds": 43.23,
+   "p": 0.0055,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:26:51.613857+00:00",
+   "created": "2026-12-04T10:30:08.643784+00:00",
    "name": "Safe"
   },
   {
@@ -3530,6 +3718,42 @@
      "espn": {
       "lg": "eng.2",
       "id": "401880123",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293293297106944",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Bolton",
+     "away": "Blackburn",
+     "label": "S. Dalby ou A. Gudjohnsen marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "S. Dalby / A. Gudjohnsen",
+     "odds": 1.64,
+     "p": 0.6372,
+     "p_market": 0.5646,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "S. Dalby",
+       "A. Gudjohnsen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Blackburn 9e vs Bolton 15e · forme 10/15 vs 7/15 · écart moyen en défaite 1.89 · proba 64 % · cote sous-estimée (Betclic 56 %) · Sam Dalby : 4 but(s) sur 10 matchs joués (5 derniers : 2) · Andri Gudjohnsen : 8 but(s) sur 10 matchs joués (5 derniers : 3)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Blackburn ne perd pas ou perd de 1 but ou moins",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880124",
       "swap": false,
       "day": "20261205"
      }
@@ -4242,6 +4466,72 @@
      "espn": {
       "lg": "eng.fa",
       "id": "401933796",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293386194653184",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Wolverhampton",
+     "away": "Southampton",
+     "label": "Southampton ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Southampton",
+     "odds": 1.83,
+     "p": 0.63,
+     "p_market": 0.4899,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Wolverhampton 2e vs Southampton 6e · forme 11/15 vs 8/15 · écart moyen en défaite 1.0 · proba 63 % · cote sous-estimée (Betclic 49 %) · historique compatible : Southampton 13/15, Wolverhampton Wanderers 7/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Southampton ne perd pas ou perd de 1 but ou moins",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880113",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293388828659718",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Stoke",
+     "away": "QPR",
+     "label": "Stoke ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Stoke ou Nul",
+     "odds": 1.35,
+     "p": 0.748,
+     "p_market": 0.6766,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Stoke 4e vs QPR 8e · forme 12/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 68 %) · historique compatible : Stoke City 13/15, Queens Park Rangers 10/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "QPR ne perd pas ou perd de 2 buts ou moins",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880115",
       "swap": false,
       "day": "20261205"
      }
@@ -4981,13 +5271,13 @@
      }
     }
    ],
-   "odds": 177370810.16,
+   "odds": 718639121.88,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:26:51.613857+00:00",
+   "created": "2026-12-04T10:30:08.643784+00:00",
    "name": "Hard"
   },
   {
@@ -21884,54 +22174,201 @@
   {
    "id": "bc-1293293297106944",
    "sport": "football",
-   "competition": "Angl. Championship",
+   "competition": "Angl. Championship • J19",
    "start": "2026-12-05T12:30:00.000Z",
    "home": "Bolton",
    "away": "Blackburn",
    "lg": "eng.2",
    "why": "Blackburn 9e vs Bolton 15e · forme 10/15 vs 7/15 · écart moyen en défaite 1.89",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 85,
+   "safe": {
+    "label": "Blackburn ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Blackburn ne perd pas ou perd de 1 but exactement",
+    "odds": 1.16,
+    "p": 0.8702,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Blackburn",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Blackburn",
-     "odds": 2.83,
-     "p": 0.459,
+     "label": "Blackburn ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Blackburn ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9524,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9504,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Bolton",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Bolton",
-     "odds": 2.27,
-     "p": 0.3465,
+     "label": "Blackburn ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Blackburn ne perd pas ou perd de 1 but exactement",
+     "odds": 1.16,
+     "p": 0.8702,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.837,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Bair ou R. Hardie buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Bair / R. Hardie",
+     "odds": 1.34,
+     "p": 0.691,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Bair",
+       "R. Hardie"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Dalby ou R. Hardie buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Dalby / R. Hardie",
+     "odds": 1.36,
+     "p": 0.6808,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Dalby",
+       "R. Hardie"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Hardie ou A. Kargbo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "R. Hardie / A. Kargbo",
+     "odds": 1.41,
+     "p": 0.6567,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Hardie",
+       "A. Kargbo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Blackburn ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Blackburn",
+     "odds": 1.52,
+     "p": 0.6533,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Blackburn ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Blackburn ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "S. Dalby ou A. Gudjohnsen marque (au moins un)"
+    }
+   ]
   },
   {
    "id": "bc-1293309735636992",
@@ -26570,44 +27007,173 @@
   {
    "id": "bc-1293386194653184",
    "sport": "football",
-   "competition": "Angl. Championship",
+   "competition": "Angl. Championship • J19",
    "start": "2026-12-05T15:00:00.000Z",
    "home": "Wolverhampton",
    "away": "Southampton",
    "lg": "eng.2",
    "why": "Wolverhampton 2e vs Southampton 6e · forme 11/15 vs 8/15 · écart moyen en défaite 1.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 84,
+   "safe": {
+    "label": "Southampton ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Southampton ne perd pas ou perd de 1 but exactement",
+    "odds": 1.28,
+    "p": 0.8782,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Wolverhampton",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Wolverhampton",
-     "odds": 1.82,
-     "p": 0.37,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9272,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Southampton",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Southampton",
-     "odds": 3.85,
-     "p": 0.3415,
+     "label": "Southampton ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Southampton ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.08,
+     "p": 0.9234,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Southampton ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Southampton ne perd pas ou perd de 1 but exactement",
+     "odds": 1.28,
+     "p": 0.8782,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.7716,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Armstrong ou Enso Gonzalez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Armstrong / Enso Gonzalez",
+     "odds": 1.34,
+     "p": 0.691,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Armstrong",
+       "Enso Gonzalez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Wolverhampton ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Wolverhampton ou Nul",
+     "odds": 1.21,
+     "p": 0.6588,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Armstrong ou S. Neave buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Armstrong / S. Neave",
+     "odds": 1.33,
+     "p": 0.6534,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Armstrong",
+       "S. Neave"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Southampton ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Southampton",
+     "odds": 1.83,
+     "p": 0.63,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -26617,41 +27183,227 @@
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Southampton ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Southampton ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Southampton ou nul (VN)"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-05",
+     "label": "Southampton ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1293388828659718",
    "sport": "football",
-   "competition": "Angl. Championship",
+   "competition": "Angl. Championship • J19",
    "start": "2026-12-05T15:00:00.000Z",
    "home": "Stoke",
    "away": "QPR",
    "lg": "eng.2",
    "why": "Stoke 4e vs QPR 8e · forme 12/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "QPR ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "QPR ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9066,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Stoke",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Stoke",
-     "odds": 2.37,
-     "p": 0.4541,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.9111,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "QPR ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "QPR ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9066,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "QPR ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "QPR ne perd pas ou perd de 1 but exactement",
+     "odds": 1.13,
+     "p": 0.8408,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Stoke ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Stoke ou Nul",
+     "odds": 1.35,
+     "p": 0.748,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.31,
+     "p": 0.7308,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Hirst ou R. Burrell buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Hirst / R. Burrell",
+     "odds": 1.6,
+     "p": 0.5662,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Hirst",
+       "R. Burrell"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. McGlynn ou R. Kolli buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. McGlynn / R. Kolli",
+     "odds": 1.57,
+     "p": 0.557,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. McGlynn",
+       "R. Kolli"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Hirst ou R. Kolli buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Hirst / R. Kolli",
+     "odds": 1.56,
+     "p": 0.5485,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Hirst",
+       "R. Kolli"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "QPR ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "QPR ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Stoke ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1293391173279744",
@@ -30439,11 +31191,6 @@
      "cat": "hard",
      "date": "2026-12-05",
      "label": "Lassine Sinayoko marque (ou son remplaçant)"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-05",
-     "label": "Lassine Sinayoko marque"
     }
    ]
   },
@@ -37548,20 +38295,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -37572,14 +38319,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -40817,10 +41564,10 @@
   "events_upcoming": 286,
   "analysed": 284,
   "with_stats": 244,
-  "stats_calls": 100,
+  "stats_calls": 135,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T10:26:38.717Z",
+  "last_odds": "2026-12-04T10:29:56.576Z",
   "skipped": []
  },
  "log": [
