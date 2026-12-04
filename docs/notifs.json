@@ -1,8 +1,20 @@
 {
  "notifs": [
   {
-   "id": 1796293957532,
+   "id": 1796372905744,
+   "at": "2026-12-04T08:28:25.744Z",
+   "kind": "stop",
+   "text": "Collecte arrêtée manuellement après 1 min (0 matchs collectés)."
+  },
+  {
+   "at": "2026-12-04T08:27:53.778Z",
+   "id": 1796372873773,
+   "kind": "start",
+   "text": "Collecte lancée (programmée à 08:00) : 32 compétitions à parcourir."
+  },
+  {
    "at": "2026-12-03T10:32:37.532Z",
+   "id": 1796293957532,
    "kind": "end",
    "text": "Collecte terminée en 1 h 29 : 32 compétitions, 54 matchs collectés. Les coupons seront à jour dans quelques minutes."
   },
