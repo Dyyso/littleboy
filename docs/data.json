@@ -3431,7 +3431,7 @@
     {
      "event_id": "bc-1282239724793856",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-04T15:15:00.000Z",
      "home": "Al-Ahli",
      "away": "Al Faisaly FC",
@@ -3643,8 +3643,8 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.2,
-     "p": 0.8224,
-     "p_market": 0.7969,
+     "p": 0.8242,
+     "p_market": 0.8002,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -3666,7 +3666,7 @@
     {
      "event_id": "bc-1282239588470788",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-04T12:55:00.000Z",
      "home": "Al-Khaleej",
      "away": "Al-Ittihad",
@@ -3674,8 +3674,8 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Al-Ittihad",
      "odds": 1.21,
-     "p": 0.8469,
-     "p_market": 0.7754,
+     "p": 0.8494,
+     "p_market": 0.7894,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -3683,7 +3683,7 @@
       "max": null
      },
      "kind": "vn",
-     "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 78 %) · historique compatible : Al Ittihad 14/15, Al Khaleej 12/15",
+     "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 79 %) · historique compatible : Al Ittihad 14/15, Al Khaleej 12/15",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -3726,7 +3726,7 @@
     {
      "event_id": "bc-1282239724793856",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-04T15:15:00.000Z",
      "home": "Al-Ahli",
      "away": "Al Faisaly FC",
@@ -3818,7 +3818,7 @@
     {
      "event_id": "bc-1282239522414592",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-04T17:30:00.000Z",
      "home": "Al-Nassr",
      "away": "Al-Qadisiyah",
@@ -3826,16 +3826,16 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Qadisiyah ne perd pas ou perd de 1 but exactement",
      "odds": 1.18,
-     "p": 0.7794,
-     "p_market": 0.7848,
+     "p": 0.7766,
+     "p_market": 0.7694,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -1,
       "max": null
      },
-     "kind": "big_not_lose_by",
-     "why": "Al-Qadisiyah 2e vs Al-Nassr 3e · forme 12/15 vs 12/15 · écart moyen en défaite 1.2 · 2 confrontations · proba 78 % · historique compatible : Al Qadsiah 14/15, Al Nassr 9/15",
+     "kind": "small_cap",
+     "why": "Al-Nassr 3e vs Al-Qadisiyah 2e · forme 12/15 vs 12/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 78 % · historique compatible : Al Qadsiah 14/15, Al Nassr 9/15",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -4352,8 +4352,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al Kholood ne perd pas ou perd de 3 buts ou -",
      "odds": 1.03,
-     "p": 0.9414,
-     "p_market": 0.933,
+     "p": 0.9432,
+     "p_market": 0.9421,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -4375,7 +4375,7 @@
     {
      "event_id": "bc-1282239588470788",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-04T12:55:00.000Z",
      "home": "Al-Khaleej",
      "away": "Al-Ittihad",
@@ -4383,8 +4383,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Ittihad ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.9309,
-     "p_market": 0.907,
+     "p": 0.9323,
+     "p_market": 0.9149,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -4431,7 +4431,7 @@
     {
      "event_id": "bc-1282239724793856",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-04T15:15:00.000Z",
      "home": "Al-Ahli",
      "away": "Al Faisaly FC",
@@ -4439,8 +4439,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al Faisaly FC ne perd pas ou perd de 4 buts ou -",
      "odds": 1.04,
-     "p": 0.9239,
-     "p_market": 0.9274,
+     "p": 0.9216,
+     "p_market": 0.9159,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -4518,7 +4518,7 @@
     {
      "event_id": "bc-1282239522414592",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-04T17:30:00.000Z",
      "home": "Al-Nassr",
      "away": "Al-Qadisiyah",
@@ -4526,16 +4526,16 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou -",
      "odds": 1.05,
-     "p": 0.9058,
-     "p_market": 0.9069,
+     "p": 0.9042,
+     "p_market": 0.8982,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -2,
       "max": null
      },
-     "kind": "big_not_lose_by",
-     "why": "Al-Qadisiyah 2e vs Al-Nassr 3e · forme 12/15 vs 12/15 · écart moyen en défaite 1.2 · 2 confrontations · proba 91 % · historique compatible : Al Qadsiah 15/15, Al Nassr 12/15",
+     "kind": "small_cap",
+     "why": "Al-Nassr 3e vs Al-Qadisiyah 2e · forme 12/15 vs 12/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 90 % · historique compatible : Al Qadsiah 15/15, Al Nassr 12/15",
      "result": null,
      "score": "",
      "lg": "ksa.1",
@@ -4982,7 +4982,7 @@
     }
    ],
    "odds": 2.93,
-   "p": 0.1419,
+   "p": 0.1418,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
@@ -5034,8 +5034,8 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.2,
-     "p": 0.8224,
-     "p_market": 0.7969,
+     "p": 0.8242,
+     "p_market": 0.8002,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -5056,7 +5056,7 @@
     {
      "event_id": "bc-1282239588470788",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-04T12:55:00.000Z",
      "home": "Al-Khaleej",
      "away": "Al-Ittihad",
@@ -5064,8 +5064,8 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Al-Ittihad",
      "odds": 1.21,
-     "p": 0.8469,
-     "p_market": 0.7754,
+     "p": 0.8494,
+     "p_market": 0.7894,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -5073,7 +5073,7 @@
       "max": null
      },
      "kind": "vn",
-     "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 78 %) · historique compatible : Al Ittihad 14/15, Al Khaleej 12/15",
+     "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 79 %) · historique compatible : Al Ittihad 14/15, Al Khaleej 12/15",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -5114,7 +5114,7 @@
     {
      "event_id": "bc-1282239724793856",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-04T15:15:00.000Z",
      "home": "Al-Ahli",
      "away": "Al Faisaly FC",
@@ -5203,7 +5203,7 @@
     {
      "event_id": "bc-1282239522414592",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J14",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-04T17:30:00.000Z",
      "home": "Al-Nassr",
      "away": "Al-Qadisiyah",
@@ -5211,14 +5211,14 @@
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
      "odds": 1.38,
-     "p": 0.6934,
-     "p_market": 0.6839,
+     "p": 0.6911,
+     "p_market": 0.6797,
      "cond": {
       "k": "btts",
       "yes": true
      },
      "kind": "other",
-     "why": "Al-Qadisiyah 2e vs Al-Nassr 3e · forme 12/15 vs 12/15 · écart moyen en défaite 1.2 · 2 confrontations · proba 69 %",
+     "why": "Al-Nassr 3e vs Al-Qadisiyah 2e · forme 12/15 vs 12/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 69 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -13053,13 +13053,13 @@
    "away": "Al Kholood",
    "lg": "ksa.1",
    "why": "Neom SC 6e vs Al Kholood 11e · forme 6/15 vs 3/15 · écart moyen en défaite 2.4",
-   "n_markets": 85,
+   "n_markets": 87,
    "safe": {
     "label": "Al Kholood ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Al Kholood ne perd pas ou perd de 3 buts ou -",
     "odds": 1.03,
-    "p": 0.9414,
+    "p": 0.9432,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -13081,7 +13081,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9473,
+     "p": 0.9477,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -13097,7 +13097,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al Kholood ne perd pas ou perd de 3 buts ou -",
      "odds": 1.03,
-     "p": 0.9414,
+     "p": 0.9432,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13115,8 +13115,8 @@
      "label": "Al Kholood ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al Kholood ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.14,
-     "p": 0.8292,
+     "odds": 1.12,
+     "p": 0.8327,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13135,7 +13135,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.2,
-     "p": 0.8224,
+     "p": 0.8242,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -13248,7 +13248,7 @@
   {
    "id": "bc-1282239588470788",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J14",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-04T12:55:00.000Z",
    "home": "Al-Khaleej",
    "away": "Al-Ittihad",
@@ -13260,7 +13260,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Ittihad ne perd pas ou perd de 1 but exactement",
     "odds": 1.05,
-    "p": 0.9309,
+    "p": 0.9323,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -13282,7 +13282,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Ittihad ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.9309,
+     "p": 0.9323,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13301,7 +13301,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Al-Ittihad",
      "odds": 1.21,
-     "p": 0.8469,
+     "p": 0.8494,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13641,7 +13641,7 @@
   {
    "id": "bc-1282239724793856",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J14",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-04T15:15:00.000Z",
    "home": "Al-Ahli",
    "away": "Al Faisaly FC",
@@ -13653,7 +13653,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Al Faisaly FC ne perd pas ou perd de 4 buts ou -",
     "odds": 1.04,
-    "p": 0.9239,
+    "p": 0.9216,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -13675,7 +13675,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al Faisaly FC ne perd pas ou perd de 4 buts ou -",
      "odds": 1.04,
-     "p": 0.9239,
+     "p": 0.9216,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13715,7 +13715,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.1,
-     "p": 0.9147,
+     "p": 0.9145,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -13811,20 +13811,19 @@
      ]
     },
     {
-     "label": "Al Faisaly FC ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al Faisaly FC ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.14,
-     "p": 0.8362,
+     "label": "Ivan Toney buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
+     "sel": "Ivan Toney – 1 fois ou +",
+     "odds": 1.25,
+     "p": 0.8333,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
+      "k": "player",
+      "stat": "ga",
+      "player": "Ivan Toney",
+      "min": 1
      },
-     "kind": "small_cap",
+     "kind": "player",
      "cats": [
-      "safe",
       "semi",
       "hard"
      ]
@@ -14422,26 +14421,26 @@
   {
    "id": "bc-1282239522414592",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J14",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-04T17:30:00.000Z",
    "home": "Al-Nassr",
    "away": "Al-Qadisiyah",
    "lg": "ksa.1",
-   "why": "Al-Qadisiyah 2e vs Al-Nassr 3e · forme 12/15 vs 12/15 · écart moyen en défaite 1.2 · 2 confrontations",
+   "why": "Al-Nassr 3e vs Al-Qadisiyah 2e · forme 12/15 vs 12/15 · écart moyen en défaite 1.33 · 2 confrontations",
    "n_markets": 86,
    "safe": {
     "label": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou -",
     "odds": 1.05,
-    "p": 0.9058,
+    "p": 0.9042,
     "cond": {
      "k": "diff",
      "side": "away",
      "min": -2,
      "max": null
     },
-    "kind": "big_not_lose_by",
+    "kind": "small_cap",
     "cats": [
      "safe",
      "semi",
@@ -14456,14 +14455,14 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou -",
      "odds": 1.05,
-     "p": 0.9058,
+     "p": 0.9042,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -2,
       "max": null
      },
-     "kind": "big_not_lose_by",
+     "kind": "small_cap",
      "cats": [
       "safe",
       "semi",
@@ -14475,7 +14474,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.1,
-     "p": 0.8748,
+     "p": 0.8736,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -14491,14 +14490,14 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Qadisiyah ne perd pas ou perd de 1 but exactement",
      "odds": 1.18,
-     "p": 0.7794,
+     "p": 0.7766,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -1,
       "max": null
      },
-     "kind": "big_not_lose_by",
+     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
@@ -18525,8 +18524,8 @@
      "label": "Victoire Al-Fayha",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Fayha",
-     "odds": 2.25,
-     "p": 0.3813,
+     "odds": 2.3,
+     "p": 0.3805,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18543,8 +18542,8 @@
      "label": "Victoire Al-Fateh",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Fateh",
-     "odds": 2.72,
-     "p": 0.3569,
+     "odds": 2.75,
+     "p": 0.3578,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20697,7 +20696,7 @@
      "label": "Victoire Al-Hazem",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Hazem",
-     "odds": 3.38,
+     "odds": 3.43,
      "p": 0.372,
      "cond": {
       "k": "diff",
@@ -20715,7 +20714,7 @@
      "label": "Victoire Al-Riyadh",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Riyadh",
-     "odds": 1.97,
+     "odds": 2.0,
      "p": 0.3707,
      "cond": {
       "k": "diff",
