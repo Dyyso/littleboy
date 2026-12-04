@@ -6271,7 +6271,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:05:28.422358+00:00"
+   "created": "2026-12-04T09:08:49.088192+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6981,7 +6981,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:05:28.422358+00:00"
+   "created": "2026-12-04T09:08:49.088192+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -7674,7 +7674,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:05:28.422358+00:00"
+   "created": "2026-12-04T09:08:49.088192+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7845,7 +7845,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:05:28.422358+00:00",
+   "created": "2026-12-04T09:08:49.088192+00:00",
    "single": true
   },
   "2026-12-05-safe": {
@@ -8446,7 +8446,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:05:28.422358+00:00"
+   "created": "2026-12-04T09:08:49.088192+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -9095,7 +9095,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:05:28.422358+00:00"
+   "created": "2026-12-04T09:08:49.088192+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -9805,7 +9805,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:05:28.422358+00:00"
+   "created": "2026-12-04T09:08:49.088192+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -9973,7 +9973,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:05:28.422358+00:00",
+   "created": "2026-12-04T09:08:49.088192+00:00",
    "single": true
   }
  },
@@ -10039,7 +10039,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T09:05:28.422358+00:00",
+ "last_run": "2026-12-04T09:08:49.088192+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -26586,31 +26586,171 @@
   "bc-1295001006923776": {
    "id": "bc-1295001006923776",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J13",
    "start": "2026-12-05T15:30:00.000Z",
    "home": "Nacional Madère",
    "away": "Benfica",
    "lg": "por.1",
    "why": "Benfica 2e vs Nacional Madère 12e · forme 15/15 vs 9/15 · écart moyen en défaite 1.75 · 2 confrontations",
-   "n_markets": 1,
+   "n_markets": 50,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
    "picks": [
     {
-     "label": "Victoire Benfica",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Benfica",
-     "odds": 1.14,
-     "p": 0.7223,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.09,
+     "p": 0.8844,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Prestianni ou V. Pavlidis buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Prestianni / V. Pavlidis",
+     "odds": 1.06,
+     "p": 0.8735,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Prestianni",
+       "V. Pavlidis"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Benfica ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Benfica",
+     "odds": 1.03,
+     "p": 0.8724,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Pavlidis ou Rafa Silva buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Pavlidis / Rafa Silva",
+     "odds": 1.08,
+     "p": 0.8573,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Pavlidis",
+       "Rafa Silva"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Pavlidis ou A. Schjelderup buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Pavlidis / A. Schjelderup",
+     "odds": 1.08,
+     "p": 0.8412,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Pavlidis",
+       "A. Schjelderup"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Duran ou V. Pavlidis buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Duran / V. Pavlidis",
+     "odds": 1.04,
+     "p": 0.8264,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Duran",
+       "V. Pavlidis"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Lukebakio ou V. Pavlidis buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Lukebakio / V. Pavlidis",
+     "odds": 1.1,
+     "p": 0.7973,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Lukebakio",
+       "V. Pavlidis"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Prestianni ou V. Pavlidis marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "G. Prestianni / V. Pavlidis",
+     "odds": 1.25,
+     "p": 0.7527,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "G. Prestianni",
+       "V. Pavlidis"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
