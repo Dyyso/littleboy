@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:31:26.264408+00:00",
+ "generated": "2026-12-04T08:34:39.785292+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -133,7 +133,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T08:31:26.264408+00:00",
+   "created": "2026-12-04T08:34:39.785292+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -297,39 +297,6 @@
      }
     },
     {
-     "event_id": "bc-1288068194660353",
-     "sport": "football",
-     "competition": "Italie Serie A",
-     "start": "2026-12-05T17:00:00.000Z",
-     "home": "Frosinone",
-     "away": "Inter Milan",
-     "label": "Frosinone ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Frosinone ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.25,
-     "p": 0.8121,
-     "p_market": 0.7504,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "why": "Inter Milan 3e vs Frosinone 6e · forme 10/15 vs 9/15 · écart moyen en défaite 2.25 · proba 81 % · cote sous-estimée (Betclic 75 %) · historique compatible : Frosinone 11/13, Internazionale 12/15",
-     "result": null,
-     "score": "",
-     "evo": "modifié",
-     "prev": "Frosinone ne perd pas ou perd de 3 buts ou moins",
-     "lg": "ita.1",
-     "espn": {
-      "lg": "ita.1",
-      "id": "401875023",
-      "swap": false,
-      "day": "20261205"
-     }
-    },
-    {
      "event_id": "bc-1288187272007680",
      "sport": "football",
      "competition": "Pays-Bas Eredivisie",
@@ -394,7 +361,7 @@
     {
      "event_id": "bc-1288070699704320",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J14",
      "start": "2026-12-05T19:45:00.000Z",
      "home": "Naples",
      "away": "Lecce",
@@ -402,14 +369,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8339,
-     "p_market": 0.8274,
+     "p": 0.8368,
+     "p_market": 0.8327,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Naples 8e vs Lecce 15e · forme 8/15 vs 1/15 · Lecce : 2 défaites de suite · écart moyen en défaite 2.08 · 2 confrontations · proba 83 %",
+     "why": "Naples 8e vs Lecce 15e · forme 8/15 vs 1/15 · Lecce : 2 défaites de suite · écart moyen en défaite 2.08 · 2 confrontations · proba 84 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -489,13 +456,13 @@
      }
     }
    ],
-   "odds": 10.71,
-   "p": 0.088,
+   "odds": 8.57,
+   "p": 0.1087,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T08:31:26.264408+00:00",
+   "created": "2026-12-04T08:34:39.785292+00:00",
    "name": "Semi-safe"
   },
   {
@@ -626,37 +593,6 @@
      }
     },
     {
-     "event_id": "bc-1288068194660353",
-     "sport": "football",
-     "competition": "Italie Serie A",
-     "start": "2026-12-05T17:00:00.000Z",
-     "home": "Frosinone",
-     "away": "Inter Milan",
-     "label": "Frosinone ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Frosinone ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.08,
-     "p": 0.9188,
-     "p_market": 0.8769,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "why": "Inter Milan 3e vs Frosinone 6e · forme 10/15 vs 9/15 · écart moyen en défaite 2.25 · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : Frosinone 12/13, Internazionale 14/15",
-     "result": null,
-     "score": "",
-     "lg": "ita.1",
-     "espn": {
-      "lg": "ita.1",
-      "id": "401875023",
-      "swap": false,
-      "day": "20261205"
-     }
-    },
-    {
      "event_id": "bc-1288187272007680",
      "sport": "football",
      "competition": "Pays-Bas Eredivisie",
@@ -721,16 +657,16 @@
     {
      "event_id": "bc-1288070699704320",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J14",
      "start": "2026-12-05T19:45:00.000Z",
      "home": "Naples",
      "away": "Lecce",
      "label": "Lecce ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Lecce ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.08,
-     "p": 0.9028,
-     "p_market": 0.8737,
+     "odds": 1.09,
+     "p": 0.9025,
+     "p_market": 0.8724,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -812,12 +748,12 @@
      }
     }
    ],
-   "odds": 1.62,
-   "p": 0.3789,
+   "odds": 1.52,
+   "p": 0.4123,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T08:31:26.264408+00:00",
+   "created": "2026-12-04T08:34:39.785292+00:00",
    "name": "Safe"
   },
   {
@@ -1014,28 +950,25 @@
     {
      "event_id": "bc-1288068194660353",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J14",
      "start": "2026-12-05T17:00:00.000Z",
      "home": "Frosinone",
      "away": "Inter Milan",
-     "label": "Frosinone ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Frosinone ne perd pas ou perd de 1 but exactement",
-     "odds": 1.62,
-     "p": 0.6401,
-     "p_market": 0.5666,
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.36,
+     "p": 0.7605,
+     "p_market": 0.6935,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
+      "k": "btts",
+      "yes": true
      },
-     "kind": "small_cap",
-     "why": "Inter Milan 3e vs Frosinone 6e · forme 10/15 vs 9/15 · écart moyen en défaite 2.25 · proba 64 % · cote sous-estimée (Betclic 57 %) · historique compatible : Frosinone 11/13, Internazionale 7/15",
+     "kind": "other",
+     "why": "Inter Milan 3e vs Frosinone 6e · forme 10/15 vs 9/15 · écart moyen en défaite 2.25 · proba 76 % · cote sous-estimée (Betclic 69 %)",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Frosinone ne perd pas ou perd de 2 buts ou moins",
+     "evo": "ajouté",
      "lg": "ita.1",
      "espn": {
       "lg": "ita.1",
@@ -1110,16 +1043,16 @@
     {
      "event_id": "bc-1288070699704320",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J14",
      "start": "2026-12-05T19:45:00.000Z",
      "home": "Naples",
      "away": "Lecce",
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.51,
-     "p": 0.619,
-     "p_market": 0.6074,
+     "odds": 1.52,
+     "p": 0.6237,
+     "p_market": 0.6159,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -1202,13 +1135,13 @@
      }
     }
    ],
-   "odds": 110.47,
-   "p": 0.0092,
+   "odds": 93.35,
+   "p": 0.011,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T08:31:26.264408+00:00",
+   "created": "2026-12-04T08:34:39.785292+00:00",
    "name": "Hard"
   },
   {
@@ -2083,7 +2016,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T08:31:26.264408+00:00",
+   "created": "2026-12-04T08:34:39.785292+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -2795,7 +2728,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T08:31:26.264408+00:00",
+   "created": "2026-12-04T08:34:39.785292+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3477,7 +3410,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T08:31:26.264408+00:00",
+   "created": "2026-12-04T08:34:39.785292+00:00",
    "name": "Safe"
   },
   {
@@ -4173,7 +4106,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T08:31:26.264408+00:00",
+   "created": "2026-12-04T08:34:39.785292+00:00",
    "name": "Hard"
   },
   {
@@ -19888,60 +19821,22 @@
   {
    "id": "bc-1288068194660353",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J14",
    "start": "2026-12-05T17:00:00.000Z",
    "home": "Frosinone",
    "away": "Inter Milan",
    "lg": "ita.1",
    "why": "Inter Milan 3e vs Frosinone 6e · forme 10/15 vs 9/15 · écart moyen en défaite 2.25",
-   "n_markets": 108,
-   "safe": {
-    "label": "Frosinone ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Frosinone ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.08,
-    "p": 0.9188,
-    "cond": {
-     "k": "diff",
-     "side": "home",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
+   "n_markets": 120,
+   "safe": null,
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
-    {
-     "label": "Frosinone ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Frosinone ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.02,
-     "p": 0.9854,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
     {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.04,
-     "p": 0.9322,
+     "odds": 1.05,
+     "p": 0.9338,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -19953,53 +19848,63 @@
      ]
     },
     {
-     "label": "Frosinone ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Frosinone ne perd pas ou perd de 3 buts ou -",
+     "label": "M. Thuram ou Lau. Martínez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Thuram / Lau. Martínez",
      "odds": 1.08,
-     "p": 0.9188,
+     "p": 0.8505,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -3,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Thuram",
+       "Lau. Martínez"
+      ],
+      "min": 1
      },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 6.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 6,5",
-     "odds": 1.09,
-     "p": 0.8387,
-     "cond": {
-      "k": "total",
-      "under": 6.5
-     },
-     "kind": "other",
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Frosinone ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Frosinone ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.25,
-     "p": 0.8121,
+     "label": "F. Esposito ou Lau. Martínez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Esposito / Lau. Martínez",
+     "odds": 1.08,
+     "p": 0.8417,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Esposito",
+       "Lau. Martínez"
+      ],
+      "min": 1
      },
-     "kind": "small_cap",
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A-Y. Bonny ou Lau. Martínez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A-Y. Bonny / Lau. Martínez",
+     "odds": 1.08,
+     "p": 0.8138,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A-Y. Bonny",
+       "Lau. Martínez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
@@ -20009,8 +19914,8 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.21,
-     "p": 0.8052,
+     "odds": 1.22,
+     "p": 0.8085,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -20022,11 +19927,32 @@
      ]
     },
     {
+     "label": "M. Thuram ou F. Esposito buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Thuram / F. Esposito",
+     "odds": 1.12,
+     "p": 0.8041,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Thuram",
+       "F. Esposito"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Inter Milan ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Inter Milan ne perd pas ou perd de 1 but exactement",
      "odds": 1.03,
-     "p": 0.7903,
+     "p": 0.79,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20043,8 +19969,8 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.35,
-     "p": 0.7573,
+     "odds": 1.36,
+     "p": 0.7605,
      "cond": {
       "k": "btts",
       "yes": true
@@ -20058,19 +19984,9 @@
    ],
    "in": [
     {
-     "cat": "safe",
-     "date": "2026-12-05",
-     "label": "Frosinone ne perd pas ou perd de 3 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-05",
-     "label": "Frosinone ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
      "cat": "hard",
      "date": "2026-12-05",
-     "label": "Frosinone ne perd pas ou perd de 1 but ou moins"
+     "label": "Les deux équipes marquent"
     }
    ]
   },
@@ -20778,19 +20694,19 @@
   {
    "id": "bc-1288070699704320",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J14",
    "start": "2026-12-05T19:45:00.000Z",
    "home": "Naples",
    "away": "Lecce",
    "lg": "ita.1",
    "why": "Naples 8e vs Lecce 15e · forme 8/15 vs 1/15 · Lecce : 2 défaites de suite · écart moyen en défaite 2.08 · 2 confrontations",
-   "n_markets": 106,
+   "n_markets": 118,
    "safe": {
     "label": "Lecce ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Lecce ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.08,
-    "p": 0.9028,
+    "odds": 1.09,
+    "p": 0.9025,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -20812,7 +20728,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Lecce ne perd pas ou perd de 4 buts ou -",
      "odds": 1.02,
-     "p": 0.9773,
+     "p": 0.9771,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20830,8 +20746,8 @@
      "label": "Lecce ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Lecce ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.08,
-     "p": 0.9028,
+     "odds": 1.09,
+     "p": 0.9025,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20850,7 +20766,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8339,
+     "p": 0.8368,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -20865,8 +20781,8 @@
      "label": "Naples ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Naples ou Nul",
-     "odds": 1.06,
-     "p": 0.7713,
+     "odds": 1.08,
+     "p": 0.7709,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20883,8 +20799,8 @@
      "label": "Lecce ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Lecce ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.28,
-     "p": 0.7615,
+     "odds": 1.29,
+     "p": 0.7613,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20898,11 +20814,31 @@
      ]
     },
     {
+     "label": "R. Højlund ou S. McTominay buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "R. Højlund / S. McTominay",
+     "odds": 1.24,
+     "p": 0.6304,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Højlund",
+       "S. McTominay"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.51,
-     "p": 0.619,
+     "odds": 1.52,
+     "p": 0.6237,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -20914,33 +20850,18 @@
      ]
     },
     {
-     "label": "Victoire Naples",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Naples",
-     "odds": 1.31,
-     "p": 0.5825,
+     "label": "S. McTominay ou Giovane buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. McTominay / Giovane",
+     "odds": 1.25,
+     "p": 0.5861,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Alisson Santos buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
-     "sel": "Alisson Santos – 1 fois ou +",
-     "odds": 1.65,
-     "p": 0.5612,
-     "cond": {
-      "k": "player",
+      "k": "players_any",
       "stat": "ga",
-      "player": "Alisson Santos",
+      "players": [
+       "S. McTominay",
+       "Giovane"
+      ],
       "min": 1
      },
      "kind": "player",
@@ -27273,20 +27194,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -27297,14 +27218,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -29870,10 +29791,10 @@
   "events_upcoming": 275,
   "analysed": 273,
   "with_stats": 231,
-  "stats_calls": 104,
+  "stats_calls": 83,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T08:31:15.531Z",
+  "last_odds": "2026-12-04T08:34:27.750Z",
   "skipped": []
  },
  "log": [
