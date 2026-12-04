@@ -8035,6 +8035,37 @@
      }
     },
     {
+     "event_id": "bc-1293293096816640",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Bristol City",
+     "away": "Swansea",
+     "label": "Swansea ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Swansea ne perd pas ou perd de 1 but exactement",
+     "odds": 1.11,
+     "p": 0.8714,
+     "p_market": 0.8389,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Swansea 7e vs Bristol City 17e · forme 4/15 vs 1/15 · Bristol City : 1 défaites de suite · écart moyen en défaite 2.09 · 2 confrontations · proba 87 % · historique compatible : Swansea City 12/15, Bristol City 14/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880123",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1293309735636992",
      "sport": "football",
      "competition": "Turquie Super Lig",
@@ -9337,12 +9368,12 @@
      }
     }
    ],
-   "odds": 25.72,
-   "p": 0.0091,
+   "odds": 28.55,
+   "p": 0.0079,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:23:51.206251+00:00"
+   "created": "2026-12-04T10:26:51.613857+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -9527,6 +9558,38 @@
      "espn": {
       "lg": "eng.2",
       "id": "401880119",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293293096816640",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Bristol City",
+     "away": "Swansea",
+     "label": "Swansea ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Swansea ne perd pas ou perd de 1 but exactement",
+     "odds": 1.11,
+     "p": 0.8714,
+     "p_market": 0.8389,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Swansea 7e vs Bristol City 17e · forme 4/15 vs 1/15 · Bristol City : 1 défaites de suite · écart moyen en défaite 2.09 · 2 confrontations · proba 87 % · historique compatible : Swansea City 12/15, Bristol City 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880123",
       "swap": false,
       "day": "20261205"
      }
@@ -10915,13 +10978,13 @@
      }
     }
    ],
-   "odds": 4288.81,
+   "odds": 4760.58,
    "p": 0.0001,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:23:51.206251+00:00"
+   "created": "2026-12-04T10:26:51.613857+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -11110,6 +11173,39 @@
      "espn": {
       "lg": "eng.2",
       "id": "401880119",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293293096816640",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Bristol City",
+     "away": "Swansea",
+     "label": "Swansea ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Swansea",
+     "odds": 1.41,
+     "p": 0.6836,
+     "p_market": 0.6487,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Swansea 7e vs Bristol City 17e · forme 4/15 vs 1/15 · Bristol City : 1 défaites de suite · écart moyen en défaite 2.09 · 2 confrontations · proba 68 % · historique compatible : Swansea City 9/15, Bristol City 11/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Swansea ne perd pas ou perd de 1 but ou moins",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880123",
       "swap": false,
       "day": "20261205"
      }
@@ -12561,13 +12657,13 @@
      }
     }
    ],
-   "odds": 125794900.83,
+   "odds": 177370810.16,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:23:51.206251+00:00"
+   "created": "2026-12-04T10:26:51.613857+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -12736,7 +12832,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:23:51.206251+00:00",
+   "created": "2026-12-04T10:26:51.613857+00:00",
    "single": true
   }
  },
@@ -12802,7 +12898,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T10:23:51.206251+00:00",
+ "last_run": "2026-12-04T10:26:51.613857+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -29699,7 +29795,7 @@
    "away": "Millwall",
    "lg": "eng.2",
    "why": "Millwall 18e vs Watford 20e · forme 0/15 vs 5/15 · écart moyen en défaite 1.91 · 2 confrontations",
-   "n_markets": 51,
+   "n_markets": 85,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -29854,47 +29950,174 @@
   "bc-1293293096816640": {
    "id": "bc-1293293096816640",
    "sport": "football",
-   "competition": "Angl. Championship",
+   "competition": "Angl. Championship • J19",
    "start": "2026-12-05T12:30:00.000Z",
    "home": "Bristol City",
    "away": "Swansea",
    "lg": "eng.2",
    "why": "Swansea 7e vs Bristol City 17e · forme 4/15 vs 1/15 · Bristol City : 1 défaites de suite · écart moyen en défaite 2.09 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 85,
+   "safe": {
+    "label": "Swansea ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Swansea ne perd pas ou perd de 1 but exactement",
+    "odds": 1.11,
+    "p": 0.8714,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Swansea",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Swansea",
-     "odds": 2.5,
-     "p": 0.4808,
+     "label": "Swansea ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Swansea ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9649,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.914,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Bristol City",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Bristol City",
-     "odds": 2.62,
-     "p": 0.3167,
+     "label": "Swansea ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Swansea ne perd pas ou perd de 1 but exactement",
+     "odds": 1.11,
+     "p": 0.8714,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.25,
+     "p": 0.7376,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Swansea ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Swansea",
+     "odds": 1.41,
+     "p": 0.6836,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Z. Vipotnik ou Jos. Opoku buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Z. Vipotnik / Jos. Opoku",
+     "odds": 1.49,
+     "p": 0.5756,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Z. Vipotnik",
+       "Jos. Opoku"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Twine ou Z. Vipotnik buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Twine / Z. Vipotnik",
+     "odds": 1.5,
+     "p": 0.5377,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Twine",
+       "Z. Vipotnik"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.84,
+     "p": 0.5239,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -34620,20 +34843,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -34644,14 +34867,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
