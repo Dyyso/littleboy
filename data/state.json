@@ -976,8 +976,8 @@
      },
      "kind": "small_cap",
      "why": "USM Khenchela 14e vs Setif 10e · forme 2/15 vs 6/15 · proba 93 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "alg.1",
      "warned": true
     },
@@ -1001,8 +1001,8 @@
      },
      "kind": "small_cap",
      "why": "JS El Biar 8e vs Chlef 13e · forme 8/15 vs 6/15 · proba 92 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "alg.1",
      "warned": true
     },
@@ -1212,8 +1212,8 @@
      },
      "kind": "small_cap",
      "why": "USM Khenchela 14e vs Setif 10e · forme 2/15 vs 6/15 · proba 79 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Setif ne perd pas ou perd de 2 buts ou moins",
      "lg": "alg.1",
@@ -1239,8 +1239,8 @@
      },
      "kind": "small_cap",
      "why": "JS El Biar 8e vs Chlef 13e · forme 8/15 vs 6/15 · proba 79 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Chlef ne perd pas ou perd de 2 buts ou moins",
      "lg": "alg.1",
@@ -1264,8 +1264,8 @@
      },
      "kind": "other",
      "why": "US Biskra 16e vs MB Rouissat 4e · forme 3/15 vs 9/15 · proba 84 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "ajouté",
      "lg": "alg.1",
      "warned": true
@@ -1512,8 +1512,8 @@
      },
      "kind": "small_cap",
      "why": "USM Khenchela 14e vs Setif 10e · forme 2/15 vs 6/15 · proba 93 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "alg.1",
      "warned": true
     },
@@ -1537,8 +1537,8 @@
      },
      "kind": "small_cap",
      "why": "JS El Biar 8e vs Chlef 13e · forme 8/15 vs 6/15 · proba 92 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "alg.1",
      "warned": true
     },
@@ -2214,8 +2214,8 @@
      },
      "kind": "small_cap",
      "why": "USM Khenchela 14e vs Setif 10e · forme 2/15 vs 6/15 · proba 79 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "repris",
      "lg": "alg.1",
      "warned": true
@@ -2240,8 +2240,8 @@
      },
      "kind": "small_cap",
      "why": "JS El Biar 8e vs Chlef 13e · forme 8/15 vs 6/15 · proba 79 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "repris",
      "lg": "alg.1",
      "warned": true
@@ -2264,8 +2264,8 @@
      },
      "kind": "other",
      "why": "US Biskra 16e vs MB Rouissat 4e · forme 3/15 vs 9/15 · proba 63 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Plus de 0.5 buts",
      "lg": "alg.1",
@@ -5656,7 +5656,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 7'"
+     "live": "0-1 · 59'"
     },
     {
      "event_id": "bc-1282239588470788",
@@ -5687,7 +5687,8 @@
       "id": "401900866",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1296084003471360",
@@ -6340,7 +6341,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 7'"
+     "live": "0-1 · 59'"
     },
     {
      "event_id": "bc-1282239588470788",
@@ -6373,7 +6374,8 @@
       "id": "401900866",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1296084003471360",
@@ -7048,7 +7050,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 7'"
+     "live": "0-1 · 59'"
     },
     {
      "event_id": "bc-1282239588470788",
@@ -7080,7 +7082,8 @@
       "id": "401900866",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1296084003471360",
@@ -9708,7 +9711,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T12:46:32.484719+00:00"
+   "created": "2026-12-04T13:58:43.850786+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -11673,7 +11676,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T12:46:32.484719+00:00"
+   "created": "2026-12-04T13:58:43.850786+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -13709,7 +13712,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T12:46:32.484719+00:00"
+   "created": "2026-12-04T13:58:43.850786+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -13876,7 +13879,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T12:46:32.484719+00:00",
+   "created": "2026-12-04T13:58:43.850786+00:00",
    "single": true
   }
  },
@@ -13940,9 +13943,9 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T12:46:32.484719+00:00",
+ "last_run": "2026-12-04T13:58:43.850786+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -37460,20 +37463,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -37484,14 +37487,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
