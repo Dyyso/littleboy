@@ -8500,6 +8500,99 @@
      }
     },
     {
+     "event_id": "bc-1278862170267648",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Grimsby",
+     "away": "Oldham",
+     "label": "Oldham ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Oldham ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8676,
+     "p_market": 0.8676,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 87 %",
+     "result": null,
+     "score": "",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933797",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1278862512107520",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Port Vale",
+     "away": "Leyton Orient",
+     "label": "Leyton Orient ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Leyton Orient ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.9196,
+     "p_market": 0.9196,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 92 %",
+     "result": null,
+     "score": "",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933788",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1278862711332864",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Colchester",
+     "away": "Mansfield",
+     "label": "Mansfield ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mansfield ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.876,
+     "p_market": 0.876,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "proba 88 %",
+     "result": null,
+     "score": "",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933817",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132439855104",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -9120,12 +9213,12 @@
      }
     }
    ],
-   "odds": 15.61,
-   "p": 0.0201,
+   "odds": 19.12,
+   "p": 0.014,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:04:40.514433+00:00"
+   "created": "2026-12-04T10:07:54.480506+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -9791,6 +9884,99 @@
      "espn": {
       "lg": "eng.fa",
       "id": "401933788",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1278862170267648",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Grimsby",
+     "away": "Oldham",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.17,
+     "p": 0.8123,
+     "p_market": 0.8123,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 81 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Oldham ne perd pas ou perd de 2 buts ou moins",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933797",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1278862512107520",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Port Vale",
+     "away": "Leyton Orient",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8267,
+     "p_market": 0.8267,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 83 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Leyton Orient ne perd pas ou perd de 2 buts ou moins",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933788",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1278862711332864",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Colchester",
+     "away": "Mansfield",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.17,
+     "p": 0.8125,
+     "p_market": 0.8125,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 81 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Mansfield ne perd pas ou perd de 1 but ou moins",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933817",
       "swap": false,
       "day": "20261205"
      }
@@ -10477,13 +10663,13 @@
      }
     }
    ],
-   "odds": 1644.83,
-   "p": 0.0004,
+   "odds": 2589.35,
+   "p": 0.0002,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:04:40.514433+00:00"
+   "created": "2026-12-04T10:07:54.480506+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -11163,6 +11349,98 @@
      "espn": {
       "lg": "eng.fa",
       "id": "401933788",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1278862170267648",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Grimsby",
+     "away": "Oldham",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.17,
+     "p": 0.8123,
+     "p_market": 0.8123,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 81 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933797",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1278862512107520",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Port Vale",
+     "away": "Leyton Orient",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.47,
+     "p": 0.6321,
+     "p_market": 0.6321,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "proba 63 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933788",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1278862711332864",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Colchester",
+     "away": "Mansfield",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.55,
+     "p": 0.6059,
+     "p_market": 0.6059,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "proba 61 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933817",
       "swap": false,
       "day": "20261205"
      }
@@ -11902,13 +12180,13 @@
      }
     }
    ],
-   "odds": 11216447.85,
+   "odds": 29901311.41,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:04:40.514433+00:00"
+   "created": "2026-12-04T10:07:54.480506+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -12077,7 +12355,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:04:40.514433+00:00",
+   "created": "2026-12-04T10:07:54.480506+00:00",
    "single": true
   }
  },
@@ -12143,7 +12421,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T10:04:40.514433+00:00",
+ "last_run": "2026-12-04T10:07:54.480506+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -25991,7 +26269,7 @@
    "away": "Barnsley",
    "lg": "eng.fa",
    "why": "proba 90 %",
-   "n_markets": 41,
+   "n_markets": 73,
    "safe": {
     "label": "Barnsley ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -26329,29 +26607,169 @@
   "bc-1278862170267648": {
    "id": "bc-1278862170267648",
    "sport": "football",
-   "competition": "Angleterre FA Cup",
+   "competition": "Angleterre FA Cup • 2ème tour",
    "start": "2026-12-05T15:00:00.000Z",
    "home": "Grimsby",
    "away": "Oldham",
    "lg": "eng.fa",
-   "why": "proba 51 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 87 %",
+   "n_markets": 73,
+   "safe": {
+    "label": "Oldham ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Oldham ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.09,
+    "p": 0.8676,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Grimsby",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Grimsby",
-     "odds": 1.81,
-     "p": 0.5102,
+     "label": "Oldham ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Oldham ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.95,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9427,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Oldham ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Oldham ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8676,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.17,
+     "p": 0.8123,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Grimsby ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Grimsby ou Nul",
+     "odds": 1.22,
+     "p": 0.7574,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Oldham ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Oldham ne perd pas ou perd de 1 but exactement",
+     "odds": 1.31,
+     "p": 0.7093,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.58,
+     "p": 0.5941,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.59,
+     "p": 0.5813,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -26362,47 +26780,168 @@
   "bc-1278862512107520": {
    "id": "bc-1278862512107520",
    "sport": "football",
-   "competition": "Angleterre FA Cup",
+   "competition": "Angleterre FA Cup • 2ème tour",
    "start": "2026-12-05T15:00:00.000Z",
    "home": "Port Vale",
    "away": "Leyton Orient",
    "lg": "eng.fa",
-   "why": "proba 39 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 92 %",
+   "n_markets": 73,
+   "safe": {
+    "label": "Leyton Orient ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Leyton Orient ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.04,
+    "p": 0.9196,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Port Vale",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Port Vale",
-     "odds": 2.4,
-     "p": 0.3872,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9473,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Leyton Orient",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Leyton Orient",
-     "odds": 2.62,
-     "p": 0.3521,
+     "label": "Leyton Orient ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Leyton Orient ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.9196,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8267,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Leyton Orient ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Leyton Orient ne perd pas ou perd de 1 but exactement",
+     "odds": 1.16,
+     "p": 0.8008,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Port Vale ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Port Vale ou Nul",
+     "odds": 1.44,
+     "p": 0.6446,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.47,
+     "p": 0.6321,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Leyton Orient ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Leyton Orient",
+     "odds": 1.48,
+     "p": 0.61,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.52,
+     "p": 0.6032,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -26479,16 +27018,154 @@
   "bc-1278862711332864": {
    "id": "bc-1278862711332864",
    "sport": "football",
-   "competition": "Angleterre FA Cup",
+   "competition": "Angleterre FA Cup • 2ème tour",
    "start": "2026-12-05T15:00:00.000Z",
    "home": "Colchester",
    "away": "Mansfield",
    "lg": "eng.fa",
-   "why": "proba 46 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 88 %",
+   "n_markets": 41,
+   "safe": {
+    "label": "Mansfield ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Mansfield ne perd pas ou perd de 1 but exactement",
+    "odds": 1.08,
+    "p": 0.876,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9425,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Mansfield ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mansfield ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.876,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.17,
+     "p": 0.8125,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Mansfield ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Mansfield",
+     "odds": 1.29,
+     "p": 0.7184,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.55,
+     "p": 0.6059,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.59,
+     "p": 0.5813,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Colchester ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Colchester ou Nul",
+     "odds": 1.69,
+     "p": 0.5355,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire Mansfield",
      "market": "Résultat du match (t. rég)",
@@ -32881,20 +33558,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -32905,14 +33582,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
