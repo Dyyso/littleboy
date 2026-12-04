@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:01:35.539753+00:00",
+ "generated": "2026-12-04T10:04:40.514433+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -169,7 +169,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:01:35.539753+00:00",
+   "created": "2026-12-04T10:04:40.514433+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -774,6 +774,69 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879213",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1276344168087554",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Reading",
+     "away": "Stockport",
+     "label": "Stockport ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Stockport ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9335,
+     "p_market": 0.9335,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "proba 93 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933819",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1276346610237440",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Wigan",
+     "away": "Barnsley",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8266,
+     "p_market": 0.8266,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 83 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Barnsley ne perd pas ou perd de 2 buts ou moins",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933788",
       "swap": false,
       "day": "20261205"
      }
@@ -1460,13 +1523,13 @@
      }
     }
    ],
-   "odds": 1388.63,
-   "p": 0.0005,
+   "odds": 1644.83,
+   "p": 0.0004,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:01:35.539753+00:00",
+   "created": "2026-12-04T10:04:40.514433+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2051,6 +2114,68 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879213",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1276344168087554",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Reading",
+     "away": "Stockport",
+     "label": "Stockport ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Stockport ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9335,
+     "p_market": 0.9335,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "proba 93 %",
+     "result": null,
+     "score": "",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933819",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1276346610237440",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Wigan",
+     "away": "Barnsley",
+     "label": "Barnsley ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Barnsley ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.905,
+     "p_market": 0.905,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 90 %",
+     "result": null,
+     "score": "",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933788",
       "swap": false,
       "day": "20261205"
      }
@@ -2676,12 +2801,12 @@
      }
     }
    ],
-   "odds": 14.44,
-   "p": 0.0237,
+   "odds": 15.61,
+   "p": 0.0201,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:01:35.539753+00:00",
+   "created": "2026-12-04T10:04:40.514433+00:00",
    "name": "Safe"
   },
   {
@@ -3300,6 +3425,68 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879213",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1276344168087554",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Reading",
+     "away": "Stockport",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.47,
+     "p": 0.6352,
+     "p_market": 0.6352,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "proba 64 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Stockport ne perd pas ou perd de 2 buts ou moins",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933819",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1276346610237440",
+     "sport": "football",
+     "competition": "Angleterre FA Cup • 2ème tour",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Wigan",
+     "away": "Barnsley",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.48,
+     "p": 0.6294,
+     "p_market": 0.6294,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "proba 63 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "eng.fa",
+     "espn": {
+      "lg": "eng.fa",
+      "id": "401933788",
       "swap": false,
       "day": "20261205"
      }
@@ -4039,13 +4226,13 @@
      }
     }
    ],
-   "odds": 5155565.29,
+   "odds": 11216447.85,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:01:35.539753+00:00",
+   "created": "2026-12-04T10:04:40.514433+00:00",
    "name": "Hard"
   },
   {
@@ -4959,7 +5146,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 24'"
+     "live": "0-0 · 31'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -5669,7 +5856,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 24'"
+     "live": "0-0 · 31'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -6352,7 +6539,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 24'"
+     "live": "0-0 · 31'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -23555,44 +23742,165 @@
   {
    "id": "bc-1276344168087554",
    "sport": "football",
-   "competition": "Angleterre FA Cup",
+   "competition": "Angleterre FA Cup • 2ème tour",
    "start": "2026-12-05T15:00:00.000Z",
    "home": "Reading",
    "away": "Stockport",
    "lg": "eng.fa",
-   "why": "proba 39 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 93 %",
+   "n_markets": 73,
+   "safe": {
+    "label": "Stockport ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Stockport ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.9335,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Stockport",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Stockport",
-     "odds": 2.35,
-     "p": 0.3921,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9482,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Reading",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Reading",
-     "odds": 2.67,
-     "p": 0.3483,
+     "label": "Stockport ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Stockport ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9335,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.14,
+     "p": 0.8293,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Stockport ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Stockport ne perd pas ou perd de 1 but exactement",
+     "odds": 1.13,
+     "p": 0.8275,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Stockport ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Stockport",
+     "odds": 1.42,
+     "p": 0.6483,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.47,
+     "p": 0.6352,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.51,
+     "p": 0.6074,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Reading ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Reading ou Nul",
+     "odds": 1.51,
+     "p": 0.6052,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -23602,49 +23910,186 @@
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Stockport ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Stockport ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Les deux équipes marquent"
+    }
+   ]
   },
   {
    "id": "bc-1276346610237440",
    "sport": "football",
-   "competition": "Angleterre FA Cup",
+   "competition": "Angleterre FA Cup • 2ème tour",
    "start": "2026-12-05T15:00:00.000Z",
    "home": "Wigan",
    "away": "Barnsley",
    "lg": "eng.fa",
-   "why": "proba 42 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 90 %",
+   "n_markets": 41,
+   "safe": {
+    "label": "Barnsley ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Barnsley ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.05,
+    "p": 0.905,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Wigan",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Wigan",
-     "odds": 2.2,
-     "p": 0.419,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9473,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Barnsley",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Barnsley",
-     "odds": 2.88,
-     "p": 0.3227,
+     "label": "Barnsley ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Barnsley ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.905,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8266,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Barnsley ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Barnsley ne perd pas ou perd de 1 but exactement",
+     "odds": 1.2,
+     "p": 0.7745,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Wigan ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Wigan ou Nul",
+     "odds": 1.37,
+     "p": 0.6782,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.48,
+     "p": 0.6294,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.53,
+     "p": 0.6031,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Barnsley ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Barnsley",
+     "odds": 1.57,
+     "p": 0.5747,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -23654,7 +24099,23 @@
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Barnsley ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Les deux équipes marquent"
+    }
+   ]
   },
   {
    "id": "bc-1278862170267648",
@@ -38266,10 +38727,10 @@
   "events_upcoming": 286,
   "analysed": 284,
   "with_stats": 244,
-  "stats_calls": 86,
+  "stats_calls": 98,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T10:01:22.721Z",
+  "last_odds": "2026-12-04T10:04:22.689Z",
   "skipped": []
  },
  "log": [
