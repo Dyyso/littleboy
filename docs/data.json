@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:44:54.085080+00:00",
+ "generated": "2026-12-04T10:47:51.746616+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -168,7 +168,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:44:54.085080+00:00",
+   "created": "2026-12-04T10:47:51.746616+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1976,7 +1976,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:44:54.085080+00:00",
+   "created": "2026-12-04T10:47:51.746616+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3687,7 +3687,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:44:54.085080+00:00",
+   "created": "2026-12-04T10:47:51.746616+00:00",
    "name": "Safe"
   },
   {
@@ -5567,7 +5567,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:44:54.085080+00:00",
+   "created": "2026-12-04T10:47:51.746616+00:00",
    "name": "Hard"
   },
   {
@@ -18301,51 +18301,16 @@
   {
    "id": "bc-1288754592485376",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Grenoble",
    "away": "EA Guingamp",
    "lg": "fra.2",
    "why": "EA Guingamp 13e vs Grenoble 18e · forme 6/15 vs 3/15 · Grenoble : 1 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
    "n_markets": 89,
-   "safe": {
-    "label": "Grenoble ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Grenoble ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.05,
-    "p": 0.9226,
-    "cond": {
-     "k": "diff",
-     "side": "home",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
+   "safe": null,
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.03,
-     "p": 0.9407,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
     {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
@@ -18355,41 +18320,6 @@
      "cond": {
       "k": "total",
       "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Grenoble ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Grenoble ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.05,
-     "p": 0.9226,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.1,
-     "p": 0.8587,
-     "cond": {
-      "k": "total",
-      "under": 4.5
      },
      "kind": "other",
      "cats": [
@@ -18432,32 +18362,92 @@
      ]
     },
     {
-     "label": "Grenoble ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Grenoble ne perd pas ou perd de 1 but exactement",
-     "odds": 1.2,
-     "p": 0.7197,
+     "label": "EA Guingamp ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou EA Guingamp",
+     "odds": 1.29,
+     "p": 0.6656,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": -1,
+      "side": "away",
+      "min": 0,
       "max": null
      },
-     "kind": "small_cap",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.3,
-     "p": 0.7086,
+     "label": "G. Ott ou B. Bokangu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Ott / B. Bokangu",
+     "odds": 1.54,
+     "p": 0.6013,
      "cond": {
-      "k": "total",
-      "under": 3.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Ott",
+       "B. Bokangu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "U. Bonnet ou B. Bokangu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "U. Bonnet / B. Bokangu",
+     "odds": 1.57,
+     "p": 0.6013,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "U. Bonnet",
+       "B. Bokangu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Bokangu ou M. Bechikh buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Bokangu / M. Bechikh",
+     "odds": 1.54,
+     "p": 0.5531,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Bokangu",
+       "M. Bechikh"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.81,
+     "p": 0.5509,
+     "cond": {
+      "k": "btts",
+      "yes": true
      },
      "kind": "other",
      "cats": [
@@ -18471,19 +18461,19 @@
   {
    "id": "bc-1288754696302592",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-04T19:00:00.000Z",
    "home": "Boulogne",
    "away": "Pau FC",
    "lg": "fra.2",
    "why": "Boulogne 14e vs Pau FC 6e · forme 7/15 vs 9/15 · Pau FC : 2 défaites de suite · écart moyen en défaite 1.88",
-   "n_markets": 88,
+   "n_markets": 89,
    "safe": {
     "label": "Pau FC ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Pau FC ne perd pas ou perd de 2 buts ou -",
     "odds": 1.03,
-    "p": 0.9579,
+    "p": 0.9585,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -18505,7 +18495,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Pau FC ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.9579,
+     "p": 0.9585,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18523,8 +18513,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.06,
-     "p": 0.8471,
+     "odds": 1.07,
+     "p": 0.843,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -18539,8 +18529,8 @@
      "label": "Pau FC ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Pau FC ne perd pas ou perd de 1 but exactement",
-     "odds": 1.15,
-     "p": 0.8257,
+     "odds": 1.16,
+     "p": 0.8265,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18554,11 +18544,27 @@
      ]
     },
     {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.6,
+     "p": 0.6781,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Boulogne ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Boulogne ou Nul",
-     "odds": 1.33,
-     "p": 0.67,
+     "odds": 1.31,
+     "p": 0.6707,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18572,27 +18578,11 @@
      ]
     },
     {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.66,
-     "p": 0.6666,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Pau FC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Pau FC",
-     "odds": 1.55,
-     "p": 0.6545,
+     "odds": 1.56,
+     "p": 0.6549,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18606,14 +18596,14 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.35,
-     "p": 0.6022,
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.77,
+     "p": 0.5994,
      "cond": {
-      "k": "total",
-      "over": 1.5
+      "k": "btts",
+      "yes": false
      },
      "kind": "other",
      "cats": [
@@ -18622,14 +18612,14 @@
      ]
     },
     {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.81,
-     "p": 0.59,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.4,
+     "p": 0.5926,
      "cond": {
-      "k": "btts",
-      "yes": false
+      "k": "total",
+      "over": 1.5
      },
      "kind": "other",
      "cats": [
@@ -39041,20 +39031,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -39065,14 +39055,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -42464,10 +42454,10 @@
   "events_upcoming": 290,
   "analysed": 288,
   "with_stats": 247,
-  "stats_calls": 102,
+  "stats_calls": 83,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T10:44:35.789Z",
+  "last_odds": "2026-12-04T10:47:37.262Z",
   "skipped": []
  },
  "log": [
