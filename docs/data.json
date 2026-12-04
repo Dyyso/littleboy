@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:58:47.871756+00:00",
+ "generated": "2026-12-04T10:01:35.539753+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -169,7 +169,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:58:47.871756+00:00",
+   "created": "2026-12-04T10:01:35.539753+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1466,7 +1466,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:58:47.871756+00:00",
+   "created": "2026-12-04T10:01:35.539753+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2681,7 +2681,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:58:47.871756+00:00",
+   "created": "2026-12-04T10:01:35.539753+00:00",
    "name": "Safe"
   },
   {
@@ -4045,7 +4045,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:58:47.871756+00:00",
+   "created": "2026-12-04T10:01:35.539753+00:00",
    "name": "Hard"
   },
   {
@@ -17710,14 +17710,14 @@
    "home": "Wimborne Town",
    "away": "Bradford City",
    "lg": "eng.fa",
-   "why": "proba 91 %",
+   "why": "proba 92 %",
    "n_markets": 73,
    "safe": {
     "label": "Bradford City ou nul (VN)",
     "market": "Double chance (t. rég)",
     "sel": "Nul ou Bradford City",
     "odds": 1.06,
-    "p": 0.9115,
+    "p": 0.9212,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -17735,11 +17735,27 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9462,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Bradford City ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Bradford City",
      "odds": 1.06,
-     "p": 0.9115,
+     "p": 0.9212,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17757,8 +17773,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.13,
-     "p": 0.8472,
+     "odds": 1.19,
+     "p": 0.8128,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -17773,8 +17789,8 @@
      "label": "Victoire Bradford City",
      "market": "Résultat du match (t. rég)",
      "sel": "Bradford City",
-     "odds": 1.24,
-     "p": 0.7461,
+     "odds": 1.25,
+     "p": 0.751,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17791,8 +17807,8 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.45,
-     "p": 0.6405,
+     "odds": 1.6,
+     "p": 0.5857,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -17804,11 +17820,27 @@
      ]
     },
     {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.65,
+     "p": 0.5556,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Bradford City gagne de 2 buts ou +",
      "market": "Écart de buts (t. rég)",
      "sel": "Bradford City gagne de 2 buts ou +",
-     "odds": 1.7,
-     "p": 0.5323,
+     "odds": 1.73,
+     "p": 0.527,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17825,43 +17857,11 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.9,
-     "p": 0.5038,
+     "odds": 2.15,
+     "p": 0.4444,
      "cond": {
       "k": "btts",
       "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.81,
-     "p": 0.4962,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 2.55,
-     "p": 0.3595,
-     "cond": {
-      "k": "total",
-      "under": 2.5
      },
      "kind": "other",
      "cats": [
@@ -18321,7 +18321,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Milton Keynes Dons ne perd pas ou perd de 2 buts ou -",
     "odds": 1.05,
-    "p": 0.9039,
+    "p": 0.905,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -18343,7 +18343,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9434,
+     "p": 0.9473,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -18359,7 +18359,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Milton Keynes Dons ne perd pas ou perd de 2 buts ou -",
      "odds": 1.05,
-     "p": 0.9039,
+     "p": 0.905,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18377,8 +18377,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.17,
-     "p": 0.8155,
+     "odds": 1.16,
+     "p": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -18393,8 +18393,8 @@
      "label": "Milton Keynes Dons ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Milton Keynes Dons ne perd pas ou perd de 1 but exactement",
-     "odds": 1.21,
-     "p": 0.7708,
+     "odds": 1.2,
+     "p": 0.7745,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18412,8 +18412,8 @@
      "label": "Wycombe ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Wycombe ou Nul",
-     "odds": 1.34,
-     "p": 0.6891,
+     "odds": 1.36,
+     "p": 0.6782,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18430,8 +18430,8 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.53,
-     "p": 0.6149,
+     "odds": 1.5,
+     "p": 0.6294,
      "cond": {
       "k": "btts",
       "yes": true
@@ -18446,8 +18446,8 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.58,
-     "p": 0.5857,
+     "odds": 1.55,
+     "p": 0.6031,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -18462,8 +18462,8 @@
      "label": "Milton Keynes Dons ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Milton Keynes Dons",
-     "odds": 1.61,
-     "p": 0.5671,
+     "odds": 1.59,
+     "p": 0.5747,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23569,7 +23569,7 @@
      "label": "Victoire Stockport",
      "market": "Résultat du match (t. rég)",
      "sel": "Stockport",
-     "odds": 2.3,
+     "odds": 2.35,
      "p": 0.3921,
      "cond": {
       "k": "diff",
@@ -23587,7 +23587,7 @@
      "label": "Victoire Reading",
      "market": "Résultat du match (t. rég)",
      "sel": "Reading",
-     "odds": 2.62,
+     "odds": 2.67,
      "p": 0.3483,
      "cond": {
       "k": "diff",
@@ -23621,8 +23621,8 @@
      "label": "Victoire Wigan",
      "market": "Résultat du match (t. rég)",
      "sel": "Wigan",
-     "odds": 2.17,
-     "p": 0.4183,
+     "odds": 2.2,
+     "p": 0.419,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23639,8 +23639,8 @@
      "label": "Victoire Barnsley",
      "market": "Résultat du match (t. rég)",
      "sel": "Barnsley",
-     "odds": 2.83,
-     "p": 0.3214,
+     "odds": 2.88,
+     "p": 0.3227,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23664,7 +23664,7 @@
    "home": "Grimsby",
    "away": "Oldham",
    "lg": "eng.fa",
-   "why": "proba 50 %",
+   "why": "proba 51 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -23674,7 +23674,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Grimsby",
      "odds": 1.81,
-     "p": 0.5013,
+     "p": 0.5102,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23707,8 +23707,8 @@
      "label": "Victoire Port Vale",
      "market": "Résultat du match (t. rég)",
      "sel": "Port Vale",
-     "odds": 2.3,
-     "p": 0.3948,
+     "odds": 2.4,
+     "p": 0.3872,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23725,8 +23725,8 @@
      "label": "Victoire Leyton Orient",
      "market": "Résultat du match (t. rég)",
      "sel": "Leyton Orient",
-     "odds": 2.6,
-     "p": 0.3517,
+     "odds": 2.62,
+     "p": 0.3521,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23759,8 +23759,8 @@
      "label": "Victoire Mansfield",
      "market": "Résultat du match (t. rég)",
      "sel": "Mansfield",
-     "odds": 1.97,
-     "p": 0.4592,
+     "odds": 2.0,
+     "p": 0.4645,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23793,8 +23793,8 @@
      "label": "Victoire Stevenage",
      "market": "Résultat du match (t. rég)",
      "sel": "Stevenage",
-     "odds": 2.1,
-     "p": 0.4325,
+     "odds": 2.18,
+     "p": 0.4258,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23827,8 +23827,8 @@
      "label": "Victoire Chesterfield",
      "market": "Résultat du match (t. rég)",
      "sel": "Chesterfield",
-     "odds": 1.4,
-     "p": 0.6462,
+     "odds": 1.42,
+     "p": 0.6531,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23861,8 +23861,8 @@
      "label": "Victoire Shrewsbury",
      "market": "Résultat du match (t. rég)",
      "sel": "Shrewsbury",
-     "odds": 2.15,
-     "p": 0.4214,
+     "odds": 2.2,
+     "p": 0.4206,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23870,24 +23870,6 @@
       "max": null
      },
      "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Burton Albion",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Burton Albion",
-     "odds": 3.03,
-     "p": 0.3011,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -23904,7 +23886,7 @@
    "home": "Rochdale",
    "away": "Newport",
    "lg": "eng.fa",
-   "why": "proba 42 %",
+   "why": "proba 41 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -23913,8 +23895,8 @@
      "label": "Victoire Rochdale",
      "market": "Résultat du match (t. rég)",
      "sel": "Rochdale",
-     "odds": 2.17,
-     "p": 0.4202,
+     "odds": 2.25,
+     "p": 0.4118,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23931,8 +23913,8 @@
      "label": "Victoire Newport",
      "market": "Résultat du match (t. rég)",
      "sel": "Newport",
-     "odds": 2.9,
-     "p": 0.3123,
+     "odds": 2.87,
+     "p": 0.3223,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23956,7 +23938,7 @@
    "home": "York City",
    "away": "Carlisle",
    "lg": "eng.fa",
-   "why": "proba 50 %",
+   "why": "proba 51 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -23965,8 +23947,8 @@
      "label": "Victoire York City",
      "market": "Résultat du match (t. rég)",
      "sel": "York City",
-     "odds": 1.83,
-     "p": 0.4972,
+     "odds": 1.82,
+     "p": 0.5063,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23999,7 +23981,7 @@
      "label": "Victoire Bristol Rovers",
      "market": "Résultat du match (t. rég)",
      "sel": "Bristol Rovers",
-     "odds": 2.15,
+     "odds": 2.18,
      "p": 0.4238,
      "cond": {
       "k": "diff",
@@ -24017,7 +23999,7 @@
      "label": "Victoire Rotherham",
      "market": "Résultat du match (t. rég)",
      "sel": "Rotherham",
-     "odds": 2.98,
+     "odds": 3.05,
      "p": 0.3058,
      "cond": {
       "k": "diff",
@@ -25900,7 +25882,7 @@
    "home": "Dover",
    "away": "Leicester",
    "lg": "eng.fa",
-   "why": "proba 78 %",
+   "why": "proba 79 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -25909,8 +25891,8 @@
      "label": "Victoire Leicester",
      "market": "Résultat du match (t. rég)",
      "sel": "Leicester",
-     "odds": 1.16,
-     "p": 0.7816,
+     "odds": 1.18,
+     "p": 0.7852,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29292,7 +29274,7 @@
    "home": "Barrow",
    "away": "Kidderminster Harriers",
    "lg": "eng.fa",
-   "why": "proba 51 %",
+   "why": "proba 52 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -29301,8 +29283,8 @@
      "label": "Victoire Barrow",
      "market": "Résultat du match (t. rég)",
      "sel": "Barrow",
-     "odds": 1.76,
-     "p": 0.5148,
+     "odds": 1.79,
+     "p": 0.5196,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -30130,7 +30112,7 @@
    "home": "Salisbury",
    "away": "Blackpool",
    "lg": "eng.fa",
-   "why": "proba 57 %",
+   "why": "proba 56 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -30139,8 +30121,8 @@
      "label": "Victoire Blackpool",
      "market": "Résultat du match (t. rég)",
      "sel": "Blackpool",
-     "odds": 1.59,
-     "p": 0.5731,
+     "odds": 1.64,
+     "p": 0.5557,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -31058,7 +31040,7 @@
    "home": "Crewe",
    "away": "Plymouth Argyle",
    "lg": "eng.fa",
-   "why": "proba 52 %",
+   "why": "proba 50 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -31067,8 +31049,8 @@
      "label": "Victoire Plymouth Argyle",
      "market": "Résultat du match (t. rég)",
      "sel": "Plymouth Argyle",
-     "odds": 1.73,
-     "p": 0.5199,
+     "odds": 1.84,
+     "p": 0.497,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -31995,7 +31977,7 @@
    "home": "Plymouth Parkway",
    "away": "Barnet",
    "lg": "eng.fa",
-   "why": "proba 67 %",
+   "why": "proba 68 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -32004,8 +31986,8 @@
      "label": "Victoire Barnet",
      "market": "Résultat du match (t. rég)",
      "sel": "Barnet",
-     "odds": 1.35,
-     "p": 0.6709,
+     "odds": 1.34,
+     "p": 0.6779,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33150,7 +33132,7 @@
    "home": "Guiseley",
    "away": "Notts County",
    "lg": "eng.fa",
-   "why": "proba 65 %",
+   "why": "proba 66 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -33159,8 +33141,8 @@
      "label": "Victoire Notts County",
      "market": "Résultat du match (t. rég)",
      "sel": "Notts County",
-     "odds": 1.39,
-     "p": 0.6516,
+     "odds": 1.37,
+     "p": 0.6634,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35015,20 +34997,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -35039,14 +35021,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -38284,10 +38266,10 @@
   "events_upcoming": 286,
   "analysed": 284,
   "with_stats": 244,
-  "stats_calls": 83,
+  "stats_calls": 86,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T09:58:34.254Z",
+  "last_odds": "2026-12-04T10:01:22.721Z",
   "skipped": []
  },
  "log": [
