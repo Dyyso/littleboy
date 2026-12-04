@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:57:18.009891+00:00",
+ "generated": "2026-12-04T20:03:51.914309+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -167,7 +167,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T18:57:18.009891+00:00",
+   "created": "2026-12-04T20:03:51.914309+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -2134,7 +2134,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T18:57:18.009891+00:00",
+   "created": "2026-12-04T20:03:51.914309+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3994,7 +3994,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T18:57:18.009891+00:00",
+   "created": "2026-12-04T20:03:51.914309+00:00",
    "name": "Safe"
   },
   {
@@ -6031,7 +6031,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T18:57:18.009891+00:00",
+   "created": "2026-12-04T20:03:51.914309+00:00",
    "name": "Hard"
   },
   {
@@ -6197,8 +6197,8 @@
      },
      "kind": "small_cap",
      "why": "Ittihad Tanger 8e vs Hassania Agadir 9e · forme 6/15 vs 6/15 · proba 94 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "mar.1",
      "warned": true
     },
@@ -6290,7 +6290,8 @@
       "id": "401875522",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 46'"
     },
     {
      "event_id": "bc-1288754565234688",
@@ -6320,7 +6321,8 @@
       "id": "401876679",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 48'"
     },
     {
      "event_id": "bc-1288754696302592",
@@ -6350,7 +6352,8 @@
       "id": "401876681",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "3-2 · 47'"
     },
     {
      "event_id": "bc-1288754712018944",
@@ -6380,7 +6383,8 @@
       "id": "401876682",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "1-1 · 46'"
     },
     {
      "event_id": "bc-1288062687531008",
@@ -6410,7 +6414,8 @@
       "id": "401874984",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 20'"
     },
     {
      "event_id": "bc-1293215187632128",
@@ -6795,8 +6800,8 @@
      },
      "kind": "player",
      "why": "Viking FK 2e vs Molde 5e · forme 9/15 vs 4/15 · Molde : 2 défaites de suite · écart moyen en défaite 1.14 · 3 confrontations · proba 59 % · cote sous-estimée (Betclic 51 %) · Kristian Lonebu : 11 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 8)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 1 tirs (0 cadrés)",
      "surprise": true,
      "lg": "nor.1",
      "espn": {
@@ -6870,7 +6875,8 @@
       "id": "401876681",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "3-2 · 47'"
     },
     {
      "event_id": "bc-1288177174216704",
@@ -7095,7 +7101,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1292554768244736",
@@ -7151,8 +7158,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Al-Qadisiyah 2e vs Al-Nassr 3e · forme 12/15 vs 12/15 · écart moyen en défaite 1.2 · 2 confrontations · proba 78 % · historique compatible : Al Qadsiah 14/15, Al Nassr 9/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Al-Qadisiyah ne perd pas ou perd de 2 buts ou moins",
      "lg": "ksa.1",
@@ -7161,8 +7168,7 @@
       "id": "401900441",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-0 · 70'"
+     }
     },
     {
      "event_id": "bc-1292593495310336",
@@ -7183,8 +7189,8 @@
      },
      "kind": "other",
      "why": "Viking FK 2e vs Molde 5e · forme 9/15 vs 4/15 · Molde : 2 défaites de suite · écart moyen en défaite 1.14 · 3 confrontations · proba 83 % · cote sous-estimée (Betclic 76 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-5",
      "evo": "modifié",
      "prev": "Viking FK ne perd pas ou perd de 2 buts ou moins",
      "lg": "nor.1",
@@ -7193,8 +7199,7 @@
       "id": "401843502",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "2-2 · HT"
+     }
     },
     {
      "event_id": "bc-1288177174216704",
@@ -7225,7 +7230,8 @@
       "id": "401875522",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 46'"
     },
     {
      "event_id": "bc-1288754014728192",
@@ -7257,7 +7263,8 @@
       "id": "401876676",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 47'"
     },
     {
      "event_id": "bc-1288754565234688",
@@ -7290,7 +7297,8 @@
       "id": "401876679",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 48'"
     },
     {
      "event_id": "bc-1288754696302592",
@@ -7323,7 +7331,8 @@
       "id": "401876681",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "3-2 · 47'"
     },
     {
      "event_id": "bc-1288754712018944",
@@ -7354,7 +7363,8 @@
       "id": "401876682",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "1-1 · 46'"
     },
     {
      "event_id": "bc-1288177402806272",
@@ -7387,7 +7397,8 @@
       "id": "401884718",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "1-0 · 36'"
     },
     {
      "event_id": "bc-1278863647707136",
@@ -7419,7 +7430,8 @@
       "id": "401933793",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 35'"
     },
     {
      "event_id": "bc-1288062687531008",
@@ -7452,7 +7464,8 @@
       "id": "401874984",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 20'"
     },
     {
      "event_id": "bc-1287941176451072",
@@ -7484,7 +7497,8 @@
       "id": "401876378",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 20'"
     },
     {
      "event_id": "bc-1276449201864704",
@@ -7515,7 +7529,8 @@
       "id": "401933818",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 20'"
     },
     {
      "event_id": "bc-1288132496494592",
@@ -7548,7 +7563,8 @@
       "id": "401882786",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1292672213995520",
@@ -7579,7 +7595,8 @@
       "id": "401880116",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1292693727641600",
@@ -7800,7 +7817,8 @@
      "why": "Setif 11e vs JS El Biar 8e · forme 6/15 vs 8/15 · proba 89 %",
      "result": null,
      "score": "",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1292554768244736",
@@ -7854,16 +7872,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Al-Qadisiyah 2e vs Al-Nassr 3e · forme 12/15 vs 12/15 · écart moyen en défaite 1.2 · 2 confrontations · proba 90 % · historique compatible : Al Qadsiah 15/15, Al Nassr 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900441",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-0 · 70'"
+     }
     },
     {
      "event_id": "bc-1292593495310336",
@@ -7886,16 +7903,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Viking FK 2e vs Molde 5e · forme 9/15 vs 4/15 · Molde : 2 défaites de suite · écart moyen en défaite 1.14 · 3 confrontations · proba 92 % · historique compatible : Viking FK 15/15, Molde 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-5",
      "lg": "nor.1",
      "espn": {
       "lg": "nor.1",
       "id": "401843502",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "2-2 · HT"
+     }
     },
     {
      "event_id": "bc-1288177174216704",
@@ -7926,7 +7942,8 @@
       "id": "401875522",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 46'"
     },
     {
      "event_id": "bc-1288754014728192",
@@ -7957,7 +7974,8 @@
       "id": "401876676",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 47'"
     },
     {
      "event_id": "bc-1288754565234688",
@@ -7988,7 +8006,8 @@
       "id": "401876679",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 48'"
     },
     {
      "event_id": "bc-1288754696302592",
@@ -8019,7 +8038,8 @@
       "id": "401876681",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "3-2 · 47'"
     },
     {
      "event_id": "bc-1288754712018944",
@@ -8050,7 +8070,8 @@
       "id": "401876682",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "1-1 · 46'"
     },
     {
      "event_id": "bc-1288177402806272",
@@ -8081,7 +8102,8 @@
       "id": "401884718",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "1-0 · 36'"
     },
     {
      "event_id": "bc-1278863647707136",
@@ -8112,7 +8134,8 @@
       "id": "401933793",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 35'"
     },
     {
      "event_id": "bc-1288062687531008",
@@ -8143,7 +8166,8 @@
       "id": "401874984",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 20'"
     },
     {
      "event_id": "bc-1287941176451072",
@@ -8174,7 +8198,8 @@
       "id": "401876378",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 20'"
     },
     {
      "event_id": "bc-1276449201864704",
@@ -8205,7 +8230,8 @@
       "id": "401933818",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 20'"
     },
     {
      "event_id": "bc-1288132496494592",
@@ -8236,7 +8262,8 @@
       "id": "401882786",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1292672213995520",
@@ -8267,7 +8294,8 @@
       "id": "401880116",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1292693727641600",
@@ -8487,7 +8515,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "JS El Biar ne perd pas ou perd de 2 buts ou moins",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1292554768244736",
@@ -8540,8 +8569,8 @@
      },
      "kind": "other",
      "why": "Al-Qadisiyah 2e vs Al-Nassr 3e · forme 12/15 vs 12/15 · écart moyen en défaite 1.2 · 2 confrontations · proba 69 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Al-Qadisiyah ne perd pas ou perd de 1 but ou moins",
      "lg": "ksa.1",
@@ -8550,8 +8579,7 @@
       "id": "401900441",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "1-0 · 70'"
+     }
     },
     {
      "event_id": "bc-1292593495310336",
@@ -8572,8 +8600,8 @@
      },
      "kind": "other",
      "why": "Viking FK 2e vs Molde 5e · forme 9/15 vs 4/15 · Molde : 2 défaites de suite · écart moyen en défaite 1.14 · 3 confrontations · proba 83 % · cote sous-estimée (Betclic 76 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-5",
      "evo": "repris",
      "lg": "nor.1",
      "espn": {
@@ -8581,8 +8609,7 @@
       "id": "401843502",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "2-2 · HT"
+     }
     },
     {
      "event_id": "bc-1288177174216704",
@@ -8612,7 +8639,8 @@
       "id": "401875522",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 46'"
     },
     {
      "event_id": "bc-1288754014728192",
@@ -8645,7 +8673,8 @@
       "id": "401876676",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 47'"
     },
     {
      "event_id": "bc-1288754565234688",
@@ -8712,7 +8741,8 @@
       "id": "401876681",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "3-2 · 47'"
     },
     {
      "event_id": "bc-1288754712018944",
@@ -8742,7 +8772,8 @@
       "id": "401876682",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "1-1 · 46'"
     },
     {
      "event_id": "bc-1288177402806272",
@@ -8774,7 +8805,8 @@
       "id": "401884718",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "1-0 · 36'"
     },
     {
      "event_id": "bc-1278863647707136",
@@ -8805,7 +8837,8 @@
       "id": "401933793",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 35'"
     },
     {
      "event_id": "bc-1288062687531008",
@@ -8837,7 +8870,8 @@
       "id": "401874984",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 20'"
     },
     {
      "event_id": "bc-1287941176451072",
@@ -8869,7 +8903,8 @@
       "id": "401876378",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 20'"
     },
     {
      "event_id": "bc-1276449201864704",
@@ -8900,7 +8935,8 @@
       "id": "401933818",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-1 · 20'"
     },
     {
      "event_id": "bc-1288132496494592",
@@ -8933,7 +8969,8 @@
       "id": "401882786",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1292672213995520",
@@ -8963,7 +9000,8 @@
       "id": "401880116",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1292693727641600",
@@ -12375,8 +12413,8 @@
      },
      "kind": "small_cap",
      "why": "Ittihad Tanger 8e vs Hassania Agadir 9e · forme 6/15 vs 6/15 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Hassania Agadir ne perd pas ou perd de 2 buts ou moins",
      "lg": "mar.1",
@@ -12617,8 +12655,8 @@
      },
      "kind": "small_cap",
      "why": "Ittihad Tanger 8e vs Hassania Agadir 9e · forme 6/15 vs 6/15 · proba 94 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "mar.1",
      "warned": true
     },
@@ -12657,7 +12695,7 @@
    "p": 0.4756,
    "id": "2026-11-30-safe",
    "date": "2026-11-30",
-   "status": "pending",
+   "status": "won",
    "created": "2026-11-30T12:39:34.404078+00:00",
    "name": "Safe"
   },
@@ -12909,8 +12947,8 @@
      },
      "kind": "small_cap",
      "why": "Ittihad Tanger 8e vs Hassania Agadir 9e · forme 6/15 vs 6/15 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "repris",
      "lg": "mar.1",
      "warned": true
@@ -44115,22 +44153,22 @@
  ],
  "stats": {
   "safe": {
-   "played": 3,
-   "won": 1,
-   "rate": 33,
-   "legs": 45,
-   "legs_won": 41,
+   "played": 4,
+   "won": 2,
+   "rate": 50,
+   "legs": 47,
+   "legs_won": 43,
    "legs_rate": 91,
-   "roi": -49,
-   "pending": 4
+   "roi": -25,
+   "pending": 3
   },
   "semi": {
    "played": 4,
    "won": 0,
    "rate": 0,
-   "legs": 47,
-   "legs_won": 37,
-   "legs_rate": 79,
+   "legs": 49,
+   "legs_won": 39,
+   "legs_rate": 80,
    "roi": -100,
    "pending": 3
   },
@@ -44138,9 +44176,9 @@
    "played": 6,
    "won": 0,
    "rate": 0,
-   "legs": 47,
-   "legs_won": 29,
-   "legs_rate": 62,
+   "legs": 49,
+   "legs_won": 30,
+   "legs_rate": 61,
    "roi": -100,
    "pending": 1
   },
@@ -44155,20 +44193,20 @@
    "pending": 2
   },
   "shot": {
-   "played": 9,
+   "played": 10,
    "won": 5,
-   "rate": 56,
-   "pending": 9
+   "rate": 50,
+   "pending": 8
   }
  },
  "diag": {
   "events_received": 431,
-  "events_upcoming": 288,
-  "analysed": 286,
-  "with_stats": 247,
-  "stats_calls": 89,
+  "events_upcoming": 274,
+  "analysed": 272,
+  "with_stats": 236,
+  "stats_calls": 322,
   "stats_errors": 62,
-  "settled": 4,
+  "settled": 7,
   "last_odds": "2026-12-04T11:31:41.648Z",
   "skipped": []
  },
