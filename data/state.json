@@ -8874,7 +8874,7 @@
     {
      "event_id": "bc-1293391229898752",
      "sport": "football",
-     "competition": "Angl. Championship",
+     "competition": "Angl. Championship • J19",
      "start": "2026-12-05T15:00:00.000Z",
      "home": "Cardiff",
      "away": "Lincoln",
@@ -8898,6 +8898,37 @@
      "espn": {
       "lg": "eng.2",
       "id": "401880121",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293398610833408",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Portsmouth",
+     "away": "West Bromwich Albion",
+     "label": "West Bromwich Albion ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "West Bromwich Albion ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.9245,
+     "p_market": 0.8756,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "West Bromwich Albion 3e vs Portsmouth 13e · forme 11/15 vs 7/15 · Portsmouth : 1 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : West Bromwich Albion 15/15, Portsmouth 13/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880117",
       "swap": false,
       "day": "20261205"
      }
@@ -9523,12 +9554,12 @@
      }
     }
    ],
-   "odds": 47.63,
-   "p": 0.0044,
+   "odds": 50.96,
+   "p": 0.0041,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:33:10.301798+00:00"
+   "created": "2026-12-04T10:36:12.401034+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -10581,7 +10612,7 @@
     {
      "event_id": "bc-1293391229898752",
      "sport": "football",
-     "competition": "Angl. Championship",
+     "competition": "Angl. Championship • J19",
      "start": "2026-12-05T15:00:00.000Z",
      "home": "Cardiff",
      "away": "Lincoln",
@@ -10610,6 +10641,38 @@
      "espn": {
       "lg": "eng.2",
       "id": "401880121",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293398610833408",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Portsmouth",
+     "away": "West Bromwich Albion",
+     "label": "West Bromwich Albion ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "West Bromwich Albion ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.9245,
+     "p_market": 0.8756,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "West Bromwich Albion 3e vs Portsmouth 13e · forme 11/15 vs 7/15 · Portsmouth : 1 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : West Bromwich Albion 15/15, Portsmouth 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880117",
       "swap": false,
       "day": "20261205"
      }
@@ -11296,13 +11359,13 @@
      }
     }
    ],
-   "odds": 10555.27,
+   "odds": 11294.14,
    "p": 0.0,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:33:10.301798+00:00"
+   "created": "2026-12-04T10:36:12.401034+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -12375,7 +12438,7 @@
     {
      "event_id": "bc-1293391229898752",
      "sport": "football",
-     "competition": "Angl. Championship",
+     "competition": "Angl. Championship • J19",
      "start": "2026-12-05T15:00:00.000Z",
      "home": "Cardiff",
      "away": "Lincoln",
@@ -12403,6 +12466,39 @@
      "espn": {
       "lg": "eng.2",
       "id": "401880121",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293398610833408",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Portsmouth",
+     "away": "West Bromwich Albion",
+     "label": "West Bromwich Albion ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou West Bromwich Albion",
+     "odds": 1.31,
+     "p": 0.7403,
+     "p_market": 0.7002,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "West Bromwich Albion 3e vs Portsmouth 13e · forme 11/15 vs 7/15 · Portsmouth : 1 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations · proba 74 % · cote sous-estimée (Betclic 70 %) · historique compatible : West Bromwich Albion 13/15, Portsmouth 9/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "West Bromwich Albion ne perd pas ou perd de 1 but ou moins",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880117",
       "swap": false,
       "day": "20261205"
      }
@@ -13142,13 +13238,13 @@
      }
     }
    ],
-   "odds": 1052087674.43,
+   "odds": 1378234853.5,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:33:10.301798+00:00"
+   "created": "2026-12-04T10:36:12.401034+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -13316,7 +13412,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:33:10.301798+00:00",
+   "created": "2026-12-04T10:36:12.401034+00:00",
    "single": true
   }
  },
@@ -13382,7 +13478,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T10:33:10.301798+00:00",
+ "last_run": "2026-12-04T10:36:12.401034+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -31339,13 +31435,13 @@
   "bc-1293391229898752": {
    "id": "bc-1293391229898752",
    "sport": "football",
-   "competition": "Angl. Championship",
+   "competition": "Angl. Championship • J19",
    "start": "2026-12-05T15:00:00.000Z",
    "home": "Cardiff",
    "away": "Lincoln",
    "lg": "eng.2",
    "why": "Cardiff 19e vs Lincoln 21e · forme 4/15 vs 1/15 · écart moyen en défaite 2.2",
-   "n_markets": 22,
+   "n_markets": 85,
    "safe": {
     "label": "Lincoln ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -31383,40 +31479,6 @@
      "kind": "small_cap",
      "cats": [
       "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.09,
-     "p": 0.8854,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Cardiff ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Cardiff ne perd pas ou perd de 1 but exactement",
-     "odds": 1.04,
-     "p": 0.8625,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
       "semi",
       "hard"
      ]
@@ -31516,55 +31578,219 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "Y. Salech ou J. Moylan marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "Y. Salech / J. Moylan",
+     "odds": 1.38,
+     "p": 0.7462,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Y. Salech",
+       "J. Moylan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Lincoln ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lincoln ne perd pas ou perd de 1 but exactement",
+     "odds": 1.35,
+     "p": 0.7449,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   },
   "bc-1293398610833408": {
    "id": "bc-1293398610833408",
    "sport": "football",
-   "competition": "Angl. Championship",
+   "competition": "Angl. Championship • J19",
    "start": "2026-12-05T15:00:00.000Z",
    "home": "Portsmouth",
    "away": "West Bromwich Albion",
    "lg": "eng.2",
    "why": "West Bromwich Albion 3e vs Portsmouth 13e · forme 11/15 vs 7/15 · Portsmouth : 1 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 85,
+   "safe": {
+    "label": "West Bromwich Albion ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "West Bromwich Albion ne perd pas ou perd de 1 but exactement",
+    "odds": 1.07,
+    "p": 0.9245,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire West Bromwich Albion",
-     "market": "Résultat du match (t. rég)",
-     "sel": "West Bromwich Albion",
-     "odds": 2.23,
-     "p": 0.4231,
+     "label": "West Bromwich Albion ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "West Bromwich Albion ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.9245,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.8972,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.25,
-     "p": 0.3169,
+     "label": "West Bromwich Albion ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou West Bromwich Albion",
+     "odds": 1.31,
+     "p": 0.7403,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.32,
+     "p": 0.6971,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Johnston ou J. Morgan buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Johnston / J. Morgan",
+     "odds": 1.58,
+     "p": 0.586,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Johnston",
+       "J. Morgan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Portsmouth ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Portsmouth ou Nul",
+     "odds": 1.54,
+     "p": 0.5771,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
      },
      "kind": "small_bet",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.67,
+     "p": 0.5737,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Morgan ou A. Heggebo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Morgan / A. Heggebo",
+     "odds": 1.51,
+     "p": 0.5537,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Morgan",
+       "A. Heggebo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -36000,20 +36226,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -36024,14 +36250,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
