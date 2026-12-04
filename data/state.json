@@ -7886,6 +7886,37 @@
      }
     },
     {
+     "event_id": "bc-1293999981756416",
+     "sport": "football",
+     "competition": "Japon J-League",
+     "start": "2026-12-05T05:00:00.000Z",
+     "home": "Tokyo Verdy",
+     "away": "Kyoto",
+     "label": "Kyoto ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kyoto ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8747,
+     "p_market": 0.859,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Kyoto 11e vs Tokyo Verdy 18e · forme 13/15 vs 7/15 · Tokyo Verdy : 2 défaites de suite · écart moyen en défaite 2.6 · 2 confrontations · proba 87 % · historique compatible : Kyoto Sanga 12/15, Tokyo Verdy 1969 14/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877513",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1297344034246656",
      "sport": "football",
      "competition": "Corée du Sud K-League • Finale",
@@ -9554,12 +9585,12 @@
      }
     }
    ],
-   "odds": 55.46,
-   "p": 0.0043,
+   "odds": 59.89,
+   "p": 0.0037,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:59:48.989520+00:00"
+   "created": "2026-12-04T11:02:51.885101+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -9591,6 +9622,38 @@
      "espn": {
       "lg": "jpn.1",
       "id": "401877509",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293999981756416",
+     "sport": "football",
+     "competition": "Japon J-League",
+     "start": "2026-12-05T05:00:00.000Z",
+     "home": "Tokyo Verdy",
+     "away": "Kyoto",
+     "label": "Kyoto ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kyoto ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8747,
+     "p_market": 0.859,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Kyoto 11e vs Tokyo Verdy 18e · forme 13/15 vs 7/15 · Tokyo Verdy : 2 défaites de suite · écart moyen en défaite 2.6 · 2 confrontations · proba 87 % · historique compatible : Kyoto Sanga 12/15, Tokyo Verdy 1969 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877513",
       "swap": false,
       "day": "20261205"
      }
@@ -11359,13 +11422,13 @@
      }
     }
    ],
-   "odds": 11015.66,
+   "odds": 11896.91,
    "p": 0.0,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:59:48.989520+00:00"
+   "created": "2026-12-04T11:02:51.885101+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -11397,6 +11460,39 @@
      "espn": {
       "lg": "jpn.1",
       "id": "401877509",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293999981756416",
+     "sport": "football",
+     "competition": "Japon J-League",
+     "start": "2026-12-05T05:00:00.000Z",
+     "home": "Tokyo Verdy",
+     "away": "Kyoto",
+     "label": "Kyoto ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Kyoto",
+     "odds": 1.37,
+     "p": 0.7322,
+     "p_market": 0.668,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Kyoto 11e vs Tokyo Verdy 18e · forme 13/15 vs 7/15 · Tokyo Verdy : 2 défaites de suite · écart moyen en défaite 2.6 · 2 confrontations · proba 73 % · cote sous-estimée (Betclic 67 %) · historique compatible : Kyoto Sanga 10/15, Tokyo Verdy 1969 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Kyoto ne perd pas ou perd de 1 but ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877513",
       "swap": false,
       "day": "20261205"
      }
@@ -13238,13 +13334,13 @@
      }
     }
    ],
-   "odds": 1414546536.09,
+   "odds": 1937928754.44,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:59:48.989520+00:00"
+   "created": "2026-12-04T11:02:51.885101+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -13412,7 +13508,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:59:48.989520+00:00",
+   "created": "2026-12-04T11:02:51.885101+00:00",
    "single": true
   }
  },
@@ -13478,7 +13574,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T10:59:48.989520+00:00",
+ "last_run": "2026-12-04T11:02:51.885101+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -34289,23 +34385,162 @@
    "away": "Kyoto",
    "lg": "jpn.1",
    "why": "Kyoto 11e vs Tokyo Verdy 18e · forme 13/15 vs 7/15 · Tokyo Verdy : 2 défaites de suite · écart moyen en défaite 2.6 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 23,
+   "safe": {
+    "label": "Kyoto ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Kyoto ne perd pas ou perd de 1 but exactement",
+    "odds": 1.08,
+    "p": 0.8747,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Kyoto",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kyoto",
-     "odds": 2.43,
-     "p": 0.4416,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.06,
+     "p": 0.9129,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tokyo Verdy ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tokyo Verdy ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9006,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.04,
+     "p": 0.8791,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Kyoto ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kyoto ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8747,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.16,
+     "p": 0.7402,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.33,
+     "p": 0.7356,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Kyoto ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Kyoto",
+     "odds": 1.37,
+     "p": 0.7322,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tokyo Verdy ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tokyo Verdy ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.7209,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
