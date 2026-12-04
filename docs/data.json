@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:46:42.454026+00:00",
+ "generated": "2026-12-04T08:16:50.712677+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -59,7 +59,13 @@
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "fra.2"
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876674",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1293056405966848",
@@ -127,7 +133,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T06:46:42.454026+00:00",
+   "created": "2026-12-04T08:16:50.712677+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -377,7 +383,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875527",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288070699704320",
@@ -402,7 +414,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Lecce ne perd pas ou perd de 3 buts ou moins",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874788",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288754122735616",
@@ -429,7 +447,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Nancy ne perd pas ou perd de 2 buts ou moins",
-     "lg": "fra.2"
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876674",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187784761350",
@@ -456,7 +480,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Zwolle ne perd pas ou perd de 2 buts ou moins",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875526",
+      "swap": false,
+      "day": "20261205"
+     }
     }
    ],
    "odds": 10.71,
@@ -465,7 +495,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T06:46:42.454026+00:00",
+   "created": "2026-12-04T08:16:50.712677+00:00",
    "name": "Semi-safe"
   },
   {
@@ -680,7 +710,13 @@
      "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 91 % · historique compatible : PSV Eindhoven 15/15, AZ Alkmaar 12/15",
      "result": null,
      "score": "",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875527",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288070699704320",
@@ -705,7 +741,13 @@
      "why": "Naples 8e vs Lecce 15e · forme 8/15 vs 1/15 · Lecce : 2 défaites de suite · écart moyen en défaite 2.08 · 2 confrontations · proba 90 % · historique compatible : Lecce 13/15, Napoli 15/15",
      "result": null,
      "score": "",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874788",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288754122735616",
@@ -730,7 +772,13 @@
      "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 91 % · cote sous-estimée (Betclic 86 %) · historique compatible : AS Nancy Lorraine 13/13, Saint-Étienne 11/13",
      "result": null,
      "score": "",
-     "lg": "fra.2"
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876674",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187784761350",
@@ -755,7 +803,13 @@
      "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 91 % · historique compatible : PEC Zwolle 13/15, Fortuna Sittard 15/15",
      "result": null,
      "score": "",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875526",
+      "swap": false,
+      "day": "20261205"
+     }
     }
    ],
    "odds": 1.62,
@@ -763,7 +817,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T06:46:42.454026+00:00",
+   "created": "2026-12-04T08:16:50.712677+00:00",
    "name": "Safe"
   },
   {
@@ -1045,7 +1099,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Plus de 2.5 buts",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875527",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288070699704320",
@@ -1070,7 +1130,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874788",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288754122735616",
@@ -1096,7 +1162,13 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "fra.2"
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876674",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187784761350",
@@ -1121,7 +1193,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Zwolle ne perd pas ou perd de 1 but ou moins",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875526",
+      "swap": false,
+      "day": "20261205"
+     }
     }
    ],
    "odds": 110.47,
@@ -1130,7 +1208,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T06:46:42.454026+00:00",
+   "created": "2026-12-04T08:16:50.712677+00:00",
    "name": "Hard"
   },
   {
@@ -1653,7 +1731,13 @@
      "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 91 % · historique compatible : PSV Eindhoven 15/15, AZ Alkmaar 12/15",
      "result": null,
      "score": "",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875527",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288070699704320",
@@ -1677,7 +1761,13 @@
      "why": "Naples 8e vs Lecce 14e · forme 8/15 vs 1/15 · Lecce : 1 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 90 % · historique compatible : Lecce 13/15, Napoli 15/15",
      "result": null,
      "score": "",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874788",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288754122735616",
@@ -1701,7 +1791,13 @@
      "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 91 % · cote sous-estimée (Betclic 87 %) · historique compatible : AS Nancy Lorraine 13/13, Saint-Étienne 11/13",
      "result": null,
      "score": "",
-     "lg": "fra.2"
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876674",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187784761350",
@@ -1725,7 +1821,13 @@
      "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 91 % · historique compatible : PEC Zwolle 13/15, Fortuna Sittard 15/15",
      "result": null,
      "score": "",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875526",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288071345639424",
@@ -1981,7 +2083,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T06:46:42.454026+00:00",
+   "created": "2026-12-04T08:16:50.712677+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -2691,7 +2793,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T06:46:42.454026+00:00",
+   "created": "2026-12-04T08:16:50.712677+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3373,7 +3475,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T06:46:42.454026+00:00",
+   "created": "2026-12-04T08:16:50.712677+00:00",
    "name": "Safe"
   },
   {
@@ -4067,7 +4169,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T06:46:42.454026+00:00",
+   "created": "2026-12-04T08:16:50.712677+00:00",
    "name": "Hard"
   },
   {
@@ -27144,20 +27246,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -27168,14 +27270,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -29551,7 +29653,7 @@
   "events_upcoming": 271,
   "analysed": 269,
   "with_stats": 227,
-  "stats_calls": 223,
+  "stats_calls": 105,
   "stats_errors": 83,
   "settled": 0,
   "last_odds": "2026-12-03T10:32:34.181Z",
