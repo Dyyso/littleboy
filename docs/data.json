@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:13:45.795695+00:00",
+ "generated": "2026-12-04T10:23:51.206251+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -169,7 +169,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:13:45.795695+00:00",
+   "created": "2026-12-04T10:23:51.206251+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -324,6 +324,38 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879213",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293291823849472",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Middlesbrough",
+     "away": "Derby",
+     "label": "Derby ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Derby ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.13,
+     "p": 0.8909,
+     "p_market": 0.8341,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Middlesbrough 1e vs Derby 24e · forme 7/15 vs 4/15 · écart moyen en défaite 2.27 · 2 confrontations · proba 89 % · cote sous-estimée (Betclic 83 %) · historique compatible : Derby County 14/15, Middlesbrough 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880119",
       "swap": false,
       "day": "20261205"
      }
@@ -1712,13 +1744,13 @@
      }
     }
    ],
-   "odds": 3795.41,
+   "odds": 4288.81,
    "p": 0.0001,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:13:45.795695+00:00",
+   "created": "2026-12-04T10:23:51.206251+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1869,6 +1901,37 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879213",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293291823849472",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Middlesbrough",
+     "away": "Derby",
+     "label": "Derby ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Derby ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.13,
+     "p": 0.8909,
+     "p_market": 0.8341,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Middlesbrough 1e vs Derby 24e · forme 7/15 vs 4/15 · écart moyen en défaite 2.27 · 2 confrontations · proba 89 % · cote sous-estimée (Betclic 83 %) · historique compatible : Derby County 14/15, Middlesbrough 14/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880119",
       "swap": false,
       "day": "20261205"
      }
@@ -3176,12 +3239,12 @@
      }
     }
    ],
-   "odds": 22.76,
-   "p": 0.0102,
+   "odds": 25.72,
+   "p": 0.0091,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:13:45.795695+00:00",
+   "created": "2026-12-04T10:23:51.206251+00:00",
    "name": "Safe"
   },
   {
@@ -3337,6 +3400,40 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879213",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293291823849472",
+     "sport": "football",
+     "competition": "Angl. Championship • J19",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Middlesbrough",
+     "away": "Derby",
+     "label": "Will Lankshear marque (ou son remplaçant)",
+     "market": "Buteur ou son remplaçant (t. rég)",
+     "sel": "Will Lankshear",
+     "odds": 1.58,
+     "p": 0.6804,
+     "p_market": 0.586,
+     "cond": {
+      "k": "player",
+      "stat": "goals",
+      "player": "Will Lankshear",
+      "min": 1,
+      "sub": true
+     },
+     "kind": "player",
+     "why": "Middlesbrough 1e vs Derby 24e · forme 7/15 vs 4/15 · écart moyen en défaite 2.27 · 2 confrontations · proba 68 % · cote sous-estimée (Betclic 59 %) · Will Lankshear : 8 but(s) sur 8 matchs joués (5 derniers : 5)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Derby ne perd pas ou perd de 3 buts ou moins",
+     "lg": "eng.2",
+     "espn": {
+      "lg": "eng.2",
+      "id": "401880119",
       "swap": false,
       "day": "20261205"
      }
@@ -4788,13 +4885,13 @@
      }
     }
    ],
-   "odds": 79617025.84,
+   "odds": 125794900.83,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:13:45.795695+00:00",
+   "created": "2026-12-04T10:23:51.206251+00:00",
    "name": "Hard"
   },
   {
@@ -5708,7 +5805,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 37'"
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -6418,7 +6515,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 37'"
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -7101,7 +7198,7 @@
       "swap": false,
       "day": "20261204"
      },
-     "live": "0-0 · 37'"
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -19446,13 +19543,13 @@
    "away": "West Ham",
    "lg": "eng.2",
    "why": "West Ham 10e vs Sheffield United 11e · forme 5/15 vs 8/15 · écart moyen en défaite 1.17",
-   "n_markets": 85,
+   "n_markets": 86,
    "safe": {
     "label": "West Ham ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "West Ham ne perd pas ou perd de 1 but exactement",
     "odds": 1.08,
-    "p": 0.8752,
+    "p": 0.8738,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -19473,8 +19570,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.939,
+     "odds": 1.04,
+     "p": 0.9382,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -19490,7 +19587,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "West Ham ne perd pas ou perd de 1 but exactement",
      "odds": 1.08,
-     "p": 0.8752,
+     "p": 0.8738,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19508,8 +19605,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.24,
-     "p": 0.8052,
+     "odds": 1.25,
+     "p": 0.8032,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -19524,8 +19621,8 @@
      "label": "West Ham ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou West Ham",
-     "odds": 1.31,
-     "p": 0.637,
+     "odds": 1.34,
+     "p": 0.6347,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19539,27 +19636,11 @@
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.66,
-     "p": 0.6069,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Sheffield United ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Sheffield United ou Nul",
-     "odds": 1.55,
-     "p": 0.6052,
+     "odds": 1.5,
+     "p": 0.6079,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -19573,17 +19654,33 @@
      ]
     },
     {
-     "label": "T. Campbell ou J. Ajala buteur ou passeur décisif (au moins un)",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.67,
+     "p": 0.6058,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "P. Bamford ou V. 'Taty' Castellanos buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Campbell / J. Ajala",
-     "odds": 1.54,
-     "p": 0.6013,
+     "sel": "P. Bamford / V. 'Taty' Castellanos",
+     "odds": 1.56,
+     "p": 0.5963,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "T. Campbell",
-       "J. Ajala"
+       "P. Bamford",
+       "V. 'Taty' Castellanos"
       ],
       "min": 1
      },
@@ -19593,17 +19690,17 @@
      ]
     },
     {
-     "label": "P. Bamford ou V. 'Taty' Castellanos buteur ou passeur décisif (au moins un)",
+     "label": "V. 'Taty' Castellanos ou J. Ajala buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "P. Bamford / V. 'Taty' Castellanos",
-     "odds": 1.55,
-     "p": 0.5986,
+     "sel": "V. 'Taty' Castellanos / J. Ajala",
+     "odds": 1.57,
+     "p": 0.5898,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "P. Bamford",
-       "V. 'Taty' Castellanos"
+       "V. 'Taty' Castellanos",
+       "J. Ajala"
       ],
       "min": 1
      },
@@ -21127,83 +21224,366 @@
   {
    "id": "bc-1293291823849472",
    "sport": "football",
-   "competition": "Angl. Championship",
+   "competition": "Angl. Championship • J19",
    "start": "2026-12-05T12:30:00.000Z",
    "home": "Middlesbrough",
    "away": "Derby",
    "lg": "eng.2",
    "why": "Middlesbrough 1e vs Derby 24e · forme 7/15 vs 4/15 · écart moyen en défaite 2.27 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 85,
+   "safe": {
+    "label": "Derby ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Derby ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.13,
+    "p": 0.8909,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Middlesbrough",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Middlesbrough",
-     "odds": 1.23,
-     "p": 0.6389,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1293292503326720",
-   "sport": "football",
-   "competition": "Angl. Championship",
-   "start": "2026-12-05T12:30:00.000Z",
-   "home": "Watford",
-   "away": "Millwall",
-   "lg": "eng.2",
-   "why": "Millwall 18e vs Watford 20e · forme 0/15 vs 5/15 · écart moyen en défaite 1.91 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Millwall",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Millwall",
-     "odds": 2.28,
-     "p": 0.4206,
+     "label": "Derby ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Derby ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.03,
+     "p": 0.9702,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -4,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Derby ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Derby ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.13,
+     "p": 0.8909,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Middlesbrough ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Middlesbrough ou Nul",
+     "odds": 1.05,
+     "p": 0.8871,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Watford",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Watford",
-     "odds": 2.87,
-     "p": 0.3733,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.11,
+     "p": 0.8603,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "W. Lankshear ou A. Cozier-Duberry buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "W. Lankshear / A. Cozier-Duberry",
+     "odds": 1.1,
+     "p": 0.8537,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "W. Lankshear",
+       "A. Cozier-Duberry"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Hamilton ou W. Lankshear buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Hamilton / W. Lankshear",
+     "odds": 1.11,
+     "p": 0.8342,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Hamilton",
+       "W. Lankshear"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Strelec ou W. Lankshear buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Strelec / W. Lankshear",
+     "odds": 1.11,
+     "p": 0.8337,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Strelec",
+       "W. Lankshear"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Conway ou W. Lankshear buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Conway / W. Lankshear",
+     "odds": 1.12,
+     "p": 0.8195,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Conway",
+       "W. Lankshear"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Derby ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Derby ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Will Lankshear marque (ou son remplaçant)"
+    }
+   ]
+  },
+  {
+   "id": "bc-1293292503326720",
+   "sport": "football",
+   "competition": "Angl. Championship • J19",
+   "start": "2026-12-05T12:30:00.000Z",
+   "home": "Watford",
+   "away": "Millwall",
+   "lg": "eng.2",
+   "why": "Millwall 18e vs Watford 20e · forme 0/15 vs 5/15 · écart moyen en défaite 1.91 · 2 confrontations",
+   "n_markets": 51,
+   "safe": null,
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
+   "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9124,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Millwall ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Millwall ne perd pas ou perd de 1 but exactement",
+     "odds": 1.09,
+     "p": 0.8429,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.736,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Ivanovic ou M. Boadu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Ivanovic / M. Boadu",
+     "odds": 1.48,
+     "p": 0.6268,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Ivanovic",
+       "M. Boadu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Millwall ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Millwall",
+     "odds": 1.35,
+     "p": 0.6267,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Lisbie ou M. Boadu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Lisbie / M. Boadu",
+     "odds": 1.48,
+     "p": 0.6161,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Lisbie",
+       "M. Boadu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Watford ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Watford ou Nul",
+     "odds": 1.5,
+     "p": 0.5794,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Lisbie ou M. Ivanovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Lisbie / M. Ivanovic",
+     "odds": 1.44,
+     "p": 0.5466,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Lisbie",
+       "M. Ivanovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -21227,8 +21607,8 @@
      "label": "Victoire Swansea",
      "market": "Résultat du match (t. rég)",
      "sel": "Swansea",
-     "odds": 2.68,
-     "p": 0.4765,
+     "odds": 2.5,
+     "p": 0.4808,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21245,8 +21625,8 @@
      "label": "Victoire Bristol City",
      "market": "Résultat du match (t. rég)",
      "sel": "Bristol City",
-     "odds": 2.45,
-     "p": 0.3208,
+     "odds": 2.62,
+     "p": 0.3167,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -21279,8 +21659,8 @@
      "label": "Victoire Blackburn",
      "market": "Résultat du match (t. rég)",
      "sel": "Blackburn",
-     "odds": 2.8,
-     "p": 0.4593,
+     "odds": 2.83,
+     "p": 0.459,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21297,8 +21677,8 @@
      "label": "Victoire Bolton",
      "market": "Résultat du match (t. rég)",
      "sel": "Bolton",
-     "odds": 2.23,
-     "p": 0.348,
+     "odds": 2.27,
+     "p": 0.3465,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25965,8 +26345,8 @@
      "label": "Victoire Wolverhampton",
      "market": "Résultat du match (t. rég)",
      "sel": "Wolverhampton",
-     "odds": 1.78,
-     "p": 0.3717,
+     "odds": 1.82,
+     "p": 0.37,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25983,8 +26363,8 @@
      "label": "Victoire Southampton",
      "market": "Résultat du match (t. rég)",
      "sel": "Southampton",
-     "odds": 4.0,
-     "p": 0.3402,
+     "odds": 3.85,
+     "p": 0.3415,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26017,7 +26397,7 @@
      "label": "Victoire Stoke",
      "market": "Résultat du match (t. rég)",
      "sel": "Stoke",
-     "odds": 2.35,
+     "odds": 2.37,
      "p": 0.4541,
      "cond": {
       "k": "diff",
@@ -26051,8 +26431,8 @@
      "label": "Victoire Norwich City",
      "market": "Résultat du match (t. rég)",
      "sel": "Norwich City",
-     "odds": 1.74,
-     "p": 0.4245,
+     "odds": 1.76,
+     "p": 0.4228,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26070,7 +26450,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Wrexham",
      "odds": 4.15,
-     "p": 0.3407,
+     "p": 0.3411,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26103,8 +26483,8 @@
      "label": "Victoire Cardiff",
      "market": "Résultat du match (t. rég)",
      "sel": "Cardiff",
-     "odds": 1.65,
-     "p": 0.4652,
+     "odds": 1.72,
+     "p": 0.4612,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26121,8 +26501,8 @@
      "label": "Victoire Lincoln",
      "market": "Résultat du match (t. rég)",
      "sel": "Lincoln",
-     "odds": 4.2,
-     "p": 0.3082,
+     "odds": 3.95,
+     "p": 0.311,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26155,8 +26535,8 @@
      "label": "Victoire West Bromwich Albion",
      "market": "Résultat du match (t. rég)",
      "sel": "West Bromwich Albion",
-     "odds": 2.22,
-     "p": 0.4241,
+     "odds": 2.23,
+     "p": 0.4231,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26173,8 +26553,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.27,
-     "p": 0.3166,
+     "odds": 3.25,
+     "p": 0.3169,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26207,8 +26587,8 @@
      "label": "Victoire Birmingham",
      "market": "Résultat du match (t. rég)",
      "sel": "Birmingham",
-     "odds": 1.87,
-     "p": 0.5303,
+     "odds": 1.88,
+     "p": 0.5302,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32004,8 +32384,8 @@
      "label": "Victoire Burnley",
      "market": "Résultat du match (t. rég)",
      "sel": "Burnley",
-     "odds": 1.61,
-     "p": 0.4015,
+     "odds": 1.64,
+     "p": 0.3999,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32022,8 +32402,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 4.1,
-     "p": 0.3206,
+     "odds": 4.0,
+     "p": 0.3216,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -36929,20 +37309,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -36953,14 +37333,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -40198,10 +40578,10 @@
   "events_upcoming": 286,
   "analysed": 284,
   "with_stats": 244,
-  "stats_calls": 83,
+  "stats_calls": 141,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T10:13:33.359Z",
+  "last_odds": "2026-12-04T10:23:36.646Z",
   "skipped": []
  },
  "log": [
