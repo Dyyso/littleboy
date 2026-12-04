@@ -8192,7 +8192,7 @@
     {
      "event_id": "bc-1288754096521216",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-05T13:00:00.000Z",
      "home": "Dunkerque",
      "away": "Red Star FC",
@@ -8200,8 +8200,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Red Star FC ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.8944,
-     "p_market": 0.9446,
+     "p": 0.8941,
+     "p_market": 0.9429,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9401,7 +9401,7 @@
     {
      "event_id": "bc-1288754122735616",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-05T19:45:00.000Z",
      "home": "ASSE",
      "away": "Nancy",
@@ -9409,8 +9409,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Nancy ne perd pas ou perd de 2 buts ou -",
      "odds": 1.09,
-     "p": 0.9145,
-     "p_market": 0.8638,
+     "p": 0.9158,
+     "p_market": 0.8704,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -9418,7 +9418,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 91 % · cote sous-estimée (Betclic 86 %) · historique compatible : AS Nancy Lorraine 13/13, Saint-Étienne 11/13",
+     "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 92 % · cote sous-estimée (Betclic 87 %) · historique compatible : AS Nancy Lorraine 13/13, Saint-Étienne 11/13",
      "result": null,
      "score": "",
      "lg": "fra.2",
@@ -9559,7 +9559,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:51:09.737339+00:00"
+   "created": "2026-12-04T10:54:28.194123+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -9912,22 +9912,22 @@
     {
      "event_id": "bc-1288754096521216",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-05T13:00:00.000Z",
      "home": "Dunkerque",
      "away": "Red Star FC",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.21,
-     "p": 0.7909,
-     "p_market": 0.7751,
+     "odds": 1.2,
+     "p": 0.8,
+     "p_market": 0.7915,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Dunkerque 10e vs Red Star FC 7e · forme 10/15 vs 3/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 79 %",
+     "why": "Dunkerque 10e vs Red Star FC 7e · forme 10/15 vs 3/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 80 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -11197,7 +11197,7 @@
     {
      "event_id": "bc-1288754122735616",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-05T19:45:00.000Z",
      "home": "ASSE",
      "away": "Nancy",
@@ -11205,8 +11205,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Nancy ne perd pas ou perd de 1 but exactement",
      "odds": 1.32,
-     "p": 0.7634,
-     "p_market": 0.6955,
+     "p": 0.765,
+     "p_market": 0.7034,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11359,13 +11359,13 @@
      }
     }
    ],
-   "odds": 11294.14,
+   "odds": 11200.8,
    "p": 0.0,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:51:09.737339+00:00"
+   "created": "2026-12-04T10:54:28.194123+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -11728,16 +11728,16 @@
     {
      "event_id": "bc-1288754096521216",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-05T13:00:00.000Z",
      "home": "Dunkerque",
      "away": "Red Star FC",
      "label": "Dunkerque ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Dunkerque ou Nul",
-     "odds": 1.46,
-     "p": 0.6599,
-     "p_market": 0.6136,
+     "odds": 1.49,
+     "p": 0.6586,
+     "p_market": 0.6066,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -13081,7 +13081,7 @@
     {
      "event_id": "bc-1288754122735616",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J14",
      "start": "2026-12-05T19:45:00.000Z",
      "home": "ASSE",
      "away": "Nancy",
@@ -13089,8 +13089,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Nancy ne perd pas ou perd de 1 but exactement",
      "odds": 1.32,
-     "p": 0.7634,
-     "p_market": 0.6955,
+     "p": 0.765,
+     "p_market": 0.7034,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -13238,13 +13238,13 @@
      }
     }
    ],
-   "odds": 1378234853.5,
+   "odds": 1406554747.75,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T10:51:09.737339+00:00"
+   "created": "2026-12-04T10:54:28.194123+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -13412,7 +13412,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T10:51:09.737339+00:00",
+   "created": "2026-12-04T10:54:28.194123+00:00",
    "single": true
   }
  },
@@ -13478,7 +13478,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T10:51:09.737339+00:00",
+ "last_run": "2026-12-04T10:54:28.194123+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -32383,19 +32383,19 @@
   "bc-1288754096521216": {
    "id": "bc-1288754096521216",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-05T13:00:00.000Z",
    "home": "Dunkerque",
    "away": "Red Star FC",
    "lg": "fra.2",
    "why": "Dunkerque 10e vs Red Star FC 7e · forme 10/15 vs 3/15 · écart moyen en défaite 1.67 · 2 confrontations",
-   "n_markets": 71,
+   "n_markets": 86,
    "safe": {
     "label": "Red Star FC ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Red Star FC ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.8944,
+    "p": 0.8941,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -32417,7 +32417,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9349,
+     "p": 0.9383,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -32433,7 +32433,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Red Star FC ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.8944,
+     "p": 0.8941,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32451,8 +32451,8 @@
      "label": "Red Star FC ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Red Star FC ne perd pas ou perd de 1 but exactement",
-     "odds": 1.1,
-     "p": 0.8253,
+     "odds": 1.12,
+     "p": 0.825,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32470,8 +32470,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.21,
-     "p": 0.7909,
+     "odds": 1.2,
+     "p": 0.8,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -32486,8 +32486,8 @@
      "label": "Dunkerque ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Dunkerque ou Nul",
-     "odds": 1.46,
-     "p": 0.6599,
+     "odds": 1.49,
+     "p": 0.6586,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32504,8 +32504,8 @@
      "label": "Red Star FC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Red Star FC",
-     "odds": 1.37,
-     "p": 0.6236,
+     "odds": 1.4,
+     "p": 0.6238,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32522,8 +32522,8 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.61,
-     "p": 0.5624,
+     "odds": 1.59,
+     "p": 0.5722,
      "cond": {
       "k": "btts",
       "yes": true
@@ -32538,8 +32538,8 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.73,
-     "p": 0.5499,
+     "odds": 1.69,
+     "p": 0.5628,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -32555,19 +32555,19 @@
   "bc-1288754122735616": {
    "id": "bc-1288754122735616",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J14",
    "start": "2026-12-05T19:45:00.000Z",
    "home": "ASSE",
    "away": "Nancy",
    "lg": "fra.2",
    "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0",
-   "n_markets": 71,
+   "n_markets": 86,
    "safe": {
     "label": "Nancy ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Nancy ne perd pas ou perd de 2 buts ou -",
     "odds": 1.09,
-    "p": 0.9145,
+    "p": 0.9158,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -32585,30 +32585,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Nancy ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Nancy ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9631,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Nancy ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Nancy ne perd pas ou perd de 2 buts ou -",
      "odds": 1.09,
-     "p": 0.9145,
+     "p": 0.9158,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32626,8 +32607,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.8946,
+     "odds": 1.04,
+     "p": 0.8908,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -32643,7 +32624,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Nancy ne perd pas ou perd de 1 but exactement",
      "odds": 1.32,
-     "p": 0.7634,
+     "p": 0.765,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32660,8 +32641,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.6958,
+     "odds": 1.28,
+     "p": 0.6858,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -32676,8 +32657,8 @@
      "label": "ASSE ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "ASSE ou Nul",
-     "odds": 1.16,
-     "p": 0.6459,
+     "odds": 1.18,
+     "p": 0.6462,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32694,8 +32675,8 @@
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
-     "odds": 1.9,
-     "p": 0.5691,
+     "odds": 1.81,
+     "p": 0.5826,
      "cond": {
       "k": "total",
       "under": 2.5
@@ -32710,8 +32691,8 @@
      "label": "Les deux équipes ne marquent pas toutes les deux",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Non",
-     "odds": 1.91,
-     "p": 0.5254,
+     "odds": 1.84,
+     "p": 0.5358,
      "cond": {
       "k": "btts",
       "yes": false
@@ -32719,6 +32700,23 @@
      "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Marten-Chris Paalberg buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
+     "sel": "Marten-Chris Paalberg – 1 fois ou +",
+     "odds": 1.78,
+     "p": 0.5202,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Marten-Chris Paalberg",
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -36232,20 +36230,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -36256,14 +36254,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
