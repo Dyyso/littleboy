@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:38:04.992731+00:00",
+ "generated": "2026-12-04T09:40:05.175133+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -169,7 +169,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:38:04.992731+00:00",
+   "created": "2026-12-04T09:40:05.175133+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -645,6 +645,39 @@
      }
     },
     {
+     "event_id": "bc-1293424270536704",
+     "sport": "football",
+     "competition": "Danemark Superliga • Gr. Superliga, J17",
+     "start": "2026-12-05T16:00:00.000Z",
+     "home": "AGF Aarhus",
+     "away": "Randers",
+     "label": "Randers ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Randers ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.16,
+     "p": 0.8382,
+     "p_market": 0.805,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "AGF Aarhus 7e vs Randers 10e · forme 12/15 vs 4/15 · écart moyen en défaite 2.17 · 5 confrontations · proba 84 % · historique compatible : Randers FC 13/15, AGF 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Randers ne perd pas ou perd de 3 buts ou moins",
+     "lg": "den.1",
+     "espn": {
+      "lg": "den.1",
+      "id": "401874722",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1287941925130240",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J13",
@@ -1102,13 +1135,13 @@
      }
     }
    ],
-   "odds": 288.58,
-   "p": 0.0032,
+   "odds": 334.75,
+   "p": 0.0027,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:38:04.992731+00:00",
+   "created": "2026-12-04T09:40:05.175133+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1538,6 +1571,37 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882779",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293424270536704",
+     "sport": "football",
+     "competition": "Danemark Superliga • Gr. Superliga, J17",
+     "start": "2026-12-05T16:00:00.000Z",
+     "home": "AGF Aarhus",
+     "away": "Randers",
+     "label": "Randers ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Randers ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.9233,
+     "p_market": 0.917,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "AGF Aarhus 7e vs Randers 10e · forme 12/15 vs 4/15 · écart moyen en défaite 2.17 · 5 confrontations · proba 92 % · historique compatible : Randers FC 13/15, AGF 15/15",
+     "result": null,
+     "score": "",
+     "lg": "den.1",
+     "espn": {
+      "lg": "den.1",
+      "id": "401874722",
       "swap": false,
       "day": "20261205"
      }
@@ -1977,12 +2041,12 @@
      }
     }
    ],
-   "odds": 6.18,
-   "p": 0.0626,
+   "odds": 6.43,
+   "p": 0.0578,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:38:04.992731+00:00",
+   "created": "2026-12-04T09:40:05.175133+00:00",
    "name": "Safe"
   },
   {
@@ -2457,6 +2521,39 @@
      "espn": {
       "lg": "ned.1",
       "id": "401875521",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293424270536704",
+     "sport": "football",
+     "competition": "Danemark Superliga • Gr. Superliga, J17",
+     "start": "2026-12-05T16:00:00.000Z",
+     "home": "AGF Aarhus",
+     "away": "Randers",
+     "label": "Randers ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Randers ne perd pas ou perd de 1 but exactement",
+     "odds": 1.49,
+     "p": 0.6843,
+     "p_market": 0.6175,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "AGF Aarhus 7e vs Randers 10e · forme 12/15 vs 4/15 · écart moyen en défaite 2.17 · 5 confrontations · proba 68 % · cote sous-estimée (Betclic 62 %) · historique compatible : Randers FC 10/15, AGF 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Randers ne perd pas ou perd de 2 buts ou moins",
+     "lg": "den.1",
+     "espn": {
+      "lg": "den.1",
+      "id": "401874722",
       "swap": false,
       "day": "20261205"
      }
@@ -2974,13 +3071,13 @@
      }
     }
    ],
-   "odds": 152589.0,
+   "odds": 227357.61,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:38:04.992731+00:00",
+   "created": "2026-12-04T09:40:05.175133+00:00",
    "name": "Hard"
   },
   {
@@ -23209,36 +23306,201 @@
   {
    "id": "bc-1293424270536704",
    "sport": "football",
-   "competition": "Danemark Superliga",
+   "competition": "Danemark Superliga • Gr. Superliga, J17",
    "start": "2026-12-05T16:00:00.000Z",
    "home": "AGF Aarhus",
    "away": "Randers",
    "lg": "den.1",
    "why": "AGF Aarhus 7e vs Randers 10e · forme 12/15 vs 4/15 · écart moyen en défaite 2.17 · 5 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 84,
+   "safe": {
+    "label": "Randers ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Randers ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.04,
+    "p": 0.9233,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire AGF Aarhus",
-     "market": "Résultat du match (t. rég)",
-     "sel": "AGF Aarhus",
-     "odds": 1.51,
-     "p": 0.5252,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9486,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Randers ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Randers ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.9233,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Randers ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Randers ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.16,
+     "p": 0.8382,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8257,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "AGF Aarhus ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "AGF Aarhus ou Nul",
+     "odds": 1.12,
+     "p": 0.7501,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Bogere ou J-L Serra buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Bogere / J-L Serra",
+     "odds": 1.25,
+     "p": 0.7471,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Bogere",
+       "J-L Serra"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Bech ou J-L Serra buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Bech / J-L Serra",
+     "odds": 1.29,
+     "p": 0.7295,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Bech",
+       "J-L Serra"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Bogere ou S. Tchamche buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Bogere / S. Tchamche",
+     "odds": 1.27,
+     "p": 0.6927,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Bogere",
+       "S. Tchamche"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Randers ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Randers ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Randers ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1287941925130240",
@@ -32294,20 +32556,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -32318,14 +32580,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -35339,10 +35601,10 @@
   "events_upcoming": 281,
   "analysed": 279,
   "with_stats": 239,
-  "stats_calls": 97,
+  "stats_calls": 104,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T09:37:53.937Z",
+  "last_odds": "2026-12-04T09:39:54.080Z",
   "skipped": []
  },
  "log": [
