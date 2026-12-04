@@ -5660,14 +5660,14 @@
     {
      "event_id": "bc-1282239588470788",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J14",
      "start": "2026-12-04T12:55:00.000Z",
      "home": "Al-Khaleej",
      "away": "Al-Ittihad",
      "label": "Al-Ittihad ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Ittihad ne perd pas ou perd de 1 but exactement",
-     "odds": 1.05,
+     "odds": 1.04,
      "p": 0.9323,
      "p_market": 0.9149,
      "cond": {
@@ -6266,12 +6266,12 @@
      }
     }
    ],
-   "odds": 2.93,
+   "odds": 2.9,
    "p": 0.1418,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:21:26.501146+00:00"
+   "created": "2026-12-04T09:24:53.286215+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6343,14 +6343,14 @@
     {
      "event_id": "bc-1282239588470788",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J14",
      "start": "2026-12-04T12:55:00.000Z",
      "home": "Al-Khaleej",
      "away": "Al-Ittihad",
      "label": "Al-Ittihad ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Al-Ittihad",
-     "odds": 1.21,
+     "odds": 1.19,
      "p": 0.8494,
      "p_market": 0.7894,
      "cond": {
@@ -6975,13 +6975,13 @@
      }
     }
    ],
-   "odds": 52.69,
+   "odds": 51.82,
    "p": 0.0138,
    "based_on": "2026-12-04-safe",
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:21:26.501146+00:00"
+   "created": "2026-12-04T09:24:53.286215+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -7050,14 +7050,14 @@
     {
      "event_id": "bc-1282239588470788",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J14",
      "start": "2026-12-04T12:55:00.000Z",
      "home": "Al-Khaleej",
      "away": "Al-Ittihad",
      "label": "Al-Ittihad ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Al-Ittihad",
-     "odds": 1.21,
+     "odds": 1.19,
      "p": 0.8494,
      "p_market": 0.7894,
      "cond": {
@@ -7668,13 +7668,13 @@
      }
     }
    ],
-   "odds": 798.27,
+   "odds": 785.08,
    "p": 0.0013,
    "based_on": "2026-12-04-semi",
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:21:26.501146+00:00"
+   "created": "2026-12-04T09:24:53.286215+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7845,7 +7845,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:21:26.501146+00:00",
+   "created": "2026-12-04T09:24:53.286215+00:00",
    "single": true
   },
   "2026-12-05-safe": {
@@ -8632,7 +8632,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:21:26.501146+00:00"
+   "created": "2026-12-04T09:24:53.286215+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -9481,7 +9481,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:21:26.501146+00:00"
+   "created": "2026-12-04T09:24:53.286215+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -10390,7 +10390,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:21:26.501146+00:00"
+   "created": "2026-12-04T09:24:53.286215+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -10559,7 +10559,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:21:26.501146+00:00",
+   "created": "2026-12-04T09:24:53.286215+00:00",
    "single": true
   }
  },
@@ -10625,7 +10625,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T09:21:26.501146+00:00",
+ "last_run": "2026-12-04T09:24:53.286215+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -18652,18 +18652,18 @@
   "bc-1282239588470788": {
    "id": "bc-1282239588470788",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J14",
    "start": "2026-12-04T12:55:00.000Z",
    "home": "Al-Khaleej",
    "away": "Al-Ittihad",
    "lg": "ksa.1",
    "why": "Al-Ittihad 5e vs Al-Khaleej 10e · forme 10/15 vs 9/15 · Al-Khaleej : 1 défaites de suite · écart moyen en défaite 2.11 · 2 confrontations",
-   "n_markets": 86,
+   "n_markets": 87,
    "safe": {
     "label": "Al-Ittihad ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Ittihad ne perd pas ou perd de 1 but exactement",
-    "odds": 1.05,
+    "odds": 1.04,
     "p": 0.9323,
     "cond": {
      "k": "diff",
@@ -18682,10 +18682,26 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9423,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Al-Ittihad ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Ittihad ne perd pas ou perd de 1 but exactement",
-     "odds": 1.05,
+     "odds": 1.04,
      "p": 0.9323,
      "cond": {
       "k": "diff",
@@ -18704,7 +18720,7 @@
      "label": "Al-Ittihad ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Al-Ittihad",
-     "odds": 1.21,
+     "odds": 1.19,
      "p": 0.8494,
      "cond": {
       "k": "diff",
@@ -18722,7 +18738,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.14,
+     "odds": 1.15,
      "p": 0.8098,
      "cond": {
       "k": "total",
@@ -18738,8 +18754,8 @@
      "label": "Y. En-Nesyri ou G. Ilenikhena buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Y. En-Nesyri / G. Ilenikhena",
-     "odds": 1.21,
-     "p": 0.7934,
+     "odds": 1.18,
+     "p": 0.8051,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -18751,6 +18767,7 @@
      },
      "kind": "player",
      "cats": [
+      "semi",
       "hard"
      ]
     },
@@ -18758,8 +18775,8 @@
      "label": "S. Bergwijn ou G. Ilenikhena buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Bergwijn / G. Ilenikhena",
-     "odds": 1.26,
-     "p": 0.751,
+     "odds": 1.2,
+     "p": 0.773,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -18775,17 +18792,17 @@
      ]
     },
     {
-     "label": "Y. En-Nesyri ou H. Aouar buteur ou passeur décisif (au moins un)",
+     "label": "H. Aouar ou G. Ilenikhena buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Y. En-Nesyri / H. Aouar",
-     "odds": 1.26,
-     "p": 0.7436,
+     "sel": "H. Aouar / G. Ilenikhena",
+     "odds": 1.23,
+     "p": 0.7724,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "Y. En-Nesyri",
-       "H. Aouar"
+       "H. Aouar",
+       "G. Ilenikhena"
       ],
       "min": 1
      },
@@ -18798,34 +18815,14 @@
      "label": "Y. En-Nesyri ou S. Bergwijn buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Y. En-Nesyri / S. Bergwijn",
-     "odds": 1.23,
-     "p": 0.7412,
+     "odds": 1.19,
+     "p": 0.7564,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "Y. En-Nesyri",
        "S. Bergwijn"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. En-Nesyri ou J. King marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "Y. En-Nesyri / J. King",
-     "odds": 1.45,
-     "p": 0.6858,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Y. En-Nesyri",
-       "J. King"
       ],
       "min": 1
      },
