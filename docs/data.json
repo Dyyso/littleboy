@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:36:10.848844+00:00",
+ "generated": "2026-12-04T09:38:04.992731+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -169,7 +169,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:36:10.848844+00:00",
+   "created": "2026-12-04T09:38:04.992731+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -206,6 +206,31 @@
       "swap": false,
       "day": "20261205"
      }
+    },
+    {
+     "event_id": "bc-1297344034246656",
+     "sport": "football",
+     "competition": "Corée du Sud K-League • Finale",
+     "start": "2026-12-05T07:30:00.000Z",
+     "home": "Seoul E-Land FC",
+     "away": "Daegu",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.8068,
+     "p_market": 0.8068,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 81 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Daegu ne perd pas ou perd de 2 buts ou moins",
+     "lg": "kor.1"
     },
     {
      "event_id": "bc-1293215187632128",
@@ -1077,13 +1102,13 @@
      }
     }
    ],
-   "odds": 244.56,
-   "p": 0.004,
+   "odds": 288.58,
+   "p": 0.0032,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:36:10.848844+00:00",
+   "created": "2026-12-04T09:38:04.992731+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1119,6 +1144,31 @@
       "swap": false,
       "day": "20261205"
      }
+    },
+    {
+     "event_id": "bc-1297344034246656",
+     "sport": "football",
+     "competition": "Corée du Sud K-League • Finale",
+     "start": "2026-12-05T07:30:00.000Z",
+     "home": "Seoul E-Land FC",
+     "away": "Daegu",
+     "label": "Daegu ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Daegu ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.919,
+     "p_market": 0.919,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 92 %",
+     "result": null,
+     "score": "",
+     "lg": "kor.1"
     },
     {
      "event_id": "bc-1293215187632128",
@@ -1927,12 +1977,12 @@
      }
     }
    ],
-   "odds": 5.95,
-   "p": 0.0681,
+   "odds": 6.18,
+   "p": 0.0626,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:36:10.848844+00:00",
+   "created": "2026-12-04T09:38:04.992731+00:00",
    "name": "Safe"
   },
   {
@@ -1968,6 +2018,31 @@
       "swap": false,
       "day": "20261205"
      }
+    },
+    {
+     "event_id": "bc-1297344034246656",
+     "sport": "football",
+     "competition": "Corée du Sud K-League • Finale",
+     "start": "2026-12-05T07:30:00.000Z",
+     "home": "Seoul E-Land FC",
+     "away": "Daegu",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.56,
+     "p": 0.6079,
+     "p_market": 0.6079,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "proba 61 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "kor.1"
     },
     {
      "event_id": "bc-1293215187632128",
@@ -2899,13 +2974,13 @@
      }
     }
    ],
-   "odds": 97813.46,
+   "odds": 152589.0,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:36:10.848844+00:00",
+   "created": "2026-12-04T09:38:04.992731+00:00",
    "name": "Hard"
   },
   {
@@ -3818,7 +3893,8 @@
       "id": "401877522",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -4527,7 +4603,8 @@
       "id": "401877522",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -5209,7 +5286,8 @@
       "id": "401877522",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1282239649284096",
@@ -18445,44 +18523,149 @@
   {
    "id": "bc-1297344034246656",
    "sport": "football",
-   "competition": "Corée du Sud K-League",
+   "competition": "Corée du Sud K-League • Finale",
    "start": "2026-12-05T07:30:00.000Z",
    "home": "Seoul E-Land FC",
    "away": "Daegu",
    "lg": "kor.1",
-   "why": "proba 40 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "proba 92 %",
+   "n_markets": 69,
+   "safe": {
+    "label": "Daegu ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Daegu ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.04,
+    "p": 0.919,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Seoul E-Land FC",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Seoul E-Land FC",
-     "odds": 2.3,
-     "p": 0.4002,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9402,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Daegu",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Daegu",
-     "odds": 2.75,
-     "p": 0.3385,
+     "label": "Daegu ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Daegu ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.919,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.8068,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Daegu ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Daegu ne perd pas ou perd de 1 but exactement",
+     "odds": 1.17,
+     "p": 0.7969,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Seoul E-Land FC ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Seoul E-Land FC ou Nul",
+     "odds": 1.4,
+     "p": 0.6615,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.56,
+     "p": 0.6079,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Daegu ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Daegu",
+     "odds": 1.53,
+     "p": 0.5998,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -18490,9 +18673,41 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.62,
+     "p": 0.5723,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Daegu ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Les deux équipes marquent"
+    }
+   ]
   },
   {
    "id": "bc-1293215187632128",
@@ -27286,8 +27501,8 @@
      "label": "Victoire FC Midtjylland",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Midtjylland",
-     "odds": 1.32,
-     "p": 0.6086,
+     "odds": 1.25,
+     "p": 0.6153,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27321,7 +27536,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "FC Nordsjaelland",
      "odds": 1.37,
-     "p": 0.5777,
+     "p": 0.5775,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28869,7 +29084,7 @@
    "home": "AC Horsens",
    "away": "Copenhague",
    "lg": "den.1",
-   "why": "Copenhague 2e vs AC Horsens 8e · forme 4/15 vs 3/15 · AC Horsens : 1 défaites de suite",
+   "why": "proba 61 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -30087,8 +30302,8 @@
      "label": "Victoire Viborg",
      "market": "Résultat du match (t. rég)",
      "sel": "Viborg",
-     "odds": 1.43,
-     "p": 0.6223,
+     "odds": 1.41,
+     "p": 0.6239,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35121,17 +35336,16 @@
  },
  "diag": {
   "events_received": 414,
-  "events_upcoming": 282,
-  "analysed": 280,
+  "events_upcoming": 281,
+  "analysed": 279,
   "with_stats": 239,
-  "stats_calls": 81,
-  "stats_errors": 81,
+  "stats_calls": 97,
+  "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T09:34:36.910Z",
+  "last_odds": "2026-12-04T09:37:53.937Z",
   "skipped": []
  },
  "log": [
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
@@ -35145,6 +35359,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261129 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ]
 }
