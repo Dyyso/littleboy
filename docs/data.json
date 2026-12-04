@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T04:47:05.659145+00:00",
+ "generated": "2026-12-04T05:46:33.099162+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -127,7 +127,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T04:47:05.659145+00:00",
+   "created": "2026-12-04T05:46:33.099162+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -315,7 +315,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Frosinone ne perd pas ou perd de 3 buts ou moins",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875023",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187272007680",
@@ -340,7 +346,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875521",
+      "swap": true,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187783696384",
@@ -453,7 +465,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T04:47:05.659145+00:00",
+   "created": "2026-12-04T05:46:33.099162+00:00",
    "name": "Semi-safe"
   },
   {
@@ -606,7 +618,13 @@
      "why": "Inter Milan 3e vs Frosinone 6e · forme 10/15 vs 9/15 · écart moyen en défaite 2.25 · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : Frosinone 12/13, Internazionale 14/15",
      "result": null,
      "score": "",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875023",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187272007680",
@@ -631,7 +649,13 @@
      "why": "NEC Nimègue 14e vs Sparta Rotterdam 15e · forme 4/15 vs 4/15 · écart moyen en défaite 2.22 · 2 confrontations · proba 92 % · historique compatible : NEC Nijmegen 13/15, Sparta Rotterdam 15/15",
      "result": null,
      "score": "",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875521",
+      "swap": true,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187783696384",
@@ -739,7 +763,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T04:47:05.659145+00:00",
+   "created": "2026-12-04T05:46:33.099162+00:00",
    "name": "Safe"
   },
   {
@@ -958,7 +982,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Frosinone ne perd pas ou perd de 2 buts ou moins",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875023",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187272007680",
@@ -982,7 +1012,13 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875521",
+      "swap": true,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187783696384",
@@ -1094,7 +1130,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T04:47:05.659145+00:00",
+   "created": "2026-12-04T05:46:33.099162+00:00",
    "name": "Hard"
   },
   {
@@ -1587,7 +1623,13 @@
      "why": "NEC Nimègue 14e vs Sparta Rotterdam 15e · forme 4/15 vs 4/15 · écart moyen en défaite 2.22 · 2 confrontations · proba 92 % · historique compatible : NEC Nijmegen 13/15, Sparta Rotterdam 15/15",
      "result": null,
      "score": "",
-     "lg": "ned.1"
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875521",
+      "swap": true,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187783696384",
@@ -1939,7 +1981,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T04:47:05.659145+00:00",
+   "created": "2026-12-04T05:46:33.099162+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -2649,7 +2691,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T04:47:05.659145+00:00",
+   "created": "2026-12-04T05:46:33.099162+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3331,7 +3373,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T04:47:05.659145+00:00",
+   "created": "2026-12-04T05:46:33.099162+00:00",
    "name": "Safe"
   },
   {
@@ -4025,7 +4067,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T04:47:05.659145+00:00",
+   "created": "2026-12-04T05:46:33.099162+00:00",
    "name": "Hard"
   },
   {
@@ -27102,20 +27144,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -27126,14 +27168,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -29509,7 +29551,7 @@
   "events_upcoming": 271,
   "analysed": 269,
   "with_stats": 227,
-  "stats_calls": 118,
+  "stats_calls": 104,
   "stats_errors": 83,
   "settled": 0,
   "last_odds": "2026-12-03T10:32:34.181Z",
