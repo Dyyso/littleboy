@@ -1715,7 +1715,8 @@
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "2-0 · HT"
     },
     {
      "event_id": "bc-1288177174216704",
@@ -5711,7 +5712,8 @@
      "why": "US Biskra 16e vs USM Khenchela 15e · forme 4/15 vs 3/15 · proba 93 %",
      "result": null,
      "score": "",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1282239724793856",
@@ -5734,16 +5736,15 @@
      },
      "kind": "small_cap",
      "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 92 % · historique compatible : Al Faisaly 13/13, Al Ahli 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900869",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "2-0 · 80'"
+     }
     },
     {
      "event_id": "bc-1296168926593041",
@@ -5799,7 +5800,8 @@
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "2-0 · HT"
     },
     {
      "event_id": "bc-1282239522414592",
@@ -5830,7 +5832,8 @@
       "id": "401900441",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 26'"
     },
     {
      "event_id": "bc-1292593495310336",
@@ -6399,7 +6402,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "USM Khenchela ne perd pas ou perd de 2 buts ou moins",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1282239724793856",
@@ -6422,8 +6426,8 @@
      },
      "kind": "player",
      "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 83 % · cote sous-estimée (Betclic 74 %) · Ivan Toney : 16 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 12)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2 but(s), 0 passe(s), 6 tirs (3 cadrés)",
      "evo": "modifié",
      "prev": "Al Faisaly FC ne perd pas ou perd de 4 buts ou moins",
      "lg": "ksa.1",
@@ -6491,7 +6495,8 @@
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "2-0 · HT"
     },
     {
      "event_id": "bc-1282239522414592",
@@ -6524,7 +6529,8 @@
       "id": "401900441",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 26'"
     },
     {
      "event_id": "bc-1292593495310336",
@@ -7104,7 +7110,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1282239724793856",
@@ -7127,8 +7134,8 @@
      },
      "kind": "player",
      "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 83 % · cote sous-estimée (Betclic 74 %) · Ivan Toney : 16 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 12)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2 but(s), 0 passe(s), 6 tirs (3 cadrés)",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -7193,7 +7200,8 @@
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "2-0 · HT"
     },
     {
      "event_id": "bc-1282239522414592",
@@ -7224,7 +7232,8 @@
       "id": "401900441",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 26'"
     },
     {
      "event_id": "bc-1292593495310336",
@@ -7703,8 +7712,8 @@
      },
      "kind": "player",
      "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 61 % · cote sous-estimée (Betclic 44 %) · Ivan Toney : 16 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 12)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2 but(s), 0 passe(s), 6 tirs (3 cadrés)",
      "surprise": true,
      "lg": "ksa.1",
      "espn": {
@@ -9706,7 +9715,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T16:56:40.992179+00:00"
+   "created": "2026-12-04T17:55:20.269343+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -11671,7 +11680,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T16:56:40.992179+00:00"
+   "created": "2026-12-04T17:55:20.269343+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -13707,7 +13716,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T16:56:40.992179+00:00"
+   "created": "2026-12-04T17:55:20.269343+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -13874,7 +13883,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T16:56:40.992179+00:00",
+   "created": "2026-12-04T17:55:20.269343+00:00",
    "single": true
   }
  },
@@ -13909,8 +13918,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : US Biskra – USM Khenchela (Algérie Ligue 1 • J12) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
@@ -13918,8 +13926,15 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : US Biskra – USM Khenchela (Algérie Ligue 1 • J12) · aucun match ESPN ce jour",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : US Biskra – USM Khenchela (Algérie Ligue 1 • J12) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
@@ -13932,15 +13947,9 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T16:56:40.992179+00:00",
+ "last_run": "2026-12-04T17:55:20.269343+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",

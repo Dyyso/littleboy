@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:56:40.992179+00:00",
+ "generated": "2026-12-04T17:55:20.269343+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -167,7 +167,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T16:56:40.992179+00:00",
+   "created": "2026-12-04T17:55:20.269343+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -2134,7 +2134,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T16:56:40.992179+00:00",
+   "created": "2026-12-04T17:55:20.269343+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3994,7 +3994,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T16:56:40.992179+00:00",
+   "created": "2026-12-04T17:55:20.269343+00:00",
    "name": "Safe"
   },
   {
@@ -6031,7 +6031,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T16:56:40.992179+00:00",
+   "created": "2026-12-04T17:55:20.269343+00:00",
    "name": "Hard"
   },
   {
@@ -6260,7 +6260,8 @@
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "2-0 · HT"
     },
     {
      "event_id": "bc-1288177174216704",
@@ -6763,8 +6764,8 @@
      },
      "kind": "player",
      "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 61 % · cote sous-estimée (Betclic 44 %) · Ivan Toney : 16 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 12)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2 but(s), 0 passe(s), 6 tirs (3 cadrés)",
      "surprise": true,
      "lg": "ksa.1",
      "espn": {
@@ -7035,7 +7036,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "USM Khenchela ne perd pas ou perd de 2 buts ou moins",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1282239724793856",
@@ -7058,8 +7060,8 @@
      },
      "kind": "player",
      "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 83 % · cote sous-estimée (Betclic 74 %) · Ivan Toney : 16 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 12)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2 but(s), 0 passe(s), 6 tirs (3 cadrés)",
      "evo": "modifié",
      "prev": "Al Faisaly FC ne perd pas ou perd de 4 buts ou moins",
      "lg": "ksa.1",
@@ -7127,7 +7129,8 @@
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "2-0 · HT"
     },
     {
      "event_id": "bc-1282239522414592",
@@ -7160,7 +7163,8 @@
       "id": "401900441",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 26'"
     },
     {
      "event_id": "bc-1292593495310336",
@@ -7740,7 +7744,8 @@
      "why": "US Biskra 16e vs USM Khenchela 15e · forme 4/15 vs 3/15 · proba 93 %",
      "result": null,
      "score": "",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1282239724793856",
@@ -7763,16 +7768,15 @@
      },
      "kind": "small_cap",
      "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 92 % · historique compatible : Al Faisaly 13/13, Al Ahli 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900869",
       "swap": false,
       "day": "20261204"
-     },
-     "live": "2-0 · 80'"
+     }
     },
     {
      "event_id": "bc-1296168926593041",
@@ -7828,7 +7832,8 @@
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "2-0 · HT"
     },
     {
      "event_id": "bc-1282239522414592",
@@ -7859,7 +7864,8 @@
       "id": "401900441",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 26'"
     },
     {
      "event_id": "bc-1292593495310336",
@@ -8424,7 +8430,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1282239724793856",
@@ -8447,8 +8454,8 @@
      },
      "kind": "player",
      "why": "Al-Ahli 4e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17 · proba 83 % · cote sous-estimée (Betclic 74 %) · Ivan Toney : 16 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 12)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2 but(s), 0 passe(s), 6 tirs (3 cadrés)",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -8513,7 +8520,8 @@
       "id": "401888231",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "2-0 · HT"
     },
     {
      "event_id": "bc-1282239522414592",
@@ -8544,7 +8552,8 @@
       "id": "401900441",
       "swap": false,
       "day": "20261204"
-     }
+     },
+     "live": "0-0 · 26'"
     },
     {
      "event_id": "bc-1292593495310336",
@@ -44110,8 +44119,8 @@
    "played": 3,
    "won": 1,
    "rate": 33,
-   "legs": 43,
-   "legs_won": 39,
+   "legs": 44,
+   "legs_won": 40,
    "legs_rate": 91,
    "roi": -49,
    "pending": 4
@@ -44120,8 +44129,8 @@
    "played": 4,
    "won": 0,
    "rate": 0,
-   "legs": 45,
-   "legs_won": 35,
+   "legs": 46,
+   "legs_won": 36,
    "legs_rate": 78,
    "roi": -100,
    "pending": 3
@@ -44130,9 +44139,9 @@
    "played": 6,
    "won": 0,
    "rate": 0,
-   "legs": 45,
-   "legs_won": 27,
-   "legs_rate": 60,
+   "legs": 46,
+   "legs_won": 28,
+   "legs_rate": 61,
    "roi": -100,
    "pending": 1
   },
@@ -44147,20 +44156,20 @@
    "pending": 2
   },
   "shot": {
-   "played": 8,
-   "won": 4,
-   "rate": 50,
-   "pending": 10
+   "played": 9,
+   "won": 5,
+   "rate": 56,
+   "pending": 9
   }
  },
  "diag": {
   "events_received": 431,
-  "events_upcoming": 291,
-  "analysed": 289,
-  "with_stats": 250,
-  "stats_calls": 82,
-  "stats_errors": 62,
-  "settled": 0,
+  "events_upcoming": 289,
+  "analysed": 287,
+  "with_stats": 248,
+  "stats_calls": 87,
+  "stats_errors": 65,
+  "settled": 4,
   "last_odds": "2026-12-04T11:31:41.648Z",
   "skipped": []
  },
