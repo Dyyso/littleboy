@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:37:50.648762+00:00",
+ "generated": "2026-12-04T08:53:51.278530+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -71,6 +71,38 @@
      }
     },
     {
+     "event_id": "bc-1288132439855104",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-05T15:15:00.000Z",
+     "home": "Rayo Vallecano",
+     "away": "Levante",
+     "label": "Levante ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Levante",
+     "odds": 1.97,
+     "p": 0.575,
+     "p_market": 0.4618,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Rayo Vallecano 14e vs Levante 18e · forme 6/15 vs 2/15 · Levante : 1 défaites de suite · écart moyen en défaite 2.0 · proba 57 % · cote sous-estimée (Betclic 46 %) · historique compatible : Levante 8/14, Rayo Vallecano 10/15",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882779",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288754122735616",
      "sport": "football",
      "competition": "Ligue 2 BKT®",
@@ -101,72 +133,41 @@
      }
     },
     {
-     "event_id": "bc-1293056405966848",
+     "event_id": "bc-1288132639096832",
      "sport": "football",
-     "competition": "Japon J-League",
-     "start": "2026-12-05T04:00:00.000Z",
-     "home": "JEF United Chiba",
-     "away": "Kashima Antlers",
-     "label": "JEF United Chiba ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "JEF United Chiba ou Nul",
-     "odds": 2.13,
-     "p": 0.5274,
-     "p_market": 0.4053,
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-05T17:30:00.000Z",
+     "home": "Villarreal",
+     "away": "Real Sociedad",
+     "label": "Georges Mikautadze marque (ou son remplaçant)",
+     "market": "Buteur ou son remplaçant (t. rég)",
+     "sel": "Georges Mikautadze",
+     "odds": 1.88,
+     "p": 0.546,
+     "p_market": 0.4925,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
+      "k": "player",
+      "stat": "goals",
+      "player": "Georges Mikautadze",
+      "min": 1,
+      "sub": true
      },
-     "kind": "small_bet",
-     "why": "Kashima Antlers 8e vs JEF United Chiba 16e · forme 5/15 vs 9/15 · JEF United Chiba : 2 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 53 % · cote sous-estimée (Betclic 41 %) · historique compatible : JEF United Ichihara-Chiba 8/15, Kashima Antlers 9/15",
+     "kind": "player",
+     "why": "Villarreal 10e vs Real Sociedad 6e · forme 9/15 vs 3/15 · Real Sociedad : 3 défaites de suite · écart moyen en défaite 2.2 · 2 confrontations · proba 55 % · cote sous-estimée (Betclic 49 %) · Georges Mikautadze : 4 but(s) sur 10 matchs joués (5 derniers : 3)",
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "jpn.1",
+     "lg": "esp.1",
      "espn": {
-      "lg": "jpn.1",
-      "id": "401877509",
-      "swap": false,
-      "day": "20261205"
-     }
-    },
-    {
-     "event_id": "bc-1288177776091136",
-     "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
-     "start": "2026-12-05T15:30:00.000Z",
-     "home": "Willem II",
-     "away": "Feyenoord",
-     "label": "Willem II ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Willem II ne perd pas ou perd de 1 but exactement",
-     "odds": 2.4,
-     "p": 0.5073,
-     "p_market": 0.4186,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "why": "Feyenoord 6e vs Willem II 18e · forme 3/15 vs 2/15 · écart moyen en défaite 2.43 · 2 confrontations · proba 51 % · cote sous-estimée (Betclic 42 %) · historique compatible : Willem II 8/15, Feyenoord Rotterdam 10/15",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "ned.1",
-     "espn": {
-      "lg": "ned.1",
-      "id": "401875521",
+      "lg": "esp.1",
+      "id": "401882777",
       "swap": false,
       "day": "20261205"
      }
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T08:37:50.648762+00:00",
+   "created": "2026-12-04T08:53:51.278530+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -333,6 +334,37 @@
      }
     },
     {
+     "event_id": "bc-1288132439855104",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-05T15:15:00.000Z",
+     "home": "Rayo Vallecano",
+     "away": "Levante",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.8189,
+     "p_market": 0.8003,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Rayo Vallecano 14e vs Levante 18e · forme 6/15 vs 2/15 · Levante : 1 défaites de suite · écart moyen en défaite 2.0 · proba 82 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Levante ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882779",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288177776091136",
      "sport": "football",
      "competition": "Pays-Bas Eredivisie",
@@ -358,6 +390,38 @@
      "espn": {
       "lg": "ned.1",
       "id": "401875521",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288132639096832",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-05T17:30:00.000Z",
+     "home": "Villarreal",
+     "away": "Real Sociedad",
+     "label": "Real Sociedad ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Sociedad ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.13,
+     "p": 0.8615,
+     "p_market": 0.8371,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Villarreal 10e vs Real Sociedad 6e · forme 9/15 vs 3/15 · Real Sociedad : 3 défaites de suite · écart moyen en défaite 2.2 · 2 confrontations · proba 86 % · historique compatible : Real Sociedad 12/15, Villarreal 15/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882777",
       "swap": false,
       "day": "20261205"
      }
@@ -520,15 +584,48 @@
       "swap": false,
       "day": "20261205"
      }
+    },
+    {
+     "event_id": "bc-1288133069008896",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-05T20:00:00.000Z",
+     "home": "Barcelone",
+     "away": "Celta Vigo",
+     "label": "Celta Vigo ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Vigo ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.26,
+     "p": 0.7936,
+     "p_market": 0.7598,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Barcelone 1e vs Celta Vigo 15e · forme 15/15 vs 2/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.43 · 2 confrontations · proba 79 % · historique compatible : Celta Vigo 15/15, Barcelona 10/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Celta Vigo ne perd pas ou perd de 4 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882783",
+      "swap": false,
+      "day": "20261205"
+     }
     }
    ],
-   "odds": 10.19,
-   "p": 0.0912,
+   "odds": 17.42,
+   "p": 0.051,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T08:37:50.648762+00:00",
+   "created": "2026-12-04T08:53:51.278530+00:00",
    "name": "Semi-safe"
   },
   {
@@ -690,6 +787,68 @@
      }
     },
     {
+     "event_id": "bc-1288132439855104",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-05T15:15:00.000Z",
+     "home": "Rayo Vallecano",
+     "away": "Levante",
+     "label": "Levante ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Levante ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.1,
+     "p": 0.9083,
+     "p_market": 0.8557,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Rayo Vallecano 14e vs Levante 18e · forme 6/15 vs 2/15 · Levante : 1 défaites de suite · écart moyen en défaite 2.0 · proba 91 % · cote sous-estimée (Betclic 86 %) · historique compatible : Levante 13/14, Rayo Vallecano 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882779",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288132639096832",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-05T17:30:00.000Z",
+     "home": "Villarreal",
+     "away": "Real Sociedad",
+     "label": "Real Sociedad ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Sociedad ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.13,
+     "p": 0.8615,
+     "p_market": 0.8371,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Villarreal 10e vs Real Sociedad 6e · forme 9/15 vs 3/15 · Real Sociedad : 3 défaites de suite · écart moyen en défaite 2.2 · 2 confrontations · proba 86 % · historique compatible : Real Sociedad 12/15, Villarreal 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882777",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288187272007680",
      "sport": "football",
      "competition": "Pays-Bas Eredivisie",
@@ -843,14 +1002,45 @@
       "swap": false,
       "day": "20261205"
      }
+    },
+    {
+     "event_id": "bc-1288133069008896",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-05T20:00:00.000Z",
+     "home": "Barcelone",
+     "away": "Celta Vigo",
+     "label": "Celta Vigo ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Vigo ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.09,
+     "p": 0.8605,
+     "p_market": 0.879,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Barcelone 1e vs Celta Vigo 15e · forme 15/15 vs 2/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.43 · 2 confrontations · proba 86 % · historique compatible : Celta Vigo 15/15, Barcelona 11/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882783",
+      "swap": false,
+      "day": "20261205"
+     }
     }
    ],
-   "odds": 1.59,
-   "p": 0.3847,
+   "odds": 2.16,
+   "p": 0.2591,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T08:37:50.648762+00:00",
+   "created": "2026-12-04T08:53:51.278530+00:00",
    "name": "Safe"
   },
   {
@@ -1018,6 +1208,36 @@
      }
     },
     {
+     "event_id": "bc-1288132439855104",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-05T15:15:00.000Z",
+     "home": "Rayo Vallecano",
+     "away": "Levante",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.8189,
+     "p_market": 0.8003,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Rayo Vallecano 14e vs Levante 18e · forme 6/15 vs 2/15 · Levante : 1 défaites de suite · écart moyen en défaite 2.0 · proba 82 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882779",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288177776091136",
      "sport": "football",
      "competition": "Pays-Bas Eredivisie",
@@ -1104,6 +1324,37 @@
      "espn": {
       "lg": "ita.1",
       "id": "401875023",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288132639096832",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-05T17:30:00.000Z",
+     "home": "Villarreal",
+     "away": "Real Sociedad",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.36,
+     "p": 0.7281,
+     "p_market": 0.6828,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Villarreal 10e vs Real Sociedad 6e · forme 9/15 vs 3/15 · Real Sociedad : 3 défaites de suite · écart moyen en défaite 2.2 · 2 confrontations · proba 73 % · cote sous-estimée (Betclic 68 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Real Sociedad ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882777",
       "swap": false,
       "day": "20261205"
      }
@@ -1264,15 +1515,48 @@
       "swap": false,
       "day": "20261205"
      }
+    },
+    {
+     "event_id": "bc-1288133069008896",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-05T20:00:00.000Z",
+     "home": "Barcelone",
+     "away": "Celta Vigo",
+     "label": "Celta Vigo ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Vigo ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.63,
+     "p": 0.6432,
+     "p_market": 0.5852,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Barcelone 1e vs Celta Vigo 15e · forme 15/15 vs 2/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.43 · 2 confrontations · proba 64 % · cote sous-estimée (Betclic 59 %) · historique compatible : Celta Vigo 14/15, Barcelona 7/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Celta Vigo ne perd pas ou perd de 3 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882783",
+      "swap": false,
+      "day": "20261205"
+     }
     }
    ],
-   "odds": 182.03,
-   "p": 0.0066,
+   "odds": 484.24,
+   "p": 0.0025,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T08:37:50.648762+00:00",
+   "created": "2026-12-04T08:53:51.278530+00:00",
    "name": "Hard"
   },
   {
@@ -2147,7 +2431,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T08:37:50.648762+00:00",
+   "created": "2026-12-04T08:53:51.278530+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -2859,7 +3143,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T08:37:50.648762+00:00",
+   "created": "2026-12-04T08:53:51.278530+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3541,7 +3825,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T08:37:50.648762+00:00",
+   "created": "2026-12-04T08:53:51.278530+00:00",
    "name": "Safe"
   },
   {
@@ -4237,7 +4521,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T08:37:50.648762+00:00",
+   "created": "2026-12-04T08:53:51.278530+00:00",
    "name": "Hard"
   },
   {
@@ -16497,11 +16781,6 @@
      "cat": "hard",
      "date": "2026-12-05",
      "label": "Les deux équipes marquent"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-05",
-     "label": "JEF United Chiba ou nul (VN)"
     }
    ]
   },
@@ -19528,51 +19807,204 @@
   {
    "id": "bc-1288132439855104",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J15",
    "start": "2026-12-05T15:15:00.000Z",
    "home": "Rayo Vallecano",
    "away": "Levante",
    "lg": "esp.1",
    "why": "Rayo Vallecano 14e vs Levante 18e · forme 6/15 vs 2/15 · Levante : 1 défaites de suite · écart moyen en défaite 2.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 105,
+   "safe": {
+    "label": "Levante ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Levante ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.1,
+    "p": 0.9083,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Rayo Vallecano",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Rayo Vallecano",
-     "odds": 1.72,
-     "p": 0.425,
+     "label": "Levante ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Levante ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9823,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9449,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.78,
-     "p": 0.3103,
+     "label": "Levante ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Levante ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.1,
+     "p": 0.9083,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.8189,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Levante ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Levante ne perd pas ou perd de 1 but exactement",
+     "odds": 1.34,
+     "p": 0.7632,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Rayo Vallecano ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Rayo Vallecano ou Nul",
+     "odds": 1.19,
+     "p": 0.7353,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
      },
-     "kind": "other",
-     "cats": []
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Alemão ou Á. García Rivera buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Alemão / Á. García Rivera",
+     "odds": 1.33,
+     "p": 0.6962,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Alemão",
+       "Á. García Rivera"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. de Frutos ou Á. García Rivera buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. de Frutos / Á. García Rivera",
+     "odds": 1.37,
+     "p": 0.6759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. de Frutos",
+       "Á. García Rivera"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Levante ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-05",
+     "label": "Levante ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1293406242369538",
@@ -19788,11 +20220,6 @@
      "cat": "hard",
      "date": "2026-12-05",
      "label": "Les deux équipes marquent"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-05",
-     "label": "Willem II ne perd pas ou perd de 1 but ou moins"
     }
    ]
   },
@@ -20402,54 +20829,208 @@
   {
    "id": "bc-1288132639096832",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J15",
    "start": "2026-12-05T17:30:00.000Z",
    "home": "Villarreal",
    "away": "Real Sociedad",
    "lg": "esp.1",
    "why": "Villarreal 10e vs Real Sociedad 6e · forme 9/15 vs 3/15 · Real Sociedad : 3 défaites de suite · écart moyen en défaite 2.2 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 52,
+   "safe": {
+    "label": "Real Sociedad ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Real Sociedad ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.13,
+    "p": 0.8615,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Villarreal",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Villarreal",
-     "odds": 1.74,
-     "p": 0.4859,
+     "label": "Real Sociedad ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Sociedad ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9434,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.09,
+     "p": 0.896,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Real Sociedad",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Real Sociedad",
-     "odds": 3.8,
-     "p": 0.3582,
+     "label": "Real Sociedad ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Sociedad ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.13,
+     "p": 0.8615,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Mikautadze ou Ayoze buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Mikautadze / Ayoze",
+     "odds": 1.15,
+     "p": 0.7645,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Mikautadze",
+       "Ayoze"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Pepe ou G. Mikautadze buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Pepe / G. Mikautadze",
+     "odds": 1.18,
+     "p": 0.7595,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Pepe",
+       "G. Mikautadze"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Oluwaseyi ou G. Mikautadze buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Oluwaseyi / G. Mikautadze",
+     "odds": 1.17,
+     "p": 0.7457,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Oluwaseyi",
+       "G. Mikautadze"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.36,
+     "p": 0.7281,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "G. Moreno ou G. Mikautadze buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Moreno / G. Mikautadze",
+     "odds": 1.15,
+     "p": 0.7242,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Moreno",
+       "G. Mikautadze"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Real Sociedad ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Real Sociedad ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-05",
+     "label": "Georges Mikautadze marque (ou son remplaçant)"
+    }
+   ]
   },
   {
    "id": "bc-1288182623657986",
@@ -21821,36 +22402,212 @@
   {
    "id": "bc-1288133069008896",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J15",
    "start": "2026-12-05T20:00:00.000Z",
    "home": "Barcelone",
    "away": "Celta Vigo",
    "lg": "esp.1",
    "why": "Barcelone 1e vs Celta Vigo 15e · forme 15/15 vs 2/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.43 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 83,
+   "safe": {
+    "label": "Celta Vigo ne perd pas ou perd de 4 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Celta Vigo ne perd pas ou perd de 4 buts ou -",
+    "odds": 1.09,
+    "p": 0.8605,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -4,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Barcelone",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Barcelone",
-     "odds": 1.16,
-     "p": 0.7018,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.05,
+     "p": 0.9099,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Barcelone ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Barcelone ou Nul",
+     "odds": 1.04,
+     "p": 0.8934,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Hamza Abdelkarim ou Raphinha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Hamza Abdelkarim / Raphinha",
+     "odds": 1.04,
+     "p": 0.8903,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Hamza Abdelkarim",
+       "Raphinha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Raphinha ou K.Adeyemi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Raphinha / K.Adeyemi",
+     "odds": 1.04,
+     "p": 0.8903,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Raphinha",
+       "K.Adeyemi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Raphinha ou F. Lopez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Raphinha / F. Lopez",
+     "odds": 1.05,
+     "p": 0.8816,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Raphinha",
+       "F. Lopez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Raphinha ou G. Jesus buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Raphinha / G. Jesus",
+     "odds": 1.03,
+     "p": 0.8717,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Raphinha",
+       "G. Jesus"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Celta Vigo ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Vigo ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.09,
+     "p": 0.8605,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Raphinha ou D. Olmo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Raphinha / D. Olmo",
+     "odds": 1.05,
+     "p": 0.8604,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Raphinha",
+       "D. Olmo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Celta Vigo ne perd pas ou perd de 4 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Celta Vigo ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Celta Vigo ne perd pas ou perd de 2 buts ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1293577461198848",
@@ -30234,10 +30991,10 @@
   "events_upcoming": 279,
   "analysed": 277,
   "with_stats": 235,
-  "stats_calls": 114,
+  "stats_calls": 129,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T08:37:40.536Z",
+  "last_odds": "2026-12-04T08:53:41.036Z",
   "skipped": []
  },
  "log": [
