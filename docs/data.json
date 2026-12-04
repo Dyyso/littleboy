@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:51:47.195419+00:00",
+ "generated": "2026-12-04T09:54:59.973931+00:00",
  "today": "2026-12-04",
  "coupons": [
   {
@@ -169,7 +169,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:51:47.195419+00:00",
+   "created": "2026-12-04T09:54:59.973931+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -741,6 +741,39 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879211",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293386329911296",
+     "sport": "football",
+     "competition": "Angl. Premier League • J14",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Manchester United",
+     "away": "Coventry",
+     "label": "Coventry ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Coventry ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.2,
+     "p": 0.8553,
+     "p_market": 0.7865,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Manchester United 19e vs Coventry 14e · forme 1/15 vs 9/15 · écart moyen en défaite 2.25 · proba 86 % · cote sous-estimée (Betclic 79 %) · historique compatible : Coventry City 10/13, Manchester United 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Coventry ne perd pas ou perd de 3 buts ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879213",
       "swap": false,
       "day": "20261205"
      }
@@ -1395,13 +1428,13 @@
      }
     }
    ],
-   "odds": 1042.51,
-   "p": 0.0007,
+   "odds": 1251.02,
+   "p": 0.0006,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:51:47.195419+00:00",
+   "created": "2026-12-04T09:54:59.973931+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1955,6 +1988,37 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879211",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293386329911296",
+     "sport": "football",
+     "competition": "Angl. Premier League • J14",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Manchester United",
+     "away": "Coventry",
+     "label": "Coventry ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Coventry ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.06,
+     "p": 0.9548,
+     "p_market": 0.9042,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Manchester United 19e vs Coventry 14e · forme 1/15 vs 9/15 · écart moyen en défaite 2.25 · proba 95 % · cote sous-estimée (Betclic 90 %) · historique compatible : Coventry City 12/13, Manchester United 15/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879213",
       "swap": false,
       "day": "20261205"
      }
@@ -2549,12 +2613,12 @@
      }
     }
    ],
-   "odds": 12.27,
-   "p": 0.0279,
+   "odds": 13.01,
+   "p": 0.0266,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:51:47.195419+00:00",
+   "created": "2026-12-04T09:54:59.973931+00:00",
    "name": "Safe"
   },
   {
@@ -3141,6 +3205,38 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879211",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293386329911296",
+     "sport": "football",
+     "competition": "Angl. Premier League • J14",
+     "start": "2026-12-05T15:00:00.000Z",
+     "home": "Manchester United",
+     "away": "Coventry",
+     "label": "Coventry ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Coventry ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.2,
+     "p": 0.8553,
+     "p_market": 0.7865,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Manchester United 19e vs Coventry 14e · forme 1/15 vs 9/15 · écart moyen en défaite 2.25 · proba 86 % · cote sous-estimée (Betclic 79 %) · historique compatible : Coventry City 10/13, Manchester United 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879213",
       "swap": false,
       "day": "20261205"
      }
@@ -3847,13 +3943,13 @@
      }
     }
    ],
-   "odds": 3090866.48,
+   "odds": 3709039.78,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:51:47.195419+00:00",
+   "created": "2026-12-04T09:54:59.973931+00:00",
    "name": "Hard"
   },
   {
@@ -22971,7 +23067,7 @@
    "away": "Ipswich",
    "lg": "eng.1",
    "why": "Leeds 7e vs Ipswich 17e · forme 9/15 vs 2/15 · Ipswich : 1 défaites de suite · écart moyen en défaite 2.0",
-   "n_markets": 53,
+   "n_markets": 113,
    "safe": {
     "label": "Ipswich ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -23123,17 +23219,17 @@
      ]
     },
     {
-     "label": "D. Calvert-Lewin ou N. Okafor marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "D. Calvert-Lewin / N. Okafor",
-     "odds": 1.38,
-     "p": 0.7134,
+     "label": "N. Okafor ou D. Calvert-Lewin marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "N. Okafor / D. Calvert-Lewin",
+     "odds": 1.35,
+     "p": 0.7223,
      "cond": {
       "k": "players_any",
       "stat": "goals",
       "players": [
-       "D. Calvert-Lewin",
-       "N. Okafor"
+       "N. Okafor",
+       "D. Calvert-Lewin"
       ],
       "min": 1
      },
@@ -23164,54 +23260,201 @@
   {
    "id": "bc-1293386329911296",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J14",
    "start": "2026-12-05T15:00:00.000Z",
    "home": "Manchester United",
    "away": "Coventry",
    "lg": "eng.1",
    "why": "Manchester United 19e vs Coventry 14e · forme 1/15 vs 9/15 · écart moyen en défaite 2.25",
-   "n_markets": 2,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 154,
+   "safe": {
+    "label": "Coventry ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Coventry ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.06,
+    "p": 0.9548,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Manchester United",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Manchester United",
-     "odds": 1.49,
-     "p": 0.4048,
+     "label": "Coventry ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Coventry ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.06,
+     "p": 0.9548,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.12,
+     "p": 0.8616,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Manchester United",
-     "market": "Manchester United - Coventry",
-     "sel": "Manchester United",
-     "odds": 1.55,
-     "p": 0.4048,
+     "label": "Coventry ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Coventry ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.2,
+     "p": 0.8553,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Coventry ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Coventry ne perd pas ou perd de 1 but exactement",
+     "odds": 1.55,
+     "p": 0.7337,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Mbeumo ou B. Fernandes buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Mbeumo / B. Fernandes",
+     "odds": 1.18,
+     "p": 0.6917,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Mbeumo",
+       "B. Fernandes"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.38,
+     "p": 0.671,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Zirkzee ou B. Fernandes buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Zirkzee / B. Fernandes",
+     "odds": 1.2,
+     "p": 0.6637,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Zirkzee",
+       "B. Fernandes"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.43,
+     "p": 0.6625,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-05",
+     "label": "Coventry ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-05",
+     "label": "Coventry ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-05",
+     "label": "Coventry ne perd pas ou perd de 2 buts ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1276344168087554",
@@ -37716,10 +37959,10 @@
   "events_upcoming": 286,
   "analysed": 284,
   "with_stats": 244,
-  "stats_calls": 102,
+  "stats_calls": 87,
   "stats_errors": 83,
   "settled": 0,
-  "last_odds": "2026-12-04T09:51:35.657Z",
+  "last_odds": "2026-12-04T09:54:38.192Z",
   "skipped": []
  },
  "log": [
