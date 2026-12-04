@@ -7973,6 +7973,37 @@
      }
     },
     {
+     "event_id": "bc-1293290597023744",
+     "sport": "football",
+     "competition": "Angl. Premier League • J14",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Chelsea",
+     "away": "Liverpool",
+     "label": "Liverpool ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Liverpool ne perd pas ou perd de 1 but exactement",
+     "odds": 1.09,
+     "p": 0.8671,
+     "p_market": 0.8629,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Liverpool 3e vs Chelsea 9e · forme 10/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 87 % · historique compatible : Liverpool 14/15, Chelsea 12/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879213",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1293309735636992",
      "sport": "football",
      "competition": "Turquie Super Lig",
@@ -8810,6 +8841,37 @@
      }
     },
     {
+     "event_id": "bc-1293577461198848",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J17",
+     "start": "2026-12-05T20:00:00.000Z",
+     "home": "Tenerife",
+     "away": "Club Deportivo Eldense",
+     "label": "Club Deportivo Eldense ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Club Deportivo Eldense ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.976,
+     "p_market": 0.9182,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Tenerife 15e vs Club Deportivo Eldense 14e · forme 6/15 vs 6/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 98 % · cote sous-estimée (Betclic 92 %) · historique compatible : Eldense 15/15, Tenerife 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883095",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1293594387304448",
      "sport": "football",
      "competition": "Liga Betclic • J13",
@@ -8841,12 +8903,12 @@
      }
     }
    ],
-   "odds": 7.37,
-   "p": 0.0425,
+   "odds": 8.27,
+   "p": 0.0359,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:44:50.071625+00:00"
+   "created": "2026-12-04T09:48:08.809424+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -8967,6 +9029,38 @@
      "espn": {
       "lg": "ksa.1",
       "id": "401900868",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293290597023744",
+     "sport": "football",
+     "competition": "Angl. Premier League • J14",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Chelsea",
+     "away": "Liverpool",
+     "label": "Liverpool ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Liverpool ne perd pas ou perd de 1 but exactement",
+     "odds": 1.09,
+     "p": 0.8671,
+     "p_market": 0.8629,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Liverpool 3e vs Chelsea 9e · forme 10/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 87 % · historique compatible : Liverpool 14/15, Chelsea 12/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879213",
       "swap": false,
       "day": "20261205"
      }
@@ -9876,6 +9970,39 @@
      }
     },
     {
+     "event_id": "bc-1293577461198848",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J17",
+     "start": "2026-12-05T20:00:00.000Z",
+     "home": "Tenerife",
+     "away": "Club Deportivo Eldense",
+     "label": "Club Deportivo Eldense ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Club Deportivo Eldense ne perd pas ou perd de 1 but exactement",
+     "odds": 1.16,
+     "p": 0.7777,
+     "p_market": 0.7791,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Tenerife 15e vs Club Deportivo Eldense 14e · forme 6/15 vs 6/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 78 % · historique compatible : Eldense 11/15, Tenerife 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Club Deportivo Eldense ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883095",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1293594387304448",
      "sport": "football",
      "competition": "Liga Betclic • J13",
@@ -9908,13 +10035,13 @@
      }
     }
    ],
-   "odds": 486.44,
-   "p": 0.0016,
+   "odds": 615.05,
+   "p": 0.0011,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:44:50.071625+00:00"
+   "created": "2026-12-04T09:48:08.809424+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -10033,6 +10160,42 @@
      "espn": {
       "lg": "ksa.1",
       "id": "401900868",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293290597023744",
+     "sport": "football",
+     "competition": "Angl. Premier League • J14",
+     "start": "2026-12-05T12:30:00.000Z",
+     "home": "Chelsea",
+     "away": "Liverpool",
+     "label": "F. Wirtz ou A. Isak buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Wirtz / A. Isak",
+     "odds": 1.34,
+     "p": 0.7304,
+     "p_market": 0.691,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Wirtz",
+       "A. Isak"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Liverpool 3e vs Chelsea 9e · forme 10/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 73 % · Florian Wirtz : 7 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6) · Alexander Isak : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 1)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Liverpool ne perd pas ou perd de 1 but ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879213",
       "swap": false,
       "day": "20261205"
      }
@@ -11003,6 +11166,37 @@
      }
     },
     {
+     "event_id": "bc-1293577461198848",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J17",
+     "start": "2026-12-05T20:00:00.000Z",
+     "home": "Tenerife",
+     "away": "Club Deportivo Eldense",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.39,
+     "p": 0.689,
+     "p_market": 0.6794,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Tenerife 15e vs Club Deportivo Eldense 14e · forme 6/15 vs 6/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 69 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Club Deportivo Eldense ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883095",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1293594387304448",
      "sport": "football",
      "competition": "Liga Betclic • J13",
@@ -11035,13 +11229,13 @@
      }
     }
    ],
-   "odds": 818577.43,
+   "odds": 1524682.31,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:44:50.071625+00:00"
+   "created": "2026-12-04T09:48:08.809424+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -11210,7 +11404,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:44:50.071625+00:00",
+   "created": "2026-12-04T09:48:08.809424+00:00",
    "single": true
   }
  },
@@ -11276,7 +11470,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T09:44:50.071625+00:00",
+ "last_run": "2026-12-04T09:48:08.809424+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -11461,83 +11655,182 @@
   "bc-1293290597023744": {
    "id": "bc-1293290597023744",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J14",
    "start": "2026-12-05T12:30:00.000Z",
    "home": "Chelsea",
    "away": "Liverpool",
    "lg": "eng.1",
    "why": "Liverpool 3e vs Chelsea 9e · forme 10/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations",
-   "n_markets": 2,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 112,
+   "safe": {
+    "label": "Liverpool ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Liverpool ne perd pas ou perd de 1 but exactement",
+    "odds": 1.09,
+    "p": 0.8671,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Liverpool",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Liverpool",
-     "odds": 1.97,
-     "p": 0.4468,
+     "label": "Liverpool ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Liverpool ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9396,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
      "cats": [
+      "safe",
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Liverpool",
-     "market": "Chelsea - Liverpool",
-     "sel": "Liverpool",
-     "odds": 1.96,
-     "p": 0.4468,
+     "label": "Liverpool ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Liverpool ne perd pas ou perd de 1 but exactement",
+     "odds": 1.09,
+     "p": 0.8671,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.12,
+     "p": 0.8516,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Chelsea",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Chelsea",
-     "odds": 3.15,
-     "p": 0.3388,
+     "label": "F. Wirtz ou A. Isak buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Wirtz / A. Isak",
+     "odds": 1.34,
+     "p": 0.7304,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Wirtz",
+       "A. Isak"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Chelsea",
-     "market": "Chelsea - Liverpool",
-     "sel": "Chelsea",
-     "odds": 3.13,
-     "p": 0.3388,
+     "label": "A. Isak ou B. Barcola buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Isak / B. Barcola",
+     "odds": 1.28,
+     "p": 0.6912,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Isak",
+       "B. Barcola"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.35,
+     "p": 0.6859,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Isak ou E. Emegha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Isak / E. Emegha",
+     "odds": 1.31,
+     "p": 0.6823,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Isak",
+       "E. Emegha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Liverpool ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Liverpool",
+     "odds": 1.31,
+     "p": 0.6602,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": 0,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
@@ -11562,8 +11855,8 @@
      "label": "Victoire Bournemouth",
      "market": "Résultat du match (t. rég)",
      "sel": "Bournemouth",
-     "odds": 1.34,
-     "p": 0.4374,
+     "odds": 1.35,
+     "p": 0.4391,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11581,7 +11874,7 @@
      "market": "Bournemouth - Hull",
      "sel": "Bournemouth",
      "odds": 1.36,
-     "p": 0.4374,
+     "p": 0.4391,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11598,8 +11891,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 4.8,
-     "p": 0.3129,
+     "odds": 4.95,
+     "p": 0.3125,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11614,7 +11907,7 @@
      "market": "Bournemouth - Hull",
      "sel": "Nul",
      "odds": 4.5,
-     "p": 0.3129,
+     "p": 0.3125,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11643,8 +11936,8 @@
      "label": "Victoire Aston Villa",
      "market": "Résultat du match (t. rég)",
      "sel": "Aston Villa",
-     "odds": 1.62,
-     "p": 0.5381,
+     "odds": 1.64,
+     "p": 0.5389,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11662,7 +11955,7 @@
      "market": "Aston Villa - Crystal Palace",
      "sel": "Aston Villa",
      "odds": 1.55,
-     "p": 0.5381,
+     "p": 0.5389,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11694,8 +11987,8 @@
      "label": "Victoire Leeds",
      "market": "Résultat du match (t. rég)",
      "sel": "Leeds",
-     "odds": 1.41,
-     "p": 0.5622,
+     "odds": 1.42,
+     "p": 0.5631,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11713,7 +12006,7 @@
      "market": "Leeds - Ipswich",
      "sel": "Leeds",
      "odds": 1.4,
-     "p": 0.5622,
+     "p": 0.5631,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11745,8 +12038,8 @@
      "label": "Victoire Manchester United",
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester United",
-     "odds": 1.43,
-     "p": 0.4071,
+     "odds": 1.49,
+     "p": 0.4048,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11764,7 +12057,7 @@
      "market": "Manchester United - Coventry",
      "sel": "Manchester United",
      "odds": 1.55,
-     "p": 0.4071,
+     "p": 0.4048,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11796,8 +12089,8 @@
      "label": "Victoire Arsenal",
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
-     "odds": 1.96,
-     "p": 0.5204,
+     "odds": 1.86,
+     "p": 0.5249,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11815,7 +12108,7 @@
      "market": "Tottenham - Arsenal",
      "sel": "Arsenal",
      "odds": 1.74,
-     "p": 0.5204,
+     "p": 0.5249,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11847,8 +12140,8 @@
      "label": "Victoire Manchester City",
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester City",
-     "odds": 1.93,
-     "p": 0.4041,
+     "odds": 1.97,
+     "p": 0.4042,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11866,7 +12159,7 @@
      "market": "Brentford - Manchester City",
      "sel": "Manchester City",
      "odds": 2.08,
-     "p": 0.4041,
+     "p": 0.4042,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -11883,8 +12176,8 @@
      "label": "Victoire Brentford",
      "market": "Résultat du match (t. rég)",
      "sel": "Brentford",
-     "odds": 3.2,
-     "p": 0.3176,
+     "odds": 3.25,
+     "p": 0.3179,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11902,7 +12195,7 @@
      "market": "Brentford - Manchester City",
      "sel": "Brentford",
      "odds": 2.88,
-     "p": 0.3176,
+     "p": 0.3179,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -11934,7 +12227,7 @@
      "label": "Victoire Brighton",
      "market": "Résultat du match (t. rég)",
      "sel": "Brighton",
-     "odds": 2.33,
+     "odds": 2.37,
      "p": 0.4983,
      "cond": {
       "k": "diff",
@@ -11985,8 +12278,8 @@
      "label": "Victoire Newcastle",
      "market": "Résultat du match (t. rég)",
      "sel": "Newcastle",
-     "odds": 1.68,
-     "p": 0.5067,
+     "odds": 1.7,
+     "p": 0.5049,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -12004,7 +12297,7 @@
      "market": "Newcastle - Sunderland",
      "sel": "Newcastle",
      "odds": 1.93,
-     "p": 0.5067,
+     "p": 0.5049,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -12036,8 +12329,8 @@
      "label": "Victoire Everton",
      "market": "Résultat du match (t. rég)",
      "sel": "Everton",
-     "odds": 2.25,
-     "p": 0.4078,
+     "odds": 2.23,
+     "p": 0.4087,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -12055,7 +12348,7 @@
      "market": "Everton - Fulham",
      "sel": "Everton",
      "odds": 2.15,
-     "p": 0.4078,
+     "p": 0.4087,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -12073,7 +12366,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.23,
-     "p": 0.3438,
+     "p": 0.3435,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -12088,7 +12381,7 @@
      "market": "Everton - Fulham",
      "sel": "Nul",
      "odds": 3.3,
-     "p": 0.3438,
+     "p": 0.3435,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -22445,44 +22738,152 @@
   "bc-1293577461198848": {
    "id": "bc-1293577461198848",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J17",
    "start": "2026-12-05T20:00:00.000Z",
    "home": "Tenerife",
    "away": "Club Deportivo Eldense",
    "lg": "esp.2",
    "why": "Tenerife 15e vs Club Deportivo Eldense 14e · forme 6/15 vs 6/15 · écart moyen en défaite 1.67 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 91,
+   "safe": {
+    "label": "Club Deportivo Eldense ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Club Deportivo Eldense ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.976,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Tenerife",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Tenerife",
-     "odds": 2.0,
-     "p": 0.3835,
+     "label": "Club Deportivo Eldense ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Club Deportivo Eldense ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.976,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.06,
+     "p": 0.8935,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Club Deportivo Eldense",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Club Deportivo Eldense",
-     "odds": 3.8,
-     "p": 0.3131,
+     "label": "Club Deportivo Eldense ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Club Deportivo Eldense ne perd pas ou perd de 1 but exactement",
+     "odds": 1.16,
+     "p": 0.7777,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.39,
+     "p": 0.689,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tenerife ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Tenerife ou Nul",
+     "odds": 1.21,
+     "p": 0.6844,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Enric ou Alassan buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Enric / Alassan",
+     "odds": 1.45,
+     "p": 0.6386,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Enric",
+       "Alassan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Club Deportivo Eldense ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Club Deportivo Eldense",
+     "odds": 1.53,
+     "p": 0.6144,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -22492,19 +22893,24 @@
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 2.8,
-     "p": 0.3034,
+     "label": "Enric ou G. Ranos buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Enric / G. Ranos",
+     "odds": 1.56,
+     "p": 0.5931,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Enric",
+       "G. Ranos"
+      ],
+      "min": 1
      },
-     "kind": "other",
-     "cats": []
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ]
   },
@@ -33270,8 +33676,8 @@
      "label": "Victoire Newcastle",
      "market": "Résultat du match (t. rég)",
      "sel": "Newcastle",
-     "odds": 2.08,
-     "p": 0.4755,
+     "odds": 2.07,
+     "p": 0.4754,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33321,7 +33727,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.37,
+     "odds": 3.35,
      "p": 0.3787,
      "cond": {
       "k": "diff",
@@ -33354,8 +33760,8 @@
      "label": "Victoire Liverpool",
      "market": "Résultat du match (t. rég)",
      "sel": "Liverpool",
-     "odds": 1.61,
-     "p": 0.4042,
+     "odds": 1.59,
+     "p": 0.4059,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33372,8 +33778,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.7,
-     "p": 0.3301,
+     "odds": 3.75,
+     "p": 0.329,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33403,7 +33809,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester City",
      "odds": 1.44,
-     "p": 0.5707,
+     "p": 0.5709,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33420,8 +33826,8 @@
      "label": "Victoire Chelsea",
      "market": "Résultat du match (t. rég)",
      "sel": "Chelsea",
-     "odds": 4.95,
-     "p": 0.301,
+     "odds": 5.0,
+     "p": 0.3004,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34834,6 +35240,225 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294254853881856": {
+   "id": "bc-1294254853881856",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-13T19:00:00.000Z",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "lg": "eng.1",
+   "why": "Manchester United 19e vs Crystal Palace 20e · forme 1/15 vs 0/15 · Crystal Palace : 7 défaites de suite · écart moyen en défaite 2.27 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Manchester United",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Manchester United",
+     "odds": 1.96,
+     "p": 0.3984,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Crystal Palace",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Crystal Palace",
+     "odds": 3.03,
+     "p": 0.3674,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294254874841088": {
+   "id": "bc-1294254874841088",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-13T16:30:00.000Z",
+   "home": "Coventry",
+   "away": "Aston Villa",
+   "lg": "eng.1",
+   "why": "Aston Villa 12e vs Coventry 14e · forme 7/15 vs 9/15 · écart moyen en défaite 2.25",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Aston Villa",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Aston Villa",
+     "odds": 1.82,
+     "p": 0.4575,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Coventry",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Coventry",
+     "odds": 3.42,
+     "p": 0.316,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294256179273728": {
+   "id": "bc-1294256179273728",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-13T14:00:00.000Z",
+   "home": "Brighton",
+   "away": "Everton",
+   "lg": "eng.1",
+   "why": "Brighton 4e vs Everton 13e · forme 7/15 vs 7/15 · Everton : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Brighton",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Brighton",
+     "odds": 1.55,
+     "p": 0.5064,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294256198148097": {
+   "id": "bc-1294256198148097",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-13T14:00:00.000Z",
+   "home": "Arsenal",
+   "away": "Bournemouth",
+   "lg": "eng.1",
+   "why": "Arsenal 1e vs Bournemouth 5e · forme 9/15 vs 13/15 · écart moyen en défaite 1.8 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Arsenal",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Arsenal",
+     "odds": 1.52,
+     "p": 0.5003,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294256249524228": {
+   "id": "bc-1294256249524228",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-13T14:00:00.000Z",
+   "home": "Sunderland",
+   "away": "Nottingham Forest",
+   "lg": "eng.1",
+   "why": "Nottingham Forest 15e vs Sunderland 18e · forme 7/15 vs 4/15 · Sunderland : 2 défaites de suite · écart moyen en défaite 1.75",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Nottingham Forest",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nottingham Forest",
+     "odds": 2.22,
+     "p": 0.4215,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Sunderland",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Sunderland",
+     "odds": 2.88,
+     "p": 0.3089,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
