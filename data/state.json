@@ -1919,7 +1919,13 @@
      "why": "Montpellier 3e vs FC Nantes 12e · forme 9/15 vs 7/15 · écart moyen en défaite 1.33 · proba 89 % · historique compatible : Nantes 12/13, Montpellier 11/13",
      "result": null,
      "score": "",
-     "lg": "fra.2"
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876676",
+      "swap": false,
+      "day": "20261204"
+     }
     },
     {
      "event_id": "bc-1288754096521216",
@@ -1943,7 +1949,13 @@
      "why": "Dunkerque 10e vs Red Star FC 7e · forme 10/15 vs 3/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 89 % · historique compatible : Red Star FC 93 13/15, Dunkerque 14/15",
      "result": null,
      "score": "",
-     "lg": "fra.2"
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876678",
+      "swap": false,
+      "day": "20261205"
+     }
     },
     {
      "event_id": "bc-1288187272007680",
@@ -6229,7 +6241,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T23:29:34.050607+00:00"
+   "created": "2026-12-04T01:37:33.276047+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6937,7 +6949,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T23:29:34.050607+00:00"
+   "created": "2026-12-04T01:37:33.276047+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -7630,7 +7642,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-03T23:29:34.050607+00:00"
+   "created": "2026-12-04T01:37:33.276047+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7801,7 +7813,1074 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-03T23:29:34.050607+00:00",
+   "created": "2026-12-04T01:37:33.276047+00:00",
+   "single": true
+  },
+  "2026-12-05-safe": {
+   "cat": "safe",
+   "legs": [
+    {
+     "event_id": "bc-1293056405966848",
+     "sport": "football",
+     "competition": "Japon J-League",
+     "start": "2026-12-05T04:00:00.000Z",
+     "home": "JEF United Chiba",
+     "away": "Kashima Antlers",
+     "label": "Kashima Antlers ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kashima Antlers ne perd pas ou perd de 1 but exactement",
+     "odds": 1.02,
+     "p": 0.8801,
+     "p_market": 0.9402,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Kashima Antlers 8e vs JEF United Chiba 16e · forme 5/15 vs 9/15 · JEF United Chiba : 2 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 88 % · historique compatible : Kashima Antlers 13/15, JEF United Ichihara-Chiba 13/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877509",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293215187632128",
+     "sport": "football",
+     "competition": "Turquie Super Lig",
+     "start": "2026-12-05T10:30:00.000Z",
+     "home": "Konyaspor",
+     "away": "Gazisehir Gaziantep FK",
+     "label": "Gazisehir Gaziantep FK ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Gazisehir Gaziantep FK ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.9472,
+     "p_market": 0.8847,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : Gaziantep FK 14/15, Konyaspor 15/15",
+     "result": null,
+     "score": "",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888232",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293309735636992",
+     "sport": "football",
+     "competition": "Turquie Super Lig",
+     "start": "2026-12-05T13:00:00.000Z",
+     "home": "Amed Sportif Faaliyetler",
+     "away": "Alanyaspor",
+     "label": "Alanyaspor ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Alanyaspor ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.87,
+     "p_market": 0.9207,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Amed Sportif Faaliyetler 4e vs Alanyaspor 14e · forme 9/15 vs 0/15 · Alanyaspor : 6 défaites de suite · écart moyen en défaite 1.88 · proba 87 % · historique compatible : Alanyaspor 14/15, Amed SFK 11/13",
+     "result": null,
+     "score": "",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888365",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288754096521216",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-05T13:00:00.000Z",
+     "home": "Dunkerque",
+     "away": "Red Star FC",
+     "label": "Red Star FC ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Red Star FC ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.8948,
+     "p_market": 0.9466,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Dunkerque 10e vs Red Star FC 7e · forme 10/15 vs 3/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 89 % · historique compatible : Red Star FC 93 13/15, Dunkerque 14/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876678",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288068194660353",
+     "sport": "football",
+     "competition": "Italie Serie A",
+     "start": "2026-12-05T17:00:00.000Z",
+     "home": "Frosinone",
+     "away": "Inter Milan",
+     "label": "Frosinone ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Frosinone ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.08,
+     "p": 0.9191,
+     "p_market": 0.8783,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Inter Milan 3e vs Frosinone 6e · forme 10/15 vs 9/15 · écart moyen en défaite 2.25 · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : Frosinone 12/13, Internazionale 14/15",
+     "result": null,
+     "score": "",
+     "lg": "ita.1"
+    },
+    {
+     "event_id": "bc-1288187272007680",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T17:45:00.000Z",
+     "home": "Sparta Rotterdam",
+     "away": "NEC Nimègue",
+     "label": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "NEC Nimègue ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9218,
+     "p_market": 0.9425,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "NEC Nimègue 14e vs Sparta Rotterdam 15e · forme 4/15 vs 4/15 · écart moyen en défaite 2.22 · 2 confrontations · proba 92 % · historique compatible : NEC Nijmegen 13/15, Sparta Rotterdam 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288187783696384",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T19:00:00.000Z",
+     "home": "AZ",
+     "away": "PSV Eindhoven",
+     "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "PSV Eindhoven ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9137,
+     "p_market": 0.9263,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 91 % · historique compatible : PSV Eindhoven 15/15, AZ Alkmaar 12/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288070699704320",
+     "sport": "football",
+     "competition": "Italie Serie A",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "Naples",
+     "away": "Lecce",
+     "label": "Lecce ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lecce ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.08,
+     "p": 0.9025,
+     "p_market": 0.8722,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Naples 8e vs Lecce 15e · forme 8/15 vs 1/15 · Lecce : 2 défaites de suite · écart moyen en défaite 2.08 · 2 confrontations · proba 90 % · historique compatible : Lecce 13/15, Napoli 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ita.1"
+    },
+    {
+     "event_id": "bc-1288754122735616",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "ASSE",
+     "away": "Nancy",
+     "label": "Nancy ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Nancy ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.9138,
+     "p_market": 0.8604,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 91 % · cote sous-estimée (Betclic 86 %) · historique compatible : AS Nancy Lorraine 13/13, Saint-Étienne 11/13",
+     "result": null,
+     "score": "",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288187784761350",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T20:00:00.000Z",
+     "home": "Fortuna Sittard",
+     "away": "Zwolle",
+     "label": "Zwolle ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Zwolle ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.9146,
+     "p_market": 0.8971,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 91 % · historique compatible : PEC Zwolle 13/15, Fortuna Sittard 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1"
+    }
+   ],
+   "odds": 1.62,
+   "p": 0.3789,
+   "id": "2026-12-05-safe",
+   "date": "2026-12-05",
+   "status": "pending",
+   "created": "2026-12-04T01:37:33.276047+00:00"
+  },
+  "2026-12-05-semi": {
+   "cat": "semi",
+   "legs": [
+    {
+     "event_id": "bc-1293056405966848",
+     "sport": "football",
+     "competition": "Japon J-League",
+     "start": "2026-12-05T04:00:00.000Z",
+     "home": "JEF United Chiba",
+     "away": "Kashima Antlers",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.21,
+     "p": 0.8328,
+     "p_market": 0.7872,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Kashima Antlers 8e vs JEF United Chiba 16e · forme 5/15 vs 9/15 · JEF United Chiba : 2 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 79 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Kashima Antlers ne perd pas ou perd de 1 but ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877509",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293215187632128",
+     "sport": "football",
+     "competition": "Turquie Super Lig",
+     "start": "2026-12-05T10:30:00.000Z",
+     "home": "Konyaspor",
+     "away": "Gazisehir Gaziantep FK",
+     "label": "Gazisehir Gaziantep FK ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Gazisehir Gaziantep FK ne perd pas ou perd de 1 but exactement",
+     "odds": 1.25,
+     "p": 0.7884,
+     "p_market": 0.7307,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 73 %) · historique compatible : Gaziantep FK 10/15, Konyaspor 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Gazisehir Gaziantep FK ne perd pas ou perd de 2 buts ou moins",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888232",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293309735636992",
+     "sport": "football",
+     "competition": "Turquie Super Lig",
+     "start": "2026-12-05T13:00:00.000Z",
+     "home": "Amed Sportif Faaliyetler",
+     "away": "Alanyaspor",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.8472,
+     "p_market": 0.7965,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Amed Sportif Faaliyetler 4e vs Alanyaspor 14e · forme 9/15 vs 0/15 · Alanyaspor : 6 défaites de suite · écart moyen en défaite 1.88 · proba 85 % · cote sous-estimée (Betclic 80 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Alanyaspor ne perd pas ou perd de 3 buts ou moins",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888365",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288754096521216",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-05T13:00:00.000Z",
+     "home": "Dunkerque",
+     "away": "Red Star FC",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.21,
+     "p": 0.7891,
+     "p_market": 0.7716,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Dunkerque 10e vs Red Star FC 7e · forme 10/15 vs 3/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Red Star FC ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876678",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288177776091136",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T15:30:00.000Z",
+     "home": "Willem II",
+     "away": "Feyenoord",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.24,
+     "p": 0.8272,
+     "p_market": 0.7343,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Feyenoord 6e vs Willem II 18e · forme 3/15 vs 2/15 · écart moyen en défaite 2.43 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 73 %)",
+     "result": null,
+     "score": "",
+     "evo": "ajouté",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288068194660353",
+     "sport": "football",
+     "competition": "Italie Serie A",
+     "start": "2026-12-05T17:00:00.000Z",
+     "home": "Frosinone",
+     "away": "Inter Milan",
+     "label": "Frosinone ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Frosinone ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.25,
+     "p": 0.8126,
+     "p_market": 0.7529,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Inter Milan 3e vs Frosinone 6e · forme 10/15 vs 9/15 · écart moyen en défaite 2.25 · proba 81 % · cote sous-estimée (Betclic 75 %) · historique compatible : Frosinone 11/13, Internazionale 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Frosinone ne perd pas ou perd de 3 buts ou moins",
+     "lg": "ita.1"
+    },
+    {
+     "event_id": "bc-1288187272007680",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T17:45:00.000Z",
+     "home": "Sparta Rotterdam",
+     "away": "NEC Nimègue",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.37,
+     "p": 0.7627,
+     "p_market": 0.6641,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "NEC Nimègue 14e vs Sparta Rotterdam 15e · forme 4/15 vs 4/15 · écart moyen en défaite 2.22 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 66 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288187783696384",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T19:00:00.000Z",
+     "home": "AZ",
+     "away": "PSV Eindhoven",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.24,
+     "p": 0.7906,
+     "p_market": 0.7246,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 72 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288070699704320",
+     "sport": "football",
+     "competition": "Italie Serie A",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "Naples",
+     "away": "Lecce",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8324,
+     "p_market": 0.8246,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Naples 8e vs Lecce 15e · forme 8/15 vs 1/15 · Lecce : 2 défaites de suite · écart moyen en défaite 2.08 · 2 confrontations · proba 83 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Lecce ne perd pas ou perd de 3 buts ou moins",
+     "lg": "ita.1"
+    },
+    {
+     "event_id": "bc-1288754122735616",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "ASSE",
+     "away": "Nancy",
+     "label": "Nancy ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Nancy ne perd pas ou perd de 1 but exactement",
+     "odds": 1.32,
+     "p": 0.7624,
+     "p_market": 0.6906,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 76 % · cote sous-estimée (Betclic 69 %) · historique compatible : AS Nancy Lorraine 13/13, Saint-Étienne 7/13",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Nancy ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288187784761350",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T20:00:00.000Z",
+     "home": "Fortuna Sittard",
+     "away": "Zwolle",
+     "label": "Zwolle ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Zwolle ne perd pas ou perd de 1 but exactement",
+     "odds": 1.23,
+     "p": 0.7781,
+     "p_market": 0.7608,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 78 % · historique compatible : PEC Zwolle 10/15, Fortuna Sittard 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Zwolle ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ned.1"
+    }
+   ],
+   "odds": 10.71,
+   "p": 0.0879,
+   "based_on": "2026-12-05-safe",
+   "id": "2026-12-05-semi",
+   "date": "2026-12-05",
+   "status": "pending",
+   "created": "2026-12-04T01:37:33.276047+00:00"
+  },
+  "2026-12-05-hard": {
+   "cat": "hard",
+   "legs": [
+    {
+     "event_id": "bc-1293056405966848",
+     "sport": "football",
+     "competition": "Japon J-League",
+     "start": "2026-12-05T04:00:00.000Z",
+     "home": "JEF United Chiba",
+     "away": "Kashima Antlers",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.76,
+     "p": 0.6065,
+     "p_market": 0.5283,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "Kashima Antlers 8e vs JEF United Chiba 16e · forme 5/15 vs 9/15 · JEF United Chiba : 2 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 53 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877509",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293215187632128",
+     "sport": "football",
+     "competition": "Turquie Super Lig",
+     "start": "2026-12-05T10:30:00.000Z",
+     "home": "Konyaspor",
+     "away": "Gazisehir Gaziantep FK",
+     "label": "Gazisehir Gaziantep FK ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Gazisehir Gaziantep FK ne perd pas ou perd de 1 but exactement",
+     "odds": 1.25,
+     "p": 0.7884,
+     "p_market": 0.7307,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 73 %) · historique compatible : Gaziantep FK 10/15, Konyaspor 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888232",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1293309735636992",
+     "sport": "football",
+     "competition": "Turquie Super Lig",
+     "start": "2026-12-05T13:00:00.000Z",
+     "home": "Amed Sportif Faaliyetler",
+     "away": "Alanyaspor",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.63,
+     "p": 0.6475,
+     "p_market": 0.5586,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Amed Sportif Faaliyetler 4e vs Alanyaspor 14e · forme 9/15 vs 0/15 · Alanyaspor : 6 défaites de suite · écart moyen en défaite 1.88 · proba 65 % · cote sous-estimée (Betclic 56 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888365",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288754096521216",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-05T13:00:00.000Z",
+     "home": "Dunkerque",
+     "away": "Red Star FC",
+     "label": "Dunkerque ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Dunkerque ou Nul",
+     "odds": 1.46,
+     "p": 0.6591,
+     "p_market": 0.6094,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Dunkerque 10e vs Red Star FC 7e · forme 10/15 vs 3/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 66 % · cote sous-estimée (Betclic 61 %) · historique compatible : Dunkerque 10/15, Red Star FC 93 9/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876678",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288177776091136",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T15:30:00.000Z",
+     "home": "Willem II",
+     "away": "Feyenoord",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.72,
+     "p": 0.6356,
+     "p_market": 0.5731,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "Feyenoord 6e vs Willem II 18e · forme 3/15 vs 2/15 · écart moyen en défaite 2.43 · 2 confrontations · proba 64 % · cote sous-estimée (Betclic 57 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 2.5 buts",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1293423058391040",
+     "sport": "football",
+     "competition": "Turquie Super Lig",
+     "start": "2026-12-05T16:00:00.000Z",
+     "home": "Istanbul Basaksehir",
+     "away": "Fenerbahçe",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.44,
+     "p": 0.7044,
+     "p_market": 0.6325,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Fenerbahçe 5e vs Istanbul Basaksehir 6e · forme 7/15 vs 12/15 · écart moyen en défaite 2.25 · 2 confrontations · proba 70 % · cote sous-estimée (Betclic 63 %)",
+     "result": null,
+     "score": "",
+     "evo": "ajouté",
+     "lg": "tur.1"
+    },
+    {
+     "event_id": "bc-1288068194660353",
+     "sport": "football",
+     "competition": "Italie Serie A",
+     "start": "2026-12-05T17:00:00.000Z",
+     "home": "Frosinone",
+     "away": "Inter Milan",
+     "label": "Frosinone ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Frosinone ne perd pas ou perd de 1 but exactement",
+     "odds": 1.62,
+     "p": 0.6408,
+     "p_market": 0.5702,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Inter Milan 3e vs Frosinone 6e · forme 10/15 vs 9/15 · écart moyen en défaite 2.25 · proba 64 % · cote sous-estimée (Betclic 57 %) · historique compatible : Frosinone 11/13, Internazionale 7/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Frosinone ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ita.1"
+    },
+    {
+     "event_id": "bc-1288187272007680",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T17:45:00.000Z",
+     "home": "Sparta Rotterdam",
+     "away": "NEC Nimègue",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.37,
+     "p": 0.7627,
+     "p_market": 0.6641,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "NEC Nimègue 14e vs Sparta Rotterdam 15e · forme 4/15 vs 4/15 · écart moyen en défaite 2.22 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 66 %)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288187783696384",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T19:00:00.000Z",
+     "home": "AZ",
+     "away": "PSV Eindhoven",
+     "label": "PSV Eindhoven ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou PSV Eindhoven",
+     "odds": 1.31,
+     "p": 0.6624,
+     "p_market": 0.6605,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 66 % · historique compatible : PSV Eindhoven 13/15, AZ Alkmaar 6/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 2.5 buts",
+     "lg": "ned.1"
+    },
+    {
+     "event_id": "bc-1288070699704320",
+     "sport": "football",
+     "competition": "Italie Serie A",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "Naples",
+     "away": "Lecce",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.51,
+     "p": 0.6167,
+     "p_market": 0.6031,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Naples 8e vs Lecce 15e · forme 8/15 vs 1/15 · Lecce : 2 défaites de suite · écart moyen en défaite 2.08 · 2 confrontations · proba 62 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "ita.1"
+    },
+    {
+     "event_id": "bc-1288754122735616",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "ASSE",
+     "away": "Nancy",
+     "label": "Nancy ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Nancy ne perd pas ou perd de 1 but exactement",
+     "odds": 1.32,
+     "p": 0.7624,
+     "p_market": 0.6906,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 76 % · cote sous-estimée (Betclic 69 %) · historique compatible : AS Nancy Lorraine 13/13, Saint-Étienne 7/13",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1288187784761350",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T20:00:00.000Z",
+     "home": "Fortuna Sittard",
+     "away": "Zwolle",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.47,
+     "p": 0.66,
+     "p_market": 0.627,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 66 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Zwolle ne perd pas ou perd de 1 but ou moins",
+     "lg": "ned.1"
+    }
+   ],
+   "odds": 110.47,
+   "p": 0.0092,
+   "based_on": "2026-12-05-semi",
+   "id": "2026-12-05-hard",
+   "date": "2026-12-05",
+   "status": "pending",
+   "created": "2026-12-04T01:37:33.276047+00:00"
+  },
+  "2026-12-05-shots": {
+   "id": "2026-12-05-shots",
+   "cat": "shot",
+   "date": "2026-12-05",
+   "legs": [
+    {
+     "event_id": "bc-1293215187632128",
+     "sport": "football",
+     "competition": "Turquie Super Lig",
+     "start": "2026-12-05T10:30:00.000Z",
+     "home": "Konyaspor",
+     "away": "Gazisehir Gaziantep FK",
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.91,
+     "p": 0.5797,
+     "p_market": 0.479,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 58 % · cote sous-estimée (Betclic 48 %)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888232",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288754122735616",
+     "sport": "football",
+     "competition": "Ligue 2 BKT®",
+     "start": "2026-12-05T19:45:00.000Z",
+     "home": "ASSE",
+     "away": "Nancy",
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.9,
+     "p": 0.5664,
+     "p_market": 0.479,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 57 % · cote sous-estimée (Betclic 48 %)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "fra.2"
+    },
+    {
+     "event_id": "bc-1293056405966848",
+     "sport": "football",
+     "competition": "Japon J-League",
+     "start": "2026-12-05T04:00:00.000Z",
+     "home": "JEF United Chiba",
+     "away": "Kashima Antlers",
+     "label": "JEF United Chiba ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "JEF United Chiba ou Nul",
+     "odds": 2.13,
+     "p": 0.5274,
+     "p_market": 0.4053,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Kashima Antlers 8e vs JEF United Chiba 16e · forme 5/15 vs 9/15 · JEF United Chiba : 2 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 53 % · cote sous-estimée (Betclic 41 %) · historique compatible : JEF United Ichihara-Chiba 8/15, Kashima Antlers 9/15",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877509",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288177776091136",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie",
+     "start": "2026-12-05T15:30:00.000Z",
+     "home": "Willem II",
+     "away": "Feyenoord",
+     "label": "Willem II ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Willem II ne perd pas ou perd de 1 but exactement",
+     "odds": 2.4,
+     "p": 0.5073,
+     "p_market": 0.4186,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Feyenoord 6e vs Willem II 18e · forme 3/15 vs 2/15 · écart moyen en défaite 2.43 · 2 confrontations · proba 51 % · cote sous-estimée (Betclic 42 %) · historique compatible : Willem II 8/15, Feyenoord Rotterdam 10/15",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "ned.1"
+    }
+   ],
+   "status": "pending",
+   "created": "2026-12-04T01:37:33.276047+00:00",
    "single": true
   }
  },
@@ -7867,723 +8946,8 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-03T23:29:34.050607+00:00",
+ "last_run": "2026-12-04T01:37:33.276047+00:00",
  "analysed": {
-  "bc-1287129641541632": {
-   "id": "bc-1287129641541632",
-   "sport": "football",
-   "competition": "Angl. Premier League • J13",
-   "start": "2026-12-02T19:30:00.000Z",
-   "home": "Chelsea",
-   "away": "Crystal Palace",
-   "lg": "eng.1",
-   "why": "Chelsea 11e vs Crystal Palace 20e · forme 3/15 vs 0/15 · Crystal Palace : 6 défaites de suite · écart moyen en défaite 2.45 · 2 confrontations",
-   "n_markets": 109,
-   "safe": {
-    "label": "Crystal Palace ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Crystal Palace ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.04,
-    "p": 0.9057,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.969,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Crystal Palace ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Crystal Palace ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.04,
-     "p": 0.9057,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.8924,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Crystal Palace ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Crystal Palace ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.16,
-     "p": 0.8402,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Emegha ou C. Palmer buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Emegha / C. Palmer",
-     "odds": 1.23,
-     "p": 0.7876,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Emegha",
-       "C. Palmer"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Emegha ou M. Rogers buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Emegha / M. Rogers",
-     "odds": 1.26,
-     "p": 0.7762,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Emegha",
-       "M. Rogers"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Emegha ou D. Welbeck buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Emegha / D. Welbeck",
-     "odds": 1.26,
-     "p": 0.7512,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Emegha",
-       "D. Welbeck"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Rogers ou C. Palmer buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Rogers / C. Palmer",
-     "odds": 1.25,
-     "p": 0.7388,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Rogers",
-       "C. Palmer"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1287129643638784": {
-   "id": "bc-1287129643638784",
-   "sport": "football",
-   "competition": "Angl. Premier League • J13",
-   "start": "2026-12-02T19:30:00.000Z",
-   "home": "Liverpool",
-   "away": "Sunderland",
-   "lg": "eng.1",
-   "why": "Liverpool 4e vs Sunderland 18e · forme 10/15 vs 5/15 · Sunderland : 1 défaites de suite · écart moyen en défaite 1.86",
-   "n_markets": 109,
-   "safe": {
-    "label": "Sunderland ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Sunderland ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.32,
-    "p": 0.8781,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Sunderland ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sunderland ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.02,
-     "p": 0.9823,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9322,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sunderland ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sunderland ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.1,
-     "p": 0.931,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sunderland ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sunderland ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.32,
-     "p": 0.8781,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Liverpool ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Liverpool ou Nul",
-     "odds": 1.07,
-     "p": 0.852,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Isak ou F. Chiesa buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Isak / F. Chiesa",
-     "odds": 1.16,
-     "p": 0.7982,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Isak",
-       "F. Chiesa"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Isak ou F. Wirtz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Isak / F. Wirtz",
-     "odds": 1.2,
-     "p": 0.7924,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Isak",
-       "F. Wirtz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.17,
-     "p": 0.7758,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1287129731723264": {
-   "id": "bc-1287129731723264",
-   "sport": "football",
-   "competition": "Angl. Premier League",
-   "start": "2026-12-02T19:30:00.000Z",
-   "home": "Hull",
-   "away": "Nottingham Forest",
-   "lg": "eng.1",
-   "why": "Hull 9e vs Nottingham Forest 15e · forme 8/15 vs 7/15 · écart moyen en défaite 1.4",
-   "n_markets": 53,
-   "safe": {
-    "label": "Hull ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Hull ne perd pas ou perd de 1 but exactement",
-    "odds": 1.25,
-    "p": 0.9176,
-    "cond": {
-     "k": "diff",
-     "side": "home",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Hull ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Hull ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.06,
-     "p": 0.9778,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.03,
-     "p": 0.9601,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Hull ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Hull ne perd pas ou perd de 1 but exactement",
-     "odds": 1.25,
-     "p": 0.9176,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.05,
-     "p": 0.9046,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.1,
-     "p": 0.8958,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Nottingham Forest ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Nottingham Forest ne perd pas ou perd de 1 but exactement",
-     "odds": 1.05,
-     "p": 0.8153,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.29,
-     "p": 0.7655,
-     "cond": {
-      "k": "total",
-      "under": 3.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.31,
-     "p": 0.7135,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1287130146959360": {
-   "id": "bc-1287130146959360",
-   "sport": "football",
-   "competition": "Angl. Premier League • J13",
-   "start": "2026-12-02T19:30:00.000Z",
-   "home": "Manchester City",
-   "away": "Leeds",
-   "lg": "eng.1",
-   "why": "Manchester City 2e vs Leeds 7e · forme 2/15 vs 10/15 · écart moyen en défaite 1.5",
-   "n_markets": 110,
-   "safe": {
-    "label": "Leeds ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Leeds ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.13,
-    "p": 0.9147,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Leeds ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Leeds ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.03,
-     "p": 0.9857,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9261,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Leeds ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Leeds ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.13,
-     "p": 0.9147,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Leeds ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Leeds ne perd pas ou perd de 1 but exactement",
-     "odds": 1.41,
-     "p": 0.7722,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.7689,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Manchester City ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Manchester City ou Nul",
-     "odds": 1.17,
-     "p": 0.7012,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Haaland ou D. Calvert-Lewin buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Haaland / D. Calvert-Lewin",
-     "odds": 1.27,
-     "p": 0.6801,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Haaland",
-       "D. Calvert-Lewin"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.42,
-     "p": 0.6521,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Tête",
-       "Pénalty"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1287130159538176": {
    "id": "bc-1287130159538176",
    "sport": "football",
@@ -10110,203 +10474,6 @@
      },
      "kind": "other",
      "cats": []
-    }
-   ]
-  },
-  "bc-1288131809673216": {
-   "id": "bc-1288131809673216",
-   "sport": "football",
-   "competition": "Espagne LaLiga • J23",
-   "start": "2026-12-02T18:00:00.000Z",
-   "home": "Real Sociedad",
-   "away": "Real Madrid",
-   "lg": "esp.1",
-   "why": "Real Madrid 3e vs Real Sociedad 6e · forme 12/15 vs 6/15 · Real Sociedad : 2 défaites de suite · écart moyen en défaite 1.9 · 3 confrontations",
-   "n_markets": 248,
-   "safe": {
-    "label": "Real Madrid ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Real Madrid ne perd pas ou perd de 1 but exactement",
-    "odds": 1.03,
-    "p": 0.9611,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Real Madrid ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Real Madrid ne perd pas ou perd de 1 but exactement",
-     "odds": 1.03,
-     "p": 0.9611,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.06,
-     "p": 0.9199,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Vinícius Jr. ou K. Mbappé buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Vinícius Jr. / K. Mbappé",
-     "odds": 1.05,
-     "p": 0.8906,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Vinícius Jr.",
-       "K. Mbappé"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Güler ou K. Mbappé buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Güler / K. Mbappé",
-     "odds": 1.07,
-     "p": 0.8869,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Güler",
-       "K. Mbappé"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "K. Mbappé ou Yan Diomandé buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "K. Mbappé / Yan Diomandé",
-     "odds": 1.09,
-     "p": 0.8712,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "K. Mbappé",
-       "Yan Diomandé"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Oyarzabal ou K. Mbappé buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Oyarzabal / K. Mbappé",
-     "odds": 1.11,
-     "p": 0.8613,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Oyarzabal",
-       "K. Mbappé"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "K. Mbappé ou Vinícius Jr. ou M. Oyarzabal marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "K. Mbappé / Vinícius Jr. / M. Oyarzabal",
-     "odds": 1.11,
-     "p": 0.8503,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "K. Mbappé",
-       "Vinícius Jr.",
-       "M. Oyarzabal"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "K. Mbappé ou O.S. Óskarsson ou Vinícius Jr. marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "K. Mbappé / O.S. Óskarsson / Vinícius Jr.",
-     "odds": 1.11,
-     "p": 0.8475,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "K. Mbappé",
-       "O.S. Óskarsson",
-       "Vinícius Jr."
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
     }
    ]
   },
@@ -17774,1203 +17941,6 @@
     }
    ]
   },
-  "bc-1294162802544640": {
-   "id": "bc-1294162802544640",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-02T19:00:00.000Z",
-   "home": "Almeria",
-   "away": "Grenade",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 88 %",
-   "n_markets": 70,
-   "safe": {
-    "label": "Grenade ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Grenade ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.07,
-    "p": 0.8831,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9337,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Grenade ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Grenade ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.07,
-     "p": 0.8831,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.788,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Almeria ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Almeria ou Nul",
-     "odds": 1.23,
-     "p": 0.7488,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Grenade ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Grenade ne perd pas ou perd de 1 but exactement",
-     "odds": 1.25,
-     "p": 0.7306,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.61,
-     "p": 0.5701,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.66,
-     "p": 0.5447,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Grenade ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Grenade",
-     "odds": 1.75,
-     "p": 0.509,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294162896904192": {
-   "id": "bc-1294162896904192",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-02T18:00:00.000Z",
-   "home": "Sant Andreu",
-   "away": "Eibar",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 88 %",
-   "n_markets": 70,
-   "safe": {
-    "label": "Eibar ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Eibar ne perd pas ou perd de 1 but exactement",
-    "odds": 1.07,
-    "p": 0.8797,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9311,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Eibar ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Eibar ne perd pas ou perd de 1 but exactement",
-     "odds": 1.07,
-     "p": 0.8797,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.21,
-     "p": 0.7816,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Eibar ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Eibar",
-     "odds": 1.28,
-     "p": 0.718,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.61,
-     "p": 0.5718,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sant Andreu ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Sant Andreu ou Nul",
-     "odds": 1.62,
-     "p": 0.5472,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.7,
-     "p": 0.5353,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.95,
-     "p": 0.4647,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294162982895616": {
-   "id": "bc-1294162982895616",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-02T19:00:00.000Z",
-   "home": "Club Deportivo Eldense",
-   "away": "Tenerife",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 93 %",
-   "n_markets": 70,
-   "safe": {
-    "label": "Tenerife ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Tenerife ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9316,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Tenerife ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Tenerife ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9316,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.08,
-     "p": 0.8787,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Tenerife ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Tenerife ne perd pas ou perd de 1 but exactement",
-     "odds": 1.14,
-     "p": 0.8034,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Club Deportivo Eldense ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Club Deportivo Eldense ou Nul",
-     "odds": 1.25,
-     "p": 0.7339,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.46,
-     "p": 0.6559,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.46,
-     "p": 0.6227,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Tenerife ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Tenerife",
-     "odds": 1.55,
-     "p": 0.5735,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.62,
-     "p": 0.553,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294189235044352": {
-   "id": "bc-1294189235044352",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-02T19:00:00.000Z",
-   "home": "Mirandes",
-   "away": "Leganes",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 94 %",
-   "n_markets": 70,
-   "safe": {
-    "label": "Leganes ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Leganes ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.937,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Leganes ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Leganes ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.937,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9257,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Leganes ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Leganes ne perd pas ou perd de 1 but exactement",
-     "odds": 1.12,
-     "p": 0.8268,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.23,
-     "p": 0.7682,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Mirandes ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Mirandes ou Nul",
-     "odds": 1.42,
-     "p": 0.6423,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Leganes ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Leganes",
-     "odds": 1.42,
-     "p": 0.6331,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.62,
-     "p": 0.566,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.75,
-     "p": 0.5161,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294189304246273": {
-   "id": "bc-1294189304246273",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-02T19:00:00.000Z",
-   "home": "Sabadell",
-   "away": "Sporting Gijon",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 93 %",
-   "n_markets": 70,
-   "safe": {
-    "label": "Sporting Gijon ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Sporting Gijon ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.93,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Sporting Gijon ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sporting Gijon ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.93,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.08,
-     "p": 0.8831,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sporting Gijon ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sporting Gijon ne perd pas ou perd de 1 but exactement",
-     "odds": 1.14,
-     "p": 0.8011,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sabadell ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Sabadell ou Nul",
-     "odds": 1.25,
-     "p": 0.7317,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.44,
-     "p": 0.6655,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.48,
-     "p": 0.612,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sporting Gijon ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Sporting Gijon",
-     "odds": 1.56,
-     "p": 0.5726,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.64,
-     "p": 0.544,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294189308440576": {
-   "id": "bc-1294189308440576",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-02T19:00:00.000Z",
-   "home": "Zamora CF",
-   "away": "Real Valladolid",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 88 %",
-   "n_markets": 70,
-   "safe": {
-    "label": "Real Valladolid ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Real Valladolid ne perd pas ou perd de 1 but exactement",
-    "odds": 1.06,
-    "p": 0.8836,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.04,
-     "p": 0.9218,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Real Valladolid ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Real Valladolid ne perd pas ou perd de 1 but exactement",
-     "odds": 1.06,
-     "p": 0.8836,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.26,
-     "p": 0.7574,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Real Valladolid ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Real Valladolid",
-     "odds": 1.27,
-     "p": 0.7197,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Zamora CF ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Zamora CF ou Nul",
-     "odds": 1.62,
-     "p": 0.5541,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.71,
-     "p": 0.546,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.83,
-     "p": 0.5015,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.81,
-     "p": 0.4985,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294189445808128": {
-   "id": "bc-1294189445808128",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-02T19:00:00.000Z",
-   "home": "Cultural Leonesa",
-   "away": "CD Castellon",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 91 %",
-   "n_markets": 70,
-   "safe": {
-    "label": "CD Castellon ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "CD Castellon ne perd pas ou perd de 1 but exactement",
-    "odds": 1.04,
-    "p": 0.9051,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9288,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "CD Castellon ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "CD Castellon ne perd pas ou perd de 1 but exactement",
-     "odds": 1.04,
-     "p": 0.9051,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.7747,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "CD Castellon ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou CD Castellon",
-     "odds": 1.21,
-     "p": 0.7603,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.67,
-     "p": 0.552,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.74,
-     "p": 0.5258,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire CD Castellon",
-     "market": "Résultat du match (t. rég)",
-     "sel": "CD Castellon",
-     "odds": 1.85,
-     "p": 0.5,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Cultural Leonesa ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Cultural Leonesa ou Nul",
-     "odds": 1.78,
-     "p": 0.5,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1294216119484416": {
    "id": "bc-1294216119484416",
    "sport": "football",
@@ -19063,325 +18033,6 @@
       "max": null
      },
      "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294269191061504": {
-   "id": "bc-1294269191061504",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-02T17:30:00.000Z",
-   "home": "Ceuta",
-   "away": "Cadix",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 93 %",
-   "n_markets": 70,
-   "safe": {
-    "label": "Cadix ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Cadix ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9302,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Cadix ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Cadix ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9302,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9297,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Cadix ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Cadix ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.8145,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.21,
-     "p": 0.7784,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Ceuta ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Ceuta ou Nul",
-     "odds": 1.39,
-     "p": 0.654,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Cadix ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Cadix",
-     "odds": 1.44,
-     "p": 0.6177,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.59,
-     "p": 0.5767,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.71,
-     "p": 0.5305,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294271011377152": {
-   "id": "bc-1294271011377152",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi",
-   "start": "2026-12-02T18:00:00.000Z",
-   "home": "Club Portugalete",
-   "away": "Deportivo La Corogne",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 94 %",
-   "n_markets": 70,
-   "safe": null,
-   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.935,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Deportivo La Corogne ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Deportivo La Corogne",
-     "odds": 1.1,
-     "p": 0.8607,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.7867,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Deportivo La Corogne",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Deportivo La Corogne",
-     "odds": 1.44,
-     "p": 0.6409,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.67,
-     "p": 0.5447,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.84,
-     "p": 0.5007,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.8,
-     "p": 0.4993,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 2.0,
-     "p": 0.4553,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
      "cats": [
       "semi",
       "hard"
