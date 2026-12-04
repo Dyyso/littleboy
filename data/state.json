@@ -9148,6 +9148,31 @@
      }
     },
     {
+     "event_id": "bc-1296657863950336",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J12",
+     "start": "2026-12-05T16:45:00.000Z",
+     "home": "Chlef",
+     "away": "Olympique Akbou",
+     "label": "Olympique Akbou ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Olympique Akbou ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8644,
+     "p_market": 0.8644,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Chlef 14e vs Olympique Akbou 4e · forme 5/15 vs 11/15 · proba 86 %",
+     "result": null,
+     "score": "",
+     "lg": "alg.1"
+    },
+    {
      "event_id": "bc-1293473717190656",
      "sport": "football",
      "competition": "Norvège Eliteserien • J29",
@@ -9675,12 +9700,12 @@
      }
     }
    ],
-   "odds": 68.63,
-   "p": 0.0028,
+   "odds": 73.43,
+   "p": 0.0025,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:26:10.484404+00:00"
+   "created": "2026-12-04T11:29:57.107481+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -11060,6 +11085,32 @@
      }
     },
     {
+     "event_id": "bc-1296657863950336",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J12",
+     "start": "2026-12-05T16:45:00.000Z",
+     "home": "Chlef",
+     "away": "Olympique Akbou",
+     "label": "Olympique Akbou ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Olympique Akbou ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8644,
+     "p_market": 0.8644,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Chlef 14e vs Olympique Akbou 4e · forme 5/15 vs 11/15 · proba 86 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "alg.1"
+    },
+    {
      "event_id": "bc-1293473717190656",
      "sport": "football",
      "competition": "Norvège Eliteserien • J29",
@@ -11613,13 +11664,13 @@
      }
     }
    ],
-   "odds": 18946.7,
+   "odds": 20272.97,
    "p": 0.0,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:26:10.484404+00:00"
+   "created": "2026-12-04T11:29:57.107481+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -13049,6 +13100,33 @@
      }
     },
     {
+     "event_id": "bc-1296657863950336",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J12",
+     "start": "2026-12-05T16:45:00.000Z",
+     "home": "Chlef",
+     "away": "Olympique Akbou",
+     "label": "Chlef ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Chlef ou Nul",
+     "odds": 1.31,
+     "p": 0.6922,
+     "p_market": 0.6922,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Chlef 14e vs Olympique Akbou 4e · forme 5/15 vs 11/15 · proba 69 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Olympique Akbou ne perd pas ou perd de 1 but ou moins",
+     "lg": "alg.1"
+    },
+    {
      "event_id": "bc-1293473717190656",
      "sport": "football",
      "competition": "Norvège Eliteserien • J29",
@@ -13622,13 +13700,13 @@
      }
     }
    ],
-   "odds": 4851472921.4,
+   "odds": 6355429527.03,
    "p": 0.0,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T11:26:10.484404+00:00"
+   "created": "2026-12-04T11:29:57.107481+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -13795,7 +13873,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T11:26:10.484404+00:00",
+   "created": "2026-12-04T11:29:57.107481+00:00",
    "single": true
   }
  },
@@ -13861,7 +13939,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T11:26:10.484404+00:00",
+ "last_run": "2026-12-04T11:29:57.107481+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -36157,7 +36235,7 @@
    "home": "Palmeiras",
    "away": "Deportivo Toluca",
    "lg": null,
-   "why": "proba 49 %",
+   "why": "proba 47 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -36166,8 +36244,8 @@
      "label": "Victoire Palmeiras",
      "market": "Résultat du match (t. rég)",
      "sel": "Palmeiras",
-     "odds": 1.87,
-     "p": 0.4864,
+     "odds": 1.94,
+     "p": 0.4667,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -37379,20 +37457,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -37403,14 +37481,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -38149,15 +38227,15 @@
    "why": "US Biskra 16e vs USM Khenchela 15e · forme 4/15 vs 3/15",
    "n_markets": 74,
    "safe": {
-    "label": "USM Khenchela ne perd pas ou perd de 2 buts ou moins",
+    "label": "USM Khenchela ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
-    "sel": "USM Khenchela ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9315,
+    "sel": "USM Khenchela ne perd pas ou perd de 1 but exactement",
+    "odds": 1.14,
+    "p": 0.805,
     "cond": {
      "k": "diff",
      "side": "away",
-     "min": -2,
+     "min": -1,
      "max": null
     },
     "kind": "small_cap",
@@ -38166,35 +38244,16 @@
      "semi",
      "hard"
     ],
-    "ok": true
+    "ok": false
    },
-   "reason": "Retenu pour le Safe",
+   "reason": "Sous le seuil du Safe (80 % < 86 %)",
    "picks": [
-    {
-     "label": "USM Khenchela ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "USM Khenchela ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9315,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
     {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.1,
-     "p": 0.8516,
+     "p": 0.8515,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -38210,7 +38269,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "USM Khenchela ne perd pas ou perd de 1 but exactement",
      "odds": 1.14,
-     "p": 0.7973,
+     "p": 0.805,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38228,8 +38287,8 @@
      "label": "US Biskra ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "US Biskra ou Nul",
-     "odds": 1.22,
-     "p": 0.7703,
+     "odds": 1.25,
+     "p": 0.7609,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38263,7 +38322,7 @@
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Non",
      "odds": 1.44,
-     "p": 0.6112,
+     "p": 0.6081,
      "cond": {
       "k": "btts",
       "yes": false
@@ -38279,7 +38338,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.56,
-     "p": 0.5989,
+     "p": 0.599,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -38294,8 +38353,8 @@
      "label": "USM Khenchela ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou USM Khenchela",
-     "odds": 1.57,
-     "p": 0.5513,
+     "odds": 1.59,
+     "p": 0.5625,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38303,6 +38362,24 @@
       "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire US Biskra",
+     "market": "Résultat du match (t. rég)",
+     "sel": "US Biskra",
+     "odds": 2.12,
+     "p": 0.4375,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
@@ -38321,15 +38398,15 @@
    "why": "MB Rouissat 3e vs Constantine 13e · forme 7/15 vs 4/15",
    "n_markets": 74,
    "safe": {
-    "label": "Constantine ne perd pas ou perd de 1 but ou moins",
+    "label": "Constantine ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
-    "sel": "Constantine ne perd pas ou perd de 1 but exactement",
-    "odds": 1.11,
-    "p": 0.8296,
+    "sel": "Constantine ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.9261,
     "cond": {
      "k": "diff",
      "side": "away",
-     "min": -1,
+     "min": -2,
      "max": null
     },
     "kind": "small_cap",
@@ -38338,16 +38415,35 @@
      "semi",
      "hard"
     ],
-    "ok": false
+    "ok": true
    },
-   "reason": "Sous le seuil du Safe (83 % < 86 %)",
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Constantine ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Constantine ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9261,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.09,
-     "p": 0.854,
+     "odds": 1.1,
+     "p": 0.8571,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -38362,8 +38458,8 @@
      "label": "Constantine ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Constantine ne perd pas ou perd de 1 but exactement",
-     "odds": 1.11,
-     "p": 0.8296,
+     "odds": 1.17,
+     "p": 0.787,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38381,8 +38477,8 @@
      "label": "MB Rouissat ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "MB Rouissat ou Nul",
-     "odds": 1.28,
-     "p": 0.7261,
+     "odds": 1.22,
+     "p": 0.7768,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38399,8 +38495,8 @@
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
-     "odds": 1.31,
-     "p": 0.6767,
+     "odds": 1.36,
+     "p": 0.6713,
      "cond": {
       "k": "total",
       "under": 2.5
@@ -38415,8 +38511,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.55,
-     "p": 0.6047,
+     "odds": 1.53,
+     "p": 0.6096,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -38428,29 +38524,11 @@
      ]
     },
     {
-     "label": "Constantine ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Constantine",
-     "odds": 1.48,
-     "p": 0.6007,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Les deux équipes ne marquent pas toutes les deux",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Non",
-     "odds": 1.48,
-     "p": 0.5951,
+     "odds": 1.5,
+     "p": 0.6049,
      "cond": {
       "k": "btts",
       "yes": false
@@ -38462,16 +38540,18 @@
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 2.27,
-     "p": 0.4049,
+     "label": "Constantine ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Constantine",
+     "odds": 1.63,
+     "p": 0.5393,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
      },
-     "kind": "other",
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -38494,7 +38574,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "JS El Biar ne perd pas ou perd de 2 buts ou -",
     "odds": 1.05,
-    "p": 0.8886,
+    "p": 0.895,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -38516,7 +38596,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "JS El Biar ne perd pas ou perd de 2 buts ou -",
      "odds": 1.05,
-     "p": 0.8886,
+     "p": 0.895,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38535,7 +38615,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.07,
-     "p": 0.8706,
+     "p": 0.8727,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -38550,8 +38630,8 @@
      "label": "Setif ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Setif ou Nul",
-     "odds": 1.14,
-     "p": 0.8333,
+     "odds": 1.16,
+     "p": 0.82,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38568,8 +38648,8 @@
      "label": "JS El Biar ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "JS El Biar ne perd pas ou perd de 1 but exactement",
-     "odds": 1.25,
-     "p": 0.7183,
+     "odds": 1.24,
+     "p": 0.7304,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38584,14 +38664,14 @@
      ]
     },
     {
-     "label": "Moins de 2.5 buts",
+     "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.39,
-     "p": 0.6442,
+     "sel": "+ de 1,5",
+     "odds": 1.45,
+     "p": 0.6402,
      "cond": {
       "k": "total",
-      "under": 2.5
+      "over": 1.5
      },
      "kind": "other",
      "cats": [
@@ -38600,14 +38680,14 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
+     "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.46,
-     "p": 0.6349,
+     "sel": "- de 2,5",
+     "odds": 1.4,
+     "p": 0.6388,
      "cond": {
       "k": "total",
-      "over": 1.5
+      "under": 2.5
      },
      "kind": "other",
      "cats": [
@@ -38620,7 +38700,7 @@
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Non",
      "odds": 1.46,
-     "p": 0.6141,
+     "p": 0.6012,
      "cond": {
       "k": "btts",
       "yes": false
@@ -38635,8 +38715,8 @@
      "label": "Victoire Setif",
      "market": "Résultat du match (t. rég)",
      "sel": "Setif",
-     "odds": 1.68,
-     "p": 0.5448,
+     "odds": 1.71,
+     "p": 0.5283,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38654,48 +38734,169 @@
   "bc-1296657863950336": {
    "id": "bc-1296657863950336",
    "sport": "football",
-   "competition": "Algérie Ligue 1",
+   "competition": "Algérie Ligue 1 • J12",
    "start": "2026-12-05T16:45:00.000Z",
    "home": "Chlef",
    "away": "Olympique Akbou",
    "lg": "alg.1",
    "why": "Chlef 14e vs Olympique Akbou 4e · forme 5/15 vs 11/15",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 14,
+   "safe": {
+    "label": "Olympique Akbou ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Olympique Akbou ne perd pas ou perd de 1 but exactement",
+    "odds": 1.07,
+    "p": 0.8644,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Chlef",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Chlef",
-     "odds": 2.52,
-     "p": 0.3535,
+     "label": "Olympique Akbou ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Olympique Akbou ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8644,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.11,
+     "p": 0.8366,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 2.58,
-     "p": 0.3475,
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.28,
+     "p": 0.7091,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Chlef ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Chlef ou Nul",
+     "odds": 1.31,
+     "p": 0.6922,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Olympique Akbou ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Olympique Akbou",
+     "odds": 1.38,
+     "p": 0.6493,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.46,
+     "p": 0.6185,
+     "cond": {
+      "k": "btts",
+      "yes": false
      },
      "kind": "other",
-     "cats": []
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.56,
+     "p": 0.5713,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 1,5",
+     "odds": 2.0,
+     "p": 0.4287,
+     "cond": {
+      "k": "total",
+      "under": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   },
