@@ -6271,7 +6271,7 @@
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:01:52.753599+00:00"
+   "created": "2026-12-04T09:05:28.422358+00:00"
   },
   "2026-12-04-semi": {
    "cat": "semi",
@@ -6981,7 +6981,7 @@
    "id": "2026-12-04-semi",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:01:52.753599+00:00"
+   "created": "2026-12-04T09:05:28.422358+00:00"
   },
   "2026-12-04-hard": {
    "cat": "hard",
@@ -7675,7 +7675,7 @@
    "id": "2026-12-04-hard",
    "date": "2026-12-04",
    "status": "pending",
-   "created": "2026-12-04T09:01:52.753599+00:00"
+   "created": "2026-12-04T09:05:28.422358+00:00"
   },
   "2026-12-04-shots": {
    "id": "2026-12-04-shots",
@@ -7846,7 +7846,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:01:52.753599+00:00",
+   "created": "2026-12-04T09:05:28.422358+00:00",
    "single": true
   },
   "2026-12-05-safe": {
@@ -8132,6 +8132,37 @@
      }
     },
     {
+     "event_id": "bc-1288239386222592",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J12",
+     "start": "2026-12-05T14:30:00.000Z",
+     "home": "Union Berlin",
+     "away": "Hamburger SV",
+     "label": "Hamburger SV ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hamburger SV ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9004,
+     "p_market": 0.9269,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Union Berlin 17e vs Hamburger SV 14e · forme 2/15 vs 4/15 · écart moyen en défaite 3.17 · proba 90 % · historique compatible : Hamburg SV 8/11, 1. FC Union Berlin 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884712",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132439855104",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -8189,6 +8220,37 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882777",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288182623657986",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J12",
+     "start": "2026-12-05T17:30:00.000Z",
+     "home": "Eintracht Francfort",
+     "away": "Werder Brême",
+     "label": "Werder Brême ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Werder Brême ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.08,
+     "p": 0.9227,
+     "p_market": 0.8777,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Werder Brême 6e vs Eintracht Francfort 7e · forme 10/15 vs 8/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : Werder Bremen 14/15, Eintracht Frankfurt 14/15",
+     "result": null,
+     "score": "",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884714",
       "swap": false,
       "day": "20261205"
      }
@@ -8380,12 +8442,12 @@
      }
     }
    ],
-   "odds": 2.55,
-   "p": 0.1781,
+   "odds": 2.83,
+   "p": 0.148,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:01:52.753599+00:00"
+   "created": "2026-12-04T09:05:28.422358+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -8679,6 +8741,37 @@
      }
     },
     {
+     "event_id": "bc-1288239386222592",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J12",
+     "start": "2026-12-05T14:30:00.000Z",
+     "home": "Union Berlin",
+     "away": "Hamburger SV",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.7934,
+     "p_market": 0.7784,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Union Berlin 17e vs Hamburger SV 14e · forme 2/15 vs 4/15 · écart moyen en défaite 3.17 · proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Hamburger SV ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884712",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132439855104",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -8767,6 +8860,39 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882777",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288182623657986",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J12",
+     "start": "2026-12-05T17:30:00.000Z",
+     "home": "Eintracht Francfort",
+     "away": "Werder Brême",
+     "label": "Werder Brême ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Werder Brême ne perd pas ou perd de 1 but exactement",
+     "odds": 1.27,
+     "p": 0.8172,
+     "p_market": 0.7355,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Werder Brême 6e vs Eintracht Francfort 7e · forme 10/15 vs 8/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 82 % · cote sous-estimée (Betclic 74 %) · historique compatible : Werder Bremen 14/15, Eintracht Frankfurt 11/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Werder Brême ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884714",
       "swap": false,
       "day": "20261205"
      }
@@ -8964,13 +9090,13 @@
      }
     }
    ],
-   "odds": 32.17,
-   "p": 0.0257,
+   "odds": 49.85,
+   "p": 0.0166,
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:01:52.753599+00:00"
+   "created": "2026-12-04T09:05:28.422358+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -9267,6 +9393,39 @@
      }
     },
     {
+     "event_id": "bc-1288239386222592",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J12",
+     "start": "2026-12-05T14:30:00.000Z",
+     "home": "Union Berlin",
+     "away": "Hamburger SV",
+     "label": "Hamburger SV ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Hamburger SV",
+     "odds": 1.5,
+     "p": 0.6648,
+     "p_market": 0.6085,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Union Berlin 17e vs Hamburger SV 14e · forme 2/15 vs 4/15 · écart moyen en défaite 3.17 · proba 66 % · cote sous-estimée (Betclic 61 %) · historique compatible : Hamburg SV 5/11, 1. FC Union Berlin 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884712",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
      "event_id": "bc-1288132439855104",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -9414,6 +9573,38 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882777",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288182623657986",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J12",
+     "start": "2026-12-05T17:30:00.000Z",
+     "home": "Eintracht Francfort",
+     "away": "Werder Brême",
+     "label": "Werder Brême ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Werder Brême ne perd pas ou perd de 1 but exactement",
+     "odds": 1.27,
+     "p": 0.8172,
+     "p_market": 0.7355,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Werder Brême 6e vs Eintracht Francfort 7e · forme 10/15 vs 8/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 82 % · cote sous-estimée (Betclic 74 %) · historique compatible : Werder Bremen 14/15, Eintracht Frankfurt 11/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884714",
       "swap": false,
       "day": "20261205"
      }
@@ -9609,13 +9800,13 @@
      }
     }
    ],
-   "odds": 3017.43,
-   "p": 0.0005,
+   "odds": 5748.2,
+   "p": 0.0003,
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-04T09:01:52.753599+00:00"
+   "created": "2026-12-04T09:05:28.422358+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -9650,6 +9841,38 @@
      "espn": {
       "lg": "ger.1",
       "id": "401884715",
+      "swap": false,
+      "day": "20261205"
+     }
+    },
+    {
+     "event_id": "bc-1288182623657986",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J12",
+     "start": "2026-12-05T17:30:00.000Z",
+     "home": "Eintracht Francfort",
+     "away": "Werder Brême",
+     "label": "Niclas Fullkrug buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "sel": "Niclas Fullkrug – 1 fois ou +",
+     "odds": 1.88,
+     "p": 0.6093,
+     "p_market": 0.4925,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Niclas Fullkrug",
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Werder Brême 6e vs Eintracht Francfort 7e · forme 10/15 vs 8/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 49 %) · Niclas Füllkrug : 12 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884714",
       "swap": false,
       "day": "20261205"
      }
@@ -9748,40 +9971,10 @@
       "swap": false,
       "day": "20261205"
      }
-    },
-    {
-     "event_id": "bc-1288754122735616",
-     "sport": "football",
-     "competition": "Ligue 2 BKT®",
-     "start": "2026-12-05T19:45:00.000Z",
-     "home": "ASSE",
-     "away": "Nancy",
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.9,
-     "p": 0.5664,
-     "p_market": 0.479,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 57 % · cote sous-estimée (Betclic 48 %)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "fra.2",
-     "espn": {
-      "lg": "fra.2",
-      "id": "401876674",
-      "swap": false,
-      "day": "20261205"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-04T09:01:52.753599+00:00",
+   "created": "2026-12-04T09:05:28.422358+00:00",
    "single": true
   }
  },
@@ -9847,7 +10040,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-04T09:01:52.753599+00:00",
+ "last_run": "2026-12-04T09:05:28.422358+00:00",
  "analysed": {
   "bc-1287130254958592": {
    "id": "bc-1287130254958592",
@@ -15384,65 +15577,180 @@
   "bc-1288182623657986": {
    "id": "bc-1288182623657986",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J12",
    "start": "2026-12-05T17:30:00.000Z",
    "home": "Eintracht Francfort",
    "away": "Werder Brême",
    "lg": "ger.1",
    "why": "Werder Brême 6e vs Eintracht Francfort 7e · forme 10/15 vs 8/15 · écart moyen en défaite 3.0 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 106,
+   "safe": {
+    "label": "Werder Brême ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Werder Brême ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.08,
+    "p": 0.9227,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.83,
-     "p": 0.3611,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Werder Brême",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Werder Brême",
-     "odds": 3.15,
-     "p": 0.333,
+     "label": "Werder Brême ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Werder Brême ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.965,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Werder Brême ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Werder Brême ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.08,
+     "p": 0.9227,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.1,
+     "p": 0.9074,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Eintracht Francfort",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Eintracht Francfort",
-     "odds": 2.0,
-     "p": 0.3059,
+     "label": "Werder Brême ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Werder Brême ne perd pas ou perd de 1 but exactement",
+     "odds": 1.27,
+     "p": 0.8172,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Burkardt ou N. Fullkrug buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Burkardt / N. Fullkrug",
+     "odds": 1.25,
+     "p": 0.8136,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Burkardt",
+       "N. Fullkrug"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Ebnoutalib ou N. Fullkrug buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Ebnoutalib / N. Fullkrug",
+     "odds": 1.23,
+     "p": 0.8026,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Ebnoutalib",
+       "N. Fullkrug"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Burkardt ou Y. Ebnoutalib buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Burkardt / Y. Ebnoutalib",
+     "odds": 1.23,
+     "p": 0.7702,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Burkardt",
+       "Y. Ebnoutalib"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.38,
+     "p": 0.7569,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -16226,26 +16534,114 @@
   "bc-1288239386222592": {
    "id": "bc-1288239386222592",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J12",
    "start": "2026-12-05T14:30:00.000Z",
    "home": "Union Berlin",
    "away": "Hamburger SV",
    "lg": "ger.1",
    "why": "Union Berlin 17e vs Hamburger SV 14e · forme 2/15 vs 4/15 · écart moyen en défaite 3.17",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 106,
+   "safe": {
+    "label": "Hamburger SV ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Hamburger SV ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.9004,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Hamburger SV",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Hamburger SV",
-     "odds": 2.77,
-     "p": 0.3963,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9352,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Hamburger SV ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hamburger SV ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9004,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Hamburger SV ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hamburger SV ne perd pas ou perd de 1 but exactement",
+     "odds": 1.15,
+     "p": 0.8091,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.7934,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Hamburger SV ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Hamburger SV",
+     "odds": 1.5,
+     "p": 0.6648,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -16255,18 +16651,54 @@
      ]
     },
     {
-     "label": "Victoire Union Berlin",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Union Berlin",
-     "odds": 2.37,
-     "p": 0.335,
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.48,
+     "p": 0.6256,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Union Berlin ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Union Berlin ou Nul",
+     "odds": 1.39,
+     "p": 0.6034,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.63,
+     "p": 0.5935,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -27211,20 +27643,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -27235,14 +27667,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
