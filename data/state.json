@@ -2159,7 +2159,13 @@
      "why": "Lazio 1e vs Atalanta 12e · forme 13/15 vs 6/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 92 % · historique compatible : Atalanta 15/15, Lazio 14/15",
      "result": null,
      "score": "",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875029",
+      "swap": false,
+      "day": "20261206"
+     }
     },
     {
      "event_id": "bc-1288072655302656",
@@ -9717,7 +9723,7 @@
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-05T00:37:21.365259+00:00"
+   "created": "2026-12-05T02:08:18.680530+00:00"
   },
   "2026-12-05-semi": {
    "cat": "semi",
@@ -11682,7 +11688,7 @@
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-05T00:37:21.365259+00:00"
+   "created": "2026-12-05T02:08:18.680530+00:00"
   },
   "2026-12-05-hard": {
    "cat": "hard",
@@ -13718,7 +13724,7 @@
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
    "status": "pending",
-   "created": "2026-12-05T00:37:21.365259+00:00"
+   "created": "2026-12-05T02:08:18.680530+00:00"
   },
   "2026-12-05-shots": {
    "id": "2026-12-05-shots",
@@ -13885,7 +13891,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T00:37:21.365259+00:00",
+   "created": "2026-12-05T02:08:18.680530+00:00",
    "single": true
   },
   "2026-12-06-safe": {
@@ -13945,7 +13951,13 @@
      "why": "Lazio 1e vs Atalanta 10e · forme 13/15 vs 8/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 92 % · historique compatible : Atalanta 15/15, Lazio 14/15",
      "result": null,
      "score": "",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875029",
+      "swap": false,
+      "day": "20261206"
+     }
     },
     {
      "event_id": "bc-1288072655302656",
@@ -14003,7 +14015,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T00:37:21.365259+00:00"
+   "created": "2026-12-05T02:08:18.680530+00:00"
   },
   "2026-12-06-semi": {
    "cat": "semi",
@@ -14064,7 +14076,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Atalanta ne perd pas ou perd de 3 buts ou moins",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875029",
+      "swap": false,
+      "day": "20261206"
+     }
     },
     {
      "event_id": "bc-1288072655302656",
@@ -14126,7 +14144,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T00:37:21.365259+00:00"
+   "created": "2026-12-05T02:08:18.680530+00:00"
   },
   "2026-12-06-hard": {
    "cat": "hard",
@@ -14218,7 +14236,13 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875029",
+      "swap": false,
+      "day": "20261206"
+     }
     },
     {
      "event_id": "bc-1288072655302656",
@@ -14279,7 +14303,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T00:37:21.365259+00:00"
+   "created": "2026-12-05T02:08:18.680530+00:00"
   },
   "2026-12-06-shots": {
    "id": "2026-12-06-shots",
@@ -14310,7 +14334,13 @@
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875029",
+      "swap": false,
+      "day": "20261206"
+     }
     },
     {
      "event_id": "bc-1288117933858816",
@@ -14425,7 +14455,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T00:37:21.365259+00:00",
+   "created": "2026-12-05T02:08:18.680530+00:00",
    "single": true
   }
  },
@@ -14491,188 +14521,8 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-05T00:37:21.365259+00:00",
+ "last_run": "2026-12-05T02:08:18.680530+00:00",
  "analysed": {
-  "bc-1287130254958592": {
-   "id": "bc-1287130254958592",
-   "sport": "football",
-   "competition": "Angl. Premier League • J13",
-   "start": "2026-12-03T20:00:00.000Z",
-   "home": "Tottenham",
-   "away": "Fulham",
-   "lg": "eng.1",
-   "why": "Tottenham 11e vs Fulham 17e · forme 12/15 vs 6/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations",
-   "n_markets": 109,
-   "safe": {
-    "label": "Fulham ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Fulham ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.1,
-    "p": 0.9633,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Fulham ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Fulham ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9875,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Fulham ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Fulham ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.1,
-     "p": 0.9633,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.8921,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Fulham ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Fulham ne perd pas ou perd de 1 but exactement",
-     "odds": 1.34,
-     "p": 0.7552,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Tottenham ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Tottenham ou Nul",
-     "odds": 1.18,
-     "p": 0.709,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.25,
-     "p": 0.6899,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.55,
-     "p": 0.5974,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Tête",
-       "Pénalty"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Solanke ou J. Maddison buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Solanke / J. Maddison",
-     "odds": 1.43,
-     "p": 0.5924,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Solanke",
-       "J. Maddison"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1293290597023744": {
    "id": "bc-1293290597023744",
    "sport": "football",
@@ -26486,177 +26336,6 @@
     }
    ]
   },
-  "bc-1294357821952000": {
-   "id": "bc-1294357821952000",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-03T20:00:00.000Z",
-   "home": "Real Jaen",
-   "away": "Valence",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 91 %",
-   "n_markets": 70,
-   "safe": {
-    "label": "Valence ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Valence ne perd pas ou perd de 1 but exactement",
-    "odds": 1.04,
-    "p": 0.914,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9374,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Valence ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Valence ne perd pas ou perd de 1 but exactement",
-     "odds": 1.04,
-     "p": 0.914,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.7972,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Valence ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Valence",
-     "odds": 1.19,
-     "p": 0.7804,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.64,
-     "p": 0.5677,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.64,
-     "p": 0.5586,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Valence",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Valence",
-     "odds": 1.73,
-     "p": 0.5336,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Real Jaen ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Real Jaen ou Nul",
-     "odds": 1.91,
-     "p": 0.4664,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1294367678562335": {
    "id": "bc-1294367678562335",
    "sport": "football",
@@ -26767,496 +26446,6 @@
       "max": null
      },
      "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294409436004352": {
-   "id": "bc-1294409436004352",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-03T20:00:00.000Z",
-   "home": "Saragosse",
-   "away": "Real Burgos CF",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 94 %",
-   "n_markets": 70,
-   "safe": {
-    "label": "Real Burgos CF ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Real Burgos CF ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9403,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Real Burgos CF ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Real Burgos CF ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9403,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.05,
-     "p": 0.9042,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Real Burgos CF ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Real Burgos CF ne perd pas ou perd de 1 but exactement",
-     "odds": 1.12,
-     "p": 0.8277,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.33,
-     "p": 0.7147,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Saragosse ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Saragosse ou Nul",
-     "odds": 1.37,
-     "p": 0.6704,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Real Burgos CF ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Real Burgos CF",
-     "odds": 1.45,
-     "p": 0.6224,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.64,
-     "p": 0.5541,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.82,
-     "p": 0.5104,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294427030056960": {
-   "id": "bc-1294427030056960",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-03T20:00:00.000Z",
-   "home": "CD Coria",
-   "away": "Malaga",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 90 %",
-   "n_markets": 70,
-   "safe": {
-    "label": "Malaga ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Malaga ne perd pas ou perd de 1 but exactement",
-    "odds": 1.05,
-    "p": 0.902,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.93,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Malaga ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Malaga ne perd pas ou perd de 1 but exactement",
-     "odds": 1.05,
-     "p": 0.902,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.7781,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Malaga ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Malaga",
-     "odds": 1.23,
-     "p": 0.7554,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.66,
-     "p": 0.5573,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.71,
-     "p": 0.5305,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "CD Coria ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "CD Coria ou Nul",
-     "odds": 1.76,
-     "p": 0.5046,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Malaga",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Malaga",
-     "odds": 1.87,
-     "p": 0.4954,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294472304422912": {
-   "id": "bc-1294472304422912",
-   "sport": "football",
-   "competition": "Espagne Coupe du Roi • 2ème tour",
-   "start": "2026-12-03T20:00:00.000Z",
-   "home": "Amorebieta",
-   "away": "Osasuna",
-   "lg": "esp.copa_del_rey",
-   "why": "proba 95 %",
-   "n_markets": 70,
-   "safe": null,
-   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9456,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Osasuna ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Osasuna",
-     "odds": 1.11,
-     "p": 0.8507,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.16,
-     "p": 0.8171,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Osasuna",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Osasuna",
-     "odds": 1.45,
-     "p": 0.6371,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.54,
-     "p": 0.5901,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.7,
-     "p": 0.5437,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.95,
-     "p": 0.4563,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 2.23,
-     "p": 0.4099,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -38398,193 +37587,6 @@
      "kind": "other",
      "cats": [
       "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1279597528227840": {
-   "id": "bc-1279597528227840",
-   "sport": "football",
-   "competition": "Italie Coupe • 1/8e",
-   "start": "2026-12-03T20:00:00.000Z",
-   "home": "Juventus",
-   "away": "Sassuolo",
-   "lg": "ita.coppa_italia",
-   "why": "proba 86 %",
-   "n_markets": 109,
-   "safe": {
-    "label": "Sassuolo ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Sassuolo ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.1,
-    "p": 0.8638,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Sassuolo ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sassuolo ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.02,
-     "p": 0.9438,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Juventus ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Juventus ou Nul",
-     "odds": 1.08,
-     "p": 0.8936,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sassuolo ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sassuolo ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.1,
-     "p": 0.8638,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.8403,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Kolo Muani ou N. Woltemade buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Kolo Muani / N. Woltemade",
-     "odds": 1.21,
-     "p": 0.7652,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Kolo Muani",
-       "N. Woltemade"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Kolo Muani ou J. Ekhator buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Kolo Muani / J. Ekhator",
-     "odds": 1.21,
-     "p": 0.7652,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Kolo Muani",
-       "J. Ekhator"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "N. Woltemade ou J. Ekhator buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Woltemade / J. Ekhator",
-     "odds": 1.22,
-     "p": 0.759,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Woltemade",
-       "J. Ekhator"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Kolo Muani ou E. Zhegrova buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Kolo Muani / E. Zhegrova",
-     "odds": 1.23,
-     "p": 0.7528,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Kolo Muani",
-       "E. Zhegrova"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
