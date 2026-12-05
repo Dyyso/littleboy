@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:24:37.405110+00:00",
+ "generated": "2026-12-05T12:24:02.770546+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -172,7 +172,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T11:24:37.405110+00:00",
+   "created": "2026-12-05T12:24:02.770546+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -315,7 +315,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T11:24:37.405110+00:00",
+   "created": "2026-12-05T12:24:02.770546+00:00",
    "name": "Semi-safe"
   },
   {
@@ -451,7 +451,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T11:24:37.405110+00:00",
+   "created": "2026-12-05T12:24:02.770546+00:00",
    "name": "Safe"
   },
   {
@@ -627,7 +627,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T11:24:37.405110+00:00",
+   "created": "2026-12-05T12:24:02.770546+00:00",
    "name": "Hard"
   },
   {
@@ -795,7 +795,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T11:24:37.405110+00:00",
+   "created": "2026-12-05T12:24:02.770546+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -977,8 +977,8 @@
      },
      "kind": "small_cap",
      "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 73 %) · historique compatible : Gaziantep FK 10/15, Konyaspor 14/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-0",
      "evo": "modifié",
      "prev": "Gazisehir Gaziantep FK ne perd pas ou perd de 2 buts ou moins",
      "lg": "tur.1",
@@ -987,8 +987,7 @@
       "id": "401888232",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · HT"
+     }
     },
     {
      "event_id": "bc-1282239778267136",
@@ -1019,7 +1018,8 @@
       "id": "401900868",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-1 · 11'"
     },
     {
      "event_id": "bc-1293290597023744",
@@ -2763,7 +2763,7 @@
    "based_on": "2026-12-05-safe",
    "id": "2026-12-05-semi",
    "date": "2026-12-05",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-05T03:04:58.263045+00:00",
    "name": "Semi-safe"
   },
@@ -2941,16 +2941,15 @@
      },
      "kind": "small_cap",
      "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : Gaziantep FK 14/15, Konyaspor 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888232",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · HT"
+     }
     },
     {
      "event_id": "bc-1282239778267136",
@@ -2981,7 +2980,8 @@
       "id": "401900868",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-1 · 11'"
     },
     {
      "event_id": "bc-1293290597023744",
@@ -4807,8 +4807,8 @@
      },
      "kind": "small_cap",
      "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 73 %) · historique compatible : Gaziantep FK 10/15, Konyaspor 14/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-0",
      "evo": "repris",
      "lg": "tur.1",
      "espn": {
@@ -4816,8 +4816,7 @@
       "id": "401888232",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · HT"
+     }
     },
     {
      "event_id": "bc-1282239778267136",
@@ -4847,7 +4846,8 @@
       "id": "401900868",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-1 · 11'"
     },
     {
      "event_id": "bc-1293290597023744",
@@ -7066,16 +7066,15 @@
      },
      "kind": "small_cap",
      "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : Gaziantep FK 14/15, Konyaspor 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888232",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · HT"
+     }
     },
     {
      "event_id": "bc-1288754014728192",
@@ -14541,16 +14540,15 @@
      },
      "kind": "small_cap",
      "why": "Konyaspor 15e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 8 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : Gaziantep FK 14/15, Konyaspor 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888232",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · HT"
+     }
     }
    ],
    "odds": 2.06,
@@ -14561,7 +14559,7 @@
     "2026-11-27",
     "2026-12-06"
    ],
-   "status": "pending",
+   "status": "won",
    "created": "2026-11-29T03:51:56.321306+00:00",
    "name": "Long safe"
   }
@@ -33573,7 +33571,7 @@
    "home": "Gamba Osaka",
    "away": "Yokohama Marinos",
    "lg": "jpn.1",
-   "why": "Yokohama Marinos 7e vs Gamba Osaka 17e · forme 9/15 vs 5/15 · écart moyen en défaite 1.5 · 2 confrontations",
+   "why": "Yokohama Marinos 7e vs Gamba Osaka 19e · forme 9/15 vs 5/15 · écart moyen en défaite 1.5 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -41601,7 +41599,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Goztepe",
      "odds": 1.76,
-     "p": 0.5525,
+     "p": 0.5303,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -42741,41 +42739,41 @@
    "played": 4,
    "won": 2,
    "rate": 50,
-   "legs": 64,
-   "legs_won": 60,
+   "legs": 65,
+   "legs_won": 61,
    "legs_rate": 94,
    "roi": -25,
    "pending": 4
   },
   "semi": {
-   "played": 5,
+   "played": 6,
    "won": 0,
    "rate": 0,
-   "legs": 66,
+   "legs": 67,
    "legs_won": 54,
-   "legs_rate": 82,
+   "legs_rate": 81,
    "roi": -100,
-   "pending": 3
+   "pending": 2
   },
   "hard": {
    "played": 7,
    "won": 0,
    "rate": 0,
-   "legs": 66,
+   "legs": 67,
    "legs_won": 40,
-   "legs_rate": 61,
+   "legs_rate": 60,
    "roi": -100,
    "pending": 1
   },
   "long": {
-   "played": 0,
-   "won": 0,
-   "rate": null,
-   "legs": 19,
-   "legs_won": 19,
+   "played": 1,
+   "won": 1,
+   "rate": 100,
+   "legs": 21,
+   "legs_won": 21,
    "legs_rate": 100,
-   "roi": null,
-   "pending": 2
+   "roi": 106,
+   "pending": 1
   },
   "shot": {
    "played": 13,
@@ -42786,12 +42784,12 @@
  },
  "diag": {
   "events_received": 433,
-  "events_upcoming": 269,
-  "analysed": 267,
-  "with_stats": 232,
-  "stats_calls": 76,
-  "stats_errors": 58,
-  "settled": 0,
+  "events_upcoming": 268,
+  "analysed": 266,
+  "with_stats": 231,
+  "stats_calls": 290,
+  "stats_errors": 55,
+  "settled": 5,
   "last_odds": "2026-12-05T10:05:14.645Z",
   "skipped": []
  },
