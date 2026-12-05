@@ -7896,16 +7896,15 @@
      },
      "kind": "small_cap",
      "why": "Kashima Antlers 8e vs JEF United Chiba 16e · forme 5/15 vs 9/15 · JEF United Chiba : 2 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 82 %) · historique compatible : JEF United Ichihara-Chiba 15/15, Kashima Antlers 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877509",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 57'"
+     }
     },
     {
      "event_id": "bc-1293999981756416",
@@ -7959,16 +7958,15 @@
      },
      "kind": "small_cap",
      "why": "Cerezo Osaka 15e vs Mito Hollyhock 13e · forme 4/15 vs 9/15 · écart moyen en défaite 1.83 · proba 92 % · cote sous-estimée (Betclic 87 %) · historique compatible : Mito Hollyhock 13/15, Cerezo Osaka 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877520",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 57'"
+     }
     },
     {
      "event_id": "bc-1293923360198656",
@@ -9755,8 +9753,8 @@
      },
      "kind": "other",
      "why": "Kashima Antlers 8e vs JEF United Chiba 16e · forme 5/15 vs 9/15 · JEF United Chiba : 2 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 78 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "JEF United Chiba ne perd pas ou perd de 2 buts ou moins",
      "lg": "jpn.1",
@@ -9765,8 +9763,7 @@
       "id": "401877509",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 57'"
+     }
     },
     {
      "event_id": "bc-1293999981756416",
@@ -9821,8 +9818,8 @@
      },
      "kind": "small_cap",
      "why": "Cerezo Osaka 15e vs Mito Hollyhock 13e · forme 4/15 vs 9/15 · écart moyen en défaite 1.83 · proba 81 % · cote sous-estimée (Betclic 71 %) · historique compatible : Mito Hollyhock 11/15, Cerezo Osaka 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Mito Hollyhock ne perd pas ou perd de 2 buts ou moins",
      "lg": "jpn.1",
@@ -9831,8 +9828,7 @@
       "id": "401877520",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 57'"
+     }
     },
     {
      "event_id": "bc-1293923360198656",
@@ -11722,8 +11718,8 @@
      },
      "kind": "other",
      "why": "Kashima Antlers 8e vs JEF United Chiba 16e · forme 5/15 vs 9/15 · JEF United Chiba : 2 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 60 % · cote sous-estimée (Betclic 52 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "jpn.1",
@@ -11732,8 +11728,7 @@
       "id": "401877509",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 57'"
+     }
     },
     {
      "event_id": "bc-1293999981756416",
@@ -11789,8 +11784,8 @@
      },
      "kind": "small_bet",
      "why": "Cerezo Osaka 15e vs Mito Hollyhock 13e · forme 4/15 vs 9/15 · écart moyen en défaite 1.83 · proba 61 % · cote sous-estimée (Betclic 48 %) · historique compatible : Mito Hollyhock 7/15, Cerezo Osaka 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Mito Hollyhock ne perd pas ou perd de 1 but ou moins",
      "lg": "jpn.1",
@@ -11799,8 +11794,7 @@
       "id": "401877520",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 57'"
+     }
     },
     {
      "event_id": "bc-1293923360198656",
@@ -13903,7 +13897,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T07:17:24.112740+00:00",
+   "created": "2026-12-05T08:28:29.579341+00:00",
    "single": true
   },
   "2026-12-06-safe": {
@@ -14025,7 +14019,13 @@
      "why": "Milan AC 4e vs Parme 19e · forme 12/15 vs 4/15 · Parme : 3 défaites de suite · écart moyen en défaite 1.91 · 2 confrontations · proba 87 % · cote sous-estimée (Betclic 83 %) · historique compatible : Parma 14/15, AC Milan 14/15",
      "result": null,
      "score": "",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874995",
+      "swap": false,
+      "day": "20261206"
+     }
     }
    ],
    "odds": 1.25,
@@ -14033,7 +14033,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T07:17:24.112740+00:00"
+   "created": "2026-12-05T08:28:29.579341+00:00"
   },
   "2026-12-06-semi": {
    "cat": "semi",
@@ -14159,7 +14159,13 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874995",
+      "swap": false,
+      "day": "20261206"
+     }
     }
    ],
    "odds": 2.0,
@@ -14168,7 +14174,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T07:17:24.112740+00:00"
+   "created": "2026-12-05T08:28:29.579341+00:00"
   },
   "2026-12-06-hard": {
    "cat": "hard",
@@ -14324,7 +14330,13 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874995",
+      "swap": false,
+      "day": "20261206"
+     }
     }
    ],
    "odds": 3.1,
@@ -14333,7 +14345,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T07:17:24.112740+00:00"
+   "created": "2026-12-05T08:28:29.579341+00:00"
   },
   "2026-12-06-shots": {
    "id": "2026-12-06-shots",
@@ -14397,7 +14409,13 @@
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "ita.1"
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874995",
+      "swap": false,
+      "day": "20261206"
+     }
     },
     {
      "event_id": "bc-1294388351225856",
@@ -14497,7 +14515,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T07:17:24.112740+00:00",
+   "created": "2026-12-05T08:28:29.579341+00:00",
    "single": true
   }
  },
@@ -14506,7 +14524,6 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
@@ -14534,6 +14551,15 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
@@ -14553,17 +14579,9 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request"
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-05T07:17:24.112740+00:00",
+ "last_run": "2026-12-05T08:28:29.579341+00:00",
  "analysed": {
   "bc-1293290597023744": {
    "id": "bc-1293290597023744",
@@ -36225,20 +36243,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -36249,14 +36267,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
