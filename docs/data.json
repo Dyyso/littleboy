@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T16:06:46.936313+00:00",
+ "generated": "2026-12-05T16:55:33.562775+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -176,7 +176,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T16:06:46.936313+00:00",
+   "created": "2026-12-05T16:55:33.562775+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -790,7 +790,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T16:06:46.936313+00:00",
+   "created": "2026-12-05T16:55:33.562775+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1379,7 +1379,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T16:06:46.936313+00:00",
+   "created": "2026-12-05T16:55:33.562775+00:00",
    "name": "Safe"
   },
   {
@@ -2031,7 +2031,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T16:06:46.936313+00:00",
+   "created": "2026-12-05T16:55:33.562775+00:00",
    "name": "Hard"
   },
   {
@@ -2060,8 +2060,8 @@
      },
      "kind": "small_bet",
      "why": "Wolverhampton 2e vs Southampton 6e · forme 11/15 vs 8/15 · écart moyen en défaite 1.0 · proba 63 % · cote sous-estimée (Betclic 49 %) · historique compatible : Southampton 13/15, Wolverhampton Wanderers 7/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "4-1",
      "surprise": true,
      "lg": "eng.2",
      "espn": {
@@ -2069,8 +2069,7 @@
       "id": "401880113",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1293473717190656",
@@ -2167,7 +2166,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 36'"
+     "live": "1-0 · 68'"
     },
     {
      "event_id": "bc-1293500042727427",
@@ -2703,8 +2702,8 @@
      },
      "kind": "vn",
      "why": "Fribourg 3e vs Hoffenheim 15e · forme 10/15 vs 6/15 · Hoffenheim : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations · proba 79 % · historique compatible : SC Freiburg 12/15, TSG Hoffenheim 11/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Hoffenheim ne perd pas ou perd de 3 buts ou moins",
      "lg": "ger.1",
@@ -2713,8 +2712,7 @@
       "id": "401884715",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 78'"
+     }
     },
     {
      "event_id": "bc-1288239256211456",
@@ -2737,8 +2735,8 @@
      },
      "kind": "small_cap",
      "why": "Augsbourg 8e vs Cologne 10e · forme 7/15 vs 6/15 · écart moyen en défaite 1.5 · proba 95 % · historique compatible : FC Cologne 11/11, FC Augsburg 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "evo": "repris",
      "lg": "ger.1",
      "espn": {
@@ -2746,8 +2744,7 @@
       "id": "401884713",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 78'"
+     }
     },
     {
      "event_id": "bc-1288239264591872",
@@ -2770,8 +2767,8 @@
      },
      "kind": "vn",
      "why": "RB Leipzig 4e vs Mayence 12e · forme 13/15 vs 3/15 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-3",
      "evo": "modifié",
      "prev": "Mayence ne perd pas ou perd de 3 buts ou moins",
      "lg": "ger.1",
@@ -2780,8 +2777,7 @@
       "id": "401884717",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 78'"
+     }
     },
     {
      "event_id": "bc-1288239376785408",
@@ -2802,8 +2798,8 @@
      },
      "kind": "other",
      "why": "Bayer Leverkusen 5e vs Borussia M'gladbach 18e · forme 9/15 vs 5/15 · écart moyen en défaite 1.62 · 2 confrontations · proba 82 % · cote sous-estimée (Betclic 73 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Borussia M'gladbach ne perd pas ou perd de 4 buts ou moins",
      "lg": "ger.1",
@@ -2812,8 +2808,7 @@
       "id": "401884716",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 79'"
+     }
     },
     {
      "event_id": "bc-1288239386222592",
@@ -2834,8 +2829,8 @@
      },
      "kind": "other",
      "why": "Union Berlin 17e vs Hamburger SV 14e · forme 2/15 vs 4/15 · écart moyen en défaite 3.17 · proba 79 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "evo": "modifié",
      "prev": "Hamburger SV ne perd pas ou perd de 2 buts ou moins",
      "lg": "ger.1",
@@ -2844,8 +2839,7 @@
       "id": "401884712",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 75'"
+     }
     },
     {
      "event_id": "bc-1282239434338312",
@@ -2868,8 +2862,8 @@
      },
      "kind": "small_cap",
      "why": "Al-Riyadh 12e vs Al-Hazem 15e · forme 4/15 vs 1/15 · Al-Hazem : 2 défaites de suite · écart moyen en défaite 1.29 · proba 86 % · cote sous-estimée (Betclic 76 %) · historique compatible : Al Hazem 11/13, Al Riyadh 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-6",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -2877,8 +2871,7 @@
       "id": "401900865",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-4 · 63'"
+     }
     },
     {
      "event_id": "bc-1293386304749568",
@@ -2901,8 +2894,8 @@
      },
      "kind": "small_cap",
      "why": "Bournemouth 5e vs Hull 11e · forme 13/15 vs 8/15 · écart moyen en défaite 1.0 · proba 91 % · cote sous-estimée (Betclic 75 %) · historique compatible : Hull City 13/13, AFC Bournemouth 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "repris",
      "lg": "eng.1",
      "espn": {
@@ -2910,8 +2903,7 @@
       "id": "401879216",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 48'"
+     }
     },
     {
      "event_id": "bc-1293386312089600",
@@ -2934,8 +2926,8 @@
      },
      "kind": "small_cap",
      "why": "Aston Villa 12e vs Crystal Palace 20e · forme 7/15 vs 0/15 · Crystal Palace : 7 défaites de suite · écart moyen en défaite 2.27 · 2 confrontations · proba 88 % · cote sous-estimée (Betclic 83 %) · historique compatible : Crystal Palace 13/15, Aston Villa 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "evo": "repris",
      "lg": "eng.1",
      "espn": {
@@ -2943,8 +2935,7 @@
       "id": "401879215",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-3 · 48'"
+     }
     },
     {
      "event_id": "bc-1293386320482306",
@@ -2967,8 +2958,8 @@
      },
      "kind": "small_cap",
      "why": "Leeds 7e vs Ipswich 17e · forme 9/15 vs 2/15 · Ipswich : 1 défaites de suite · écart moyen en défaite 2.0 · proba 82 % · cote sous-estimée (Betclic 78 %) · historique compatible : Ipswich Town 14/15, Leeds United 10/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Ipswich ne perd pas ou perd de 3 buts ou moins",
      "lg": "eng.1",
@@ -2977,8 +2968,7 @@
       "id": "401879211",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 48'"
+     }
     },
     {
      "event_id": "bc-1293386329911296",
@@ -3034,8 +3024,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "proba 93 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "repris",
      "lg": "eng.fa",
      "espn": {
@@ -3043,8 +3033,7 @@
       "id": "401933819",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1276346610237440",
@@ -3076,7 +3065,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · HT"
+     "live": "2-2 · 90'+2'"
     },
     {
      "event_id": "bc-1278862170267648",
@@ -3097,8 +3086,8 @@
      },
      "kind": "other",
      "why": "proba 81 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "modifié",
      "prev": "Oldham ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.fa",
@@ -3107,8 +3096,7 @@
       "id": "401933797",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 49'"
+     }
     },
     {
      "event_id": "bc-1278862512107520",
@@ -3140,7 +3128,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · HT"
+     "live": "2-2 · 90'+2'"
     },
     {
      "event_id": "bc-1278862711332864",
@@ -3161,8 +3149,8 @@
      },
      "kind": "other",
      "why": "proba 81 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Mansfield ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.fa",
@@ -3171,8 +3159,7 @@
       "id": "401933817",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1278862974521344",
@@ -3195,8 +3182,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "proba 88 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "evo": "repris",
      "lg": "eng.fa",
      "espn": {
@@ -3204,8 +3191,7 @@
       "id": "401933816",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-1 · 47'"
+     }
     },
     {
      "event_id": "bc-1278863115038720",
@@ -3226,8 +3212,8 @@
      },
      "kind": "other",
      "why": "proba 83 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Cheltenham ne perd pas ou perd de 3 buts ou moins",
      "lg": "eng.fa",
@@ -3236,8 +3222,7 @@
       "id": "401933817",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1278863428558848",
@@ -3271,7 +3256,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-1 · HT"
+     "live": "3-2 · 90'+4'"
     },
     {
      "event_id": "bc-1293386194653184",
@@ -3294,8 +3279,8 @@
      },
      "kind": "small_cap",
      "why": "Wolverhampton 2e vs Southampton 6e · forme 11/15 vs 8/15 · écart moyen en défaite 1.0 · proba 88 % · cote sous-estimée (Betclic 71 %) · historique compatible : Southampton 15/15, Wolverhampton Wanderers 13/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "4-1",
      "evo": "repris",
      "lg": "eng.2",
      "espn": {
@@ -3303,8 +3288,7 @@
       "id": "401880113",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1293388828659718",
@@ -3327,8 +3311,8 @@
      },
      "kind": "small_cap",
      "why": "Stoke 4e vs QPR 8e · forme 12/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 91 % · historique compatible : Queens Park Rangers 13/15, Stoke City 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "repris",
      "lg": "eng.2",
      "espn": {
@@ -3336,8 +3320,7 @@
       "id": "401880115",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 50'"
+     }
     },
     {
      "event_id": "bc-1293391173279744",
@@ -3358,8 +3341,8 @@
      },
      "kind": "other",
      "why": "Norwich City 12e vs Wrexham 14e · forme 11/15 vs 11/15 · écart moyen en défaite 2.2 · proba 81 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "evo": "modifié",
      "prev": "Wrexham ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.2",
@@ -3368,8 +3351,7 @@
       "id": "401880120",
       "swap": true,
       "day": "20261205"
-     },
-     "live": "1-1 · 48'"
+     }
     },
     {
      "event_id": "bc-1293391229898752",
@@ -3438,7 +3420,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 48'"
+     "live": "0-2 · 90'+7'"
     },
     {
      "event_id": "bc-1293401304621056",
@@ -3505,7 +3487,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-0 · HT"
+     "live": "2-1 · 82'"
     },
     {
      "event_id": "bc-1293406242369538",
@@ -3538,7 +3520,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · HT"
+     "live": "0-0 · 84'"
     },
     {
      "event_id": "bc-1293424270536704",
@@ -3572,7 +3554,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 6'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1287941925130240",
@@ -3605,7 +3587,8 @@
       "id": "401876384",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-1 · 41'"
     },
     {
      "event_id": "bc-1296657863950336",
@@ -4680,16 +4663,15 @@
      },
      "kind": "small_cap",
      "why": "Fribourg 3e vs Hoffenheim 15e · forme 10/15 vs 6/15 · Hoffenheim : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations · proba 89 % · historique compatible : TSG Hoffenheim 13/15, SC Freiburg 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "ger.1",
      "espn": {
       "lg": "ger.1",
       "id": "401884715",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 78'"
+     }
     },
     {
      "event_id": "bc-1288239256211456",
@@ -4712,16 +4694,15 @@
      },
      "kind": "small_cap",
      "why": "Augsbourg 8e vs Cologne 10e · forme 7/15 vs 6/15 · écart moyen en défaite 1.5 · proba 95 % · historique compatible : FC Cologne 11/11, FC Augsburg 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "lg": "ger.1",
      "espn": {
       "lg": "ger.1",
       "id": "401884713",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 78'"
+     }
     },
     {
      "event_id": "bc-1288239264591872",
@@ -4744,16 +4725,15 @@
      },
      "kind": "small_cap",
      "why": "RB Leipzig 4e vs Mayence 12e · forme 13/15 vs 3/15 · proba 89 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-3",
      "lg": "ger.1",
      "espn": {
       "lg": "ger.1",
       "id": "401884717",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 78'"
+     }
     },
     {
      "event_id": "bc-1288239376785408",
@@ -4776,16 +4756,15 @@
      },
      "kind": "small_cap",
      "why": "Bayer Leverkusen 5e vs Borussia M'gladbach 18e · forme 9/15 vs 5/15 · écart moyen en défaite 1.62 · 2 confrontations · proba 92 % · historique compatible : Borussia Mönchengladbach 14/15, Bayer Leverkusen 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "lg": "ger.1",
      "espn": {
       "lg": "ger.1",
       "id": "401884716",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 79'"
+     }
     },
     {
      "event_id": "bc-1288239386222592",
@@ -4808,16 +4787,15 @@
      },
      "kind": "small_cap",
      "why": "Union Berlin 17e vs Hamburger SV 14e · forme 2/15 vs 4/15 · écart moyen en défaite 3.17 · proba 90 % · historique compatible : Hamburg SV 8/11, 1. FC Union Berlin 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "lg": "ger.1",
      "espn": {
       "lg": "ger.1",
       "id": "401884712",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 75'"
+     }
     },
     {
      "event_id": "bc-1282239434338312",
@@ -4840,16 +4818,15 @@
      },
      "kind": "small_cap",
      "why": "Al-Riyadh 12e vs Al-Hazem 15e · forme 4/15 vs 1/15 · Al-Hazem : 2 défaites de suite · écart moyen en défaite 1.29 · proba 86 % · cote sous-estimée (Betclic 76 %) · historique compatible : Al Hazem 11/13, Al Riyadh 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-6",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900865",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-4 · 63'"
+     }
     },
     {
      "event_id": "bc-1293386304749568",
@@ -4872,16 +4849,15 @@
      },
      "kind": "small_cap",
      "why": "Bournemouth 5e vs Hull 11e · forme 13/15 vs 8/15 · écart moyen en défaite 1.0 · proba 91 % · cote sous-estimée (Betclic 75 %) · historique compatible : Hull City 13/13, AFC Bournemouth 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401879216",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 48'"
+     }
     },
     {
      "event_id": "bc-1293386312089600",
@@ -4904,16 +4880,15 @@
      },
      "kind": "small_cap",
      "why": "Aston Villa 12e vs Crystal Palace 20e · forme 7/15 vs 0/15 · Crystal Palace : 7 défaites de suite · écart moyen en défaite 2.27 · 2 confrontations · proba 88 % · cote sous-estimée (Betclic 83 %) · historique compatible : Crystal Palace 13/15, Aston Villa 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401879215",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-3 · 48'"
+     }
     },
     {
      "event_id": "bc-1293386320482306",
@@ -4936,16 +4911,15 @@
      },
      "kind": "small_cap",
      "why": "Leeds 7e vs Ipswich 17e · forme 9/15 vs 2/15 · Ipswich : 1 défaites de suite · écart moyen en défaite 2.0 · proba 96 % · cote sous-estimée (Betclic 91 %) · historique compatible : Ipswich Town 15/15, Leeds United 13/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401879211",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 48'"
+     }
     },
     {
      "event_id": "bc-1293386329911296",
@@ -4999,16 +4973,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "proba 93 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "eng.fa",
      "espn": {
       "lg": "eng.fa",
       "id": "401933819",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1276346610237440",
@@ -5040,7 +5013,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · HT"
+     "live": "2-2 · 90'+2'"
     },
     {
      "event_id": "bc-1278862170267648",
@@ -5063,16 +5036,15 @@
      },
      "kind": "small_cap",
      "why": "proba 87 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "lg": "eng.fa",
      "espn": {
       "lg": "eng.fa",
       "id": "401933797",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 49'"
+     }
     },
     {
      "event_id": "bc-1278862512107520",
@@ -5104,7 +5076,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · HT"
+     "live": "2-2 · 90'+2'"
     },
     {
      "event_id": "bc-1278862711332864",
@@ -5127,16 +5099,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "proba 88 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "lg": "eng.fa",
      "espn": {
       "lg": "eng.fa",
       "id": "401933817",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1278862974521344",
@@ -5159,16 +5130,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "proba 88 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "lg": "eng.fa",
      "espn": {
       "lg": "eng.fa",
       "id": "401933816",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-1 · 47'"
+     }
     },
     {
      "event_id": "bc-1278863115038720",
@@ -5191,16 +5161,15 @@
      },
      "kind": "small_cap",
      "why": "proba 90 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "lg": "eng.fa",
      "espn": {
       "lg": "eng.fa",
       "id": "401933817",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1278863428558848",
@@ -5232,7 +5201,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-1 · HT"
+     "live": "3-2 · 90'+4'"
     },
     {
      "event_id": "bc-1293386194653184",
@@ -5255,16 +5224,15 @@
      },
      "kind": "small_cap",
      "why": "Wolverhampton 2e vs Southampton 6e · forme 11/15 vs 8/15 · écart moyen en défaite 1.0 · proba 88 % · cote sous-estimée (Betclic 71 %) · historique compatible : Southampton 15/15, Wolverhampton Wanderers 13/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "4-1",
      "lg": "eng.2",
      "espn": {
       "lg": "eng.2",
       "id": "401880113",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1293388828659718",
@@ -5287,16 +5255,15 @@
      },
      "kind": "small_cap",
      "why": "Stoke 4e vs QPR 8e · forme 12/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 91 % · historique compatible : Queens Park Rangers 13/15, Stoke City 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "eng.2",
      "espn": {
       "lg": "eng.2",
       "id": "401880115",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 50'"
+     }
     },
     {
      "event_id": "bc-1293391173279744",
@@ -5319,16 +5286,15 @@
      },
      "kind": "small_cap",
      "why": "Norwich City 12e vs Wrexham 14e · forme 11/15 vs 11/15 · écart moyen en défaite 2.2 · proba 89 % · historique compatible : Wrexham 14/15, Norwich City 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "lg": "eng.2",
      "espn": {
       "lg": "eng.2",
       "id": "401880120",
       "swap": true,
       "day": "20261205"
-     },
-     "live": "1-1 · 48'"
+     }
     },
     {
      "event_id": "bc-1293391229898752",
@@ -5360,7 +5326,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "3-0 · HT"
+     "live": "3-2 · 90'+4'"
     },
     {
      "event_id": "bc-1293398610833408",
@@ -5392,7 +5358,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 48'"
+     "live": "0-2 · 90'+7'"
     },
     {
      "event_id": "bc-1288132439855104",
@@ -5424,7 +5390,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-0 · HT"
+     "live": "2-1 · 82'"
     },
     {
      "event_id": "bc-1293406242369538",
@@ -5456,7 +5422,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · HT"
+     "live": "0-0 · 84'"
     },
     {
      "event_id": "bc-1293424270536704",
@@ -5488,7 +5454,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 6'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1287941925130240",
@@ -5519,7 +5485,8 @@
       "id": "401876384",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-1 · 41'"
     },
     {
      "event_id": "bc-1296657863950336",
@@ -6591,8 +6558,8 @@
      },
      "kind": "big_win",
      "why": "Fribourg 3e vs Hoffenheim 15e · forme 10/15 vs 6/15 · Hoffenheim : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 51 %) · historique compatible : SC Freiburg 9/15, TSG Hoffenheim 9/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Fribourg ou nul (VN)",
      "lg": "ger.1",
@@ -6601,8 +6568,7 @@
       "id": "401884715",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 78'"
+     }
     },
     {
      "event_id": "bc-1288239256211456",
@@ -6625,8 +6591,8 @@
      },
      "kind": "small_bet",
      "why": "Augsbourg 8e vs Cologne 10e · forme 7/15 vs 6/15 · écart moyen en défaite 1.5 · proba 62 % · cote sous-estimée (Betclic 53 %) · historique compatible : FC Cologne 7/11, FC Augsburg 11/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-0",
      "evo": "modifié",
      "prev": "Cologne ne perd pas ou perd de 3 buts ou moins",
      "lg": "ger.1",
@@ -6635,8 +6601,7 @@
       "id": "401884713",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 78'"
+     }
     },
     {
      "event_id": "bc-1288239264591872",
@@ -6657,8 +6622,8 @@
      },
      "kind": "other",
      "why": "RB Leipzig 4e vs Mayence 12e · forme 13/15 vs 3/15 · proba 67 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-3",
      "evo": "modifié",
      "prev": "RB Leipzig ou nul (VN)",
      "lg": "ger.1",
@@ -6667,8 +6632,7 @@
       "id": "401884717",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 78'"
+     }
     },
     {
      "event_id": "bc-1288239376785408",
@@ -6691,8 +6655,8 @@
      },
      "kind": "small_cap",
      "why": "Bayer Leverkusen 5e vs Borussia M'gladbach 18e · forme 9/15 vs 5/15 · écart moyen en défaite 1.62 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 66 %) · historique compatible : Borussia Mönchengladbach 13/15, Bayer Leverkusen 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Plus de 2.5 buts",
      "lg": "ger.1",
@@ -6701,8 +6665,7 @@
       "id": "401884716",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 79'"
+     }
     },
     {
      "event_id": "bc-1288239386222592",
@@ -6725,8 +6688,8 @@
      },
      "kind": "small_bet",
      "why": "Union Berlin 17e vs Hamburger SV 14e · forme 2/15 vs 4/15 · écart moyen en défaite 3.17 · proba 66 % · cote sous-estimée (Betclic 61 %) · historique compatible : Hamburg SV 5/11, 1. FC Union Berlin 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "ger.1",
@@ -6735,8 +6698,7 @@
       "id": "401884712",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 75'"
+     }
     },
     {
      "event_id": "bc-1282239434338312",
@@ -6759,8 +6721,8 @@
      },
      "kind": "small_bet",
      "why": "Al-Riyadh 12e vs Al-Hazem 15e · forme 4/15 vs 1/15 · Al-Hazem : 2 défaites de suite · écart moyen en défaite 1.29 · proba 63 % · cote sous-estimée (Betclic 54 %) · historique compatible : Al Hazem 6/13, Al Riyadh 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-6",
      "evo": "modifié",
      "prev": "Al-Hazem ne perd pas ou perd de 1 but ou moins",
      "lg": "ksa.1",
@@ -6769,8 +6731,7 @@
       "id": "401900865",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-4 · 63'"
+     }
     },
     {
      "event_id": "bc-1293386304749568",
@@ -6796,8 +6757,8 @@
      },
      "kind": "player",
      "why": "Bournemouth 5e vs Hull 11e · forme 13/15 vs 8/15 · écart moyen en défaite 1.0 · proba 71 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 2 tirs (2 cadrés) | absent",
      "evo": "modifié",
      "prev": "Hull ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
@@ -6829,8 +6790,8 @@
      },
      "kind": "small_cap",
      "why": "Aston Villa 12e vs Crystal Palace 20e · forme 7/15 vs 0/15 · Crystal Palace : 7 défaites de suite · écart moyen en défaite 2.27 · 2 confrontations · proba 88 % · cote sous-estimée (Betclic 83 %) · historique compatible : Crystal Palace 13/15, Aston Villa 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "evo": "repris",
      "lg": "eng.1",
      "espn": {
@@ -6838,8 +6799,7 @@
       "id": "401879215",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-3 · 48'"
+     }
     },
     {
      "event_id": "bc-1293386320482306",
@@ -6865,8 +6825,8 @@
      },
      "kind": "player",
      "why": "Leeds 7e vs Ipswich 17e · forme 9/15 vs 2/15 · Ipswich : 1 défaites de suite · écart moyen en défaite 2.0 · proba 71 % · cote sous-estimée (Betclic 67 %) · Dominic Calvert-Lewin : 4 but(s) sur 10 matchs joués (5 derniers : 2) · Noah Okafor : 4 but(s) sur 9 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2 but(s), 0 passe(s), 4 tirs (2 cadrés) | 0 but(s), 0 passe(s), 1 tirs (0 cadrés)",
      "evo": "modifié",
      "prev": "Ipswich ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
@@ -6928,8 +6888,8 @@
      },
      "kind": "other",
      "why": "proba 64 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Stockport ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.fa",
@@ -6938,8 +6898,7 @@
       "id": "401933819",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1276346610237440",
@@ -6971,7 +6930,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · HT"
+     "live": "2-2 · 90'+2'"
     },
     {
      "event_id": "bc-1278862170267648",
@@ -6992,8 +6951,8 @@
      },
      "kind": "other",
      "why": "proba 81 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "repris",
      "lg": "eng.fa",
      "espn": {
@@ -7001,8 +6960,7 @@
       "id": "401933797",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 49'"
+     }
     },
     {
      "event_id": "bc-1278862512107520",
@@ -7034,7 +6992,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · HT"
+     "live": "2-2 · 90'+2'"
     },
     {
      "event_id": "bc-1278862711332864",
@@ -7055,8 +7013,8 @@
      },
      "kind": "other",
      "why": "proba 61 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "eng.fa",
@@ -7065,8 +7023,7 @@
       "id": "401933817",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1278862974521344",
@@ -7087,8 +7044,8 @@
      },
      "kind": "other",
      "why": "proba 73 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Stevenage ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.fa",
@@ -7097,8 +7054,7 @@
       "id": "401933816",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-1 · 47'"
+     }
     },
     {
      "event_id": "bc-1278863115038720",
@@ -7119,8 +7075,8 @@
      },
      "kind": "other",
      "why": "proba 60 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "eng.fa",
@@ -7129,8 +7085,7 @@
       "id": "401933817",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1278863428558848",
@@ -7164,7 +7119,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-1 · HT"
+     "live": "3-2 · 90'+4'"
     },
     {
      "event_id": "bc-1293386194653184",
@@ -7187,8 +7142,8 @@
      },
      "kind": "small_bet",
      "why": "Wolverhampton 2e vs Southampton 6e · forme 11/15 vs 8/15 · écart moyen en défaite 1.0 · proba 63 % · cote sous-estimée (Betclic 49 %) · historique compatible : Southampton 13/15, Wolverhampton Wanderers 7/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "4-1",
      "evo": "modifié",
      "prev": "Southampton ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.2",
@@ -7197,8 +7152,7 @@
       "id": "401880113",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1293388828659718",
@@ -7221,8 +7175,8 @@
      },
      "kind": "vn",
      "why": "Stoke 4e vs QPR 8e · forme 12/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 68 %) · historique compatible : Stoke City 13/15, Queens Park Rangers 10/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "QPR ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.2",
@@ -7231,8 +7185,7 @@
       "id": "401880115",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 50'"
+     }
     },
     {
      "event_id": "bc-1293391173279744",
@@ -7253,8 +7206,8 @@
      },
      "kind": "other",
      "why": "Norwich City 12e vs Wrexham 14e · forme 11/15 vs 11/15 · écart moyen en défaite 2.2 · proba 81 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "evo": "repris",
      "lg": "eng.2",
      "espn": {
@@ -7262,8 +7215,7 @@
       "id": "401880120",
       "swap": true,
       "day": "20261205"
-     },
-     "live": "1-1 · 48'"
+     }
     },
     {
      "event_id": "bc-1293391229898752",
@@ -7332,7 +7284,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 48'"
+     "live": "0-2 · 90'+7'"
     },
     {
      "event_id": "bc-1293401304621056",
@@ -7398,7 +7350,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-0 · HT"
+     "live": "2-1 · 82'"
     },
     {
      "event_id": "bc-1293406242369538",
@@ -7430,7 +7382,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · HT"
+     "live": "0-0 · 84'"
     },
     {
      "event_id": "bc-1293424270536704",
@@ -7464,7 +7416,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 6'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1293423058391040",
@@ -7495,7 +7447,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 7'"
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1287941925130240",
@@ -40268,7 +40220,7 @@
    "home": "Real Burgos CF",
    "away": "Cadix",
    "lg": "esp.2",
-   "why": "Real Burgos CF 6e vs Cadix 19e · forme 7/15 vs 4/15 · Cadix : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations",
+   "why": "Real Burgos CF 6e vs Cadix 20e · forme 7/15 vs 4/15 · Cadix : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42631,7 +42583,7 @@
    "home": "Al Faisaly FC",
    "away": "Al-Khaleej",
    "lg": "ksa.1",
-   "why": "Al-Khaleej 10e vs Al Faisaly FC 14e · forme 7/15 vs 4/15 · Al Faisaly FC : 1 défaites de suite · écart moyen en défaite 2.0",
+   "why": "Al-Khaleej 10e vs Al Faisaly FC 15e · forme 7/15 vs 4/15 · Al Faisaly FC : 1 défaites de suite · écart moyen en défaite 2.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42683,7 +42635,7 @@
    "home": "Diriyah Club",
    "away": "Al-Fayha",
    "lg": "ksa.1",
-   "why": "Diriyah Club 11e vs Al-Fayha 13e · forme 4/15 vs 4/15 · Al-Fayha : 1 défaites de suite · écart moyen en défaite 2.2",
+   "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42693,7 +42645,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Diriyah Club",
      "odds": 1.63,
-     "p": 0.4342,
+     "p": 0.4036,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -42701,6 +42653,24 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Al-Fayha",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Al-Fayha",
+     "odds": 4.35,
+     "p": 0.3018,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -43381,7 +43351,7 @@
    "home": "Al-Qadisiyah",
    "away": "Al-Fateh",
    "lg": "ksa.1",
-   "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 6/15 · écart moyen en défaite 1.8 · 2 confrontations",
+   "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43391,7 +43361,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Qadisiyah",
      "odds": 1.18,
-     "p": 0.6791,
+     "p": 0.7041,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -44204,7 +44174,7 @@
    "home": "Al Ettifaq",
    "away": "Al-Hazem",
    "lg": "ksa.1",
-   "why": "Al Ettifaq 8e vs Al-Hazem 15e · forme 4/15 vs 1/15 · Al-Hazem : 2 défaites de suite · écart moyen en défaite 1.29",
+   "why": "Al Ettifaq 8e vs Al-Hazem 13e · forme 4/15 vs 4/15 · écart moyen en défaite 1.29",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -44214,7 +44184,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Al Ettifaq",
      "odds": 1.72,
-     "p": 0.487,
+     "p": 0.4622,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -46736,9 +46706,9 @@
    "played": 6,
    "won": 3,
    "rate": 50,
-   "legs": 75,
-   "legs_won": 69,
-   "legs_rate": 92,
+   "legs": 92,
+   "legs_won": 83,
+   "legs_rate": 90,
    "roi": -32,
    "pending": 2
   },
@@ -46746,9 +46716,9 @@
    "played": 7,
    "won": 1,
    "rate": 14,
-   "legs": 77,
-   "legs_won": 60,
-   "legs_rate": 78,
+   "legs": 94,
+   "legs_won": 74,
+   "legs_rate": 79,
    "roi": -82,
    "pending": 1
   },
@@ -46756,9 +46726,9 @@
    "played": 7,
    "won": 0,
    "rate": 0,
-   "legs": 77,
-   "legs_won": 45,
-   "legs_rate": 58,
+   "legs": 94,
+   "legs_won": 58,
+   "legs_rate": 62,
    "roi": -100,
    "pending": 1
   },
@@ -46773,20 +46743,20 @@
    "pending": 1
   },
   "shot": {
-   "played": 14,
+   "played": 15,
    "won": 5,
-   "rate": 36,
-   "pending": 9
+   "rate": 33,
+   "pending": 8
   }
  },
  "diag": {
   "events_received": 441,
-  "events_upcoming": 232,
-  "analysed": 230,
-  "with_stats": 207,
-  "stats_calls": 95,
-  "stats_errors": 58,
-  "settled": 0,
+  "events_upcoming": 230,
+  "analysed": 228,
+  "with_stats": 206,
+  "stats_calls": 181,
+  "stats_errors": 57,
+  "settled": 52,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
  },
@@ -46794,17 +46764,17 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261202 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261130 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request"
  ]
 }
