@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:40:56.157361+00:00",
+ "generated": "2026-12-05T14:44:13.780753+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -176,7 +176,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:40:56.157361+00:00",
+   "created": "2026-12-05T14:44:13.780753+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -642,7 +642,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:40:56.157361+00:00",
+   "created": "2026-12-05T14:44:13.780753+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1088,7 +1088,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:40:56.157361+00:00",
+   "created": "2026-12-05T14:44:13.780753+00:00",
    "name": "Safe"
   },
   {
@@ -1592,7 +1592,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:40:56.157361+00:00",
+   "created": "2026-12-05T14:44:13.780753+00:00",
    "name": "Hard"
   },
   {
@@ -2277,7 +2277,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 7'"
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1288239256211456",
@@ -2310,7 +2310,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 8'"
+     "live": "0-0 · 15'"
     },
     {
      "event_id": "bc-1288239264591872",
@@ -2344,7 +2344,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 8'"
+     "live": "1-1 · 15'"
     },
     {
      "event_id": "bc-1288239376785408",
@@ -2376,7 +2376,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 8'"
+     "live": "0-1 · 15'"
     },
     {
      "event_id": "bc-1288239386222592",
@@ -2408,7 +2408,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 8'"
+     "live": "0-0 · 15'"
     },
     {
      "event_id": "bc-1282239434338312",
@@ -4237,7 +4237,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 7'"
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1288239256211456",
@@ -4269,7 +4269,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 8'"
+     "live": "0-0 · 15'"
     },
     {
      "event_id": "bc-1288239264591872",
@@ -4301,7 +4301,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 8'"
+     "live": "1-1 · 15'"
     },
     {
      "event_id": "bc-1288239376785408",
@@ -4333,7 +4333,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 8'"
+     "live": "0-1 · 15'"
     },
     {
      "event_id": "bc-1288239386222592",
@@ -4365,7 +4365,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 8'"
+     "live": "0-0 · 15'"
     },
     {
      "event_id": "bc-1282239434338312",
@@ -6133,7 +6133,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 7'"
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1288239256211456",
@@ -6167,7 +6167,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 8'"
+     "live": "0-0 · 15'"
     },
     {
      "event_id": "bc-1288239264591872",
@@ -6199,7 +6199,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 8'"
+     "live": "1-1 · 15'"
     },
     {
      "event_id": "bc-1288239376785408",
@@ -6233,7 +6233,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 8'"
+     "live": "0-1 · 15'"
     },
     {
      "event_id": "bc-1288239386222592",
@@ -6267,7 +6267,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 8'"
+     "live": "0-0 · 15'"
     },
     {
      "event_id": "bc-1282239434338312",
@@ -32953,13 +32953,13 @@
   {
    "id": "bc-1287942575247360",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J13",
    "start": "2026-12-05T19:45:00.000Z",
    "home": "Strasbourg",
    "away": "FC Lorient",
    "lg": "fra.1",
    "why": "Strasbourg 14e vs FC Lorient 12e · forme 6/15 vs 5/15 · FC Lorient : 1 défaites de suite · écart moyen en défaite 1.5",
-   "n_markets": 104,
+   "n_markets": 118,
    "safe": {
     "label": "FC Lorient ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -33005,7 +33005,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.04,
+     "odds": 1.05,
      "p": 0.9117,
      "cond": {
       "k": "total",
@@ -33021,7 +33021,7 @@
      "label": "FC Lorient ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "FC Lorient ne perd pas ou perd de 1 but exactement",
-     "odds": 1.21,
+     "odds": 1.2,
      "p": 0.8033,
      "cond": {
       "k": "diff",
@@ -33039,7 +33039,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.28,
+     "odds": 1.3,
      "p": 0.7324,
      "cond": {
       "k": "total",
@@ -33052,11 +33052,29 @@
      ]
     },
     {
+     "label": "FC Lorient ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou FC Lorient",
+     "odds": 1.65,
+     "p": 0.6295,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Y. Diémé ou J. Ortega buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Y. Diémé / J. Ortega",
-     "odds": 1.46,
-     "p": 0.6342,
+     "odds": 1.49,
+     "p": 0.6214,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -33075,8 +33093,8 @@
      "label": "J. Ortega ou C. Harder buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Ortega / C. Harder",
-     "odds": 1.47,
-     "p": 0.6299,
+     "odds": 1.51,
+     "p": 0.6132,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -33092,40 +33110,20 @@
      ]
     },
     {
-     "label": "FC Lorient ou nul (VN)",
+     "label": "Strasbourg ou nul (VN)",
      "market": "Double chance (t. rég)",
-     "sel": "Nul ou FC Lorient",
-     "odds": 1.68,
-     "p": 0.6295,
+     "sel": "Strasbourg ou Nul",
+     "odds": 1.29,
+     "p": 0.5904,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 0,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "vn",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Godo ou J. Ortega buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Godo / J. Ortega",
-     "odds": 1.48,
-     "p": 0.6256,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Godo",
-       "J. Ortega"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
@@ -35867,31 +35865,161 @@
   {
    "id": "bc-1287942572113920",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J13",
    "start": "2026-12-06T14:00:00.000Z",
    "home": "Troyes",
    "away": "Lyon",
    "lg": "fra.1",
    "why": "Lyon 7e vs Troyes 15e · forme 6/15 vs 7/15 · Troyes : 1 défaites de suite · écart moyen en défaite 2.29",
-   "n_markets": 1,
+   "n_markets": 118,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Victoire Lyon",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Lyon",
-     "odds": 1.93,
-     "p": 0.5128,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.916,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Lyon ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lyon ne perd pas ou perd de 1 but exactement",
+     "odds": 1.06,
+     "p": 0.8262,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.742,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Lyon ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Lyon",
+     "odds": 1.25,
+     "p": 0.7039,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Nakamura ou Remi Himbert buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Nakamura / Remi Himbert",
+     "odds": 1.42,
+     "p": 0.6521,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Nakamura",
+       "Remi Himbert"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Tolisso ou Remi Himbert buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Tolisso / Remi Himbert",
+     "odds": 1.46,
+     "p": 0.6342,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Tolisso",
+       "Remi Himbert"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Remi Himbert ou E. Nuamah buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Remi Himbert / E. Nuamah",
+     "odds": 1.46,
+     "p": 0.6342,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Remi Himbert",
+       "E. Nuamah"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.5,
+     "p": 0.6173,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -41500,20 +41628,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -41524,14 +41652,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -45345,10 +45473,10 @@
   "events_upcoming": 254,
   "analysed": 252,
   "with_stats": 218,
-  "stats_calls": 69,
+  "stats_calls": 63,
   "stats_errors": 55,
   "settled": 0,
-  "last_odds": "2026-12-05T14:40:42.247Z",
+  "last_odds": "2026-12-05T14:44:00.692Z",
   "skipped": []
  },
  "log": [
