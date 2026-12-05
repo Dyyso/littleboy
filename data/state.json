@@ -14181,7 +14181,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:10:10.794425+00:00"
+   "created": "2026-12-05T14:11:48.461043+00:00"
   },
   "2026-12-06-semi": {
    "cat": "semi",
@@ -14451,7 +14451,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:10:10.794425+00:00"
+   "created": "2026-12-05T14:11:48.461043+00:00"
   },
   "2026-12-06-hard": {
    "cat": "hard",
@@ -14754,7 +14754,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:10:10.794425+00:00"
+   "created": "2026-12-05T14:11:48.461043+00:00"
   },
   "2026-12-06-shots": {
    "id": "2026-12-06-shots",
@@ -14924,7 +14924,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:10:10.794425+00:00",
+   "created": "2026-12-05T14:11:48.461043+00:00",
    "single": true
   }
  },
@@ -14990,7 +14990,7 @@
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-05T14:10:10.794425+00:00",
+ "last_run": "2026-12-05T14:11:48.461043+00:00",
  "analysed": {
   "bc-1293290597023744": {
    "id": "bc-1293290597023744",
@@ -20937,7 +20937,7 @@
    "away": "Betis",
    "lg": "esp.1",
    "why": "Atlético Madrid 3e vs Betis 4e · forme 9/15 vs 8/15 · Betis : 1 défaites de suite · écart moyen en défaite 2.5 · 2 confrontations",
-   "n_markets": 51,
+   "n_markets": 105,
    "safe": {
     "label": "Betis ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -21712,7 +21712,7 @@
      "label": "Victoire Stuttgart",
      "market": "Résultat du match (t. rég)",
      "sel": "Stuttgart",
-     "odds": 1.79,
+     "odds": 1.83,
      "p": 0.4991,
      "cond": {
       "k": "diff",
@@ -21730,7 +21730,7 @@
      "label": "Victoire Elversberg",
      "market": "Résultat du match (t. rég)",
      "sel": "Elversberg",
-     "odds": 3.42,
+     "odds": 3.45,
      "p": 0.3475,
      "cond": {
       "k": "diff",
@@ -21749,7 +21749,7 @@
   "bc-1288182623657986": {
    "id": "bc-1288182623657986",
    "sport": "football",
-   "competition": "Allemagne Bundesliga • J12",
+   "competition": "Allemagne Bundesliga",
    "start": "2026-12-05T17:30:00.000Z",
    "home": "Eintracht Francfort",
    "away": "Werder Brême",
@@ -21761,7 +21761,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Werder Brême ne perd pas ou perd de 2 buts ou -",
     "odds": 1.08,
-    "p": 0.9227,
+    "p": 0.9221,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -21783,7 +21783,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Werder Brême ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.965,
+     "p": 0.9648,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21802,7 +21802,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Werder Brême ne perd pas ou perd de 2 buts ou -",
      "odds": 1.08,
-     "p": 0.9227,
+     "p": 0.9221,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21821,7 +21821,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.1,
-     "p": 0.9074,
+     "p": 0.9086,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -21837,7 +21837,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Werder Brême ne perd pas ou perd de 1 but exactement",
      "odds": 1.27,
-     "p": 0.8172,
+     "p": 0.8164,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21917,7 +21917,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
      "odds": 1.38,
-     "p": 0.7569,
+     "p": 0.759,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -21947,7 +21947,7 @@
      "label": "Victoire Borussia Dortmund",
      "market": "Résultat du match (t. rég)",
      "sel": "Borussia Dortmund",
-     "odds": 1.58,
+     "odds": 1.6,
      "p": 0.6455,
      "cond": {
       "k": "diff",
@@ -21972,13 +21972,13 @@
    "away": "Hoffenheim",
    "lg": "ger.1",
    "why": "Fribourg 3e vs Hoffenheim 15e · forme 10/15 vs 6/15 · Hoffenheim : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
-   "n_markets": 106,
+   "n_markets": 107,
    "safe": {
     "label": "Hoffenheim ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Hoffenheim ne perd pas ou perd de 3 buts ou -",
     "odds": 1.02,
-    "p": 0.8865,
+    "p": 0.886,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -22000,7 +22000,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Hoffenheim ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.8865,
+     "p": 0.886,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22018,8 +22018,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.13,
-     "p": 0.8802,
+     "odds": 1.12,
+     "p": 0.8801,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -22034,8 +22034,8 @@
      "label": "Hoffenheim ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Hoffenheim ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.1,
-     "p": 0.8231,
+     "odds": 1.11,
+     "p": 0.8222,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22053,8 +22053,8 @@
      "label": "Fribourg ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Fribourg ou Nul",
-     "odds": 1.24,
-     "p": 0.7859,
+     "odds": 1.23,
+     "p": 0.7873,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -22092,8 +22092,8 @@
      "label": "Y. Suzuki ou I. Matanovic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Y. Suzuki / I. Matanovic",
-     "odds": 1.3,
-     "p": 0.7049,
+     "odds": 1.29,
+     "p": 0.7083,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -22132,7 +22132,7 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.48,
+     "odds": 1.46,
      "p": 0.7027,
      "cond": {
       "k": "total",
@@ -22155,13 +22155,13 @@
    "away": "Cologne",
    "lg": "ger.1",
    "why": "Augsbourg 8e vs Cologne 10e · forme 7/15 vs 6/15 · écart moyen en défaite 1.5",
-   "n_markets": 106,
+   "n_markets": 107,
    "safe": {
     "label": "Cologne ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Cologne ne perd pas ou perd de 3 buts ou -",
     "odds": 1.02,
-    "p": 0.9492,
+    "p": 0.9487,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -22183,7 +22183,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Cologne ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9492,
+     "p": 0.9487,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22201,8 +22201,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.11,
-     "p": 0.895,
+     "odds": 1.1,
+     "p": 0.8938,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -22217,8 +22217,8 @@
      "label": "Cologne ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Cologne ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.08,
-     "p": 0.8432,
+     "odds": 1.09,
+     "p": 0.842,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22235,8 +22235,8 @@
      "label": "Cologne ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Cologne ne perd pas ou perd de 1 but exactement",
-     "odds": 1.27,
-     "p": 0.7634,
+     "odds": 1.29,
+     "p": 0.7614,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22273,27 +22273,11 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.4,
-     "p": 0.7292,
+     "odds": 1.39,
+     "p": 0.727,
      "cond": {
       "k": "total",
       "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.41,
-     "p": 0.7151,
-     "cond": {
-      "k": "btts",
-      "yes": true
      },
      "kind": "other",
      "cats": [
@@ -22320,25 +22304,41 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.4,
+     "p": 0.712,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   },
   "bc-1288239264591872": {
    "id": "bc-1288239264591872",
    "sport": "football",
-   "competition": "Allemagne Bundesliga • J12",
+   "competition": "Allemagne Bundesliga",
    "start": "2026-12-05T14:30:00.000Z",
    "home": "RB Leipzig",
    "away": "Mayence",
    "lg": "ger.1",
-   "why": "RB Leipzig 4e vs Mayence 12e · forme 13/15 vs 3/15",
+   "why": "proba 92 %",
    "n_markets": 105,
    "safe": {
     "label": "Mayence ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Mayence ne perd pas ou perd de 3 buts ou -",
     "odds": 1.08,
-    "p": 0.8867,
+    "p": 0.9234,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -22356,27 +22356,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.06,
-     "p": 0.8968,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Mayence ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Mayence ne perd pas ou perd de 3 buts ou -",
      "odds": 1.08,
-     "p": 0.8867,
+     "p": 0.9234,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22391,18 +22375,34 @@
      ]
     },
     {
-     "label": "RB Leipzig ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "RB Leipzig ou Nul",
-     "odds": 1.15,
-     "p": 0.8199,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.06,
+     "p": 0.892,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Mayence ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mayence ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.23,
+     "p": 0.8253,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 0,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "vn",
+     "kind": "small_cap",
      "cats": [
       "safe",
       "semi",
@@ -22514,7 +22514,7 @@
   "bc-1288239376785408": {
    "id": "bc-1288239376785408",
    "sport": "football",
-   "competition": "Allemagne Bundesliga • J12",
+   "competition": "Allemagne Bundesliga",
    "start": "2026-12-05T14:30:00.000Z",
    "home": "Bayer Leverkusen",
    "away": "Borussia M'gladbach",
@@ -22526,7 +22526,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Borussia M'gladbach ne perd pas ou perd de 4 buts ou -",
     "odds": 1.05,
-    "p": 0.9216,
+    "p": 0.9247,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -22548,7 +22548,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.06,
-     "p": 0.9356,
+     "p": 0.9367,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -22564,7 +22564,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Borussia M'gladbach ne perd pas ou perd de 4 buts ou -",
      "odds": 1.05,
-     "p": 0.9216,
+     "p": 0.9247,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22621,24 +22621,6 @@
      ]
     },
     {
-     "label": "Bayer Leverkusen ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Bayer Leverkusen ou Nul",
-     "odds": 1.07,
-     "p": 0.8611,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "P. Schick ou A. Moreira buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "P. Schick / A. Moreira",
@@ -22681,6 +22663,24 @@
      ]
     },
     {
+     "label": "Bayer Leverkusen ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Bayer Leverkusen ou Nul",
+     "odds": 1.07,
+     "p": 0.8554,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "V. Boniface ou Christian Kofane buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "V. Boniface / Christian Kofane",
@@ -22706,7 +22706,7 @@
   "bc-1288239386222592": {
    "id": "bc-1288239386222592",
    "sport": "football",
-   "competition": "Allemagne Bundesliga • J12",
+   "competition": "Allemagne Bundesliga",
    "start": "2026-12-05T14:30:00.000Z",
    "home": "Union Berlin",
    "away": "Hamburger SV",
@@ -22718,7 +22718,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Hamburger SV ne perd pas ou perd de 2 buts ou -",
     "odds": 1.03,
-    "p": 0.9004,
+    "p": 0.8997,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -22756,7 +22756,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Hamburger SV ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.9004,
+     "p": 0.8997,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22775,7 +22775,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Hamburger SV ne perd pas ou perd de 1 but exactement",
      "odds": 1.15,
-     "p": 0.8091,
+     "p": 0.8078,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22809,7 +22809,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Hamburger SV",
      "odds": 1.5,
-     "p": 0.6648,
+     "p": 0.6629,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22847,7 +22847,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Union Berlin ou Nul",
      "odds": 1.39,
-     "p": 0.6034,
+     "p": 0.6052,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -22865,7 +22865,7 @@
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
      "odds": 1.63,
-     "p": 0.5935,
+     "p": 0.5931,
      "cond": {
       "k": "btts",
       "yes": true
@@ -36574,7 +36574,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Hamburger SV",
      "odds": 2.13,
-     "p": 0.448,
+     "p": 0.4478,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -36591,8 +36591,8 @@
      "label": "Victoire Schalke 04",
      "market": "Résultat du match (t. rég)",
      "sel": "Schalke 04",
-     "odds": 2.95,
-     "p": 0.302,
+     "odds": 2.97,
+     "p": 0.3017,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37179,20 +37179,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -37203,14 +37203,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -39143,8 +39143,8 @@
      "label": "Victoire Borussia Dortmund",
      "market": "Résultat du match (t. rég)",
      "sel": "Borussia Dortmund",
-     "odds": 1.38,
-     "p": 0.6251,
+     "odds": 1.39,
+     "p": 0.6265,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -39176,8 +39176,8 @@
      "label": "Victoire SC Paderborn 07",
      "market": "Résultat du match (t. rég)",
      "sel": "SC Paderborn 07",
-     "odds": 2.05,
-     "p": 0.4372,
+     "odds": 2.07,
+     "p": 0.4381,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -39194,8 +39194,8 @@
      "label": "Victoire Elversberg",
      "market": "Résultat du match (t. rég)",
      "sel": "Elversberg",
-     "odds": 2.83,
-     "p": 0.3417,
+     "odds": 2.9,
+     "p": 0.3406,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39227,7 +39227,7 @@
      "label": "Victoire RB Leipzig",
      "market": "Résultat du match (t. rég)",
      "sel": "RB Leipzig",
-     "odds": 1.75,
+     "odds": 1.78,
      "p": 0.4711,
      "cond": {
       "k": "diff",
@@ -39260,8 +39260,8 @@
      "label": "Victoire Eintracht Francfort",
      "market": "Résultat du match (t. rég)",
      "sel": "Eintracht Francfort",
-     "odds": 2.2,
-     "p": 0.5268,
+     "odds": 2.25,
+     "p": 0.5259,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39293,8 +39293,8 @@
      "label": "Victoire Stuttgart",
      "market": "Résultat du match (t. rég)",
      "sel": "Stuttgart",
-     "odds": 1.29,
-     "p": 0.563,
+     "odds": 1.3,
+     "p": 0.5647,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40786,20 +40786,20 @@
    "home": "Mayence",
    "away": "Fribourg",
    "lg": "ger.1",
-   "why": "Mayence 12e vs Fribourg 3e · forme 3/15 vs 13/15",
+   "why": "Fribourg 3e vs Mayence 12e · forme 13/15 vs 3/15",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Mayence",
+     "label": "Victoire Fribourg",
      "market": "Résultat du match (t. rég)",
-     "sel": "Mayence",
-     "odds": 2.37,
+     "sel": "Fribourg",
+     "odds": 2.38,
      "p": 0.3774,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -40810,14 +40810,14 @@
      ]
     },
     {
-     "label": "Victoire Fribourg",
+     "label": "Victoire Mayence",
      "market": "Résultat du match (t. rég)",
-     "sel": "Fribourg",
-     "odds": 2.48,
+     "sel": "Mayence",
+     "odds": 2.47,
      "p": 0.3597,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -40897,8 +40897,8 @@
      "label": "Victoire Bayern Munich",
      "market": "Résultat du match (t. rég)",
      "sel": "Bayern Munich",
-     "odds": 1.42,
-     "p": 0.6404,
+     "odds": 1.45,
+     "p": 0.6384,
      "cond": {
       "k": "diff",
       "side": "away",
