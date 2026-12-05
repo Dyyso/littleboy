@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:22:28.980293+00:00",
+ "generated": "2026-12-05T14:24:10.403235+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:22:28.980293+00:00",
+   "created": "2026-12-05T14:24:10.403235+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -507,7 +507,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:22:28.980293+00:00",
+   "created": "2026-12-05T14:24:10.403235+00:00",
    "name": "Semi-safe"
   },
   {
@@ -829,7 +829,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:22:28.980293+00:00",
+   "created": "2026-12-05T14:24:10.403235+00:00",
    "name": "Safe"
   },
   {
@@ -1199,7 +1199,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:22:28.980293+00:00",
+   "created": "2026-12-05T14:24:10.403235+00:00",
    "name": "Hard"
   },
   {
@@ -29007,7 +29007,7 @@
    "away": "Benfica",
    "lg": "por.1",
    "why": "Benfica 2e vs Nacional Madère 12e · forme 15/15 vs 9/15 · écart moyen en défaite 1.75 · 2 confrontations",
-   "n_markets": 50,
+   "n_markets": 117,
    "safe": null,
    "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
    "picks": [
@@ -29016,7 +29016,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.09,
-     "p": 0.8844,
+     "p": 0.8899,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -29028,11 +29028,29 @@
      ]
     },
     {
+     "label": "Benfica ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Benfica",
+     "odds": 1.04,
+     "p": 0.8708,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "G. Prestianni ou V. Pavlidis buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "G. Prestianni / V. Pavlidis",
-     "odds": 1.06,
-     "p": 0.8735,
+     "odds": 1.07,
+     "p": 0.8686,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -29049,29 +29067,11 @@
      ]
     },
     {
-     "label": "Benfica ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Benfica",
-     "odds": 1.03,
-     "p": 0.8724,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "V. Pavlidis ou Rafa Silva buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "V. Pavlidis / Rafa Silva",
-     "odds": 1.08,
-     "p": 0.8573,
+     "odds": 1.09,
+     "p": 0.8495,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -29091,8 +29091,8 @@
      "label": "V. Pavlidis ou A. Schjelderup buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "V. Pavlidis / A. Schjelderup",
-     "odds": 1.08,
-     "p": 0.8412,
+     "odds": 1.1,
+     "p": 0.8318,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -29112,8 +29112,8 @@
      "label": "J. Duran ou V. Pavlidis buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Duran / V. Pavlidis",
-     "odds": 1.04,
-     "p": 0.8264,
+     "odds": 1.06,
+     "p": 0.8163,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -29133,8 +29133,8 @@
      "label": "D. Lukebakio ou V. Pavlidis buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "D. Lukebakio / V. Pavlidis",
-     "odds": 1.1,
-     "p": 0.7973,
+     "odds": 1.11,
+     "p": 0.7927,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -29151,10 +29151,10 @@
     },
     {
      "label": "G. Prestianni ou V. Pavlidis marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
      "sel": "G. Prestianni / V. Pavlidis",
-     "odds": 1.25,
-     "p": 0.7527,
+     "odds": 1.2,
+     "p": 0.7712,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -31359,7 +31359,7 @@
   {
    "id": "bc-1293500042727427",
    "sport": "football",
-   "competition": "Liga Betclic • J13",
+   "competition": "Liga Betclic",
    "start": "2026-12-05T18:00:00.000Z",
    "home": "Santa Clara",
    "away": "FC Porto",
@@ -33753,7 +33753,7 @@
   {
    "id": "bc-1293594387304448",
    "sport": "football",
-   "competition": "Liga Betclic • J13",
+   "competition": "Liga Betclic",
    "start": "2026-12-05T20:30:00.000Z",
    "home": "Sporting Braga",
    "away": "Arouca",
@@ -33765,7 +33765,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Arouca ne perd pas ou perd de 2 buts ou -",
     "odds": 1.13,
-    "p": 0.9365,
+    "p": 0.9332,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -33787,7 +33787,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Arouca ne perd pas ou perd de 3 buts ou -",
      "odds": 1.03,
-     "p": 0.9629,
+     "p": 0.9612,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33806,7 +33806,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Arouca ne perd pas ou perd de 2 buts ou -",
      "odds": 1.13,
-     "p": 0.9365,
+     "p": 0.9332,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33825,7 +33825,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.8953,
+     "p": 0.8955,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -33841,7 +33841,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Arouca ne perd pas ou perd de 1 but exactement",
      "odds": 1.43,
-     "p": 0.7485,
+     "p": 0.7437,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33859,7 +33859,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Sporting Braga ou Nul",
      "odds": 1.13,
-     "p": 0.7352,
+     "p": 0.7387,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -36101,7 +36101,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Gil Vicente",
      "odds": 2.4,
-     "p": 0.4681,
+     "p": 0.4688,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36118,8 +36118,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.18,
-     "p": 0.313,
+     "odds": 3.23,
+     "p": 0.3132,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -36152,8 +36152,8 @@
      "label": "Victoire Rio Ave FC",
      "market": "Résultat du match (t. rég)",
      "sel": "Rio Ave FC",
-     "odds": 2.15,
-     "p": 0.3805,
+     "odds": 2.18,
+     "p": 0.3807,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -36170,8 +36170,8 @@
      "label": "Victoire Casa Pia Atletico",
      "market": "Résultat du match (t. rég)",
      "sel": "Casa Pia Atletico",
-     "odds": 3.12,
-     "p": 0.34,
+     "odds": 3.17,
+     "p": 0.3404,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37329,8 +37329,8 @@
      "label": "Victoire Vitoria Guimaraes",
      "market": "Résultat du match (t. rég)",
      "sel": "Vitoria Guimaraes",
-     "odds": 1.97,
-     "p": 0.3905,
+     "odds": 2.05,
+     "p": 0.3885,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37347,8 +37347,8 @@
      "label": "Victoire Estoril Praia",
      "market": "Résultat du match (t. rég)",
      "sel": "Estoril Praia",
-     "odds": 3.25,
-     "p": 0.32,
+     "odds": 3.28,
+     "p": 0.3206,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -37962,8 +37962,8 @@
      "label": "Victoire Académico Viseu",
      "market": "Résultat du match (t. rég)",
      "sel": "Académico Viseu",
-     "odds": 3.65,
-     "p": 0.4165,
+     "odds": 3.73,
+     "p": 0.4159,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37980,8 +37980,8 @@
      "label": "Victoire Famalicao",
      "market": "Résultat du match (t. rég)",
      "sel": "Famalicao",
-     "odds": 1.93,
-     "p": 0.3407,
+     "odds": 1.96,
+     "p": 0.3394,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38925,8 +38925,8 @@
      "label": "Victoire Moreirense",
      "market": "Résultat du match (t. rég)",
      "sel": "Moreirense",
-     "odds": 3.8,
-     "p": 0.3159,
+     "odds": 3.83,
+     "p": 0.3155,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40522,20 +40522,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -40546,14 +40546,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -41581,6 +41581,58 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1299020806914048",
+   "sport": "football",
+   "competition": "Liga Betclic",
+   "start": "2026-12-11T20:15:00.000Z",
+   "home": "Académico Viseu",
+   "away": "Arouca",
+   "lg": "por.1",
+   "why": "Arouca 6e vs Académico Viseu 7e · forme 10/15 vs 9/15 · Académico Viseu : 2 défaites de suite · écart moyen en défaite 1.5",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Arouca",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Arouca",
+     "odds": 2.65,
+     "p": 0.3871,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Académico Viseu",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Académico Viseu",
+     "odds": 2.42,
+     "p": 0.334,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -44311,14 +44363,14 @@
   }
  },
  "diag": {
-  "events_received": 434,
-  "events_upcoming": 259,
-  "analysed": 257,
-  "with_stats": 222,
+  "events_received": 435,
+  "events_upcoming": 260,
+  "analysed": 258,
+  "with_stats": 223,
   "stats_calls": 55,
   "stats_errors": 55,
   "settled": 0,
-  "last_odds": "2026-12-05T14:22:14.036Z",
+  "last_odds": "2026-12-05T14:23:56.193Z",
   "skipped": []
  },
  "log": [
