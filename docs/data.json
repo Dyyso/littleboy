@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:08:27.693994+00:00",
+ "generated": "2026-12-05T07:17:24.112740+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -164,7 +164,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T06:08:27.693994+00:00",
+   "created": "2026-12-05T07:17:24.112740+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -301,7 +301,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T06:08:27.693994+00:00",
+   "created": "2026-12-05T07:17:24.112740+00:00",
    "name": "Semi-safe"
   },
   {
@@ -431,7 +431,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T06:08:27.693994+00:00",
+   "created": "2026-12-05T07:17:24.112740+00:00",
    "name": "Safe"
   },
   {
@@ -597,7 +597,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T06:08:27.693994+00:00",
+   "created": "2026-12-05T07:17:24.112740+00:00",
    "name": "Hard"
   },
   {
@@ -765,7 +765,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T06:08:27.693994+00:00",
+   "created": "2026-12-05T07:17:24.112740+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -802,7 +802,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 6'"
+     "live": "1-0 · 57'"
     },
     {
      "event_id": "bc-1293999981756416",
@@ -825,8 +825,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Kyoto 11e vs Tokyo Verdy 18e · forme 13/15 vs 7/15 · Tokyo Verdy : 2 défaites de suite · écart moyen en défaite 2.6 · 2 confrontations · proba 87 % · historique compatible : Kyoto Sanga 12/15, Tokyo Verdy 1969 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "repris",
      "lg": "jpn.1",
      "espn": {
@@ -834,8 +834,7 @@
       "id": "401877513",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1293923261644800",
@@ -869,7 +868,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 6'"
+     "live": "0-1 · 57'"
     },
     {
      "event_id": "bc-1293923360198656",
@@ -892,8 +891,8 @@
      },
      "kind": "small_cap",
      "why": "V-Varen Nagasaki 19e vs Shimizu S-Pulse 14e · forme 2/15 vs 4/15 · écart moyen en défaite 2.09 · 2 confrontations · proba 91 % · historique compatible : Shimizu S-Pulse 13/15, V-Varen Nagasaki 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "repris",
      "lg": "jpn.1",
      "espn": {
@@ -901,8 +900,7 @@
       "id": "401877515",
       "swap": true,
       "day": "20261205"
-     },
-     "live": "0-0 · 48'"
+     }
     },
     {
      "event_id": "bc-1297344034246656",
@@ -2772,7 +2770,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 6'"
+     "live": "1-0 · 57'"
     },
     {
      "event_id": "bc-1293999981756416",
@@ -2795,16 +2793,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Kyoto 11e vs Tokyo Verdy 18e · forme 13/15 vs 7/15 · Tokyo Verdy : 2 défaites de suite · écart moyen en défaite 2.6 · 2 confrontations · proba 87 % · historique compatible : Kyoto Sanga 12/15, Tokyo Verdy 1969 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877513",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1293923261644800",
@@ -2836,7 +2833,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 6'"
+     "live": "0-1 · 57'"
     },
     {
      "event_id": "bc-1293923360198656",
@@ -2859,16 +2856,15 @@
      },
      "kind": "small_cap",
      "why": "V-Varen Nagasaki 19e vs Shimizu S-Pulse 14e · forme 2/15 vs 4/15 · écart moyen en défaite 2.09 · 2 confrontations · proba 91 % · historique compatible : Shimizu S-Pulse 13/15, V-Varen Nagasaki 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877515",
       "swap": true,
       "day": "20261205"
-     },
-     "live": "0-0 · 48'"
+     }
     },
     {
      "event_id": "bc-1297344034246656",
@@ -4636,7 +4632,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 6'"
+     "live": "1-0 · 57'"
     },
     {
      "event_id": "bc-1293999981756416",
@@ -4659,8 +4655,8 @@
      },
      "kind": "vn",
      "why": "Kyoto 11e vs Tokyo Verdy 18e · forme 13/15 vs 7/15 · Tokyo Verdy : 2 défaites de suite · écart moyen en défaite 2.6 · 2 confrontations · proba 73 % · cote sous-estimée (Betclic 67 %) · historique compatible : Kyoto Sanga 10/15, Tokyo Verdy 1969 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Kyoto ne perd pas ou perd de 1 but ou moins",
      "lg": "jpn.1",
@@ -4669,8 +4665,7 @@
       "id": "401877513",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 49'"
+     }
     },
     {
      "event_id": "bc-1293923261644800",
@@ -4704,7 +4699,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 6'"
+     "live": "0-1 · 57'"
     },
     {
      "event_id": "bc-1293923360198656",
@@ -4725,8 +4720,8 @@
      },
      "kind": "other",
      "why": "V-Varen Nagasaki 19e vs Shimizu S-Pulse 14e · forme 2/15 vs 4/15 · écart moyen en défaite 2.09 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 55 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Shimizu S-Pulse ne perd pas ou perd de 2 buts ou moins",
      "lg": "jpn.1",
@@ -4735,8 +4730,7 @@
       "id": "401877515",
       "swap": true,
       "day": "20261205"
-     },
-     "live": "0-0 · 48'"
+     }
     },
     {
      "event_id": "bc-1297344034246656",
@@ -6640,7 +6634,7 @@
    "based_on": "2026-12-05-semi",
    "id": "2026-12-05-hard",
    "date": "2026-12-05",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-05T03:04:58.263045+00:00",
    "name": "Hard"
   },
@@ -39010,20 +39004,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -39034,14 +39028,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -42620,9 +42614,9 @@
    "played": 4,
    "won": 2,
    "rate": 50,
-   "legs": 60,
-   "legs_won": 56,
-   "legs_rate": 93,
+   "legs": 62,
+   "legs_won": 58,
+   "legs_rate": 94,
    "roi": -25,
    "pending": 4
   },
@@ -42630,21 +42624,21 @@
    "played": 5,
    "won": 0,
    "rate": 0,
-   "legs": 62,
-   "legs_won": 50,
+   "legs": 64,
+   "legs_won": 52,
    "legs_rate": 81,
    "roi": -100,
    "pending": 3
   },
   "hard": {
-   "played": 6,
+   "played": 7,
    "won": 0,
    "rate": 0,
-   "legs": 62,
-   "legs_won": 37,
-   "legs_rate": 60,
+   "legs": 64,
+   "legs_won": 38,
+   "legs_rate": 59,
    "roi": -100,
-   "pending": 2
+   "pending": 1
   },
   "long": {
    "played": 0,
@@ -42668,9 +42662,9 @@
   "events_upcoming": 269,
   "analysed": 267,
   "with_stats": 231,
-  "stats_calls": 61,
+  "stats_calls": 76,
   "stats_errors": 47,
-  "settled": 0,
+  "settled": 6,
   "last_odds": "2026-12-04T11:31:41.648Z",
   "skipped": []
  },
