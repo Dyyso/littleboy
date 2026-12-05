@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T17:43:33.218586+00:00",
+ "generated": "2026-12-05T18:31:27.220356+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -176,7 +176,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T17:43:33.218586+00:00",
+   "created": "2026-12-05T18:31:27.220356+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -790,7 +790,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T17:43:33.218586+00:00",
+   "created": "2026-12-05T18:31:27.220356+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1379,7 +1379,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T17:43:33.218586+00:00",
+   "created": "2026-12-05T18:31:27.220356+00:00",
    "name": "Safe"
   },
   {
@@ -2031,7 +2031,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T17:43:33.218586+00:00",
+   "created": "2026-12-05T18:31:27.220356+00:00",
    "name": "Hard"
   },
   {
@@ -2195,7 +2195,8 @@
       "id": "401885377",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 31'"
     }
    ],
    "status": "pending",
@@ -3536,8 +3537,8 @@
      },
      "kind": "small_cap",
      "why": "AGF Aarhus 7e vs Randers 10e · forme 12/15 vs 4/15 · écart moyen en défaite 2.17 · 5 confrontations · proba 84 % · historique compatible : Randers FC 13/15, AGF 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Randers ne perd pas ou perd de 3 buts ou moins",
      "lg": "den.1",
@@ -3546,8 +3547,7 @@
       "id": "401874722",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-2 · 84'"
+     }
     },
     {
      "event_id": "bc-1287941925130240",
@@ -3570,8 +3570,8 @@
      },
      "kind": "small_cap",
      "why": "Lille 5e vs AJ Auxerre 16e · forme 7/15 vs 2/15 · AJ Auxerre : 1 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 80 %) · historique compatible : AJ Auxerre 12/15, Lille 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "AJ Auxerre ne perd pas ou perd de 3 buts ou moins",
      "lg": "fra.1",
@@ -3580,8 +3580,7 @@
       "id": "401876384",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 67'"
+     }
     },
     {
      "event_id": "bc-1296657863950336",
@@ -3641,7 +3640,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-2 · 42'"
+     "live": "0-3 · 67'"
     },
     {
      "event_id": "bc-1293465705025536",
@@ -3674,7 +3673,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 14'"
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1288132639096832",
@@ -3707,7 +3706,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 13'"
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1288182623657986",
@@ -3741,7 +3740,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 14'"
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1293483074674688",
@@ -3775,7 +3774,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 13'"
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1288187272007680",
@@ -3796,8 +3795,8 @@
      },
      "kind": "other",
      "why": "NEC Nimègue 14e vs Sparta Rotterdam 15e · forme 4/15 vs 4/15 · écart moyen en défaite 2.22 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 66 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
      "lg": "ned.1",
@@ -5436,16 +5435,15 @@
      },
      "kind": "small_cap",
      "why": "AGF Aarhus 7e vs Randers 10e · forme 12/15 vs 4/15 · écart moyen en défaite 2.17 · 5 confrontations · proba 92 % · historique compatible : Randers FC 13/15, AGF 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "den.1",
      "espn": {
       "lg": "den.1",
       "id": "401874722",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-2 · 84'"
+     }
     },
     {
      "event_id": "bc-1287941925130240",
@@ -5468,16 +5466,15 @@
      },
      "kind": "small_cap",
      "why": "Lille 5e vs AJ Auxerre 16e · forme 7/15 vs 2/15 · AJ Auxerre : 1 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 94 % · historique compatible : AJ Auxerre 14/15, Lille 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
       "id": "401876384",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 67'"
+     }
     },
     {
      "event_id": "bc-1296657863950336",
@@ -5534,7 +5531,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-2 · 42'"
+     "live": "0-3 · 67'"
     },
     {
      "event_id": "bc-1293465705025536",
@@ -5566,7 +5563,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 14'"
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1288132639096832",
@@ -5598,7 +5595,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 13'"
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1288182623657986",
@@ -5630,7 +5627,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 14'"
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1293483074674688",
@@ -5662,7 +5659,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 13'"
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1288187272007680",
@@ -5685,8 +5682,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "NEC Nimègue 14e vs Sparta Rotterdam 15e · forme 4/15 vs 4/15 · écart moyen en défaite 2.22 · 2 confrontations · proba 92 % · historique compatible : NEC Nijmegen 13/15, Sparta Rotterdam 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
@@ -7395,8 +7392,8 @@
      },
      "kind": "small_cap",
      "why": "AGF Aarhus 7e vs Randers 10e · forme 12/15 vs 4/15 · écart moyen en défaite 2.17 · 5 confrontations · proba 68 % · cote sous-estimée (Betclic 62 %) · historique compatible : Randers FC 10/15, AGF 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Randers ne perd pas ou perd de 2 buts ou moins",
      "lg": "den.1",
@@ -7405,8 +7402,7 @@
       "id": "401874722",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-2 · 84'"
+     }
     },
     {
      "event_id": "bc-1293423058391040",
@@ -7427,8 +7423,8 @@
      },
      "kind": "other",
      "why": "Fenerbahçe 5e vs Istanbul Basaksehir 6e · forme 7/15 vs 12/15 · écart moyen en défaite 2.25 · 2 confrontations · proba 71 % · cote sous-estimée (Betclic 64 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "ajouté",
      "lg": "tur.1",
      "espn": {
@@ -7436,8 +7432,7 @@
       "id": "401888234",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-1 · 82'"
+     }
     },
     {
      "event_id": "bc-1287941925130240",
@@ -7463,8 +7458,8 @@
      },
      "kind": "player",
      "why": "Lille 5e vs AJ Auxerre 16e · forme 7/15 vs 2/15 · AJ Auxerre : 1 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 68 % · Olivier Giroud : 2 but(s) sur 9 matchs joués (5 derniers : 2) · Ayase Ueda : 3 but(s) sur 6 matchs joués (5 derniers : 2)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0 but(s), 0 passe(s), 2 tirs (0 cadrés) | 1 but(s), 0 passe(s), 6 tirs (1 cadrés)",
      "evo": "modifié",
      "prev": "AJ Auxerre ne perd pas ou perd de 2 buts ou moins",
      "lg": "fra.1",
@@ -7565,7 +7560,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "3-1 · 42'"
+     "live": "4-1 · 71'"
     },
     {
      "event_id": "bc-1293465705025536",
@@ -7599,7 +7594,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 14'"
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1288132639096832",
@@ -7631,7 +7626,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 13'"
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1288182623657986",
@@ -7664,7 +7659,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 14'"
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1293483074674688",
@@ -7698,7 +7693,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-0 · 13'"
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1288187272007680",
@@ -7719,8 +7714,8 @@
      },
      "kind": "other",
      "why": "NEC Nimègue 14e vs Sparta Rotterdam 15e · forme 4/15 vs 4/15 · écart moyen en défaite 2.22 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 66 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "repris",
      "lg": "ned.1",
      "espn": {
@@ -8578,8 +8573,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "NEC Nimègue 14e vs Sparta Rotterdam 15e · forme 4/15 vs 4/15 · écart moyen en défaite 2.22 · 2 confrontations · proba 92 % · historique compatible : NEC Nijmegen 13/15, Sparta Rotterdam 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
@@ -46701,8 +46696,8 @@
    "played": 6,
    "won": 3,
    "rate": 50,
-   "legs": 99,
-   "legs_won": 90,
+   "legs": 102,
+   "legs_won": 93,
    "legs_rate": 91,
    "roi": -32,
    "pending": 2
@@ -46711,8 +46706,8 @@
    "played": 7,
    "won": 1,
    "rate": 14,
-   "legs": 102,
-   "legs_won": 82,
+   "legs": 105,
+   "legs_won": 84,
    "legs_rate": 80,
    "roi": -82,
    "pending": 1
@@ -46721,8 +46716,8 @@
    "played": 7,
    "won": 0,
    "rate": 0,
-   "legs": 102,
-   "legs_won": 66,
+   "legs": 106,
+   "legs_won": 69,
    "legs_rate": 65,
    "roi": -100,
    "pending": 1
@@ -46731,8 +46726,8 @@
    "played": 1,
    "won": 1,
    "rate": 100,
-   "legs": 23,
-   "legs_won": 23,
+   "legs": 24,
+   "legs_won": 24,
    "legs_rate": 100,
    "roi": 106,
    "pending": 1
@@ -46746,12 +46741,12 @@
  },
  "diag": {
   "events_received": 441,
-  "events_upcoming": 223,
-  "analysed": 221,
-  "with_stats": 200,
-  "stats_calls": 82,
+  "events_upcoming": 221,
+  "analysed": 219,
+  "with_stats": 198,
+  "stats_calls": 80,
   "stats_errors": 57,
-  "settled": 24,
+  "settled": 11,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
  },
