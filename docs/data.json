@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:37:54.620783+00:00",
+ "generated": "2026-12-05T14:40:56.157361+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -176,7 +176,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:37:54.620783+00:00",
+   "created": "2026-12-05T14:40:56.157361+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -642,7 +642,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:37:54.620783+00:00",
+   "created": "2026-12-05T14:40:56.157361+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1088,7 +1088,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:37:54.620783+00:00",
+   "created": "2026-12-05T14:40:56.157361+00:00",
    "name": "Safe"
   },
   {
@@ -1592,7 +1592,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:37:54.620783+00:00",
+   "created": "2026-12-05T14:40:56.157361+00:00",
    "name": "Hard"
   },
   {
@@ -2143,7 +2143,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 76'"
+     "live": "0-1 · 83'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -2177,7 +2177,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 77'"
+     "live": "1-2 · 84'"
     },
     {
      "event_id": "bc-1293310126755840",
@@ -2211,7 +2211,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 73'"
+     "live": "2-0 · 80'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -2243,7 +2243,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 77'"
+     "live": "3-2 · 83'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -4109,7 +4109,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 76'"
+     "live": "0-1 · 83'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -4141,7 +4141,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 77'"
+     "live": "1-2 · 84'"
     },
     {
      "event_id": "bc-1293310126755840",
@@ -4173,7 +4173,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 73'"
+     "live": "2-0 · 80'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -4205,7 +4205,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 77'"
+     "live": "3-2 · 83'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -5997,7 +5997,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 76'"
+     "live": "0-1 · 83'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -6065,7 +6065,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 73'"
+     "live": "2-0 · 80'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -6099,7 +6099,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 77'"
+     "live": "3-2 · 83'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -8123,7 +8123,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 77'"
+     "live": "3-2 · 83'"
     },
     {
      "event_id": "bc-1288187272007680",
@@ -32547,7 +32547,7 @@
    "away": "Le Mans",
    "lg": "fra.1",
    "why": "Paris FC 2e vs Le Mans 13e · forme 9/15 vs 8/15 · écart moyen en défaite 2.0",
-   "n_markets": 105,
+   "n_markets": 117,
    "safe": {
     "label": "Le Mans ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -32746,19 +32746,19 @@
   {
    "id": "bc-1287941988044800",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J13",
    "start": "2026-12-05T19:45:00.000Z",
    "home": "RC Lens",
    "away": "Havre AC",
    "lg": "fra.1",
    "why": "RC Lens 9e vs Havre AC 18e · forme 7/15 vs 0/15 · Havre AC : 8 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations",
-   "n_markets": 103,
+   "n_markets": 104,
    "safe": {
     "label": "Havre AC ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Havre AC ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.11,
-    "p": 0.882,
+    "odds": 1.1,
+    "p": 0.8825,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -32779,8 +32779,8 @@
      "label": "Havre AC ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Havre AC ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.03,
-     "p": 0.9625,
+     "odds": 1.02,
+     "p": 0.9629,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32798,8 +32798,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.12,
-     "p": 0.8941,
+     "odds": 1.14,
+     "p": 0.8889,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -32814,8 +32814,8 @@
      "label": "Havre AC ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Havre AC ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.11,
-     "p": 0.882,
+     "odds": 1.1,
+     "p": 0.8825,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32833,8 +32833,8 @@
      "label": "F. Thauvin ou A. Sima buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "F. Thauvin / A. Sima",
-     "odds": 1.1,
-     "p": 0.8718,
+     "odds": 1.11,
+     "p": 0.8661,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -32897,7 +32897,7 @@
      "market": "Double chance (t. rég)",
      "sel": "RC Lens ou Nul",
      "odds": 1.08,
-     "p": 0.8159,
+     "p": 0.8165,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32911,17 +32911,17 @@
      ]
     },
     {
-     "label": "A. Sima ou F. Ivanovic buteur ou passeur décisif (au moins un)",
+     "label": "T. Hazard ou A. Sima buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Sima / F. Ivanovic",
-     "odds": 1.18,
-     "p": 0.8056,
+     "sel": "T. Hazard / A. Sima",
+     "odds": 1.2,
+     "p": 0.8085,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "A. Sima",
-       "F. Ivanovic"
+       "T. Hazard",
+       "A. Sima"
       ],
       "min": 1
      },
@@ -45342,13 +45342,13 @@
  },
  "diag": {
   "events_received": 435,
-  "events_upcoming": 255,
-  "analysed": 253,
-  "with_stats": 219,
-  "stats_calls": 56,
+  "events_upcoming": 254,
+  "analysed": 252,
+  "with_stats": 218,
+  "stats_calls": 69,
   "stats_errors": 55,
   "settled": 0,
-  "last_odds": "2026-12-05T14:37:42.197Z",
+  "last_odds": "2026-12-05T14:40:42.247Z",
   "skipped": []
  },
  "log": [
