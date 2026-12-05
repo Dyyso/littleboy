@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:29:13.226492+00:00",
+ "generated": "2026-12-05T14:30:50.374882+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -176,7 +176,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:29:13.226492+00:00",
+   "created": "2026-12-05T14:30:50.374882+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -377,6 +377,39 @@
      }
     },
     {
+     "event_id": "bc-1294320401420288",
+     "sport": "football",
+     "competition": "Liga Betclic • J13",
+     "start": "2026-12-06T15:30:00.000Z",
+     "home": "Rio Ave FC",
+     "away": "Casa Pia Atletico",
+     "label": "Casa Pia Atletico ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Casa Pia Atletico ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.8039,
+     "p_market": 0.7919,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Rio Ave FC 17e vs Casa Pia Atletico 15e · forme 4/15 vs 5/15 · écart moyen en défaite 2.1 · 2 confrontations · proba 80 % · historique compatible : Casa Pia 11/15, Rio Ave 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou moins",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885378",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288182619471872",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J12",
@@ -539,13 +572,13 @@
      }
     }
    ],
-   "odds": 5.69,
-   "p": 0.1577,
+   "odds": 6.72,
+   "p": 0.1268,
    "based_on": "2026-12-06-safe",
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:29:13.226492+00:00",
+   "created": "2026-12-05T14:30:50.374882+00:00",
    "name": "Semi-safe"
   },
   {
@@ -738,6 +771,37 @@
      }
     },
     {
+     "event_id": "bc-1294320401420288",
+     "sport": "football",
+     "competition": "Liga Betclic • J13",
+     "start": "2026-12-06T15:30:00.000Z",
+     "home": "Rio Ave FC",
+     "away": "Casa Pia Atletico",
+     "label": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.9335,
+     "p_market": 0.9214,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Rio Ave FC 17e vs Casa Pia Atletico 15e · forme 4/15 vs 5/15 · écart moyen en défaite 2.1 · 2 confrontations · proba 93 % · historique compatible : Casa Pia 13/15, Rio Ave 15/15",
+     "result": null,
+     "score": "",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885378",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288182619471872",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J12",
@@ -893,12 +957,12 @@
      }
     }
    ],
-   "odds": 2.51,
-   "p": 0.3643,
+   "odds": 2.61,
+   "p": 0.3401,
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:29:13.226492+00:00",
+   "created": "2026-12-05T14:30:50.374882+00:00",
    "name": "Safe"
   },
   {
@@ -1133,6 +1197,38 @@
      }
     },
     {
+     "event_id": "bc-1294320401420288",
+     "sport": "football",
+     "competition": "Liga Betclic • J13",
+     "start": "2026-12-06T15:30:00.000Z",
+     "home": "Rio Ave FC",
+     "away": "Casa Pia Atletico",
+     "label": "Casa Pia Atletico ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Casa Pia Atletico ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.8039,
+     "p_market": 0.7919,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Rio Ave FC 17e vs Casa Pia Atletico 15e · forme 4/15 vs 5/15 · écart moyen en défaite 2.1 · 2 confrontations · proba 80 % · historique compatible : Casa Pia 11/15, Rio Ave 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885378",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288182619471872",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J12",
@@ -1298,13 +1394,13 @@
      }
     }
    ],
-   "odds": 139.62,
-   "p": 0.01,
+   "odds": 164.75,
+   "p": 0.008,
    "based_on": "2026-12-06-semi",
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:29:13.226492+00:00",
+   "created": "2026-12-05T14:30:50.374882+00:00",
    "name": "Hard"
   },
   {
@@ -2020,7 +2116,8 @@
       "id": "401884713",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1288239264591872",
@@ -2053,7 +2150,8 @@
       "id": "401884717",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1288239376785408",
@@ -2084,7 +2182,8 @@
       "id": "401884716",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1288239386222592",
@@ -2115,7 +2214,8 @@
       "id": "401884712",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1282239434338312",
@@ -3974,7 +4074,8 @@
       "id": "401884713",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1288239264591872",
@@ -4005,7 +4106,8 @@
       "id": "401884717",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1288239376785408",
@@ -4036,7 +4138,8 @@
       "id": "401884716",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1288239386222592",
@@ -4067,7 +4170,8 @@
       "id": "401884712",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1282239434338312",
@@ -5867,7 +5971,8 @@
       "id": "401884713",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1288239264591872",
@@ -5898,7 +6003,8 @@
       "id": "401884717",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1288239376785408",
@@ -5931,7 +6037,8 @@
       "id": "401884716",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1288239386222592",
@@ -5964,7 +6071,8 @@
       "id": "401884712",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1282239434338312",
@@ -36181,7 +36289,7 @@
    "away": "Gil Vicente",
    "lg": "por.1",
    "why": "Gil Vicente 5e vs Estrela 13e · forme 10/15 vs 1/15 · écart moyen en défaite 1.73 · 2 confrontations",
-   "n_markets": 50,
+   "n_markets": 110,
    "safe": {
     "label": "Gil Vicente ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -36294,6 +36402,26 @@
      ]
     },
     {
+     "label": "Hector Hernandez ou W. França marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "Hector Hernandez / W. França",
+     "odds": 1.74,
+     "p": 0.6253,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Hector Hernandez",
+       "W. França"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "L. Antonetti ou W. França buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "L. Antonetti / W. França",
@@ -36332,26 +36460,6 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "R. Mitongo ou W. França buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Mitongo / W. França",
-     "odds": 1.55,
-     "p": 0.5974,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Mitongo",
-       "W. França"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
@@ -36380,44 +36488,132 @@
   {
    "id": "bc-1294320401420288",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J13",
    "start": "2026-12-06T15:30:00.000Z",
    "home": "Rio Ave FC",
    "away": "Casa Pia Atletico",
    "lg": "por.1",
    "why": "Rio Ave FC 17e vs Casa Pia Atletico 15e · forme 4/15 vs 5/15 · écart moyen en défaite 2.1 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 111,
+   "safe": {
+    "label": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.04,
+    "p": 0.9335,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Rio Ave FC",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Rio Ave FC",
-     "odds": 2.18,
-     "p": 0.3807,
+     "label": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.9335,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.8857,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Casa Pia Atletico",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Casa Pia Atletico",
-     "odds": 3.17,
-     "p": 0.3404,
+     "label": "Casa Pia Atletico ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Casa Pia Atletico ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.8039,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.3,
+     "p": 0.6751,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Rio Ave FC ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Rio Ave FC ou Nul",
+     "odds": 1.31,
+     "p": 0.6596,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Casa Pia Atletico ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Casa Pia Atletico",
+     "odds": 1.58,
+     "p": 0.6193,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -36425,9 +36621,61 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Radek Siler ou Tamble buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Radek Siler / Tamble",
+     "odds": 1.55,
+     "p": 0.5974,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Radek Siler",
+       "Tamble"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.77,
+     "p": 0.5963,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-06",
+     "label": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-06",
+     "label": "Casa Pia Atletico ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-06",
+     "label": "Casa Pia Atletico ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1288188373012480",
@@ -44606,13 +44854,13 @@
  },
  "diag": {
   "events_received": 435,
-  "events_upcoming": 260,
-  "analysed": 258,
-  "with_stats": 223,
-  "stats_calls": 55,
+  "events_upcoming": 255,
+  "analysed": 253,
+  "with_stats": 219,
+  "stats_calls": 63,
   "stats_errors": 55,
   "settled": 0,
-  "last_odds": "2026-12-05T14:27:36.070Z",
+  "last_odds": "2026-12-05T14:30:37.344Z",
   "skipped": []
  },
  "log": [
