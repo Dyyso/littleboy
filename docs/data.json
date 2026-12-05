@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:11:48.461043+00:00",
+ "generated": "2026-12-05T14:14:48.345680+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -170,7 +170,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:11:48.461043+00:00",
+   "created": "2026-12-05T14:14:48.345680+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -442,7 +442,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:11:48.461043+00:00",
+   "created": "2026-12-05T14:14:48.345680+00:00",
    "name": "Semi-safe"
   },
   {
@@ -702,7 +702,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:11:48.461043+00:00",
+   "created": "2026-12-05T14:14:48.345680+00:00",
    "name": "Safe"
   },
   {
@@ -1006,7 +1006,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:11:48.461043+00:00",
+   "created": "2026-12-05T14:14:48.345680+00:00",
    "name": "Hard"
   },
   {
@@ -1430,7 +1430,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-0 · 78'"
+     "live": "2-0 · 84'"
     },
     {
      "event_id": "bc-1293291823849472",
@@ -1463,7 +1463,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 76'"
+     "live": "0-1 · 82'"
     },
     {
      "event_id": "bc-1293293096816640",
@@ -1496,7 +1496,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-4 · 82'"
+     "live": "2-4 · 88'"
     },
     {
      "event_id": "bc-1293293297106944",
@@ -1529,7 +1529,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "3-1 · 77'"
+     "live": "3-1 · 83'"
     },
     {
      "event_id": "bc-1293309735636992",
@@ -1561,7 +1561,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 51'"
+     "live": "0-1 · 57'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -1595,7 +1595,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 51'"
+     "live": "1-2 · 58'"
     },
     {
      "event_id": "bc-1293310126755840",
@@ -1629,7 +1629,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 47'"
+     "live": "2-0 · 53'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -1661,7 +1661,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-2 · 51'"
+     "live": "1-2 · 57'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -3398,7 +3398,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-0 · 78'"
+     "live": "2-0 · 84'"
     },
     {
      "event_id": "bc-1293291823849472",
@@ -3430,7 +3430,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 76'"
+     "live": "0-1 · 82'"
     },
     {
      "event_id": "bc-1293293096816640",
@@ -3462,7 +3462,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-4 · 82'"
+     "live": "2-4 · 88'"
     },
     {
      "event_id": "bc-1293293297106944",
@@ -3494,7 +3494,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "3-1 · 77'"
+     "live": "3-1 · 83'"
     },
     {
      "event_id": "bc-1293309735636992",
@@ -3526,7 +3526,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 51'"
+     "live": "0-1 · 57'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -3558,7 +3558,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 51'"
+     "live": "1-2 · 58'"
     },
     {
      "event_id": "bc-1293310126755840",
@@ -3590,7 +3590,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 47'"
+     "live": "2-0 · 53'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -3622,7 +3622,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-2 · 51'"
+     "live": "1-2 · 57'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -5343,7 +5343,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-4 · 82'"
+     "live": "2-4 · 88'"
     },
     {
      "event_id": "bc-1293293297106944",
@@ -5410,7 +5410,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 51'"
+     "live": "0-1 · 57'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -5478,7 +5478,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 47'"
+     "live": "2-0 · 53'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -5512,7 +5512,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-2 · 51'"
+     "live": "1-2 · 57'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -7531,7 +7531,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-2 · 51'"
+     "live": "1-2 · 57'"
     },
     {
      "event_id": "bc-1288187272007680",
@@ -23773,19 +23773,19 @@
   {
    "id": "bc-1288239264591872",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J12",
    "start": "2026-12-05T14:30:00.000Z",
    "home": "RB Leipzig",
    "away": "Mayence",
    "lg": "ger.1",
-   "why": "proba 92 %",
-   "n_markets": 105,
+   "why": "RB Leipzig 4e vs Mayence 12e · forme 13/15 vs 3/15",
+   "n_markets": 107,
    "safe": {
     "label": "Mayence ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Mayence ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.08,
-    "p": 0.9234,
+    "odds": 1.03,
+    "p": 0.9373,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -23806,8 +23806,8 @@
      "label": "Mayence ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Mayence ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.08,
-     "p": 0.9234,
+     "odds": 1.03,
+     "p": 0.9373,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23825,8 +23825,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.06,
-     "p": 0.892,
+     "odds": 1.11,
+     "p": 0.8467,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23841,8 +23841,8 @@
      "label": "Mayence ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Mayence ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.23,
-     "p": 0.8253,
+     "odds": 1.12,
+     "p": 0.8455,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23857,11 +23857,49 @@
      ]
     },
     {
+     "label": "RB Leipzig ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "RB Leipzig ou Nul",
+     "odds": 1.22,
+     "p": 0.7651,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "A. Nusa ou C. Nkunku buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Nusa / C. Nkunku",
-     "odds": 1.16,
-     "p": 0.7982,
+     "odds": 1.23,
+     "p": 0.7528,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -23877,37 +23915,17 @@
      ]
     },
     {
-     "label": "C. Nkunku ou Rômulo C. buteur ou passeur décisif (au moins un)",
+     "label": "C. Baumgartner ou A. Nusa buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Nkunku / Rômulo C.",
-     "odds": 1.17,
-     "p": 0.7914,
+     "sel": "C. Baumgartner / A. Nusa",
+     "odds": 1.24,
+     "p": 0.7467,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "C. Nkunku",
-       "Rômulo C."
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "B. Gruda ou C. Nkunku buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "B. Gruda / C. Nkunku",
-     "odds": 1.18,
-     "p": 0.7847,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "B. Gruda",
-       "C. Nkunku"
+       "C. Baumgartner",
+       "A. Nusa"
       ],
       "min": 1
      },
@@ -23920,33 +23938,13 @@
      "label": "C. Baumgartner ou C. Nkunku buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "C. Baumgartner / C. Nkunku",
-     "odds": 1.18,
-     "p": 0.7847,
+     "odds": 1.24,
+     "p": 0.7467,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "C. Baumgartner",
-       "C. Nkunku"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Gomis ou C. Nkunku buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Gomis / C. Nkunku",
-     "odds": 1.19,
-     "p": 0.7781,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Gomis",
        "C. Nkunku"
       ],
       "min": 1
@@ -40021,20 +40019,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -40045,14 +40043,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -43814,10 +43812,10 @@
   "events_upcoming": 259,
   "analysed": 257,
   "with_stats": 222,
-  "stats_calls": 55,
+  "stats_calls": 69,
   "stats_errors": 55,
   "settled": 0,
-  "last_odds": "2026-12-05T14:11:35.068Z",
+  "last_odds": "2026-12-05T14:14:35.075Z",
   "skipped": []
  },
  "log": [
