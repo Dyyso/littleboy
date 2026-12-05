@@ -1956,7 +1956,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 64'"
+     "live": "1-2 · 70'"
     },
     {
      "event_id": "bc-1288187272007680",
@@ -8109,16 +8109,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Liverpool 3e vs Chelsea 9e · forme 10/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 87 % · historique compatible : Liverpool 14/15, Chelsea 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-0",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401879213",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-0 · 90'"
+     }
     },
     {
      "event_id": "bc-1293291823849472",
@@ -8141,16 +8140,15 @@
      },
      "kind": "small_cap",
      "why": "Middlesbrough 1e vs Derby 24e · forme 7/15 vs 4/15 · écart moyen en défaite 2.27 · 2 confrontations · proba 89 % · cote sous-estimée (Betclic 83 %) · historique compatible : Derby County 14/15, Middlesbrough 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "eng.2",
      "espn": {
       "lg": "eng.2",
       "id": "401880119",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 88'"
+     }
     },
     {
      "event_id": "bc-1293293096816640",
@@ -8173,16 +8171,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Swansea 7e vs Bristol City 17e · forme 4/15 vs 1/15 · Bristol City : 1 défaites de suite · écart moyen en défaite 2.09 · 2 confrontations · proba 87 % · historique compatible : Swansea City 12/15, Bristol City 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-4",
      "lg": "eng.2",
      "espn": {
       "lg": "eng.2",
       "id": "401880123",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-4 · 90'+4'"
+     }
     },
     {
      "event_id": "bc-1293293297106944",
@@ -8205,16 +8202,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Blackburn 9e vs Bolton 15e · forme 10/15 vs 7/15 · écart moyen en défaite 1.89 · proba 87 % · cote sous-estimée (Betclic 79 %) · historique compatible : Blackburn Rovers 14/15, Bolton Wanderers 13/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "lg": "eng.2",
      "espn": {
       "lg": "eng.2",
       "id": "401880124",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-1 · 90'"
+     }
     },
     {
      "event_id": "bc-1293309735636992",
@@ -8246,7 +8242,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 63'"
+     "live": "0-1 · 70'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -8278,7 +8274,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 64'"
+     "live": "1-2 · 70'"
     },
     {
      "event_id": "bc-1293310126755840",
@@ -8310,7 +8306,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 60'"
+     "live": "2-0 · 66'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -8342,7 +8338,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 64'"
+     "live": "1-2 · 70'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -9738,7 +9734,7 @@
    "p": 0.0025,
    "id": "2026-12-05-safe",
    "date": "2026-12-05",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-05T03:04:58.263045+00:00"
   },
   "2026-12-05-semi": {
@@ -9983,8 +9979,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Liverpool 3e vs Chelsea 9e · forme 10/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 87 % · historique compatible : Liverpool 14/15, Chelsea 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-0",
      "evo": "repris",
      "lg": "eng.1",
      "espn": {
@@ -9992,8 +9988,7 @@
       "id": "401879213",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-0 · 90'"
+     }
     },
     {
      "event_id": "bc-1293291823849472",
@@ -10016,8 +10011,8 @@
      },
      "kind": "small_cap",
      "why": "Middlesbrough 1e vs Derby 24e · forme 7/15 vs 4/15 · écart moyen en défaite 2.27 · 2 confrontations · proba 89 % · cote sous-estimée (Betclic 83 %) · historique compatible : Derby County 14/15, Middlesbrough 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "repris",
      "lg": "eng.2",
      "espn": {
@@ -10025,8 +10020,7 @@
       "id": "401880119",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 88'"
+     }
     },
     {
      "event_id": "bc-1293293096816640",
@@ -10049,8 +10043,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Swansea 7e vs Bristol City 17e · forme 4/15 vs 1/15 · Bristol City : 1 défaites de suite · écart moyen en défaite 2.09 · 2 confrontations · proba 87 % · historique compatible : Swansea City 12/15, Bristol City 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-4",
      "evo": "repris",
      "lg": "eng.2",
      "espn": {
@@ -10058,8 +10052,7 @@
       "id": "401880123",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-4 · 90'+4'"
+     }
     },
     {
      "event_id": "bc-1293293297106944",
@@ -10082,8 +10075,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Blackburn 9e vs Bolton 15e · forme 10/15 vs 7/15 · écart moyen en défaite 1.89 · proba 87 % · cote sous-estimée (Betclic 79 %) · historique compatible : Blackburn Rovers 14/15, Bolton Wanderers 13/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "evo": "repris",
      "lg": "eng.2",
      "espn": {
@@ -10091,8 +10084,7 @@
       "id": "401880124",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-1 · 90'"
+     }
     },
     {
      "event_id": "bc-1293309735636992",
@@ -10124,7 +10116,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 63'"
+     "live": "0-1 · 70'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -10158,7 +10150,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 64'"
+     "live": "1-2 · 70'"
     },
     {
      "event_id": "bc-1293310126755840",
@@ -10192,7 +10184,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 60'"
+     "live": "2-0 · 66'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -10224,7 +10216,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 64'"
+     "live": "1-2 · 70'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -11958,8 +11950,8 @@
      },
      "kind": "player",
      "why": "Liverpool 3e vs Chelsea 9e · forme 10/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 73 % · Florian Wirtz : 7 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6) · Alexander Isak : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 1)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 1 tirs (1 cadrés) | 0 but(s), 0 passe(s), 1 tirs (0 cadrés)",
      "evo": "modifié",
      "prev": "Liverpool ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.1",
@@ -11992,8 +11984,8 @@
      },
      "kind": "player",
      "why": "Middlesbrough 1e vs Derby 24e · forme 7/15 vs 4/15 · écart moyen en défaite 2.27 · 2 confrontations · proba 68 % · cote sous-estimée (Betclic 59 %) · Will Lankshear : 8 but(s) sur 8 matchs joués (5 derniers : 5)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 0 passe(s), 3 tirs (3 cadrés)",
      "evo": "modifié",
      "prev": "Derby ne perd pas ou perd de 3 buts ou moins",
      "lg": "eng.2",
@@ -12025,8 +12017,8 @@
      },
      "kind": "vn",
      "why": "Swansea 7e vs Bristol City 17e · forme 4/15 vs 1/15 · Bristol City : 1 défaites de suite · écart moyen en défaite 2.09 · 2 confrontations · proba 68 % · historique compatible : Swansea City 9/15, Bristol City 11/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-4",
      "evo": "modifié",
      "prev": "Swansea ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.2",
@@ -12035,8 +12027,7 @@
       "id": "401880123",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-4 · 90'+4'"
+     }
     },
     {
      "event_id": "bc-1293293297106944",
@@ -12062,8 +12053,8 @@
      },
      "kind": "player",
      "why": "Blackburn 9e vs Bolton 15e · forme 10/15 vs 7/15 · écart moyen en défaite 1.89 · proba 64 % · cote sous-estimée (Betclic 56 %) · Sam Dalby : 4 but(s) sur 10 matchs joués (5 derniers : 2) · Andri Gudjohnsen : 8 but(s) sur 10 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 0 tirs (0 cadrés) | 0 but(s), 0 passe(s), 2 tirs (0 cadrés)",
      "evo": "modifié",
      "prev": "Blackburn ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.2",
@@ -12103,7 +12094,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 63'"
+     "live": "0-1 · 70'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -12171,7 +12162,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 60'"
+     "live": "2-0 · 66'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -12205,7 +12196,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 64'"
+     "live": "1-2 · 70'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -14083,6 +14074,37 @@
      }
     },
     {
+     "event_id": "bc-1294319202894135",
+     "sport": "football",
+     "competition": "Liga Betclic • J13",
+     "start": "2026-12-06T15:30:00.000Z",
+     "home": "Estrela",
+     "away": "Gil Vicente",
+     "label": "Gil Vicente ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Gil Vicente ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.9442,
+     "p_market": 0.8586,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Gil Vicente 5e vs Estrela 13e · forme 10/15 vs 1/15 · écart moyen en défaite 1.73 · 2 confrontations · proba 94 % · cote sous-estimée (Betclic 86 %) · historique compatible : Gil Vicente 14/15, Estrela 15/15",
+     "result": null,
+     "score": "",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885383",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288182619471872",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J12",
@@ -14238,12 +14260,12 @@
      }
     }
    ],
-   "odds": 2.28,
-   "p": 0.3858,
+   "odds": 2.51,
+   "p": 0.3643,
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:24:10.403235+00:00"
+   "created": "2026-12-05T14:27:48.572546+00:00"
   },
   "2026-12-06-semi": {
    "cat": "semi",
@@ -14404,6 +14426,39 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882785",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
+     "event_id": "bc-1294319202894135",
+     "sport": "football",
+     "competition": "Liga Betclic • J13",
+     "start": "2026-12-06T15:30:00.000Z",
+     "home": "Estrela",
+     "away": "Gil Vicente",
+     "label": "Gil Vicente ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Gil Vicente",
+     "odds": 1.38,
+     "p": 0.7827,
+     "p_market": 0.6751,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Gil Vicente 5e vs Estrela 13e · forme 10/15 vs 1/15 · écart moyen en défaite 1.73 · 2 confrontations · proba 78 % · cote sous-estimée (Betclic 68 %) · historique compatible : Gil Vicente 11/15, Estrela 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Gil Vicente ne perd pas ou perd de 1 but ou moins",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885383",
       "swap": false,
       "day": "20261206"
      }
@@ -14571,13 +14626,13 @@
      }
     }
    ],
-   "odds": 4.13,
-   "p": 0.2015,
+   "odds": 5.69,
+   "p": 0.1577,
    "based_on": "2026-12-06-safe",
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:24:10.403235+00:00"
+   "created": "2026-12-05T14:27:48.572546+00:00"
   },
   "2026-12-06-hard": {
    "cat": "hard",
@@ -14775,6 +14830,42 @@
      }
     },
     {
+     "event_id": "bc-1294319202894135",
+     "sport": "football",
+     "competition": "Liga Betclic • J13",
+     "start": "2026-12-06T15:30:00.000Z",
+     "home": "Estrela",
+     "away": "Gil Vicente",
+     "label": "W. França ou Hector Hernandez marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "W. França / Hector Hernandez",
+     "odds": 1.84,
+     "p": 0.608,
+     "p_market": 0.5032,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "W. França",
+       "Hector Hernandez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Gil Vicente 5e vs Estrela 13e · forme 10/15 vs 1/15 · écart moyen en défaite 1.73 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 50 %) · Walace França : 4 but(s) sur 6 matchs joués (5 derniers : 3) · Hector Hernández : 2 but(s) sur 6 matchs joués (5 derniers : 2)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Gil Vicente ou nul (VN)",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885383",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288182619471872",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J12",
@@ -14940,13 +15031,13 @@
      }
     }
    ],
-   "odds": 75.88,
-   "p": 0.0164,
+   "odds": 139.62,
+   "p": 0.01,
    "based_on": "2026-12-06-semi",
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:24:10.403235+00:00"
+   "created": "2026-12-05T14:27:48.572546+00:00"
   },
   "2026-12-06-shots": {
    "id": "2026-12-06-shots",
@@ -14984,6 +15075,41 @@
      "espn": {
       "lg": "ita.1",
       "id": "401874995",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
+     "event_id": "bc-1294319202894135",
+     "sport": "football",
+     "competition": "Liga Betclic • J13",
+     "start": "2026-12-06T15:30:00.000Z",
+     "home": "Estrela",
+     "away": "Gil Vicente",
+     "label": "W. França ou Hector Hernandez marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "W. França / Hector Hernandez",
+     "odds": 1.84,
+     "p": 0.608,
+     "p_market": 0.5032,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "W. França",
+       "Hector Hernandez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Gil Vicente 5e vs Estrela 13e · forme 10/15 vs 1/15 · écart moyen en défaite 1.73 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 50 %) · Walace França : 4 but(s) sur 6 matchs joués (5 derniers : 3) · Hector Hernández : 2 but(s) sur 6 matchs joués (5 derniers : 2)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885383",
       "swap": false,
       "day": "20261206"
      }
@@ -15084,40 +15210,10 @@
       "swap": false,
       "day": "20261206"
      }
-    },
-    {
-     "event_id": "bc-1288182723272704",
-     "sport": "football",
-     "competition": "Allemagne Bundesliga • J12",
-     "start": "2026-12-06T14:30:00.000Z",
-     "home": "Schalke 04",
-     "away": "Borussia Dortmund",
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 2.2,
-     "p": 0.539,
-     "p_market": 0.4152,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "why": "Borussia Dortmund 2e vs Schalke 04 16e · forme 10/15 vs 2/15 · Schalke 04 : 1 défaites de suite · écart moyen en défaite 2.5 · proba 54 % · cote sous-estimée (Betclic 42 %)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "ger.1",
-     "espn": {
-      "lg": "ger.1",
-      "id": "401884711",
-      "swap": false,
-      "day": "20261206"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:24:10.403235+00:00",
+   "created": "2026-12-05T14:27:48.572546+00:00",
    "single": true
   }
  },
@@ -15183,7 +15279,7 @@
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261201 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-05T14:24:10.403235+00:00",
+ "last_run": "2026-12-05T14:27:48.572546+00:00",
  "analysed": {
   "bc-1293290597023744": {
    "id": "bc-1293290597023744",
@@ -23539,13 +23635,13 @@
   "bc-1293500042727427": {
    "id": "bc-1293500042727427",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J13",
    "start": "2026-12-05T18:00:00.000Z",
    "home": "Santa Clara",
    "away": "FC Porto",
    "lg": "por.1",
    "why": "FC Porto 1e vs Santa Clara 4e · forme 15/15 vs 9/15 · écart moyen en défaite 1.25 · 2 confrontations",
-   "n_markets": 105,
+   "n_markets": 118,
    "safe": null,
    "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
    "picks": [
@@ -23553,8 +23649,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.8739,
+     "odds": 1.04,
+     "p": 0.8731,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23569,8 +23665,8 @@
      "label": "FC Porto ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou FC Porto",
-     "odds": 1.09,
-     "p": 0.7545,
+     "odds": 1.1,
+     "p": 0.7542,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23587,8 +23683,8 @@
      "label": "Samu Ag. ou S. Gimenez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Samu Ag. / S. Gimenez",
-     "odds": 1.24,
-     "p": 0.7467,
+     "odds": 1.25,
+     "p": 0.7407,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -23607,8 +23703,8 @@
      "label": "A. Silva ou S. Gimenez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Silva / S. Gimenez",
-     "odds": 1.27,
-     "p": 0.7291,
+     "odds": 1.28,
+     "p": 0.7234,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -23627,8 +23723,8 @@
      "label": "Samu Ag. ou A. Silva buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Samu Ag. / A. Silva",
-     "odds": 1.27,
-     "p": 0.7291,
+     "odds": 1.29,
+     "p": 0.7178,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -23644,17 +23740,17 @@
      ]
     },
     {
-     "label": "W. Gomes ou Samu Ag. buteur ou passeur décisif (au moins un)",
+     "label": "W. Gomes ou S. Gimenez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "W. Gomes / Samu Ag.",
-     "odds": 1.29,
-     "p": 0.7178,
+     "sel": "W. Gomes / S. Gimenez",
+     "odds": 1.3,
+     "p": 0.7123,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "W. Gomes",
-       "Samu Ag."
+       "S. Gimenez"
       ],
       "min": 1
      },
@@ -23664,16 +23760,16 @@
      ]
     },
     {
-     "label": "W. Gomes ou S. Gimenez buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "W. Gomes / S. Gimenez",
-     "odds": 1.29,
-     "p": 0.7178,
+     "label": "Samu Ag. ou S. Gimenez marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "Samu Ag. / S. Gimenez",
+     "odds": 1.38,
+     "p": 0.671,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
-       "W. Gomes",
+       "Samu Ag.",
        "S. Gimenez"
       ],
       "min": 1
@@ -23708,18 +23804,18 @@
   "bc-1293594387304448": {
    "id": "bc-1293594387304448",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J13",
    "start": "2026-12-05T20:30:00.000Z",
    "home": "Sporting Braga",
    "away": "Arouca",
    "lg": "por.1",
    "why": "Sporting Braga 3e vs Arouca 6e · forme 9/15 vs 10/15 · écart moyen en défaite 1.33 · 3 confrontations",
-   "n_markets": 105,
+   "n_markets": 118,
    "safe": {
     "label": "Arouca ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Arouca ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.13,
+    "odds": 1.16,
     "p": 0.9332,
     "cond": {
      "k": "diff",
@@ -23741,7 +23837,7 @@
      "label": "Arouca ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Arouca ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.03,
+     "odds": 1.04,
      "p": 0.9612,
      "cond": {
       "k": "diff",
@@ -23760,7 +23856,7 @@
      "label": "Arouca ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Arouca ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.13,
+     "odds": 1.16,
      "p": 0.9332,
      "cond": {
       "k": "diff",
@@ -23779,7 +23875,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
+     "odds": 1.04,
      "p": 0.8955,
      "cond": {
       "k": "total",
@@ -23792,28 +23888,10 @@
      ]
     },
     {
-     "label": "Arouca ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Arouca ne perd pas ou perd de 1 but exactement",
-     "odds": 1.43,
-     "p": 0.7437,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Sporting Braga ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Sporting Braga ou Nul",
-     "odds": 1.13,
+     "odds": 1.11,
      "p": 0.7387,
      "cond": {
       "k": "diff",
@@ -23886,55 +23964,203 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.27,
+     "p": 0.6947,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   },
   "bc-1294319202894135": {
    "id": "bc-1294319202894135",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J13",
    "start": "2026-12-06T15:30:00.000Z",
    "home": "Estrela",
    "away": "Gil Vicente",
    "lg": "por.1",
    "why": "Gil Vicente 5e vs Estrela 13e · forme 10/15 vs 1/15 · écart moyen en défaite 1.73 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 50,
+   "safe": {
+    "label": "Gil Vicente ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Gil Vicente ne perd pas ou perd de 1 but exactement",
+    "odds": 1.1,
+    "p": 0.9442,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Gil Vicente",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Gil Vicente",
-     "odds": 2.4,
-     "p": 0.4688,
+     "label": "Gil Vicente ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Gil Vicente ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.9442,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.9108,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.23,
-     "p": 0.3132,
+     "label": "Gil Vicente ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Gil Vicente",
+     "odds": 1.38,
+     "p": 0.7827,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 0,
-      "max": 0
+      "max": null
      },
-     "kind": "small_bet",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.29,
+     "p": 0.7284,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Hector Hernandez ou W. França buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Hector Hernandez / W. França",
+     "odds": 1.54,
+     "p": 0.6668,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Hector Hernandez",
+       "W. França"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Antonetti ou W. França buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Antonetti / W. França",
+     "odds": 1.56,
+     "p": 0.6197,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Antonetti",
+       "W. França"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "W. França ou Hector Hernandez marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "W. França / Hector Hernandez",
+     "odds": 1.84,
+     "p": 0.608,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "W. França",
+       "Hector Hernandez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Mitongo ou W. França buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "R. Mitongo / W. França",
+     "odds": 1.55,
+     "p": 0.5974,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Mitongo",
+       "W. França"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
