@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:56:22.656991+00:00",
+ "generated": "2026-12-05T14:57:55.918713+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -176,7 +176,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:56:22.656991+00:00",
+   "created": "2026-12-05T14:57:55.918713+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -292,6 +292,39 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882781",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
+     "event_id": "bc-1294216119484416",
+     "sport": "football",
+     "competition": "Danemark Superliga • Gr. Superliga, J17",
+     "start": "2026-12-06T13:00:00.000Z",
+     "home": "FC Midtjylland",
+     "away": "Silkeborg IF",
+     "label": "Silkeborg IF ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Silkeborg IF ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.36,
+     "p": 0.7867,
+     "p_market": 0.686,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Midtjylland 1e vs Silkeborg IF 9e · forme 11/15 vs 4/15 · Silkeborg IF : 2 défaites de suite · écart moyen en défaite 2.25 · 3 confrontations · proba 79 % · cote sous-estimée (Betclic 69 %) · historique compatible : Silkeborg IF 12/15, FC Midtjylland 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Silkeborg IF ne perd pas ou perd de 3 buts ou moins",
+     "lg": "den.1",
+     "espn": {
+      "lg": "den.1",
+      "id": "401874733",
       "swap": false,
       "day": "20261206"
      }
@@ -751,13 +784,13 @@
      }
     }
    ],
-   "odds": 18.48,
-   "p": 0.0408,
+   "odds": 25.13,
+   "p": 0.0321,
    "based_on": "2026-12-06-safe",
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:56:22.656991+00:00",
+   "created": "2026-12-05T14:57:55.918713+00:00",
    "name": "Semi-safe"
   },
   {
@@ -871,6 +904,37 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882781",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
+     "event_id": "bc-1294216119484416",
+     "sport": "football",
+     "competition": "Danemark Superliga • Gr. Superliga, J17",
+     "start": "2026-12-06T13:00:00.000Z",
+     "home": "FC Midtjylland",
+     "away": "Silkeborg IF",
+     "label": "Silkeborg IF ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Silkeborg IF ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.13,
+     "p": 0.9092,
+     "p_market": 0.8402,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Midtjylland 1e vs Silkeborg IF 9e · forme 11/15 vs 4/15 · Silkeborg IF : 2 défaites de suite · écart moyen en défaite 2.25 · 3 confrontations · proba 91 % · cote sous-estimée (Betclic 84 %) · historique compatible : Silkeborg IF 14/15, FC Midtjylland 15/15",
+     "result": null,
+     "score": "",
+     "lg": "den.1",
+     "espn": {
+      "lg": "den.1",
+      "id": "401874733",
       "swap": false,
       "day": "20261206"
      }
@@ -1310,12 +1374,12 @@
      }
     }
    ],
-   "odds": 4.1,
-   "p": 0.1669,
+   "odds": 4.64,
+   "p": 0.1517,
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:56:22.656991+00:00",
+   "created": "2026-12-05T14:57:55.918713+00:00",
    "name": "Safe"
   },
   {
@@ -1463,6 +1527,38 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882781",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
+     "event_id": "bc-1294216119484416",
+     "sport": "football",
+     "competition": "Danemark Superliga • Gr. Superliga, J17",
+     "start": "2026-12-06T13:00:00.000Z",
+     "home": "FC Midtjylland",
+     "away": "Silkeborg IF",
+     "label": "Silkeborg IF ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Silkeborg IF ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.36,
+     "p": 0.7867,
+     "p_market": 0.686,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Midtjylland 1e vs Silkeborg IF 9e · forme 11/15 vs 4/15 · Silkeborg IF : 2 défaites de suite · écart moyen en défaite 2.25 · 3 confrontations · proba 79 % · cote sous-estimée (Betclic 69 %) · historique compatible : Silkeborg IF 12/15, FC Midtjylland 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "den.1",
+     "espn": {
+      "lg": "den.1",
+      "id": "401874733",
       "swap": false,
       "day": "20261206"
      }
@@ -1929,13 +2025,13 @@
      }
     }
    ],
-   "odds": 3016.68,
-   "p": 0.0006,
+   "odds": 4102.68,
+   "p": 0.0004,
    "based_on": "2026-12-06-semi",
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:56:22.656991+00:00",
+   "created": "2026-12-05T14:57:55.918713+00:00",
    "name": "Hard"
   },
   {
@@ -30090,13 +30186,13 @@
    "away": "Randers",
    "lg": "den.1",
    "why": "AGF Aarhus 7e vs Randers 10e · forme 12/15 vs 4/15 · écart moyen en défaite 2.17 · 5 confrontations",
-   "n_markets": 84,
+   "n_markets": 94,
    "safe": {
     "label": "Randers ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Randers ne perd pas ou perd de 3 buts ou -",
     "odds": 1.04,
-    "p": 0.9233,
+    "p": 0.9235,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -30118,7 +30214,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9486,
+     "p": 0.9476,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -30134,7 +30230,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Randers ne perd pas ou perd de 3 buts ou -",
      "odds": 1.04,
-     "p": 0.9233,
+     "p": 0.9235,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30153,7 +30249,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Randers ne perd pas ou perd de 2 buts ou -",
      "odds": 1.16,
-     "p": 0.8382,
+     "p": 0.8385,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30171,8 +30267,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.8257,
+     "odds": 1.16,
+     "p": 0.8226,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -30188,7 +30284,7 @@
      "market": "Double chance (t. rég)",
      "sel": "AGF Aarhus ou Nul",
      "odds": 1.12,
-     "p": 0.7501,
+     "p": 0.7504,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -30225,8 +30321,8 @@
      "label": "T. Bech ou J-L Serra buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "T. Bech / J-L Serra",
-     "odds": 1.29,
-     "p": 0.7295,
+     "odds": 1.28,
+     "p": 0.7337,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -35835,36 +35931,208 @@
   {
    "id": "bc-1294216119484416",
    "sport": "football",
-   "competition": "Danemark Superliga",
+   "competition": "Danemark Superliga • Gr. Superliga, J17",
    "start": "2026-12-06T13:00:00.000Z",
    "home": "FC Midtjylland",
    "away": "Silkeborg IF",
    "lg": "den.1",
    "why": "FC Midtjylland 1e vs Silkeborg IF 9e · forme 11/15 vs 4/15 · Silkeborg IF : 2 défaites de suite · écart moyen en défaite 2.25 · 3 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 52,
+   "safe": {
+    "label": "Silkeborg IF ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Silkeborg IF ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.13,
+    "p": 0.9092,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire FC Midtjylland",
-     "market": "Résultat du match (t. rég)",
-     "sel": "FC Midtjylland",
-     "odds": 1.25,
-     "p": 0.6153,
+     "label": "Silkeborg IF ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Silkeborg IF ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.03,
+     "p": 0.9671,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Silkeborg IF ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Silkeborg IF ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.13,
+     "p": 0.9092,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "FC Midtjylland ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "FC Midtjylland ou Nul",
+     "odds": 1.06,
+     "p": 0.9068,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.1,
+     "p": 0.8814,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Uhre ou Etim buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Uhre / Etim",
+     "odds": 1.13,
+     "p": 0.8194,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Uhre",
+       "Etim"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Brumado ou Etim buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Brumado / Etim",
+     "odds": 1.14,
+     "p": 0.8122,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Brumado",
+       "Etim"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Uhre ou M. Rajovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Uhre / M. Rajovic",
+     "odds": 1.14,
+     "p": 0.8122,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Uhre",
+       "M. Rajovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Silkeborg IF ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Silkeborg IF ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.36,
+     "p": 0.7867,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-06",
+     "label": "Silkeborg IF ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-06",
+     "label": "Silkeborg IF ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-06",
+     "label": "Silkeborg IF ne perd pas ou perd de 2 buts ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1294217263484928",
@@ -35883,8 +36151,8 @@
      "label": "Victoire FC Nordsjaelland",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Nordsjaelland",
-     "odds": 1.37,
-     "p": 0.5775,
+     "odds": 1.38,
+     "p": 0.5768,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -36907,8 +37175,8 @@
      "label": "Victoire Brondby IF",
      "market": "Résultat du match (t. rég)",
      "sel": "Brondby IF",
-     "odds": 1.71,
-     "p": 0.4023,
+     "odds": 1.77,
+     "p": 0.399,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -36925,8 +37193,8 @@
      "label": "Victoire Odense BK",
      "market": "Résultat du match (t. rég)",
      "sel": "Odense BK",
-     "odds": 4.2,
-     "p": 0.3812,
+     "odds": 3.93,
+     "p": 0.3835,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38589,7 +38857,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Copenhague",
      "odds": 1.51,
-     "p": 0.6147,
+     "p": 0.611,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40551,8 +40819,8 @@
      "label": "Victoire Viborg",
      "market": "Résultat du match (t. rég)",
      "sel": "Viborg",
-     "odds": 1.41,
-     "p": 0.6239,
+     "odds": 1.43,
+     "p": 0.6223,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -42663,20 +42931,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -42687,14 +42955,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -46662,10 +46930,10 @@
   "events_upcoming": 260,
   "analysed": 258,
   "with_stats": 224,
-  "stats_calls": 79,
+  "stats_calls": 78,
   "stats_errors": 61,
-  "settled": 14,
-  "last_odds": "2026-12-05T14:56:01.819Z",
+  "settled": 0,
+  "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
  },
  "log": [
