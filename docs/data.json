@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:21:10.158449+00:00",
+ "generated": "2026-12-05T14:22:28.980293+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -38,41 +38,6 @@
      "espn": {
       "lg": "ita.1",
       "id": "401874995",
-      "swap": false,
-      "day": "20261206"
-     }
-    },
-    {
-     "event_id": "bc-1288182619471872",
-     "sport": "football",
-     "competition": "Allemagne Bundesliga",
-     "start": "2026-12-06T16:30:00.000Z",
-     "home": "Elversberg",
-     "away": "Stuttgart",
-     "label": "M. Mittelstadt ou E. Demirović marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "M. Mittelstadt / E. Demirović",
-     "odds": 1.8,
-     "p": 0.5996,
-     "p_market": 0.5144,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "M. Mittelstadt",
-       "E. Demirović"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "why": "Stuttgart 9e vs Elversberg 13e · forme 8/15 vs 3/15 · Elversberg : 3 défaites de suite · écart moyen en défaite 2.17 · proba 60 % · cote sous-estimée (Betclic 51 %) · Maximilian Mittelstädt : 2 but(s) sur 9 matchs joués (5 derniers : 1) · Ermedin Demirovic : 5 but(s) sur 10 matchs joués (5 derniers : 4)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "ger.1",
-     "espn": {
-      "lg": "ger.1",
-      "id": "401884710",
       "swap": false,
       "day": "20261206"
      }
@@ -142,6 +107,39 @@
      }
     },
     {
+     "event_id": "bc-1288182619471872",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J12",
+     "start": "2026-12-06T16:30:00.000Z",
+     "home": "Elversberg",
+     "away": "Stuttgart",
+     "label": "Ermedin Demirović marque (ou son remplaçant)",
+     "market": "Buteur ou son remplaçant (t. rég)",
+     "sel": "Ermedin Demirović",
+     "odds": 2.05,
+     "p": 0.5463,
+     "p_market": 0.4517,
+     "cond": {
+      "k": "player",
+      "stat": "goals",
+      "player": "Ermedin Demirović",
+      "min": 1,
+      "sub": true
+     },
+     "kind": "player",
+     "why": "Stuttgart 9e vs Elversberg 13e · forme 8/15 vs 3/15 · Elversberg : 3 défaites de suite · écart moyen en défaite 2.17 · proba 55 % · cote sous-estimée (Betclic 45 %) · Ermedin Demirovic : 5 but(s) sur 10 matchs joués (5 derniers : 4)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884710",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288182723272704",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J12",
@@ -173,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:21:10.158449+00:00",
+   "created": "2026-12-05T14:22:28.980293+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -343,26 +341,27 @@
     {
      "event_id": "bc-1288182619471872",
      "sport": "football",
-     "competition": "Allemagne Bundesliga",
+     "competition": "Allemagne Bundesliga • J12",
      "start": "2026-12-06T16:30:00.000Z",
      "home": "Elversberg",
      "away": "Stuttgart",
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.16,
-     "p": 0.814,
-     "p_market": 0.8441,
+     "label": "Stuttgart ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Stuttgart ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.9006,
+     "p_market": 0.875,
      "cond": {
-      "k": "total",
-      "under": 5.5
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
      },
-     "kind": "other",
-     "why": "Stuttgart 9e vs Elversberg 13e · forme 8/15 vs 3/15 · Elversberg : 3 défaites de suite · écart moyen en défaite 2.17 · proba 81 %",
+     "kind": "big_not_lose_by",
+     "why": "Stuttgart 9e vs Elversberg 13e · forme 8/15 vs 3/15 · Elversberg : 3 défaites de suite · écart moyen en défaite 2.17 · proba 90 % · historique compatible : VfB Stuttgart 14/15, SV Elversberg 10/11",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Stuttgart ne perd pas ou perd de 1 but ou moins",
+     "evo": "repris",
      "lg": "ger.1",
      "espn": {
       "lg": "ger.1",
@@ -502,13 +501,13 @@
      }
     }
    ],
-   "odds": 4.43,
-   "p": 0.1822,
+   "odds": 4.13,
+   "p": 0.2015,
    "based_on": "2026-12-06-safe",
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:21:10.158449+00:00",
+   "created": "2026-12-05T14:22:28.980293+00:00",
    "name": "Semi-safe"
   },
   {
@@ -672,7 +671,7 @@
     {
      "event_id": "bc-1288182619471872",
      "sport": "football",
-     "competition": "Allemagne Bundesliga",
+     "competition": "Allemagne Bundesliga • J12",
      "start": "2026-12-06T16:30:00.000Z",
      "home": "Elversberg",
      "away": "Stuttgart",
@@ -830,7 +829,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:21:10.158449+00:00",
+   "created": "2026-12-05T14:22:28.980293+00:00",
    "name": "Safe"
   },
   {
@@ -1031,25 +1030,28 @@
     {
      "event_id": "bc-1288182619471872",
      "sport": "football",
-     "competition": "Allemagne Bundesliga",
+     "competition": "Allemagne Bundesliga • J12",
      "start": "2026-12-06T16:30:00.000Z",
      "home": "Elversberg",
      "away": "Stuttgart",
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.16,
-     "p": 0.814,
-     "p_market": 0.8441,
+     "label": "Ermedin Demirović buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "sel": "Ermedin Demirović – 1 fois ou +",
+     "odds": 1.75,
+     "p": 0.6004,
+     "p_market": 0.5291,
      "cond": {
-      "k": "total",
-      "under": 5.5
+      "k": "player",
+      "stat": "ga",
+      "player": "Ermedin Demirović",
+      "min": 1
      },
-     "kind": "other",
-     "why": "Stuttgart 9e vs Elversberg 13e · forme 8/15 vs 3/15 · Elversberg : 3 défaites de suite · écart moyen en défaite 2.17 · proba 81 %",
+     "kind": "player",
+     "why": "Stuttgart 9e vs Elversberg 13e · forme 8/15 vs 3/15 · Elversberg : 3 défaites de suite · écart moyen en défaite 2.17 · proba 60 % · cote sous-estimée (Betclic 53 %) · Ermedin Demirovic : 6 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 5)",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "Stuttgart ne perd pas ou perd de 1 but ou moins",
      "lg": "ger.1",
      "espn": {
       "lg": "ger.1",
@@ -1191,13 +1193,13 @@
      }
     }
    ],
-   "odds": 50.3,
-   "p": 0.0222,
+   "odds": 75.88,
+   "p": 0.0164,
    "based_on": "2026-12-06-semi",
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:21:10.158449+00:00",
+   "created": "2026-12-05T14:22:28.980293+00:00",
    "name": "Hard"
   },
   {
@@ -36568,13 +36570,13 @@
   {
    "id": "bc-1288182619471872",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J12",
    "start": "2026-12-06T16:30:00.000Z",
    "home": "Elversberg",
    "away": "Stuttgart",
    "lg": "ger.1",
    "why": "Stuttgart 9e vs Elversberg 13e · forme 8/15 vs 3/15 · Elversberg : 3 défaites de suite · écart moyen en défaite 2.17",
-   "n_markets": 23,
+   "n_markets": 52,
    "safe": {
     "label": "Stuttgart ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -36597,25 +36599,6 @@
    },
    "reason": "Retenu pour le Safe",
    "picks": [
-    {
-     "label": "Elversberg ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Elversberg ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.03,
-     "p": 0.9035,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
     {
      "label": "Stuttgart ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
@@ -36644,40 +36627,6 @@
      "cond": {
       "k": "total",
       "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Elversberg ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Elversberg ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.11,
-     "p": 0.8474,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.16,
-     "p": 0.814,
-     "cond": {
-      "k": "total",
-      "under": 5.5
      },
      "kind": "other",
      "cats": [
@@ -36726,17 +36675,69 @@
      ]
     },
     {
-     "label": "J. Leweling ou E. Demirović buteur ou passeur décisif (au moins un)",
+     "label": "T. Tomas ou E. Demirović buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Leweling / E. Demirović",
-     "odds": 1.28,
-     "p": 0.7607,
+     "sel": "T. Tomas / E. Demirović",
+     "odds": 1.25,
+     "p": 0.7331,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "J. Leweling",
+       "T. Tomas",
        "E. Demirović"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.33,
+     "p": 0.7297,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.37,
+     "p": 0.717,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Pejcinovic ou D. Undav buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Pejcinovic / D. Undav",
+     "odds": 1.2,
+     "p": 0.666,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Pejcinovic",
+       "D. Undav"
       ],
       "min": 1
      },
@@ -36755,17 +36756,17 @@
     {
      "cat": "semi",
      "date": "2026-12-06",
-     "label": "Moins de 5.5 buts"
+     "label": "Stuttgart ne perd pas ou perd de 1 but ou moins"
     },
     {
      "cat": "hard",
      "date": "2026-12-06",
-     "label": "Moins de 5.5 buts"
+     "label": "Ermedin Demirović buteur ou passeur décisif"
     },
     {
      "cat": "shot",
      "date": "2026-12-06",
-     "label": "M. Mittelstadt ou E. Demirović marque (au moins un)"
+     "label": "Ermedin Demirović marque (ou son remplaçant)"
     }
    ]
   },
@@ -44314,10 +44315,10 @@
   "events_upcoming": 259,
   "analysed": 257,
   "with_stats": 222,
-  "stats_calls": 77,
+  "stats_calls": 55,
   "stats_errors": 55,
   "settled": 0,
-  "last_odds": "2026-12-05T14:20:56.147Z",
+  "last_odds": "2026-12-05T14:22:14.036Z",
   "skipped": []
  },
  "log": [
