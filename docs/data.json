@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:44:13.780753+00:00",
+ "generated": "2026-12-05T14:47:29.428176+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -176,7 +176,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:44:13.780753+00:00",
+   "created": "2026-12-05T14:47:29.428176+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -410,6 +410,39 @@
      }
     },
     {
+     "event_id": "bc-1287942580502536",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-06T16:15:00.000Z",
+     "home": "Rennes",
+     "away": "Brest",
+     "label": "Brest ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Brest ne perd pas ou perd de 1 but exactement",
+     "odds": 1.24,
+     "p": 0.8507,
+     "p_market": 0.7481,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Brest 4e vs Rennes 11e · forme 12/15 vs 4/15 · Rennes : 1 défaites de suite · écart moyen en défaite 1.89 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 75 %) · historique compatible : Brest 14/15, Stade Rennais 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Brest ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876380",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288182619471872",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J12",
@@ -570,6 +603,38 @@
      }
     },
     {
+     "event_id": "bc-1287942778683392",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-06T19:45:00.000Z",
+     "home": "Marseille",
+     "away": "OGC Nice",
+     "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "OGC Nice ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.08,
+     "p": 0.8842,
+     "p_market": 0.8787,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Marseille 3e vs OGC Nice 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 88 % · historique compatible : Nice 14/15, Marseille 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876383",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288133681381376",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -636,13 +701,13 @@
      }
     }
    ],
-   "odds": 9.83,
-   "p": 0.0837,
+   "odds": 13.17,
+   "p": 0.0629,
    "based_on": "2026-12-06-safe",
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:44:13.780753+00:00",
+   "created": "2026-12-05T14:47:29.428176+00:00",
    "name": "Semi-safe"
   },
   {
@@ -866,6 +931,37 @@
      }
     },
     {
+     "event_id": "bc-1287942580502536",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-06T16:15:00.000Z",
+     "home": "Rennes",
+     "away": "Brest",
+     "label": "Brest ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Brest ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.07,
+     "p": 0.9081,
+     "p_market": 0.8902,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Brest 4e vs Rennes 11e · forme 12/15 vs 4/15 · Rennes : 1 défaites de suite · écart moyen en défaite 1.89 · 2 confrontations · proba 91 % · historique compatible : Brest 14/15, Stade Rennais 13/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876380",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288182619471872",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J12",
@@ -1021,6 +1117,37 @@
      }
     },
     {
+     "event_id": "bc-1287942778683392",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-06T19:45:00.000Z",
+     "home": "Marseille",
+     "away": "OGC Nice",
+     "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "OGC Nice ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.08,
+     "p": 0.8842,
+     "p_market": 0.8787,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Marseille 3e vs OGC Nice 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 88 % · historique compatible : Nice 14/15, Marseille 13/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876383",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288133681381376",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -1083,12 +1210,12 @@
      }
     }
    ],
-   "odds": 2.99,
-   "p": 0.2795,
+   "odds": 3.45,
+   "p": 0.2244,
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:44:13.780753+00:00",
+   "created": "2026-12-05T14:47:29.428176+00:00",
    "name": "Safe"
   },
   {
@@ -1355,6 +1482,39 @@
      }
     },
     {
+     "event_id": "bc-1287942580502536",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-06T16:15:00.000Z",
+     "home": "Rennes",
+     "away": "Brest",
+     "label": "Brest ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Brest",
+     "odds": 1.69,
+     "p": 0.6615,
+     "p_market": 0.5393,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Brest 4e vs Rennes 11e · forme 12/15 vs 4/15 · Rennes : 1 défaites de suite · écart moyen en défaite 1.89 · 2 confrontations · proba 66 % · cote sous-estimée (Betclic 54 %) · historique compatible : Brest 11/15, Stade Rennais 9/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Brest ne perd pas ou perd de 1 but ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876380",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288182619471872",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J12",
@@ -1520,6 +1680,39 @@
      }
     },
     {
+     "event_id": "bc-1287942778683392",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J13",
+     "start": "2026-12-06T19:45:00.000Z",
+     "home": "Marseille",
+     "away": "OGC Nice",
+     "label": "Amine Gouiri buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "sel": "Amine Gouiri – 1 fois ou +",
+     "odds": 1.75,
+     "p": 0.62,
+     "p_market": 0.5291,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Amine Gouiri",
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Marseille 3e vs OGC Nice 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 62 % · cote sous-estimée (Betclic 53 %) · Amine Gouiri : 11 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 7)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "OGC Nice ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876383",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288133681381376",
      "sport": "football",
      "competition": "Espagne LaLiga • J15",
@@ -1586,13 +1779,13 @@
      }
     }
    ],
-   "odds": 470.4,
-   "p": 0.0032,
+   "odds": 1391.2,
+   "p": 0.0013,
    "based_on": "2026-12-06-semi",
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:44:13.780753+00:00",
+   "created": "2026-12-05T14:47:29.428176+00:00",
    "name": "Hard"
   },
   {
@@ -2143,7 +2336,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 83'"
+     "live": "1-1 · 89'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -2177,7 +2370,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 84'"
+     "live": "1-2 · 90'"
     },
     {
      "event_id": "bc-1293310126755840",
@@ -2211,7 +2404,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 80'"
+     "live": "2-0 · 86'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -2243,7 +2436,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "3-2 · 83'"
+     "live": "3-2 · 90'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -2440,7 +2633,8 @@
       "id": "401900865",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-1 · 6'"
     },
     {
      "event_id": "bc-1293386304749568",
@@ -4109,7 +4303,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 83'"
+     "live": "1-1 · 89'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -4141,7 +4335,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-2 · 84'"
+     "live": "1-2 · 90'"
     },
     {
      "event_id": "bc-1293310126755840",
@@ -4173,7 +4367,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 80'"
+     "live": "2-0 · 86'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -4205,7 +4399,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "3-2 · 83'"
+     "live": "3-2 · 90'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -4396,7 +4590,8 @@
       "id": "401900865",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-1 · 6'"
     },
     {
      "event_id": "bc-1293386304749568",
@@ -5997,7 +6192,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 83'"
+     "live": "1-1 · 89'"
     },
     {
      "event_id": "bc-1288132495446016",
@@ -6065,7 +6260,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-0 · 80'"
+     "live": "2-0 · 86'"
     },
     {
      "event_id": "bc-1288754096521216",
@@ -6099,7 +6294,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "3-2 · 83'"
+     "live": "3-2 · 90'"
     },
     {
      "event_id": "bc-1288182766264326",
@@ -6300,7 +6495,8 @@
       "id": "401900865",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-1 · 6'"
     },
     {
      "event_id": "bc-1293386304749568",
@@ -8123,7 +8319,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "3-2 · 83'"
+     "live": "3-2 · 90'"
     },
     {
      "event_id": "bc-1288187272007680",
@@ -37297,36 +37493,203 @@
   {
    "id": "bc-1287942580502536",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J13",
    "start": "2026-12-06T16:15:00.000Z",
    "home": "Rennes",
    "away": "Brest",
    "lg": "fra.1",
    "why": "Brest 4e vs Rennes 11e · forme 12/15 vs 4/15 · Rennes : 1 défaites de suite · écart moyen en défaite 1.89 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 112,
+   "safe": {
+    "label": "Brest ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Brest ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.07,
+    "p": 0.9081,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Rennes",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Rennes",
-     "odds": 2.0,
-     "p": 0.3385,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9588,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "small_bet",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Brest ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Brest ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.07,
+     "p": 0.9081,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8611,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Brest ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Brest ne perd pas ou perd de 1 but exactement",
+     "odds": 1.24,
+     "p": 0.8507,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Dia ou E. Lepaul buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Dia / E. Lepaul",
+     "odds": 1.24,
+     "p": 0.7467,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Dia",
+       "E. Lepaul"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Lepaul ou L. Ajorque buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Lepaul / L. Ajorque",
+     "odds": 1.32,
+     "p": 0.7398,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Lepaul",
+       "L. Ajorque"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Lepaul ou L. Ajorque marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "E. Lepaul / L. Ajorque",
+     "odds": 1.46,
+     "p": 0.6955,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "E. Lepaul",
+       "L. Ajorque"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.35,
+     "p": 0.6859,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-06",
+     "label": "Brest ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-06",
+     "label": "Brest ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-06",
+     "label": "Brest ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1293464694185984",
@@ -38603,54 +38966,207 @@
   {
    "id": "bc-1287942778683392",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J13",
    "start": "2026-12-06T19:45:00.000Z",
    "home": "Marseille",
    "away": "OGC Nice",
    "lg": "fra.1",
    "why": "Marseille 3e vs OGC Nice 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 112,
+   "safe": {
+    "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "OGC Nice ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.08,
+    "p": 0.8842,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Marseille",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Marseille",
-     "odds": 1.94,
-     "p": 0.4779,
+     "label": "OGC Nice ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "OGC Nice ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9571,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "OGC Nice ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.08,
+     "p": 0.8842,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.13,
+     "p": 0.8753,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire OGC Nice",
-     "market": "Résultat du match (t. rég)",
-     "sel": "OGC Nice",
-     "odds": 3.33,
-     "p": 0.3797,
+     "label": "A. Gouiri ou I. Paixão buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Gouiri / I. Paixão",
+     "odds": 1.26,
+     "p": 0.7949,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Gouiri",
+       "I. Paixão"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Abdallah ou A. Gouiri buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Abdallah / A. Gouiri",
+     "odds": 1.27,
+     "p": 0.7561,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Abdallah",
+       "A. Gouiri"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Gouiri ou N. Maupay buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Gouiri / N. Maupay",
+     "odds": 1.26,
+     "p": 0.7536,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Gouiri",
+       "N. Maupay"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Gouiri ou F. Pemi Moumbagna buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Gouiri / F. Pemi Moumbagna",
+     "odds": 1.27,
+     "p": 0.7365,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Gouiri",
+       "F. Pemi Moumbagna"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Gouiri ou E. Wahi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Gouiri / E. Wahi",
+     "odds": 1.26,
+     "p": 0.7349,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Gouiri",
+       "E. Wahi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-06",
+     "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-06",
+     "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-06",
+     "label": "Amine Gouiri buteur ou passeur décisif"
+    }
+   ]
   },
   {
    "id": "bc-1288133681381376",
@@ -45473,10 +45989,10 @@
   "events_upcoming": 254,
   "analysed": 252,
   "with_stats": 218,
-  "stats_calls": 63,
+  "stats_calls": 80,
   "stats_errors": 55,
   "settled": 0,
-  "last_odds": "2026-12-05T14:44:00.692Z",
+  "last_odds": "2026-12-05T14:47:15.185Z",
   "skipped": []
  },
  "log": [
