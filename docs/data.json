@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:00:08.548307+00:00",
+ "generated": "2026-12-05T14:03:11.269767+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -109,7 +109,7 @@
     {
      "event_id": "bc-1288133639430144",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J15",
      "start": "2026-12-06T13:00:00.000Z",
      "home": "Osasuna",
      "away": "Elche",
@@ -170,7 +170,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:00:08.548307+00:00",
+   "created": "2026-12-05T14:03:11.269767+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -211,7 +211,7 @@
     {
      "event_id": "bc-1288133639430144",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J15",
      "start": "2026-12-06T13:00:00.000Z",
      "home": "Osasuna",
      "away": "Elche",
@@ -274,6 +274,38 @@
      }
     },
     {
+     "event_id": "bc-1288133740101632",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-06T15:15:00.000Z",
+     "home": "Athletic Bilbao",
+     "away": "Real Madrid",
+     "label": "Real Madrid ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Madrid ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9076,
+     "p_market": 0.9293,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Real Madrid 2e vs Athletic Bilbao 9e · forme 12/15 vs 10/15 · écart moyen en défaite 1.83 · 2 confrontations · proba 91 % · historique compatible : Real Madrid 15/15, Athletic Club 12/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882785",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288072655302656",
      "sport": "football",
      "competition": "Italie Serie A",
@@ -302,6 +334,38 @@
      "espn": {
       "lg": "ita.1",
       "id": "401875006",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
+     "event_id": "bc-1288133742194688",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-06T17:30:00.000Z",
+     "home": "Getafe",
+     "away": "Valence",
+     "label": "Valence ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Valence ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.8746,
+     "p_market": 0.8476,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Valence 16e vs Getafe 17e · forme 7/15 vs 4/15 · écart moyen en défaite 2.08 · 2 confrontations · proba 87 % · historique compatible : Valencia 12/15, Getafe 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882782",
       "swap": false,
       "day": "20261206"
      }
@@ -339,13 +403,13 @@
      }
     }
    ],
-   "odds": 2.46,
-   "p": 0.3809,
+   "odds": 2.79,
+   "p": 0.3024,
    "based_on": "2026-12-06-safe",
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:00:08.548307+00:00",
+   "created": "2026-12-05T14:03:11.269767+00:00",
    "name": "Semi-safe"
   },
   {
@@ -385,7 +449,7 @@
     {
      "event_id": "bc-1288133639430144",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J15",
      "start": "2026-12-06T13:00:00.000Z",
      "home": "Osasuna",
      "away": "Elche",
@@ -445,6 +509,37 @@
      }
     },
     {
+     "event_id": "bc-1288133740101632",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-06T15:15:00.000Z",
+     "home": "Athletic Bilbao",
+     "away": "Real Madrid",
+     "label": "Real Madrid ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Madrid ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9076,
+     "p_market": 0.9293,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Real Madrid 2e vs Athletic Bilbao 9e · forme 12/15 vs 10/15 · écart moyen en défaite 1.83 · 2 confrontations · proba 91 % · historique compatible : Real Madrid 15/15, Athletic Club 12/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882785",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288072655302656",
      "sport": "football",
      "competition": "Italie Serie A",
@@ -471,6 +566,37 @@
      "espn": {
       "lg": "ita.1",
       "id": "401875006",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
+     "event_id": "bc-1288133742194688",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-06T17:30:00.000Z",
+     "home": "Getafe",
+     "away": "Valence",
+     "label": "Valence ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Valence ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.8746,
+     "p_market": 0.8476,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Valence 16e vs Getafe 17e · forme 7/15 vs 4/15 · écart moyen en défaite 2.08 · 2 confrontations · proba 87 % · historique compatible : Valencia 12/15, Getafe 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882782",
       "swap": false,
       "day": "20261206"
      }
@@ -507,12 +633,12 @@
      }
     }
    ],
-   "odds": 1.53,
-   "p": 0.6322,
+   "odds": 1.74,
+   "p": 0.5018,
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:00:08.548307+00:00",
+   "created": "2026-12-05T14:03:11.269767+00:00",
    "name": "Safe"
   },
   {
@@ -584,7 +710,7 @@
     {
      "event_id": "bc-1288133639430144",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J15",
      "start": "2026-12-06T13:00:00.000Z",
      "home": "Osasuna",
      "away": "Elche",
@@ -647,6 +773,37 @@
      }
     },
     {
+     "event_id": "bc-1288133740101632",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-06T15:15:00.000Z",
+     "home": "Athletic Bilbao",
+     "away": "Real Madrid",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.54,
+     "p": 0.6022,
+     "p_market": 0.6204,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "Real Madrid 2e vs Athletic Bilbao 9e · forme 12/15 vs 10/15 · écart moyen en défaite 1.83 · 2 confrontations · proba 60 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Real Madrid ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882785",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
      "event_id": "bc-1288072655302656",
      "sport": "football",
      "competition": "Italie Serie A",
@@ -674,6 +831,37 @@
      "espn": {
       "lg": "ita.1",
       "id": "401875006",
+      "swap": false,
+      "day": "20261206"
+     }
+    },
+    {
+     "event_id": "bc-1288133742194688",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J15",
+     "start": "2026-12-06T17:30:00.000Z",
+     "home": "Getafe",
+     "away": "Valence",
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.43,
+     "p": 0.7238,
+     "p_market": 0.6496,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "why": "Valence 16e vs Getafe 17e · forme 7/15 vs 4/15 · écart moyen en défaite 2.08 · 2 confrontations · proba 72 % · cote sous-estimée (Betclic 65 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Valence ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882782",
       "swap": false,
       "day": "20261206"
      }
@@ -715,13 +903,13 @@
      }
     }
    ],
-   "odds": 8.37,
-   "p": 0.1398,
+   "odds": 18.44,
+   "p": 0.061,
    "based_on": "2026-12-06-semi",
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:00:08.548307+00:00",
+   "created": "2026-12-05T14:03:11.269767+00:00",
    "name": "Hard"
   },
   {
@@ -34147,13 +34335,13 @@
   {
    "id": "bc-1288133639430144",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J15",
    "start": "2026-12-06T13:00:00.000Z",
    "home": "Osasuna",
    "away": "Elche",
    "lg": "esp.1",
    "why": "Osasuna 12e vs Elche 19e · forme 5/15 vs 4/15 · Elche : 1 défaites de suite · écart moyen en défaite 1.71",
-   "n_markets": 23,
+   "n_markets": 52,
    "safe": {
     "label": "Elche ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -34196,22 +34384,6 @@
      ]
     },
     {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.02,
-     "p": 0.9475,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
@@ -34220,22 +34392,6 @@
      "cond": {
       "k": "total",
       "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.08,
-     "p": 0.8715,
-     "cond": {
-      "k": "total",
-      "under": 4.5
      },
      "kind": "other",
      "cats": [
@@ -34263,24 +34419,6 @@
      ]
     },
     {
-     "label": "Osasuna ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Osasuna ne perd pas ou perd de 1 but exactement",
-     "odds": 1.05,
-     "p": 0.7967,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
@@ -34297,18 +34435,80 @@
      ]
     },
     {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.26,
-     "p": 0.7278,
+     "label": "Osasuna ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Osasuna ou Nul",
+     "odds": 1.25,
+     "p": 0.7157,
      "cond": {
-      "k": "total",
-      "under": 3.5
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
      },
-     "kind": "other",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Budimir ou R. Del Castillo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Budimir / R. Del Castillo",
+     "odds": 1.37,
+     "p": 0.6759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Budimir",
+       "R. Del Castillo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Budimir ou Raul buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Budimir / Raul",
+     "odds": 1.26,
+     "p": 0.6703,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Budimir",
+       "Raul"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Ruben Garcia ou A. Budimir buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Ruben Garcia / A. Budimir",
+     "odds": 1.37,
+     "p": 0.6433,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Ruben Garcia",
+       "A. Budimir"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -35152,36 +35352,206 @@
   {
    "id": "bc-1288133740101632",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J15",
    "start": "2026-12-06T15:15:00.000Z",
    "home": "Athletic Bilbao",
    "away": "Real Madrid",
    "lg": "esp.1",
    "why": "Real Madrid 2e vs Athletic Bilbao 9e · forme 12/15 vs 10/15 · écart moyen en défaite 1.83 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 53,
+   "safe": {
+    "label": "Real Madrid ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Real Madrid ne perd pas ou perd de 1 but exactement",
+    "odds": 1.03,
+    "p": 0.9076,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Real Madrid",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Real Madrid",
-     "odds": 1.51,
-     "p": 0.5721,
+     "label": "Real Madrid ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Madrid ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9076,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.11,
+     "p": 0.8375,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "A. Güler ou K. Mbappé buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Güler / K. Mbappé",
+     "odds": 1.14,
+     "p": 0.7724,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Güler",
+       "K. Mbappé"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Mbappé ou Yan Diomandé buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Mbappé / Yan Diomandé",
+     "odds": 1.14,
+     "p": 0.7415,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Mbappé",
+       "Yan Diomandé"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Mbappé ou I. Williams buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Mbappé / I. Williams",
+     "odds": 1.2,
+     "p": 0.7414,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Mbappé",
+       "I. Williams"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Mbappé ou Ju. Bellingham buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Mbappé / Ju. Bellingham",
+     "odds": 1.16,
+     "p": 0.7385,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Mbappé",
+       "Ju. Bellingham"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Real Madrid ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Real Madrid",
+     "odds": 1.15,
+     "p": 0.7346,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Mbappé ou Vinícius Jr. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Mbappé / Vinícius Jr.",
+     "odds": 1.11,
+     "p": 0.7192,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Mbappé",
+       "Vinícius Jr."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-06",
+     "label": "Real Madrid ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-06",
+     "label": "Real Madrid ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-06",
+     "label": "Les deux équipes marquent"
+    }
+   ]
   },
   {
    "id": "bc-1294304651800576",
@@ -36034,72 +36404,192 @@
   {
    "id": "bc-1288133742194688",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J15",
    "start": "2026-12-06T17:30:00.000Z",
    "home": "Getafe",
    "away": "Valence",
    "lg": "esp.1",
    "why": "Valence 16e vs Getafe 17e · forme 7/15 vs 4/15 · écart moyen en défaite 2.08 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "Valence ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Valence ne perd pas ou perd de 1 but exactement",
+    "odds": 1.1,
+    "p": 0.8746,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Valence",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Valence",
-     "odds": 2.97,
-     "p": 0.3615,
+     "label": "Valence ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Valence ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.8746,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.1,
+     "p": 0.8197,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Getafe",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Getafe",
-     "odds": 2.53,
-     "p": 0.3223,
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.43,
+     "p": 0.7238,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Valence ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Valence",
+     "odds": 1.44,
+     "p": 0.6777,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": 0,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 2.88,
-     "p": 0.3163,
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.6,
+     "p": 0.6399,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Getafe ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Getafe ou Nul",
+     "odds": 1.35,
+     "p": 0.6385,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
      },
      "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.52,
+     "p": 0.547,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Mayoral ou E. Unal buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Mayoral / E. Unal",
+     "odds": 1.57,
+     "p": 0.5161,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Mayoral",
+       "E. Unal"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-06",
+     "label": "Valence ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-06",
+     "label": "Valence ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-06",
+     "label": "Moins de 2.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1294388351225856",
@@ -39287,20 +39777,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -39311,14 +39801,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -43080,10 +43570,10 @@
   "events_upcoming": 259,
   "analysed": 257,
   "with_stats": 222,
-  "stats_calls": 80,
+  "stats_calls": 63,
   "stats_errors": 55,
   "settled": 0,
-  "last_odds": "2026-12-05T13:59:56.263Z",
+  "last_odds": "2026-12-05T14:02:58.149Z",
   "skipped": []
  },
  "log": [
