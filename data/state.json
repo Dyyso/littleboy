@@ -14492,7 +14492,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T22:40:57.683163+00:00"
+   "created": "2026-12-05T23:25:13.662977+00:00"
   },
   "2026-12-06-semi": {
    "cat": "semi",
@@ -15104,7 +15104,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T22:40:57.683163+00:00"
+   "created": "2026-12-05T23:25:13.662977+00:00"
   },
   "2026-12-06-hard": {
    "cat": "hard",
@@ -15755,7 +15755,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T22:40:57.683163+00:00"
+   "created": "2026-12-05T23:25:13.662977+00:00"
   },
   "2026-12-06-shots": {
    "id": "2026-12-06-shots",
@@ -15931,7 +15931,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T22:40:57.683163+00:00",
+   "created": "2026-12-05T23:25:13.662977+00:00",
    "single": true
   }
  },
@@ -15997,7 +15997,7 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-05T22:40:57.683163+00:00",
+ "last_run": "2026-12-05T23:25:13.662977+00:00",
  "analysed": {
   "bc-1293290597023744": {
    "id": "bc-1293290597023744",
@@ -17614,191 +17614,6 @@
       "players": [
        "A. Cavric",
        "L. Ceará"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1292554768244736": {
-   "id": "bc-1292554768244736",
-   "sport": "football",
-   "competition": "Turquie Super Lig • J14",
-   "start": "2026-12-04T17:00:00.000Z",
-   "home": "Galatasaray",
-   "away": "Caykur Rizespor",
-   "lg": "tur.1",
-   "why": "Galatasaray 1e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · écart moyen en défaite 1.43 · 2 confrontations",
-   "n_markets": 98,
-   "safe": {
-    "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Caykur Rizespor ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.08,
-    "p": 0.9068,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Caykur Rizespor ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Caykur Rizespor ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.02,
-     "p": 0.9786,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Caykur Rizespor ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.08,
-     "p": 0.9068,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.1,
-     "p": 0.8835,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Caykur Rizespor ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Caykur Rizespor ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.25,
-     "p": 0.8372,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Gul ou V. Osimhen marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "D. Gul / V. Osimhen",
-     "odds": 1.2,
-     "p": 0.7716,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "D. Gul",
-       "V. Osimhen"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Galatasaray ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Galatasaray ou Nul",
-     "odds": 1.12,
-     "p": 0.7565,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Batrakov ou V. Osimhen marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "A. Batrakov / V. Osimhen",
-     "odds": 1.24,
-     "p": 0.7492,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "A. Batrakov",
-       "V. Osimhen"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Gul ou B. Yılmaz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Gul / B. Yılmaz",
-     "odds": 1.24,
-     "p": 0.7467,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Gul",
-       "B. Yılmaz"
       ],
       "min": 1
      },
@@ -39086,20 +38901,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -39110,14 +38925,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -39838,350 +39653,6 @@
       "max": null
      },
      "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1296168925544448": {
-   "id": "bc-1296168925544448",
-   "sport": "football",
-   "competition": "Algérie Ligue 1 • J12",
-   "start": "2026-12-04T16:45:00.000Z",
-   "home": "MB Rouissat",
-   "away": "Constantine",
-   "lg": "alg.1",
-   "why": "MB Rouissat 3e vs Constantine 13e · forme 7/15 vs 4/15",
-   "n_markets": 74,
-   "safe": {
-    "label": "Constantine ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Constantine ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.03,
-    "p": 0.9261,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Constantine ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Constantine ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9261,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.1,
-     "p": 0.8571,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Constantine ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Constantine ne perd pas ou perd de 1 but exactement",
-     "odds": 1.17,
-     "p": 0.787,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "MB Rouissat ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "MB Rouissat ou Nul",
-     "odds": 1.22,
-     "p": 0.7768,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.36,
-     "p": 0.6713,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.53,
-     "p": 0.6096,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.5,
-     "p": 0.6049,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Constantine ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Constantine",
-     "odds": 1.63,
-     "p": 0.5393,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1296168926593041": {
-   "id": "bc-1296168926593041",
-   "sport": "football",
-   "competition": "Algérie Ligue 1 • J12",
-   "start": "2026-12-04T16:45:00.000Z",
-   "home": "Setif",
-   "away": "JS El Biar",
-   "lg": "alg.1",
-   "why": "Setif 11e vs JS El Biar 8e · forme 6/15 vs 8/15",
-   "n_markets": 74,
-   "safe": {
-    "label": "JS El Biar ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "JS El Biar ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.05,
-    "p": 0.895,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "JS El Biar ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "JS El Biar ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.05,
-     "p": 0.895,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.07,
-     "p": 0.8727,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Setif ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Setif ou Nul",
-     "odds": 1.16,
-     "p": 0.82,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "JS El Biar ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "JS El Biar ne perd pas ou perd de 1 but exactement",
-     "odds": 1.24,
-     "p": 0.7304,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.45,
-     "p": 0.6402,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.4,
-     "p": 0.6388,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.46,
-     "p": 0.6012,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Setif",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Setif",
-     "odds": 1.71,
-     "p": 0.5283,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
