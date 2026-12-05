@@ -9653,16 +9653,15 @@
      },
      "kind": "small_cap",
      "why": "Barcelone 1e vs Celta Vigo 15e · forme 15/15 vs 2/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.43 · 2 confrontations · proba 86 % · historique compatible : Celta Vigo 15/15, Barcelona 11/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-1",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882783",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "4-0 · 89'"
+     }
     },
     {
      "event_id": "bc-1293577461198848",
@@ -9716,16 +9715,15 @@
      },
      "kind": "small_cap",
      "why": "Sporting Braga 3e vs Arouca 6e · forme 9/15 vs 10/15 · écart moyen en défaite 1.33 · 3 confrontations · proba 94 % · cote sous-estimée (Betclic 83 %) · historique compatible : Arouca 15/15, Sporting CP 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885382",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-1 · 65'"
+     }
     }
    ],
    "odds": 73.43,
@@ -11616,8 +11614,8 @@
      },
      "kind": "small_cap",
      "why": "Barcelone 1e vs Celta Vigo 15e · forme 15/15 vs 2/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.43 · 2 confrontations · proba 79 % · historique compatible : Celta Vigo 15/15, Barcelona 10/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-1",
      "evo": "modifié",
      "prev": "Celta Vigo ne perd pas ou perd de 4 buts ou moins",
      "lg": "esp.1",
@@ -11626,8 +11624,7 @@
       "id": "401882783",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "4-0 · 89'"
+     }
     },
     {
      "event_id": "bc-1293577461198848",
@@ -11683,8 +11680,8 @@
      },
      "kind": "small_cap",
      "why": "Sporting Braga 3e vs Arouca 6e · forme 9/15 vs 10/15 · écart moyen en défaite 1.33 · 3 confrontations · proba 94 % · cote sous-estimée (Betclic 83 %) · historique compatible : Arouca 15/15, Sporting CP 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -11692,8 +11689,7 @@
       "id": "401885382",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-1 · 65'"
+     }
     }
    ],
    "odds": 20272.97,
@@ -13658,8 +13654,8 @@
      },
      "kind": "small_cap",
      "why": "Barcelone 1e vs Celta Vigo 15e · forme 15/15 vs 2/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.43 · 2 confrontations · proba 64 % · cote sous-estimée (Betclic 59 %) · historique compatible : Celta Vigo 14/15, Barcelona 7/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "4-1",
      "evo": "modifié",
      "prev": "Celta Vigo ne perd pas ou perd de 3 buts ou moins",
      "lg": "esp.1",
@@ -13668,8 +13664,7 @@
       "id": "401882783",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "4-0 · 89'"
+     }
     },
     {
      "event_id": "bc-1293577461198848",
@@ -13723,8 +13718,8 @@
      },
      "kind": "small_cap",
      "why": "Sporting Braga 3e vs Arouca 6e · forme 9/15 vs 10/15 · écart moyen en défaite 1.33 · 3 confrontations · proba 94 % · cote sous-estimée (Betclic 83 %) · historique compatible : Arouca 15/15, Sporting CP 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -13732,8 +13727,7 @@
       "id": "401885382",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-1 · 65'"
+     }
     }
    ],
    "odds": 6355429527.03,
@@ -14498,7 +14492,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T21:55:54.429920+00:00"
+   "created": "2026-12-05T22:40:57.683163+00:00"
   },
   "2026-12-06-semi": {
    "cat": "semi",
@@ -15110,7 +15104,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T21:55:54.429920+00:00"
+   "created": "2026-12-05T22:40:57.683163+00:00"
   },
   "2026-12-06-hard": {
    "cat": "hard",
@@ -15761,7 +15755,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T21:55:54.429920+00:00"
+   "created": "2026-12-05T22:40:57.683163+00:00"
   },
   "2026-12-06-shots": {
    "id": "2026-12-06-shots",
@@ -15937,7 +15931,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T21:55:54.429920+00:00",
+   "created": "2026-12-05T22:40:57.683163+00:00",
    "single": true
   }
  },
@@ -16003,7 +15997,7 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-05T21:55:54.429920+00:00",
+ "last_run": "2026-12-05T22:40:57.683163+00:00",
  "analysed": {
   "bc-1293290597023744": {
    "id": "bc-1293290597023744",
@@ -39092,20 +39086,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -39116,14 +39110,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
