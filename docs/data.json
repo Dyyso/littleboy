@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:26:46.168972+00:00",
+ "generated": "2026-12-05T11:24:37.405110+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -172,7 +172,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T10:26:46.168972+00:00",
+   "created": "2026-12-05T11:24:37.405110+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -315,7 +315,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T10:26:46.168972+00:00",
+   "created": "2026-12-05T11:24:37.405110+00:00",
    "name": "Semi-safe"
   },
   {
@@ -451,7 +451,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T10:26:46.168972+00:00",
+   "created": "2026-12-05T11:24:37.405110+00:00",
    "name": "Safe"
   },
   {
@@ -627,7 +627,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T10:26:46.168972+00:00",
+   "created": "2026-12-05T11:24:37.405110+00:00",
    "name": "Hard"
   },
   {
@@ -795,7 +795,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T10:26:46.168972+00:00",
+   "created": "2026-12-05T11:24:37.405110+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -953,7 +953,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Daegu ne perd pas ou perd de 2 buts ou moins",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1293215187632128",
@@ -986,7 +987,8 @@
       "id": "401888232",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1282239778267136",
@@ -2915,7 +2917,8 @@
      "why": "proba 92 %",
      "result": null,
      "score": "",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1293215187632128",
@@ -2946,7 +2949,8 @@
       "id": "401888232",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1282239778267136",
@@ -4779,7 +4783,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1293215187632128",
@@ -4811,7 +4816,8 @@
       "id": "401888232",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1282239778267136",
@@ -7068,7 +7074,8 @@
       "id": "401888232",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1288754014728192",
@@ -14542,7 +14549,8 @@
       "id": "401888232",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · HT"
     }
    ],
    "odds": 2.06,
@@ -39037,20 +39045,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -39061,14 +39069,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -42778,11 +42786,11 @@
  },
  "diag": {
   "events_received": 433,
-  "events_upcoming": 270,
-  "analysed": 268,
-  "with_stats": 233,
-  "stats_calls": 68,
-  "stats_errors": 55,
+  "events_upcoming": 269,
+  "analysed": 267,
+  "with_stats": 232,
+  "stats_calls": 76,
+  "stats_errors": 58,
   "settled": 0,
   "last_odds": "2026-12-05T10:05:14.645Z",
   "skipped": []
