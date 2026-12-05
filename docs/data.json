@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T21:11:08.085340+00:00",
+ "generated": "2026-12-05T21:55:54.429920+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -176,7 +176,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T21:11:08.085340+00:00",
+   "created": "2026-12-05T21:55:54.429920+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -790,7 +790,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T21:11:08.085340+00:00",
+   "created": "2026-12-05T21:55:54.429920+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1379,7 +1379,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T21:11:08.085340+00:00",
+   "created": "2026-12-05T21:55:54.429920+00:00",
    "name": "Safe"
   },
   {
@@ -2031,7 +2031,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T21:11:08.085340+00:00",
+   "created": "2026-12-05T21:55:54.429920+00:00",
    "name": "Hard"
   },
   {
@@ -3852,8 +3852,8 @@
      },
      "kind": "other",
      "why": "Naples 8e vs Lecce 15e · forme 8/15 vs 1/15 · Lecce : 2 défaites de suite · écart moyen en défaite 2.08 · 2 confrontations · proba 84 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Lecce ne perd pas ou perd de 3 buts ou moins",
      "lg": "ita.1",
@@ -3862,8 +3862,7 @@
       "id": "401874788",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 70'"
+     }
     },
     {
      "event_id": "bc-1287941803495424",
@@ -3886,8 +3885,8 @@
      },
      "kind": "small_cap",
      "why": "AS Monaco 8e vs Angers SCO 17e · forme 6/15 vs 1/15 · Angers SCO : 4 défaites de suite · écart moyen en défaite 2.31 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 68 %) · historique compatible : Angers 11/15, AS Monaco 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Angers SCO ne perd pas ou perd de 3 buts ou moins",
      "lg": "fra.1",
@@ -3896,8 +3895,7 @@
       "id": "401876382",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 68'"
+     }
     },
     {
      "event_id": "bc-1287941811884032",
@@ -3923,8 +3921,8 @@
      },
      "kind": "player",
      "why": "Paris FC 2e vs Le Mans 13e · forme 9/15 vs 8/15 · écart moyen en défaite 2.0 · proba 86 % · cote sous-estimée (Betclic 80 %) · Pablo Pagis : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3) · Lassine Sinayoko : 13 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 9)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 3 tirs (0 cadrés) | 0 but(s), 0 passe(s), 4 tirs (2 cadrés)",
      "evo": "modifié",
      "prev": "Le Mans ne perd pas ou perd de 3 buts ou moins",
      "lg": "fra.1",
@@ -3956,8 +3954,8 @@
      },
      "kind": "small_cap",
      "why": "RC Lens 9e vs Havre AC 18e · forme 7/15 vs 0/15 · Havre AC : 8 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations · proba 78 % · cote sous-estimée (Betclic 71 %) · historique compatible : Le Havre AC 14/15, Lens 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Havre AC ne perd pas ou perd de 3 buts ou moins",
      "lg": "fra.1",
@@ -3966,8 +3964,7 @@
       "id": "401876385",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 70'"
+     }
     },
     {
      "event_id": "bc-1287942575247360",
@@ -3990,8 +3987,8 @@
      },
      "kind": "small_cap",
      "why": "Strasbourg 14e vs FC Lorient 12e · forme 6/15 vs 5/15 · FC Lorient : 1 défaites de suite · écart moyen en défaite 1.5 · proba 80 % · historique compatible : Lorient 10/12, Strasbourg 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "FC Lorient ne perd pas ou perd de 2 buts ou moins",
      "lg": "fra.1",
@@ -4000,8 +3997,7 @@
       "id": "401876379",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-2 · 71'"
+     }
     },
     {
      "event_id": "bc-1288754122735616",
@@ -4024,8 +4020,8 @@
      },
      "kind": "small_cap",
      "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 76 % · cote sous-estimée (Betclic 70 %) · historique compatible : AS Nancy Lorraine 13/13, Saint-Étienne 7/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Nancy ne perd pas ou perd de 2 buts ou moins",
      "lg": "fra.2",
@@ -4034,8 +4030,7 @@
       "id": "401876674",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 68'"
+     }
     },
     {
      "event_id": "bc-1288187784761350",
@@ -4056,8 +4051,8 @@
      },
      "kind": "other",
      "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 84 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Zwolle ne perd pas ou perd de 2 buts ou moins",
      "lg": "ned.1",
@@ -4066,8 +4061,7 @@
       "id": "401875526",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 53'"
+     }
     },
     {
      "event_id": "bc-1288133069008896",
@@ -4101,7 +4095,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-0 · HT"
+     "live": "4-0 · 89'"
     },
     {
      "event_id": "bc-1293577461198848",
@@ -4124,8 +4118,8 @@
      },
      "kind": "small_cap",
      "why": "Tenerife 15e vs Club Deportivo Eldense 14e · forme 6/15 vs 6/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 78 % · historique compatible : Eldense 11/15, Tenerife 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Club Deportivo Eldense ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -4134,8 +4128,7 @@
       "id": "401883095",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 53'"
+     }
     },
     {
      "event_id": "bc-1293594387304448",
@@ -4168,7 +4161,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-1 · 42'"
+     "live": "2-1 · 65'"
     }
    ],
    "odds": 20272.97,
@@ -5744,16 +5737,15 @@
      },
      "kind": "small_cap",
      "why": "Naples 8e vs Lecce 15e · forme 8/15 vs 1/15 · Lecce : 2 défaites de suite · écart moyen en défaite 2.08 · 2 confrontations · proba 90 % · historique compatible : Lecce 13/15, Napoli 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "ita.1",
      "espn": {
       "lg": "ita.1",
       "id": "401874788",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 70'"
+     }
     },
     {
      "event_id": "bc-1287941803495424",
@@ -5776,16 +5768,15 @@
      },
      "kind": "small_cap",
      "why": "AS Monaco 8e vs Angers SCO 17e · forme 6/15 vs 1/15 · Angers SCO : 4 défaites de suite · écart moyen en défaite 2.31 · 2 confrontations · proba 90 % · cote sous-estimée (Betclic 84 %) · historique compatible : Angers 13/15, AS Monaco 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
       "id": "401876382",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 68'"
+     }
     },
     {
      "event_id": "bc-1287941811884032",
@@ -5808,16 +5799,15 @@
      },
      "kind": "small_cap",
      "why": "Paris FC 2e vs Le Mans 13e · forme 9/15 vs 8/15 · écart moyen en défaite 2.0 · proba 93 % · historique compatible : Le Mans 12/12, Paris FC 11/12",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
       "id": "401876381",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 70'"
+     }
     },
     {
      "event_id": "bc-1287941988044800",
@@ -5840,16 +5830,15 @@
      },
      "kind": "small_cap",
      "why": "RC Lens 9e vs Havre AC 18e · forme 7/15 vs 0/15 · Havre AC : 8 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations · proba 88 % · historique compatible : Le Havre AC 14/15, Lens 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
       "id": "401876385",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 70'"
+     }
     },
     {
      "event_id": "bc-1287942575247360",
@@ -5872,16 +5861,15 @@
      },
      "kind": "small_cap",
      "why": "Strasbourg 14e vs FC Lorient 12e · forme 6/15 vs 5/15 · FC Lorient : 1 défaites de suite · écart moyen en défaite 1.5 · proba 92 % · historique compatible : Lorient 12/12, Strasbourg 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
       "id": "401876379",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-2 · 71'"
+     }
     },
     {
      "event_id": "bc-1288754122735616",
@@ -5904,16 +5892,15 @@
      },
      "kind": "small_cap",
      "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 92 % · cote sous-estimée (Betclic 87 %) · historique compatible : AS Nancy Lorraine 13/13, Saint-Étienne 11/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "fra.2",
      "espn": {
       "lg": "fra.2",
       "id": "401876674",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 68'"
+     }
     },
     {
      "event_id": "bc-1288187784761350",
@@ -5936,16 +5923,15 @@
      },
      "kind": "small_cap",
      "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 92 % · historique compatible : PEC Zwolle 13/15, Fortuna Sittard 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
       "id": "401875526",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 53'"
+     }
     },
     {
      "event_id": "bc-1288133069008896",
@@ -5977,7 +5963,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-0 · HT"
+     "live": "4-0 · 89'"
     },
     {
      "event_id": "bc-1293577461198848",
@@ -6000,16 +5986,15 @@
      },
      "kind": "small_cap",
      "why": "Tenerife 15e vs Club Deportivo Eldense 14e · forme 6/15 vs 6/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 98 % · cote sous-estimée (Betclic 92 %) · historique compatible : Eldense 15/15, Tenerife 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883095",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 53'"
+     }
     },
     {
      "event_id": "bc-1293594387304448",
@@ -6041,7 +6026,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-1 · 42'"
+     "live": "2-1 · 65'"
     }
    ],
    "odds": 73.43,
@@ -7780,8 +7765,8 @@
      },
      "kind": "other",
      "why": "Naples 8e vs Lecce 15e · forme 8/15 vs 1/15 · Lecce : 2 défaites de suite · écart moyen en défaite 2.08 · 2 confrontations · proba 62 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "ita.1",
@@ -7790,8 +7775,7 @@
       "id": "401874788",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 70'"
+     }
     },
     {
      "event_id": "bc-1287941803495424",
@@ -7814,8 +7798,8 @@
      },
      "kind": "small_cap",
      "why": "AS Monaco 8e vs Angers SCO 17e · forme 6/15 vs 1/15 · Angers SCO : 4 défaites de suite · écart moyen en défaite 2.31 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 68 %) · historique compatible : Angers 11/15, AS Monaco 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "repris",
      "lg": "fra.1",
      "espn": {
@@ -7823,8 +7807,7 @@
       "id": "401876382",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 68'"
+     }
     },
     {
      "event_id": "bc-1287941811884032",
@@ -7848,8 +7831,8 @@
      },
      "kind": "player",
      "why": "Paris FC 2e vs Le Mans 13e · forme 9/15 vs 8/15 · écart moyen en défaite 2.0 · proba 63 % · cote sous-estimée (Betclic 53 %) · Lassine Sinayoko : 8 but(s) sur 9 matchs joués (5 derniers : 5)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 4 tirs (2 cadrés)",
      "evo": "modifié",
      "prev": "P. Pagis ou L. Sinayoko buteur ou passeur décisif (au moins un)",
      "lg": "fra.1",
@@ -7881,8 +7864,8 @@
      },
      "kind": "small_cap",
      "why": "RC Lens 9e vs Havre AC 18e · forme 7/15 vs 0/15 · Havre AC : 8 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations · proba 78 % · cote sous-estimée (Betclic 71 %) · historique compatible : Le Havre AC 14/15, Lens 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "evo": "repris",
      "lg": "fra.1",
      "espn": {
@@ -7890,8 +7873,7 @@
       "id": "401876385",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 70'"
+     }
     },
     {
      "event_id": "bc-1287942575247360",
@@ -7914,8 +7896,8 @@
      },
      "kind": "small_bet",
      "why": "Strasbourg 14e vs FC Lorient 12e · forme 6/15 vs 5/15 · FC Lorient : 1 défaites de suite · écart moyen en défaite 1.5 · proba 63 % · cote sous-estimée (Betclic 54 %) · historique compatible : Lorient 8/12, Strasbourg 10/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "FC Lorient ne perd pas ou perd de 1 but ou moins",
      "lg": "fra.1",
@@ -7924,8 +7906,7 @@
       "id": "401876379",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-2 · 71'"
+     }
     },
     {
      "event_id": "bc-1288754122735616",
@@ -7948,8 +7929,8 @@
      },
      "kind": "small_cap",
      "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 76 % · cote sous-estimée (Betclic 70 %) · historique compatible : AS Nancy Lorraine 13/13, Saint-Étienne 7/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "repris",
      "lg": "fra.2",
      "espn": {
@@ -7957,8 +7938,7 @@
       "id": "401876674",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 68'"
+     }
     },
     {
      "event_id": "bc-1288187784761350",
@@ -7979,8 +7959,8 @@
      },
      "kind": "other",
      "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 84 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "evo": "repris",
      "lg": "ned.1",
      "espn": {
@@ -7988,8 +7968,7 @@
       "id": "401875526",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 53'"
+     }
     },
     {
      "event_id": "bc-1288133069008896",
@@ -8023,7 +8002,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-0 · HT"
+     "live": "4-0 · 89'"
     },
     {
      "event_id": "bc-1293577461198848",
@@ -8044,8 +8023,8 @@
      },
      "kind": "other",
      "why": "Tenerife 15e vs Club Deportivo Eldense 14e · forme 6/15 vs 6/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 69 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Club Deportivo Eldense ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.2",
@@ -8054,8 +8033,7 @@
       "id": "401883095",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-1 · 53'"
+     }
     },
     {
      "event_id": "bc-1293594387304448",
@@ -8088,7 +8066,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "2-1 · 42'"
+     "live": "2-1 · 65'"
     }
    ],
    "odds": 6355429527.03,
@@ -8648,16 +8626,15 @@
      },
      "kind": "small_cap",
      "why": "Naples 8e vs Lecce 14e · forme 8/15 vs 1/15 · Lecce : 1 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations · proba 90 % · historique compatible : Lecce 13/15, Napoli 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "ita.1",
      "espn": {
       "lg": "ita.1",
       "id": "401874788",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-1 · 70'"
+     }
     },
     {
      "event_id": "bc-1288754122735616",
@@ -8679,16 +8656,15 @@
      },
      "kind": "small_cap",
      "why": "ASSE 1e vs Nancy 2e · forme 12/15 vs 15/15 · écart moyen en défaite 1.0 · proba 91 % · cote sous-estimée (Betclic 87 %) · historique compatible : AS Nancy Lorraine 13/13, Saint-Étienne 11/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "fra.2",
      "espn": {
       "lg": "fra.2",
       "id": "401876674",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 68'"
+     }
     },
     {
      "event_id": "bc-1288187784761350",
@@ -8710,16 +8686,15 @@
      },
      "kind": "small_cap",
      "why": "Fortuna Sittard 7e vs Zwolle 12e · forme 8/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations · proba 91 % · historique compatible : PEC Zwolle 13/15, Fortuna Sittard 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
       "id": "401875526",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 53'"
+     }
     },
     {
      "event_id": "bc-1288071345639424",
@@ -16000,220 +15975,6 @@
   }
  ],
  "matches": [
-  {
-   "id": "bc-1282239724793856",
-   "sport": "football",
-   "competition": "Arabie Saoudite PL • J14",
-   "start": "2026-12-04T15:15:00.000Z",
-   "home": "Al-Ahli",
-   "away": "Al Faisaly FC",
-   "lg": "ksa.1",
-   "why": "Al-Ahli 5e vs Al Faisaly FC 14e · forme 12/15 vs 5/15 · écart moyen en défaite 2.17",
-   "n_markets": 88,
-   "safe": {
-    "label": "Al Faisaly FC ne perd pas ou perd de 4 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Al Faisaly FC ne perd pas ou perd de 4 buts ou -",
-    "odds": 1.05,
-    "p": 0.9209,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -4,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "F. Trincao ou I. Toney buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "F. Trincao / I. Toney",
-     "odds": 1.05,
-     "p": 0.9243,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "F. Trincao",
-       "I. Toney"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Al Faisaly FC ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al Faisaly FC ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.05,
-     "p": 0.9209,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.1,
-     "p": 0.9202,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "I. Toney ou E. Spertsyan buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Toney / E. Spertsyan",
-     "odds": 1.06,
-     "p": 0.9194,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "I. Toney",
-       "E. Spertsyan"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "I. Toney ou F. Al-Buraikan buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Toney / F. Al-Buraikan",
-     "odds": 1.06,
-     "p": 0.8735,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "I. Toney",
-       "F. Al-Buraikan"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "I. Toney ou A. Hadji Radif buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Toney / A. Hadji Radif",
-     "odds": 1.07,
-     "p": 0.8654,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "I. Toney",
-       "A. Hadji Radif"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "F. Trincao ou I. Toney marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "F. Trincao / I. Toney",
-     "odds": 1.2,
-     "p": 0.8432,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "F. Trincao",
-       "I. Toney"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Ivan Toney buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
-     "sel": "Ivan Toney – 1 fois ou +",
-     "odds": 1.25,
-     "p": 0.8333,
-     "cond": {
-      "k": "player",
-      "stat": "ga",
-      "player": "Ivan Toney",
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-04",
-     "label": "Al Faisaly FC ne perd pas ou perd de 4 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-04",
-     "label": "Ivan Toney buteur ou passeur décisif"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-04",
-     "label": "Ivan Toney buteur ou passeur décisif"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-04",
-     "label": "Ivan Toney buteur ou passeur décisif (2 fois ou +)"
-    }
-   ]
-  },
   {
    "id": "bc-1296168925544448",
    "sport": "football",
@@ -42191,20 +41952,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -42215,14 +41976,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -46160,8 +45921,8 @@
    "played": 6,
    "won": 3,
    "rate": 50,
-   "legs": 108,
-   "legs_won": 99,
+   "legs": 116,
+   "legs_won": 107,
    "legs_rate": 92,
    "roi": -32,
    "pending": 2
@@ -46170,9 +45931,9 @@
    "played": 7,
    "won": 1,
    "rate": 14,
-   "legs": 111,
-   "legs_won": 90,
-   "legs_rate": 81,
+   "legs": 119,
+   "legs_won": 95,
+   "legs_rate": 80,
    "roi": -82,
    "pending": 1
   },
@@ -46180,8 +45941,8 @@
    "played": 7,
    "won": 0,
    "rate": 0,
-   "legs": 113,
-   "legs_won": 75,
+   "legs": 121,
+   "legs_won": 80,
    "legs_rate": 66,
    "roi": -100,
    "pending": 1
@@ -46190,8 +45951,8 @@
    "played": 1,
    "won": 1,
    "rate": 100,
-   "legs": 25,
-   "legs_won": 25,
+   "legs": 28,
+   "legs_won": 28,
    "legs_rate": 100,
    "roi": 106,
    "pending": 1
@@ -46208,9 +45969,9 @@
   "events_upcoming": 208,
   "analysed": 206,
   "with_stats": 186,
-  "stats_calls": 289,
+  "stats_calls": 76,
   "stats_errors": 57,
-  "settled": 4,
+  "settled": 27,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
  },
