@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T16:55:33.562775+00:00",
+ "generated": "2026-12-05T17:43:33.218586+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -176,7 +176,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T16:55:33.562775+00:00",
+   "created": "2026-12-05T17:43:33.218586+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -790,7 +790,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T16:55:33.562775+00:00",
+   "created": "2026-12-05T17:43:33.218586+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1379,7 +1379,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T16:55:33.562775+00:00",
+   "created": "2026-12-05T17:43:33.218586+00:00",
    "name": "Safe"
   },
   {
@@ -2031,7 +2031,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T16:55:33.562775+00:00",
+   "created": "2026-12-05T17:43:33.218586+00:00",
    "name": "Hard"
   },
   {
@@ -2156,8 +2156,8 @@
      },
      "kind": "other",
      "why": "Feyenoord 6e vs Willem II 18e · forme 3/15 vs 2/15 · écart moyen en défaite 2.43 · 2 confrontations · proba 62 % · cote sous-estimée (Betclic 54 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-0",
      "surprise": true,
      "lg": "ned.1",
      "espn": {
@@ -2165,8 +2165,7 @@
       "id": "401875521",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "1-0 · 68'"
+     }
     },
     {
      "event_id": "bc-1293500042727427",
@@ -3054,8 +3053,8 @@
      },
      "kind": "other",
      "why": "proba 83 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Barnsley ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.fa",
@@ -3064,8 +3063,7 @@
       "id": "401933788",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1278862170267648",
@@ -3117,8 +3115,8 @@
      },
      "kind": "other",
      "why": "proba 83 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Leyton Orient ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.fa",
@@ -3127,8 +3125,7 @@
       "id": "401933788",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1278862711332864",
@@ -3245,8 +3242,8 @@
      },
      "kind": "small_cap",
      "why": "proba 79 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "modifié",
      "prev": "Burton Albion ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.fa",
@@ -3255,8 +3252,7 @@
       "id": "401933796",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-2 · 90'+4'"
+     }
     },
     {
      "event_id": "bc-1293386194653184",
@@ -3377,8 +3373,8 @@
      },
      "kind": "player",
      "why": "Cardiff 19e vs Lincoln 21e · forme 4/15 vs 1/15 · écart moyen en défaite 2.2 · proba 81 % · cote sous-estimée (Betclic 77 %) · Yousef Salech : 4 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 3) · Jack Moylan : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0 but(s), 0 passe(s), 2 tirs (0 cadrés) | 2 but(s), 0 passe(s), 3 tirs (2 cadrés)",
      "evo": "modifié",
      "prev": "Lincoln ne perd pas ou perd de 3 buts ou moins",
      "lg": "eng.2",
@@ -3410,8 +3406,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "West Bromwich Albion 3e vs Portsmouth 13e · forme 11/15 vs 7/15 · Portsmouth : 1 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : West Bromwich Albion 15/15, Portsmouth 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "repris",
      "lg": "eng.2",
      "espn": {
@@ -3419,8 +3415,7 @@
       "id": "401880117",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-2 · 90'+7'"
+     }
     },
     {
      "event_id": "bc-1293401304621056",
@@ -3446,8 +3441,8 @@
      },
      "kind": "player",
      "why": "Bodø/Glimt 2e vs Aalesund 15e · forme 12/15 vs 1/15 · Aalesund : 1 défaites de suite · écart moyen en défaite 1.89 · 1 confrontations · proba 84 % · Ole Didrik Blomberg : 7 but(s) sur 10 matchs joués (5 derniers : 5) · Andreas Helmersen : 6 but(s) sur 10 matchs joués (5 derniers : 2)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0 but(s), 0 passe(s), 0 tirs (0 cadrés) | 1 but(s), 1 passe(s), 3 tirs (1 cadrés)",
      "evo": "ajouté",
      "lg": "nor.1",
      "espn": {
@@ -3476,8 +3471,8 @@
      },
      "kind": "other",
      "why": "Rayo Vallecano 14e vs Levante 18e · forme 6/15 vs 2/15 · Levante : 1 défaites de suite · écart moyen en défaite 2.0 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Levante ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.1",
@@ -3486,8 +3481,7 @@
       "id": "401882779",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-1 · 82'"
+     }
     },
     {
      "event_id": "bc-1293406242369538",
@@ -3510,8 +3504,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Eibar 5e vs Sabadell 13e · forme 5/15 vs 3/15 · écart moyen en défaite 1.5 · proba 87 % · historique compatible : Eibar 12/15, CD Sabadell 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "repris",
      "lg": "esp.2",
      "espn": {
@@ -3519,8 +3513,7 @@
       "id": "401882291",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 84'"
+     }
     },
     {
      "event_id": "bc-1293424270536704",
@@ -3554,7 +3547,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · HT"
+     "live": "1-2 · 84'"
     },
     {
      "event_id": "bc-1287941925130240",
@@ -3588,7 +3581,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 41'"
+     "live": "0-1 · 67'"
     },
     {
      "event_id": "bc-1296657863950336",
@@ -3647,7 +3640,8 @@
       "id": "401843500",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-2 · 42'"
     },
     {
      "event_id": "bc-1293465705025536",
@@ -3679,7 +3673,8 @@
       "id": "401878747",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1288132639096832",
@@ -3711,7 +3706,8 @@
       "id": "401882777",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1288182623657986",
@@ -3744,7 +3740,8 @@
       "id": "401884714",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1293483074674688",
@@ -3777,7 +3774,8 @@
       "id": "401882294",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1288187272007680",
@@ -5004,16 +5002,15 @@
      },
      "kind": "small_cap",
      "why": "proba 90 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "eng.fa",
      "espn": {
       "lg": "eng.fa",
       "id": "401933788",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1278862170267648",
@@ -5067,16 +5064,15 @@
      },
      "kind": "small_cap",
      "why": "proba 92 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "eng.fa",
      "espn": {
       "lg": "eng.fa",
       "id": "401933788",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1278862711332864",
@@ -5192,16 +5188,15 @@
      },
      "kind": "small_cap",
      "why": "proba 92 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "lg": "eng.fa",
      "espn": {
       "lg": "eng.fa",
       "id": "401933796",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-2 · 90'+4'"
+     }
     },
     {
      "event_id": "bc-1293386194653184",
@@ -5317,16 +5312,15 @@
      },
      "kind": "small_cap",
      "why": "Cardiff 19e vs Lincoln 21e · forme 4/15 vs 1/15 · écart moyen en défaite 2.2 · proba 91 % · historique compatible : Lincoln City 13/15, Cardiff City 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "lg": "eng.2",
      "espn": {
       "lg": "eng.2",
       "id": "401880121",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-2 · 90'+4'"
+     }
     },
     {
      "event_id": "bc-1293398610833408",
@@ -5349,16 +5343,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "West Bromwich Albion 3e vs Portsmouth 13e · forme 11/15 vs 7/15 · Portsmouth : 1 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 88 %) · historique compatible : West Bromwich Albion 15/15, Portsmouth 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "lg": "eng.2",
      "espn": {
       "lg": "eng.2",
       "id": "401880117",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-2 · 90'+7'"
+     }
     },
     {
      "event_id": "bc-1288132439855104",
@@ -5381,16 +5374,15 @@
      },
      "kind": "small_cap",
      "why": "Rayo Vallecano 14e vs Levante 18e · forme 6/15 vs 2/15 · Levante : 1 défaites de suite · écart moyen en défaite 2.0 · proba 91 % · cote sous-estimée (Betclic 86 %) · historique compatible : Levante 13/14, Rayo Vallecano 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882779",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-1 · 82'"
+     }
     },
     {
      "event_id": "bc-1293406242369538",
@@ -5413,16 +5405,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Eibar 5e vs Sabadell 13e · forme 5/15 vs 3/15 · écart moyen en défaite 1.5 · proba 87 % · historique compatible : Eibar 12/15, CD Sabadell 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401882291",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 84'"
+     }
     },
     {
      "event_id": "bc-1293424270536704",
@@ -5454,7 +5445,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · HT"
+     "live": "1-2 · 84'"
     },
     {
      "event_id": "bc-1287941925130240",
@@ -5486,7 +5477,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · 41'"
+     "live": "0-1 · 67'"
     },
     {
      "event_id": "bc-1296657863950336",
@@ -5542,7 +5533,8 @@
       "id": "401843500",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-2 · 42'"
     },
     {
      "event_id": "bc-1293465705025536",
@@ -5573,7 +5565,8 @@
       "id": "401878747",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1288132639096832",
@@ -5604,7 +5597,8 @@
       "id": "401882777",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1288182623657986",
@@ -5635,7 +5629,8 @@
       "id": "401884714",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1293483074674688",
@@ -5666,7 +5661,8 @@
       "id": "401882294",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1288187272007680",
@@ -6919,8 +6915,8 @@
      },
      "kind": "other",
      "why": "proba 63 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "eng.fa",
@@ -6929,8 +6925,7 @@
       "id": "401933788",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1278862170267648",
@@ -6981,8 +6976,8 @@
      },
      "kind": "other",
      "why": "proba 63 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "eng.fa",
@@ -6991,8 +6986,7 @@
       "id": "401933788",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1278862711332864",
@@ -7108,8 +7102,8 @@
      },
      "kind": "vn",
      "why": "proba 70 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "modifié",
      "prev": "Burton Albion ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.fa",
@@ -7118,8 +7112,7 @@
       "id": "401933796",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "3-2 · 90'+4'"
+     }
     },
     {
      "event_id": "bc-1293386194653184",
@@ -7241,8 +7234,8 @@
      },
      "kind": "player",
      "why": "Cardiff 19e vs Lincoln 21e · forme 4/15 vs 1/15 · écart moyen en défaite 2.2 · proba 81 % · cote sous-estimée (Betclic 77 %) · Yousef Salech : 4 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 3) · Jack Moylan : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0 but(s), 0 passe(s), 2 tirs (0 cadrés) | 2 but(s), 0 passe(s), 3 tirs (2 cadrés)",
      "evo": "repris",
      "lg": "eng.2",
      "espn": {
@@ -7273,8 +7266,8 @@
      },
      "kind": "vn",
      "why": "West Bromwich Albion 3e vs Portsmouth 13e · forme 11/15 vs 7/15 · Portsmouth : 1 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations · proba 74 % · cote sous-estimée (Betclic 70 %) · historique compatible : West Bromwich Albion 13/15, Portsmouth 9/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "West Bromwich Albion ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.2",
@@ -7283,8 +7276,7 @@
       "id": "401880117",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-2 · 90'+7'"
+     }
     },
     {
      "event_id": "bc-1293401304621056",
@@ -7310,8 +7302,8 @@
      },
      "kind": "player",
      "why": "Bodø/Glimt 2e vs Aalesund 15e · forme 12/15 vs 1/15 · Aalesund : 1 défaites de suite · écart moyen en défaite 1.89 · 1 confrontations · proba 84 % · Ole Didrik Blomberg : 7 but(s) sur 10 matchs joués (5 derniers : 5) · Andreas Helmersen : 6 but(s) sur 10 matchs joués (5 derniers : 2)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0 but(s), 0 passe(s), 0 tirs (0 cadrés) | 1 but(s), 1 passe(s), 3 tirs (1 cadrés)",
      "evo": "repris",
      "lg": "nor.1",
      "espn": {
@@ -7340,8 +7332,8 @@
      },
      "kind": "other",
      "why": "Rayo Vallecano 14e vs Levante 18e · forme 6/15 vs 2/15 · Levante : 1 défaites de suite · écart moyen en défaite 2.0 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "repris",
      "lg": "esp.1",
      "espn": {
@@ -7349,8 +7341,7 @@
       "id": "401882779",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "2-1 · 82'"
+     }
     },
     {
      "event_id": "bc-1293406242369538",
@@ -7371,8 +7362,8 @@
      },
      "kind": "other",
      "why": "Eibar 5e vs Sabadell 13e · forme 5/15 vs 3/15 · écart moyen en défaite 1.5 · proba 65 % · cote sous-estimée (Betclic 56 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Eibar ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.2",
@@ -7381,8 +7372,7 @@
       "id": "401882291",
       "swap": false,
       "day": "20261205"
-     },
-     "live": "0-0 · 84'"
+     }
     },
     {
      "event_id": "bc-1293424270536704",
@@ -7416,7 +7406,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "0-1 · HT"
+     "live": "1-2 · 84'"
     },
     {
      "event_id": "bc-1293423058391040",
@@ -7447,7 +7437,7 @@
       "swap": false,
       "day": "20261205"
      },
-     "live": "1-0 · HT"
+     "live": "2-1 · 82'"
     },
     {
      "event_id": "bc-1287941925130240",
@@ -7574,7 +7564,8 @@
       "id": "401875023",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "3-1 · 42'"
     },
     {
      "event_id": "bc-1293465705025536",
@@ -7607,7 +7598,8 @@
       "id": "401878747",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1288132639096832",
@@ -7638,7 +7630,8 @@
       "id": "401882777",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1288182623657986",
@@ -7670,7 +7663,8 @@
       "id": "401884714",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1293483074674688",
@@ -7703,7 +7697,8 @@
       "id": "401882294",
       "swap": false,
       "day": "20261205"
-     }
+     },
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1288187272007680",
@@ -46706,9 +46701,9 @@
    "played": 6,
    "won": 3,
    "rate": 50,
-   "legs": 92,
-   "legs_won": 83,
-   "legs_rate": 90,
+   "legs": 99,
+   "legs_won": 90,
+   "legs_rate": 91,
    "roi": -32,
    "pending": 2
   },
@@ -46716,9 +46711,9 @@
    "played": 7,
    "won": 1,
    "rate": 14,
-   "legs": 94,
-   "legs_won": 74,
-   "legs_rate": 79,
+   "legs": 102,
+   "legs_won": 82,
+   "legs_rate": 80,
    "roi": -82,
    "pending": 1
   },
@@ -46726,9 +46721,9 @@
    "played": 7,
    "won": 0,
    "rate": 0,
-   "legs": 94,
-   "legs_won": 58,
-   "legs_rate": 62,
+   "legs": 102,
+   "legs_won": 66,
+   "legs_rate": 65,
    "roi": -100,
    "pending": 1
   },
@@ -46743,20 +46738,20 @@
    "pending": 1
   },
   "shot": {
-   "played": 15,
+   "played": 16,
    "won": 5,
-   "rate": 33,
-   "pending": 8
+   "rate": 31,
+   "pending": 7
   }
  },
  "diag": {
   "events_received": 441,
-  "events_upcoming": 230,
-  "analysed": 228,
-  "with_stats": 206,
-  "stats_calls": 181,
+  "events_upcoming": 223,
+  "analysed": 221,
+  "with_stats": 200,
+  "stats_calls": 82,
   "stats_errors": 57,
-  "settled": 52,
+  "settled": 24,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
  },
