@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:14:48.345680+00:00",
+ "generated": "2026-12-05T14:18:08.220106+00:00",
  "today": "2026-12-05",
  "coupons": [
   {
@@ -170,7 +170,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-05T14:14:48.345680+00:00",
+   "created": "2026-12-05T14:18:08.220106+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -442,7 +442,7 @@
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:14:48.345680+00:00",
+   "created": "2026-12-05T14:18:08.220106+00:00",
    "name": "Semi-safe"
   },
   {
@@ -702,7 +702,7 @@
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:14:48.345680+00:00",
+   "created": "2026-12-05T14:18:08.220106+00:00",
    "name": "Safe"
   },
   {
@@ -1006,7 +1006,7 @@
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
    "status": "pending",
-   "created": "2026-12-05T14:14:48.345680+00:00",
+   "created": "2026-12-05T14:18:08.220106+00:00",
    "name": "Hard"
   },
   {
@@ -23976,19 +23976,19 @@
   {
    "id": "bc-1288239376785408",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J12",
    "start": "2026-12-05T14:30:00.000Z",
    "home": "Bayer Leverkusen",
    "away": "Borussia M'gladbach",
    "lg": "ger.1",
    "why": "Bayer Leverkusen 5e vs Borussia M'gladbach 18e · forme 9/15 vs 5/15 · écart moyen en défaite 1.62 · 2 confrontations",
-   "n_markets": 105,
+   "n_markets": 106,
    "safe": {
     "label": "Borussia M'gladbach ne perd pas ou perd de 4 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Borussia M'gladbach ne perd pas ou perd de 4 buts ou -",
-    "odds": 1.05,
-    "p": 0.9247,
+    "odds": 1.03,
+    "p": 0.9244,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -24009,8 +24009,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.06,
-     "p": 0.9367,
+     "odds": 1.05,
+     "p": 0.9403,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -24025,8 +24025,8 @@
      "label": "Borussia M'gladbach ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Borussia M'gladbach ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.05,
-     "p": 0.9247,
+     "odds": 1.03,
+     "p": 0.9244,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24044,8 +24044,8 @@
      "label": "P. Schick ou V. Boniface buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "P. Schick / V. Boniface",
-     "odds": 1.05,
-     "p": 0.8818,
+     "odds": 1.07,
+     "p": 0.8654,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24062,21 +24062,18 @@
      ]
     },
     {
-     "label": "P. Schick ou I. Maza buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "P. Schick / I. Maza",
-     "odds": 1.11,
-     "p": 0.8707,
+     "label": "Bayer Leverkusen ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Bayer Leverkusen ou Nul",
+     "odds": 1.1,
+     "p": 0.8548,
      "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "P. Schick",
-       "I. Maza"
-      ],
-      "min": 1
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
      },
-     "kind": "player",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
@@ -24086,8 +24083,8 @@
      "label": "P. Schick ou A. Moreira buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "P. Schick / A. Moreira",
-     "odds": 1.11,
-     "p": 0.8606,
+     "odds": 1.13,
+     "p": 0.8517,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24107,8 +24104,8 @@
      "label": "P. Schick ou Christian Kofane buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "P. Schick / Christian Kofane",
-     "odds": 1.07,
-     "p": 0.8574,
+     "odds": 1.08,
+     "p": 0.8513,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24119,24 +24116,6 @@
       "min": 1
      },
      "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Bayer Leverkusen ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Bayer Leverkusen ou Nul",
-     "odds": 1.07,
-     "p": 0.8554,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
      "cats": [
       "semi",
       "hard"
@@ -24159,6 +24138,25 @@
      },
      "kind": "player",
      "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Borussia M'gladbach ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Borussia M'gladbach ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.13,
+     "p": 0.8421,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
       "semi",
       "hard"
      ]
@@ -24185,13 +24183,13 @@
   {
    "id": "bc-1288239386222592",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J12",
    "start": "2026-12-05T14:30:00.000Z",
    "home": "Union Berlin",
    "away": "Hamburger SV",
    "lg": "ger.1",
    "why": "Union Berlin 17e vs Hamburger SV 14e · forme 2/15 vs 4/15 · écart moyen en défaite 3.17",
-   "n_markets": 106,
+   "n_markets": 107,
    "safe": {
     "label": "Hamburger SV ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -24253,7 +24251,7 @@
      "label": "Hamburger SV ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Hamburger SV ne perd pas ou perd de 1 but exactement",
-     "odds": 1.15,
+     "odds": 1.16,
      "p": 0.8078,
      "cond": {
       "k": "diff",
@@ -24271,7 +24269,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
+     "odds": 1.21,
      "p": 0.7934,
      "cond": {
       "k": "total",
@@ -24287,7 +24285,7 @@
      "label": "Hamburger SV ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Hamburger SV",
-     "odds": 1.5,
+     "odds": 1.52,
      "p": 0.6629,
      "cond": {
       "k": "diff",
@@ -24325,7 +24323,7 @@
      "label": "Union Berlin ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Union Berlin ou Nul",
-     "odds": 1.39,
+     "odds": 1.38,
      "p": 0.6052,
      "cond": {
       "k": "diff",
@@ -24343,7 +24341,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.63,
+     "odds": 1.6,
      "p": 0.5931,
      "cond": {
       "k": "btts",
@@ -30566,19 +30564,19 @@
   {
    "id": "bc-1288182623657986",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J12",
    "start": "2026-12-05T17:30:00.000Z",
    "home": "Eintracht Francfort",
    "away": "Werder Brême",
    "lg": "ger.1",
    "why": "Werder Brême 6e vs Eintracht Francfort 7e · forme 10/15 vs 8/15 · écart moyen en défaite 3.0 · 2 confrontations",
-   "n_markets": 106,
+   "n_markets": 107,
    "safe": {
     "label": "Werder Brême ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Werder Brême ne perd pas ou perd de 2 buts ou -",
     "odds": 1.08,
-    "p": 0.9221,
+    "p": 0.9226,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -30600,7 +30598,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Werder Brême ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9648,
+     "p": 0.9651,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30619,7 +30617,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Werder Brême ne perd pas ou perd de 2 buts ou -",
      "odds": 1.08,
-     "p": 0.9221,
+     "p": 0.9226,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30637,8 +30635,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.1,
-     "p": 0.9086,
+     "odds": 1.11,
+     "p": 0.9038,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -30654,7 +30652,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Werder Brême ne perd pas ou perd de 1 but exactement",
      "odds": 1.27,
-     "p": 0.8164,
+     "p": 0.8169,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30733,8 +30731,8 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.38,
-     "p": 0.759,
+     "odds": 1.42,
+     "p": 0.7506,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -43812,10 +43810,10 @@
   "events_upcoming": 259,
   "analysed": 257,
   "with_stats": 222,
-  "stats_calls": 69,
+  "stats_calls": 55,
   "stats_errors": 55,
   "settled": 0,
-  "last_odds": "2026-12-05T14:14:35.075Z",
+  "last_odds": "2026-12-05T14:17:55.981Z",
   "skipped": []
  },
  "log": [
