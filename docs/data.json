@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:20:31.552273+00:00",
+ "generated": "2026-12-06T13:27:28.157425+00:00",
  "today": "2026-12-06",
  "coupons": [
   {
@@ -77,7 +77,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T12:20:31.552273+00:00",
+   "created": "2026-12-06T13:27:28.157425+00:00",
    "name": "Semi-safe"
   },
   {
@@ -151,7 +151,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T12:20:31.552273+00:00",
+   "created": "2026-12-06T13:27:28.157425+00:00",
    "name": "Safe"
   },
   {
@@ -228,7 +228,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T12:20:31.552273+00:00",
+   "created": "2026-12-06T13:27:28.157425+00:00",
    "name": "Hard"
   },
   {
@@ -405,7 +405,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-06T12:20:31.552273+00:00",
+   "created": "2026-12-06T13:27:28.157425+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -483,8 +483,8 @@
      },
      "kind": "other",
      "why": "Genoa 11e vs Torino 13e · forme 9/15 vs 1/15 · Torino : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 76 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Torino ne perd pas ou perd de 2 buts ou moins",
      "lg": "ita.1",
@@ -493,8 +493,7 @@
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1288133639430144",
@@ -526,7 +525,8 @@
       "id": "401882781",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "1-0 · 26'"
     },
     {
      "event_id": "bc-1294216119484416",
@@ -559,7 +559,8 @@
       "id": "401874733",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "2-1 · 26'"
     },
     {
      "event_id": "bc-1288072011472896",
@@ -1021,7 +1022,7 @@
    "based_on": "2026-12-06-safe",
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-06T04:34:32.457876+00:00",
    "name": "Semi-safe"
   },
@@ -1101,16 +1102,15 @@
      },
      "kind": "small_cap",
      "why": "Genoa 11e vs Torino 13e · forme 9/15 vs 1/15 · Torino : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 97 % · cote sous-estimée (Betclic 92 %) · historique compatible : Torino 15/15, Genoa 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "ita.1",
      "espn": {
       "lg": "ita.1",
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1288133639430144",
@@ -1141,7 +1141,8 @@
       "id": "401882781",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "1-0 · 26'"
     },
     {
      "event_id": "bc-1294216119484416",
@@ -1172,7 +1173,8 @@
       "id": "401874733",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "2-1 · 26'"
     },
     {
      "event_id": "bc-1288072011472896",
@@ -1723,8 +1725,8 @@
      },
      "kind": "other",
      "why": "Genoa 11e vs Torino 13e · forme 9/15 vs 1/15 · Torino : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 72 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Moins de 3.5 buts",
      "lg": "ita.1",
@@ -1733,8 +1735,7 @@
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1288133639430144",
@@ -1767,7 +1768,8 @@
       "id": "401882781",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "1-0 · 26'"
     },
     {
      "event_id": "bc-1294216119484416",
@@ -1799,7 +1801,8 @@
       "id": "401874733",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "2-1 · 26'"
     },
     {
      "event_id": "bc-1288072011472896",
@@ -8948,16 +8951,15 @@
      },
      "kind": "small_cap",
      "why": "Genoa 11e vs Torino 13e · forme 9/15 vs 1/15 · Torino : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 97 % · cote sous-estimée (Betclic 92 %) · historique compatible : Torino 15/15, Genoa 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "ita.1",
      "espn": {
       "lg": "ita.1",
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1288072011472896",
@@ -37378,20 +37380,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -37402,14 +37404,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -41383,29 +41385,29 @@
    "played": 6,
    "won": 3,
    "rate": 50,
-   "legs": 118,
-   "legs_won": 109,
+   "legs": 119,
+   "legs_won": 110,
    "legs_rate": 92,
    "roi": -32,
    "pending": 3
   },
   "semi": {
-   "played": 7,
+   "played": 8,
    "won": 1,
-   "rate": 14,
-   "legs": 121,
+   "rate": 12,
+   "legs": 122,
    "legs_won": 97,
    "legs_rate": 80,
-   "roi": -82,
-   "pending": 2
+   "roi": -84,
+   "pending": 1
   },
   "hard": {
    "played": 8,
    "won": 0,
    "rate": 0,
-   "legs": 124,
-   "legs_won": 81,
-   "legs_rate": 65,
+   "legs": 125,
+   "legs_won": 82,
+   "legs_rate": 66,
    "roi": -100,
    "pending": 1
   },
@@ -41413,8 +41415,8 @@
    "played": 1,
    "won": 1,
    "rate": 100,
-   "legs": 28,
-   "legs_won": 28,
+   "legs": 29,
+   "legs_won": 29,
    "legs_rate": 100,
    "roi": 106,
    "pending": 1
@@ -41428,12 +41430,12 @@
  },
  "diag": {
   "events_received": 441,
-  "events_upcoming": 196,
-  "analysed": 194,
-  "with_stats": 178,
-  "stats_calls": 81,
+  "events_upcoming": 189,
+  "analysed": 187,
+  "with_stats": 173,
+  "stats_calls": 88,
   "stats_errors": 72,
-  "settled": 0,
+  "settled": 4,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
  },

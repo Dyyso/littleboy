@@ -2127,16 +2127,15 @@
      },
      "kind": "small_cap",
      "why": "Genoa 11e vs Torino 13e · forme 9/15 vs 1/15 · Torino : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 97 % · cote sous-estimée (Betclic 92 %) · historique compatible : Torino 15/15, Genoa 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "ita.1",
      "espn": {
       "lg": "ita.1",
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1288072011472896",
@@ -13983,16 +13982,15 @@
      },
      "kind": "small_cap",
      "why": "Genoa 11e vs Torino 13e · forme 9/15 vs 1/15 · Torino : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 97 % · cote sous-estimée (Betclic 92 %) · historique compatible : Torino 15/15, Genoa 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "ita.1",
      "espn": {
       "lg": "ita.1",
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1288133639430144",
@@ -14023,7 +14021,8 @@
       "id": "401882781",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "1-0 · 26'"
     },
     {
      "event_id": "bc-1294216119484416",
@@ -14054,7 +14053,8 @@
       "id": "401874733",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "2-1 · 26'"
     },
     {
      "event_id": "bc-1288072011472896",
@@ -14572,8 +14572,8 @@
      },
      "kind": "other",
      "why": "Genoa 11e vs Torino 13e · forme 9/15 vs 1/15 · Torino : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 76 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Torino ne perd pas ou perd de 2 buts ou moins",
      "lg": "ita.1",
@@ -14582,8 +14582,7 @@
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1288133639430144",
@@ -14615,7 +14614,8 @@
       "id": "401882781",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "1-0 · 26'"
     },
     {
      "event_id": "bc-1294216119484416",
@@ -14648,7 +14648,8 @@
       "id": "401874733",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "2-1 · 26'"
     },
     {
      "event_id": "bc-1288072011472896",
@@ -15110,7 +15111,7 @@
    "based_on": "2026-12-06-safe",
    "id": "2026-12-06-semi",
    "date": "2026-12-06",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-06T04:34:32.457876+00:00"
   },
   "2026-12-06-hard": {
@@ -15219,8 +15220,8 @@
      },
      "kind": "other",
      "why": "Genoa 11e vs Torino 13e · forme 9/15 vs 1/15 · Torino : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 72 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Moins de 3.5 buts",
      "lg": "ita.1",
@@ -15229,8 +15230,7 @@
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1288133639430144",
@@ -15263,7 +15263,8 @@
       "id": "401882781",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "1-0 · 26'"
     },
     {
      "event_id": "bc-1294216119484416",
@@ -15295,7 +15296,8 @@
       "id": "401874733",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "2-1 · 26'"
     },
     {
      "event_id": "bc-1288072011472896",
@@ -15941,7 +15943,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-06T12:20:31.552273+00:00",
+   "created": "2026-12-06T13:27:28.157425+00:00",
    "single": true
   },
   "2026-12-07-safe": {
@@ -16015,7 +16017,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T12:20:31.552273+00:00"
+   "created": "2026-12-06T13:27:28.157425+00:00"
   },
   "2026-12-07-semi": {
    "cat": "semi",
@@ -16092,7 +16094,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T12:20:31.552273+00:00"
+   "created": "2026-12-06T13:27:28.157425+00:00"
   },
   "2026-12-07-hard": {
    "cat": "hard",
@@ -16168,7 +16170,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T12:20:31.552273+00:00"
+   "created": "2026-12-06T13:27:28.157425+00:00"
   }
  },
  "log": [
@@ -16233,7 +16235,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-06T12:20:31.552273+00:00",
+ "last_run": "2026-12-06T13:27:28.157425+00:00",
  "analysed": {
   "bc-1293290597023744": {
    "id": "bc-1293290597023744",
@@ -35246,20 +35248,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -35270,14 +35272,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
