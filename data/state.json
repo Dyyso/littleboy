@@ -13932,7 +13932,8 @@
      "why": "proba 86 %",
      "result": null,
      "score": "",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294016433905664",
@@ -13957,7 +13958,8 @@
      "why": "proba 86 %",
      "result": null,
      "score": "",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1288071345639424",
@@ -14520,7 +14522,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Daejeon Citizen ne perd pas ou perd de 1 but ou moins",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294016433905664",
@@ -14545,7 +14548,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Jeonbuk Hyundai Motors ne perd pas ou perd de 1 but ou moins",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1288071345639424",
@@ -15132,7 +15136,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294016433905664",
@@ -15157,7 +15162,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294017659695104",
@@ -15931,7 +15937,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-06T07:53:34.933146+00:00",
+   "created": "2026-12-06T08:44:22.436585+00:00",
    "single": true
   },
   "2026-12-07-safe": {
@@ -16005,7 +16011,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T07:53:34.933146+00:00"
+   "created": "2026-12-06T08:44:22.436585+00:00"
   },
   "2026-12-07-semi": {
    "cat": "semi",
@@ -16082,7 +16088,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T07:53:34.933146+00:00"
+   "created": "2026-12-06T08:44:22.436585+00:00"
   },
   "2026-12-07-hard": {
    "cat": "hard",
@@ -16158,7 +16164,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T07:53:34.933146+00:00"
+   "created": "2026-12-06T08:44:22.436585+00:00"
   }
  },
  "log": [
@@ -16202,28 +16208,28 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Daejeon Citizen – Ulsan Hyundai (Corée du Sud K-League) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Jeonbuk Hyundai Motors – Incheon United (Corée du Sud K-League) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Daejeon Citizen – Ulsan Hyundai (Corée du Sud K-League) · aucun match ESPN ce jour",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Jeonbuk Hyundai Motors – Incheon United (Corée du Sud K-League) · aucun match ESPN ce jour",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-06T07:53:34.933146+00:00",
+ "last_run": "2026-12-06T08:44:22.436585+00:00",
  "analysed": {
   "bc-1293290597023744": {
    "id": "bc-1293290597023744",

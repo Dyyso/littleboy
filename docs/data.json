@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:53:34.933146+00:00",
+ "generated": "2026-12-06T08:44:22.436585+00:00",
  "today": "2026-12-06",
  "coupons": [
   {
@@ -77,7 +77,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T07:53:34.933146+00:00",
+   "created": "2026-12-06T08:44:22.436585+00:00",
    "name": "Semi-safe"
   },
   {
@@ -151,7 +151,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T07:53:34.933146+00:00",
+   "created": "2026-12-06T08:44:22.436585+00:00",
    "name": "Safe"
   },
   {
@@ -228,7 +228,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T07:53:34.933146+00:00",
+   "created": "2026-12-06T08:44:22.436585+00:00",
    "name": "Hard"
   },
   {
@@ -405,7 +405,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-06T07:53:34.933146+00:00",
+   "created": "2026-12-06T08:44:22.436585+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -435,7 +435,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Daejeon Citizen ne perd pas ou perd de 1 but ou moins",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294016433905664",
@@ -460,7 +461,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Jeonbuk Hyundai Motors ne perd pas ou perd de 1 but ou moins",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1288071345639424",
@@ -1048,7 +1050,8 @@
      "why": "proba 86 %",
      "result": null,
      "score": "",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294016433905664",
@@ -1073,7 +1076,8 @@
      "why": "proba 86 %",
      "result": null,
      "score": "",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1288071345639424",
@@ -1637,7 +1641,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294016433905664",
@@ -1662,7 +1667,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294017659695104",
@@ -42368,9 +42374,9 @@
   "events_upcoming": 201,
   "analysed": 199,
   "with_stats": 182,
-  "stats_calls": 93,
-  "stats_errors": 72,
-  "settled": 1,
+  "stats_calls": 102,
+  "stats_errors": 78,
+  "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
  },
