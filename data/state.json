@@ -2166,7 +2166,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "2-2 · 53'"
+     "live": "2-2 · 90'+7'"
     },
     {
      "event_id": "bc-1288072655302656",
@@ -14085,7 +14085,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "2-2 · 53'"
+     "live": "2-2 · 90'+7'"
     },
     {
      "event_id": "bc-1288182723272704",
@@ -14117,7 +14117,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "0-1 · 40'"
+     "live": "0-1 · 66'"
     },
     {
      "event_id": "bc-1288133740101632",
@@ -14148,7 +14148,8 @@
       "id": "401882785",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-0 · 38'"
     },
     {
      "event_id": "bc-1294319202894135",
@@ -14179,7 +14180,8 @@
       "id": "401885383",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-0 · 22'"
     },
     {
      "event_id": "bc-1294320401420288",
@@ -14210,7 +14212,8 @@
       "id": "401885378",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-1 · 20'"
     },
     {
      "event_id": "bc-1287942580502536",
@@ -14682,7 +14685,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "2-2 · 53'"
+     "live": "2-2 · 90'+7'"
     },
     {
      "event_id": "bc-1288182723272704",
@@ -14715,7 +14718,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "0-1 · 40'"
+     "live": "0-1 · 66'"
     },
     {
      "event_id": "bc-1288133740101632",
@@ -14747,7 +14750,8 @@
       "id": "401882785",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-0 · 38'"
     },
     {
      "event_id": "bc-1294319202894135",
@@ -14780,7 +14784,8 @@
       "id": "401885383",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-0 · 22'"
     },
     {
      "event_id": "bc-1294320401420288",
@@ -14813,7 +14818,8 @@
       "id": "401885378",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-1 · 20'"
     },
     {
      "event_id": "bc-1287942580502536",
@@ -15329,7 +15335,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "2-2 · 53'"
+     "live": "2-2 · 90'+7'"
     },
     {
      "event_id": "bc-1288182723272704",
@@ -15363,7 +15369,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "0-1 · 40'"
+     "live": "0-1 · 66'"
     },
     {
      "event_id": "bc-1288133740101632",
@@ -15394,7 +15400,8 @@
       "id": "401882785",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-0 · 38'"
     },
     {
      "event_id": "bc-1294319202894135",
@@ -15462,7 +15469,8 @@
       "id": "401885378",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-1 · 20'"
     },
     {
      "event_id": "bc-1287942580502536",
@@ -15876,7 +15884,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "2-2 · 53'"
+     "live": "2-2 · 90'+7'"
     },
     {
      "event_id": "bc-1294388351225856",
@@ -16019,7 +16027,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T15:10:22.465140+00:00"
+   "created": "2026-12-06T15:54:45.495045+00:00"
   },
   "2026-12-07-semi": {
    "cat": "semi",
@@ -16096,7 +16104,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T15:10:22.465140+00:00"
+   "created": "2026-12-06T15:54:45.495045+00:00"
   },
   "2026-12-07-hard": {
    "cat": "hard",
@@ -16172,7 +16180,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T15:10:22.465140+00:00"
+   "created": "2026-12-06T15:54:45.495045+00:00"
   }
  },
  "log": [
@@ -16237,7 +16245,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-06T15:10:22.465140+00:00",
+ "last_run": "2026-12-06T15:54:45.495045+00:00",
  "analysed": {
   "bc-1293290597023744": {
    "id": "bc-1293290597023744",
@@ -35250,20 +35258,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -35274,14 +35282,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
