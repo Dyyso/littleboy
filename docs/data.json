@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:33:22.313094+00:00",
+ "generated": "2026-12-06T07:53:34.933146+00:00",
  "today": "2026-12-06",
  "coupons": [
   {
@@ -62,7 +62,13 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "fra.2"
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876675",
+      "swap": false,
+      "day": "20261207"
+     }
     }
    ],
    "odds": 1.29,
@@ -71,7 +77,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T06:33:22.313094+00:00",
+   "created": "2026-12-06T07:53:34.933146+00:00",
    "name": "Semi-safe"
   },
   {
@@ -131,7 +137,13 @@
      "why": "Reims 5e vs Rodez AF 14e · forme 7/15 vs 9/15 · écart moyen en défaite 1.75 · proba 88 % · historique compatible : Stade de Reims 13/13, Rodez Aveyron 12/15",
      "result": null,
      "score": "",
-     "lg": "fra.2"
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876675",
+      "swap": false,
+      "day": "20261207"
+     }
     }
    ],
    "odds": 1.13,
@@ -139,7 +151,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T06:33:22.313094+00:00",
+   "created": "2026-12-06T07:53:34.933146+00:00",
    "name": "Safe"
   },
   {
@@ -201,7 +213,13 @@
      "score": "",
      "evo": "modifié",
      "prev": "Reims ne perd pas ou perd de 1 but ou moins",
-     "lg": "fra.2"
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876675",
+      "swap": false,
+      "day": "20261207"
+     }
     }
    ],
    "odds": 2.36,
@@ -210,7 +228,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T06:33:22.313094+00:00",
+   "created": "2026-12-06T07:53:34.933146+00:00",
    "name": "Hard"
   },
   {
@@ -387,7 +405,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-06T06:33:22.313094+00:00",
+   "created": "2026-12-06T07:53:34.933146+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1667,8 +1685,8 @@
      },
      "kind": "big_win",
      "why": "Kashiwa Reysol 2e vs Avispa Fukuoka 20e · forme 12/15 vs 1/15 · Avispa Fukuoka : 3 défaites de suite · écart moyen en défaite 1.36 · 2 confrontations · proba 72 % · cote sous-estimée (Betclic 63 %) · historique compatible : Kashiwa Reysol 10/15, Avispa Fukuoka 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "ajouté",
      "lg": "jpn.1",
      "espn": {
@@ -2241,7 +2259,7 @@
    "based_on": "2026-12-06-semi",
    "id": "2026-12-06-hard",
    "date": "2026-12-06",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-06T04:34:32.457876+00:00",
    "name": "Hard"
   },
@@ -42319,14 +42337,14 @@
    "pending": 2
   },
   "hard": {
-   "played": 7,
+   "played": 8,
    "won": 0,
    "rate": 0,
-   "legs": 123,
+   "legs": 124,
    "legs_won": 81,
-   "legs_rate": 66,
+   "legs_rate": 65,
    "roi": -100,
-   "pending": 2
+   "pending": 1
   },
   "long": {
    "played": 1,
@@ -42347,12 +42365,12 @@
  },
  "diag": {
   "events_received": 441,
-  "events_upcoming": 203,
-  "analysed": 201,
-  "with_stats": 184,
-  "stats_calls": 80,
+  "events_upcoming": 201,
+  "analysed": 199,
+  "with_stats": 182,
+  "stats_calls": 93,
   "stats_errors": 72,
-  "settled": 0,
+  "settled": 1,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
  },
