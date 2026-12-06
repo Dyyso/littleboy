@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:19:18.713270+00:00",
+ "generated": "2026-12-06T20:13:14.459806+00:00",
  "today": "2026-12-06",
  "coupons": [
   {
@@ -77,7 +77,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T19:19:18.713270+00:00",
+   "created": "2026-12-06T20:13:14.459806+00:00",
    "name": "Semi-safe"
   },
   {
@@ -151,7 +151,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T19:19:18.713270+00:00",
+   "created": "2026-12-06T20:13:14.459806+00:00",
    "name": "Safe"
   },
   {
@@ -228,7 +228,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T19:19:18.713270+00:00",
+   "created": "2026-12-06T20:13:14.459806+00:00",
    "name": "Hard"
   },
   {
@@ -359,8 +359,8 @@
      },
      "kind": "big_win",
      "why": "Albacete Balompie 17e vs Ceuta 22e · forme 12/15 vs 0/15 · Ceuta : 8 défaites de suite · écart moyen en défaite 2.08 · proba 54 % · cote sous-estimée (Betclic 38 %) · historique compatible : Albacete 5/15, Ceuta 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "surprise": true,
      "lg": "esp.2",
      "espn": {
@@ -368,8 +368,7 @@
       "id": "401882292",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "0-0 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1288182619471872",
@@ -843,8 +842,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Valence 16e vs Getafe 17e · forme 7/15 vs 4/15 · écart moyen en défaite 2.08 · 2 confrontations · proba 87 % · historique compatible : Valencia 12/15, Getafe 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-3",
      "evo": "repris",
      "lg": "esp.1",
      "espn": {
@@ -852,8 +851,7 @@
       "id": "401882782",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "0-3 · 90'"
+     }
     },
     {
      "event_id": "bc-1294406558711808",
@@ -916,7 +914,8 @@
       "id": "401874995",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-0 · 27'"
     },
     {
      "event_id": "bc-1287942778683392",
@@ -948,7 +947,8 @@
       "id": "401876383",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-0 · 28'"
     },
     {
      "event_id": "bc-1288133681381376",
@@ -971,8 +971,8 @@
      },
      "kind": "small_cap",
      "why": "Atlético Madrid 3e vs Betis 4e · forme 9/15 vs 8/15 · Betis : 1 défaites de suite · écart moyen en défaite 2.5 · 2 confrontations · proba 82 % · historique compatible : Real Betis 13/15, Atlético Madrid 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Betis ne perd pas ou perd de 3 buts ou moins",
      "lg": "esp.1",
@@ -1443,16 +1443,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Valence 16e vs Getafe 17e · forme 7/15 vs 4/15 · écart moyen en défaite 2.08 · 2 confrontations · proba 87 % · historique compatible : Valencia 12/15, Getafe 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-3",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882782",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "0-3 · 90'"
+     }
     },
     {
      "event_id": "bc-1294406558711808",
@@ -1514,7 +1513,8 @@
       "id": "401874995",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-0 · 27'"
     },
     {
      "event_id": "bc-1287942778683392",
@@ -1545,7 +1545,8 @@
       "id": "401876383",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-0 · 28'"
     },
     {
      "event_id": "bc-1288133681381376",
@@ -1568,8 +1569,8 @@
      },
      "kind": "small_cap",
      "why": "Atlético Madrid 3e vs Betis 4e · forme 9/15 vs 8/15 · Betis : 1 défaites de suite · écart moyen en défaite 2.5 · 2 confrontations · proba 95 % · historique compatible : Real Betis 15/15, Atlético Madrid 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
@@ -2082,8 +2083,8 @@
      },
      "kind": "other",
      "why": "Valence 16e vs Getafe 17e · forme 7/15 vs 4/15 · écart moyen en défaite 2.08 · 2 confrontations · proba 72 % · cote sous-estimée (Betclic 65 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-3",
      "evo": "modifié",
      "prev": "Valence ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.1",
@@ -2092,8 +2093,7 @@
       "id": "401882782",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "0-3 · 90'"
+     }
     },
     {
      "event_id": "bc-1294406558711808",
@@ -2218,8 +2218,8 @@
      },
      "kind": "small_cap",
      "why": "Atlético Madrid 3e vs Betis 4e · forme 9/15 vs 8/15 · Betis : 1 défaites de suite · écart moyen en défaite 2.5 · 2 confrontations · proba 69 % · cote sous-estimée (Betclic 63 %) · historique compatible : Real Betis 13/15, Atlético Madrid 9/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Betis ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.1",
@@ -16208,195 +16208,6 @@
   }
  ],
  "matches": [
-  {
-   "id": "bc-1288067679805440",
-   "sport": "football",
-   "competition": "Italie Serie A • J14",
-   "start": "2026-12-05T14:00:00.000Z",
-   "home": "Monza",
-   "away": "Côme",
-   "lg": "ita.1",
-   "why": "Côme 5e vs Monza 14e · forme 12/15 vs 3/15 · Monza : 1 défaites de suite · écart moyen en défaite 1.93 · 2 confrontations",
-   "n_markets": 113,
-   "safe": {
-    "label": "Côme ou nul (VN)",
-    "market": "Double chance (t. rég)",
-    "sel": "Nul ou Côme",
-    "odds": 1.12,
-    "p": 0.8245,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": 0,
-     "max": null
-    },
-    "kind": "vn",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": false
-   },
-   "reason": "Sous le seuil du Safe (82 % < 86 %)",
-   "picks": [
-    {
-     "label": "Côme ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Côme ne perd pas ou perd de 1 but exactement",
-     "odds": 1.02,
-     "p": 0.8743,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.8569,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Côme ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Côme",
-     "odds": 1.12,
-     "p": 0.8245,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Douvikas ou N. Paz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Douvikas / N. Paz",
-     "odds": 1.15,
-     "p": 0.8052,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Douvikas",
-       "N. Paz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Baturina ou N. Paz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Baturina / N. Paz",
-     "odds": 1.2,
-     "p": 0.7716,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Baturina",
-       "N. Paz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Mattia Liberali ou N. Paz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Mattia Liberali / N. Paz",
-     "odds": 1.24,
-     "p": 0.7467,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Mattia Liberali",
-       "N. Paz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Douvikas ou Mattia Liberali buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Douvikas / Mattia Liberali",
-     "odds": 1.24,
-     "p": 0.7156,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Douvikas",
-       "Mattia Liberali"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Varela ou N. Paz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Varela / N. Paz",
-     "odds": 1.31,
-     "p": 0.7068,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Varela",
-       "N. Paz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
   {
    "id": "bc-1288182766264326",
    "sport": "football",
@@ -39036,8 +38847,8 @@
    "played": 7,
    "won": 3,
    "rate": 43,
-   "legs": 130,
-   "legs_won": 118,
+   "legs": 132,
+   "legs_won": 120,
    "legs_rate": 91,
    "roi": -42,
    "pending": 2
@@ -39046,9 +38857,9 @@
    "played": 8,
    "won": 1,
    "rate": 12,
-   "legs": 133,
-   "legs_won": 103,
-   "legs_rate": 77,
+   "legs": 135,
+   "legs_won": 105,
+   "legs_rate": 78,
    "roi": -84,
    "pending": 1
   },
@@ -39056,9 +38867,9 @@
    "played": 8,
    "won": 0,
    "rate": 0,
-   "legs": 136,
-   "legs_won": 88,
-   "legs_rate": 65,
+   "legs": 138,
+   "legs_won": 89,
+   "legs_rate": 64,
    "roi": -100,
    "pending": 1
   },
@@ -39073,20 +38884,20 @@
    "pending": 0
   },
   "shot": {
-   "played": 21,
+   "played": 22,
    "won": 7,
-   "rate": 33,
-   "pending": 2
+   "rate": 32,
+   "pending": 1
   }
  },
  "diag": {
   "events_received": 441,
-  "events_upcoming": 157,
-  "analysed": 155,
-  "with_stats": 146,
-  "stats_calls": 83,
+  "events_upcoming": 153,
+  "analysed": 151,
+  "with_stats": 142,
+  "stats_calls": 81,
   "stats_errors": 72,
-  "settled": 11,
+  "settled": 7,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
  },
