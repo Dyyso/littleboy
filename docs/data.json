@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:09:46.865168+00:00",
+ "generated": "2026-12-06T21:55:00.734895+00:00",
  "today": "2026-12-06",
  "coupons": [
   {
@@ -77,7 +77,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T21:09:46.865168+00:00",
+   "created": "2026-12-06T21:55:00.734895+00:00",
    "name": "Semi-safe"
   },
   {
@@ -151,7 +151,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T21:09:46.865168+00:00",
+   "created": "2026-12-06T21:55:00.734895+00:00",
    "name": "Safe"
   },
   {
@@ -228,7 +228,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T21:09:46.865168+00:00",
+   "created": "2026-12-06T21:55:00.734895+00:00",
    "name": "Hard"
   },
   {
@@ -260,8 +260,8 @@
      },
      "kind": "player",
      "why": "Milan AC 4e vs Parme 19e · forme 12/15 vs 4/15 · Parme : 3 défaites de suite · écart moyen en défaite 1.91 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 51 %) · Diego Moreira : 8 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 5) · Emanuele Valeri : 0 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 0) · contre cet adversaire : 2 en 2",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 2 tirs (1 cadrés) | 0 but(s), 0 passe(s), 0 tirs (0 cadrés)",
      "surprise": true,
      "lg": "ita.1",
      "espn": {
@@ -404,7 +404,7 @@
      }
     }
    ],
-   "status": "pending",
+   "status": "done",
    "created": "2026-12-06T13:27:28.157425+00:00",
    "single": true,
    "name": "Gros coup"
@@ -905,8 +905,8 @@
      },
      "kind": "small_cap",
      "why": "Milan AC 4e vs Parme 19e · forme 12/15 vs 4/15 · Parme : 3 défaites de suite · écart moyen en défaite 1.91 · 2 confrontations · proba 87 % · cote sous-estimée (Betclic 83 %) · historique compatible : Parma 14/15, AC Milan 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "repris",
      "lg": "ita.1",
      "espn": {
@@ -914,8 +914,7 @@
       "id": "401874995",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "0-0 · 67'"
+     }
     },
     {
      "event_id": "bc-1287942778683392",
@@ -938,8 +937,8 @@
      },
      "kind": "small_cap",
      "why": "Marseille 4e vs OGC Nice 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 88 % · historique compatible : Nice 14/15, Marseille 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "repris",
      "lg": "fra.1",
      "espn": {
@@ -947,8 +946,7 @@
       "id": "401876383",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "0-0 · 67'"
+     }
     },
     {
      "event_id": "bc-1288133681381376",
@@ -1015,7 +1013,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "0-0 · 40'"
+     "live": "1-0 · 65'"
     }
    ],
    "odds": 25.13,
@@ -1506,16 +1504,15 @@
      },
      "kind": "small_cap",
      "why": "Milan AC 4e vs Parme 19e · forme 12/15 vs 4/15 · Parme : 3 défaites de suite · écart moyen en défaite 1.91 · 2 confrontations · proba 87 % · cote sous-estimée (Betclic 83 %) · historique compatible : Parma 14/15, AC Milan 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "ita.1",
      "espn": {
       "lg": "ita.1",
       "id": "401874995",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "0-0 · 67'"
+     }
     },
     {
      "event_id": "bc-1287942778683392",
@@ -1538,16 +1535,15 @@
      },
      "kind": "small_cap",
      "why": "Marseille 4e vs OGC Nice 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 88 % · historique compatible : Nice 14/15, Marseille 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
       "id": "401876383",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "0-0 · 67'"
+     }
     },
     {
      "event_id": "bc-1288133681381376",
@@ -1610,7 +1606,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "0-0 · 40'"
+     "live": "1-0 · 65'"
     }
    ],
    "odds": 4.64,
@@ -2154,8 +2150,8 @@
      },
      "kind": "player",
      "why": "Milan AC 4e vs Parme 19e · forme 12/15 vs 4/15 · Parme : 3 défaites de suite · écart moyen en défaite 1.91 · 2 confrontations · proba 67 % · cote sous-estimée (Betclic 52 %) · Emanuele Valeri : 0 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 0) · contre cet adversaire : 2 en 2 · Adrien Rabiot : 10 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 7)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 0 tirs (0 cadrés) | 0 but(s), 0 passe(s), 3 tirs (1 cadrés)",
      "evo": "modifié",
      "prev": "Parme ne perd pas ou perd de 3 buts ou moins",
      "lg": "ita.1",
@@ -2187,8 +2183,8 @@
      },
      "kind": "player",
      "why": "Marseille 4e vs OGC Nice 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 62 % · cote sous-estimée (Betclic 53 %) · Amine Gouiri : 11 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 7)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 2 tirs (1 cadrés)",
      "evo": "modifié",
      "prev": "OGC Nice ne perd pas ou perd de 2 buts ou moins",
      "lg": "fra.1",
@@ -2264,7 +2260,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "0-0 · 40'"
+     "live": "1-0 · 65'"
     }
    ],
    "odds": 4102.68,
@@ -16212,743 +16208,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1288132439855104",
-   "sport": "football",
-   "competition": "Espagne LaLiga",
-   "start": "2026-12-05T15:15:00.000Z",
-   "home": "Rayo Vallecano",
-   "away": "Levante",
-   "lg": "esp.1",
-   "why": "Rayo Vallecano 14e vs Levante 18e · forme 6/15 vs 2/15 · Levante : 1 défaites de suite · écart moyen en défaite 2.0",
-   "n_markets": 107,
-   "safe": {
-    "label": "Levante ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Levante ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.11,
-    "p": 0.9083,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Levante ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Levante ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9822,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9467,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Levante ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Levante ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.11,
-     "p": 0.9083,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.07,
-     "p": 0.9045,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Rayo Vallecano ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Rayo Vallecano ne perd pas ou perd de 1 but exactement",
-     "odds": 1.05,
-     "p": 0.8506,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.8238,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.19,
-     "p": 0.7967,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Levante ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Levante ne perd pas ou perd de 1 but exactement",
-     "odds": 1.35,
-     "p": 0.7635,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-05",
-     "label": "Levante ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-05",
-     "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-05",
-     "label": "Plus de 1.5 buts"
-    }
-   ]
-  },
-  {
-   "id": "bc-1293406242369538",
-   "sport": "football",
-   "competition": "Espagne LaLiga 2 • J17",
-   "start": "2026-12-05T15:15:00.000Z",
-   "home": "Sabadell",
-   "away": "Eibar",
-   "lg": "esp.2",
-   "why": "Eibar 5e vs Sabadell 13e · forme 5/15 vs 3/15 · écart moyen en défaite 1.5",
-   "n_markets": 113,
-   "safe": {
-    "label": "Eibar ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Eibar ne perd pas ou perd de 1 but exactement",
-    "odds": 1.08,
-    "p": 0.8712,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Eibar ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Eibar ne perd pas ou perd de 1 but exactement",
-     "odds": 1.08,
-     "p": 0.8712,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.05,
-     "p": 0.859,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Eibar ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Eibar",
-     "odds": 1.39,
-     "p": 0.7195,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.59,
-     "p": 0.6504,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Bautista ou J. Martón ou N. Giocchini marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "J. Bautista / J. Martón / N. Giocchini",
-     "odds": 1.46,
-     "p": 0.6342,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "J. Bautista",
-       "J. Martón",
-       "N. Giocchini"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Bautista ou N. Giocchini ou N. Obolskiy marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "J. Bautista / N. Giocchini / N. Obolskiy",
-     "odds": 1.46,
-     "p": 0.6342,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "J. Bautista",
-       "N. Giocchini",
-       "N. Obolskiy"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Valles ou J. Bautista ou N. Giocchini marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "G. Valles / J. Bautista / N. Giocchini",
-     "odds": 1.47,
-     "p": 0.6299,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "G. Valles",
-       "J. Bautista",
-       "N. Giocchini"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.36,
-     "p": 0.6221,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-05",
-     "label": "Eibar ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-05",
-     "label": "Eibar ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-05",
-     "label": "Moins de 2.5 buts"
-    }
-   ]
-  },
-  {
-   "id": "bc-1288177776091136",
-   "sport": "football",
-   "competition": "Pays-Bas Eredivisie • J15",
-   "start": "2026-12-05T15:30:00.000Z",
-   "home": "Willem II",
-   "away": "Feyenoord",
-   "lg": "ned.1",
-   "why": "Feyenoord 6e vs Willem II 18e · forme 3/15 vs 2/15 · écart moyen en défaite 2.43 · 2 confrontations",
-   "n_markets": 91,
-   "safe": null,
-   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
-   "picks": [
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.07,
-     "p": 0.9318,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Feyenoord ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Feyenoord",
-     "odds": 1.04,
-     "p": 0.9133,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Steijn ou N. Ferri buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Steijn / N. Ferri",
-     "odds": 1.09,
-     "p": 0.8569,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Steijn",
-       "N. Ferri"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. H. Moussa ou N. Ferri buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. H. Moussa / N. Ferri",
-     "odds": 1.12,
-     "p": 0.8451,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. H. Moussa",
-       "N. Ferri"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Steijn ou A. H. Moussa buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Steijn / A. H. Moussa",
-     "odds": 1.1,
-     "p": 0.8427,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Steijn",
-       "A. H. Moussa"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.3,
-     "p": 0.8164,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "N. Ferri ou Shaqueel Van Persie buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Ferri / Shaqueel Van Persie",
-     "odds": 1.12,
-     "p": 0.7918,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Ferri",
-       "Shaqueel Van Persie"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Steijn ou Shaqueel Van Persie buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Steijn / Shaqueel Van Persie",
-     "odds": 1.1,
-     "p": 0.7865,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Steijn",
-       "Shaqueel Van Persie"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "shot",
-     "date": "2026-12-05",
-     "label": "Les deux équipes marquent"
-    }
-   ]
-  },
-  {
-   "id": "bc-1295001006923776",
-   "sport": "football",
-   "competition": "Liga Betclic • J13",
-   "start": "2026-12-05T15:30:00.000Z",
-   "home": "Nacional Madère",
-   "away": "Benfica",
-   "lg": "por.1",
-   "why": "Benfica 2e vs Nacional Madère 12e · forme 15/15 vs 9/15 · écart moyen en défaite 1.75 · 2 confrontations",
-   "n_markets": 117,
-   "safe": null,
-   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
-   "picks": [
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.09,
-     "p": 0.8899,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Benfica ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Benfica",
-     "odds": 1.04,
-     "p": 0.8708,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Prestianni ou V. Pavlidis buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Prestianni / V. Pavlidis",
-     "odds": 1.07,
-     "p": 0.8686,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Prestianni",
-       "V. Pavlidis"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "V. Pavlidis ou Rafa Silva buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "V. Pavlidis / Rafa Silva",
-     "odds": 1.09,
-     "p": 0.8495,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "V. Pavlidis",
-       "Rafa Silva"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "V. Pavlidis ou A. Schjelderup buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "V. Pavlidis / A. Schjelderup",
-     "odds": 1.1,
-     "p": 0.8318,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "V. Pavlidis",
-       "A. Schjelderup"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Duran ou V. Pavlidis buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Duran / V. Pavlidis",
-     "odds": 1.06,
-     "p": 0.8163,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Duran",
-       "V. Pavlidis"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Lukebakio ou V. Pavlidis buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Lukebakio / V. Pavlidis",
-     "odds": 1.11,
-     "p": 0.7927,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Lukebakio",
-       "V. Pavlidis"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Prestianni ou V. Pavlidis marque (au moins un)",
-     "market": "Double chance buteur (remplaçants inclus - t. rég)",
-     "sel": "G. Prestianni / V. Pavlidis",
-     "odds": 1.2,
-     "p": 0.7712,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "G. Prestianni",
-       "V. Pavlidis"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1293423058391040",
    "sport": "football",
    "competition": "Turquie Super Lig • J14",
@@ -29979,20 +29238,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -30003,14 +29262,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -33984,8 +33243,8 @@
    "played": 7,
    "won": 3,
    "rate": 43,
-   "legs": 132,
-   "legs_won": 120,
+   "legs": 134,
+   "legs_won": 122,
    "legs_rate": 91,
    "roi": -42,
    "pending": 2
@@ -33994,8 +33253,8 @@
    "played": 8,
    "won": 1,
    "rate": 12,
-   "legs": 135,
-   "legs_won": 105,
+   "legs": 137,
+   "legs_won": 107,
    "legs_rate": 78,
    "roi": -84,
    "pending": 1
@@ -34004,7 +33263,7 @@
    "played": 8,
    "won": 0,
    "rate": 0,
-   "legs": 138,
+   "legs": 140,
    "legs_won": 89,
    "legs_rate": 64,
    "roi": -100,
@@ -34021,10 +33280,10 @@
    "pending": 0
   },
   "shot": {
-   "played": 22,
+   "played": 23,
    "won": 7,
-   "rate": 32,
-   "pending": 1
+   "rate": 30,
+   "pending": 0
   }
  },
  "diag": {
@@ -34032,9 +33291,9 @@
   "events_upcoming": 152,
   "analysed": 150,
   "with_stats": 141,
-  "stats_calls": 80,
+  "stats_calls": 87,
   "stats_errors": 72,
-  "settled": 0,
+  "settled": 7,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
  },
