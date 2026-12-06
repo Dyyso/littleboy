@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:39:18.964240+00:00",
+ "generated": "2026-12-06T10:34:54.935503+00:00",
  "today": "2026-12-06",
  "coupons": [
   {
@@ -77,7 +77,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T09:39:18.964240+00:00",
+   "created": "2026-12-06T10:34:54.935503+00:00",
    "name": "Semi-safe"
   },
   {
@@ -151,7 +151,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T09:39:18.964240+00:00",
+   "created": "2026-12-06T10:34:54.935503+00:00",
    "name": "Safe"
   },
   {
@@ -228,7 +228,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T09:39:18.964240+00:00",
+   "created": "2026-12-06T10:34:54.935503+00:00",
    "name": "Hard"
   },
   {
@@ -405,7 +405,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-06T09:39:18.964240+00:00",
+   "created": "2026-12-06T10:34:54.935503+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -16204,198 +16204,6 @@
   }
  ],
  "matches": [
-  {
-   "id": "bc-1293056405966848",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-05T04:00:00.000Z",
-   "home": "JEF United Chiba",
-   "away": "Kashima Antlers",
-   "lg": "jpn.1",
-   "why": "Kashima Antlers 8e vs JEF United Chiba 16e · forme 5/15 vs 9/15 · JEF United Chiba : 2 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations",
-   "n_markets": 26,
-   "safe": {
-    "label": "JEF United Chiba ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "JEF United Chiba ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.11,
-    "p": 0.9234,
-    "cond": {
-     "k": "diff",
-     "side": "home",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "JEF United Chiba ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "JEF United Chiba ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9778,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.949,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "JEF United Chiba ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "JEF United Chiba ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.11,
-     "p": 0.9234,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.05,
-     "p": 0.8871,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Kashima Antlers ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Kashima Antlers ne perd pas ou perd de 1 but exactement",
-     "odds": 1.02,
-     "p": 0.8806,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.831,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.15,
-     "p": 0.7738,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Cavric ou L. Ceará buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Cavric / L. Ceará",
-     "odds": 1.23,
-     "p": 0.7528,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Cavric",
-       "L. Ceará"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-05",
-     "label": "JEF United Chiba ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-05",
-     "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-05",
-     "label": "Les deux équipes marquent"
-    }
-   ]
-  },
   {
    "id": "bc-1293139890425856",
    "sport": "football",
@@ -42371,10 +42179,10 @@
  },
  "diag": {
   "events_received": 441,
-  "events_upcoming": 201,
-  "analysed": 199,
-  "with_stats": 182,
-  "stats_calls": 172,
+  "events_upcoming": 200,
+  "analysed": 198,
+  "with_stats": 181,
+  "stats_calls": 81,
   "stats_errors": 72,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
