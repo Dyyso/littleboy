@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:22:52.626274+00:00",
+ "generated": "2026-12-06T15:10:22.465140+00:00",
  "today": "2026-12-06",
  "coupons": [
   {
@@ -77,7 +77,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T14:22:52.626274+00:00",
+   "created": "2026-12-06T15:10:22.465140+00:00",
    "name": "Semi-safe"
   },
   {
@@ -151,7 +151,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T14:22:52.626274+00:00",
+   "created": "2026-12-06T15:10:22.465140+00:00",
    "name": "Safe"
   },
   {
@@ -228,7 +228,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T14:22:52.626274+00:00",
+   "created": "2026-12-06T15:10:22.465140+00:00",
    "name": "Hard"
   },
   {
@@ -337,7 +337,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "0-1 · 22'"
+     "live": "2-2 · 53'"
     },
     {
      "event_id": "bc-1294388351225856",
@@ -517,8 +517,8 @@
      },
      "kind": "small_cap",
      "why": "Osasuna 14e vs Elche 19e · forme 5/15 vs 4/15 · Elche : 1 défaites de suite · écart moyen en défaite 1.71 · proba 86 % · cote sous-estimée (Betclic 76 %) · historique compatible : Elche 12/14, Osasuna 14/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-0",
      "evo": "repris",
      "lg": "esp.1",
      "espn": {
@@ -526,8 +526,7 @@
       "id": "401882781",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "2-0 · 65'"
+     }
     },
     {
      "event_id": "bc-1294216119484416",
@@ -550,8 +549,8 @@
      },
      "kind": "small_cap",
      "why": "FC Midtjylland 1e vs Silkeborg IF 10e · forme 11/15 vs 4/15 · Silkeborg IF : 2 défaites de suite · écart moyen en défaite 2.25 · 3 confrontations · proba 79 % · cote sous-estimée (Betclic 69 %) · historique compatible : Silkeborg IF 12/15, FC Midtjylland 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Silkeborg IF ne perd pas ou perd de 3 buts ou moins",
      "lg": "den.1",
@@ -560,8 +559,7 @@
       "id": "401874733",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "3-1 · 63'"
+     }
     },
     {
      "event_id": "bc-1288072011472896",
@@ -595,7 +593,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "0-1 · 22'"
+     "live": "2-2 · 53'"
     },
     {
      "event_id": "bc-1288182723272704",
@@ -627,7 +625,8 @@
       "id": "401884711",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-1 · 40'"
     },
     {
      "event_id": "bc-1288133740101632",
@@ -1135,16 +1134,15 @@
      },
      "kind": "small_cap",
      "why": "Osasuna 14e vs Elche 19e · forme 5/15 vs 4/15 · Elche : 1 défaites de suite · écart moyen en défaite 1.71 · proba 86 % · cote sous-estimée (Betclic 76 %) · historique compatible : Elche 12/14, Osasuna 14/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-0",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882781",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "2-0 · 65'"
+     }
     },
     {
      "event_id": "bc-1294216119484416",
@@ -1167,16 +1165,15 @@
      },
      "kind": "small_cap",
      "why": "FC Midtjylland 1e vs Silkeborg IF 10e · forme 11/15 vs 4/15 · Silkeborg IF : 2 défaites de suite · écart moyen en défaite 2.25 · 3 confrontations · proba 91 % · cote sous-estimée (Betclic 84 %) · historique compatible : Silkeborg IF 14/15, FC Midtjylland 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "lg": "den.1",
      "espn": {
       "lg": "den.1",
       "id": "401874733",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "3-1 · 63'"
+     }
     },
     {
      "event_id": "bc-1288072011472896",
@@ -1208,7 +1205,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "0-1 · 22'"
+     "live": "2-2 · 53'"
     },
     {
      "event_id": "bc-1288182723272704",
@@ -1239,7 +1236,8 @@
       "id": "401884711",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-1 · 40'"
     },
     {
      "event_id": "bc-1288133740101632",
@@ -1618,7 +1616,7 @@
    "p": 0.1517,
    "id": "2026-12-06-safe",
    "date": "2026-12-06",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-06T04:34:32.457876+00:00",
    "name": "Safe"
   },
@@ -1761,8 +1759,8 @@
      },
      "kind": "small_bet",
      "why": "Osasuna 14e vs Elche 19e · forme 5/15 vs 4/15 · Elche : 1 défaites de suite · écart moyen en défaite 1.71 · proba 61 % · cote sous-estimée (Betclic 53 %) · historique compatible : Elche 7/14, Osasuna 11/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-0",
      "evo": "modifié",
      "prev": "Elche ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.1",
@@ -1771,8 +1769,7 @@
       "id": "401882781",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "2-0 · 65'"
+     }
     },
     {
      "event_id": "bc-1294216119484416",
@@ -1795,8 +1792,8 @@
      },
      "kind": "small_cap",
      "why": "FC Midtjylland 1e vs Silkeborg IF 10e · forme 11/15 vs 4/15 · Silkeborg IF : 2 défaites de suite · écart moyen en défaite 2.25 · 3 confrontations · proba 79 % · cote sous-estimée (Betclic 69 %) · historique compatible : Silkeborg IF 12/15, FC Midtjylland 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "repris",
      "lg": "den.1",
      "espn": {
@@ -1804,8 +1801,7 @@
       "id": "401874733",
       "swap": false,
       "day": "20261206"
-     },
-     "live": "3-1 · 63'"
+     }
     },
     {
      "event_id": "bc-1288072011472896",
@@ -1838,7 +1834,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "0-1 · 22'"
+     "live": "2-2 · 53'"
     },
     {
      "event_id": "bc-1288182723272704",
@@ -1871,7 +1867,8 @@
       "id": "401884711",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "0-1 · 40'"
     },
     {
      "event_id": "bc-1288133740101632",
@@ -8994,7 +8991,7 @@
       "swap": false,
       "day": "20261206"
      },
-     "live": "0-1 · 22'"
+     "live": "2-2 · 53'"
     },
     {
      "event_id": "bc-1288072655302656",
@@ -41216,22 +41213,22 @@
  ],
  "stats": {
   "safe": {
-   "played": 6,
+   "played": 7,
    "won": 3,
-   "rate": 50,
-   "legs": 119,
-   "legs_won": 110,
+   "rate": 43,
+   "legs": 121,
+   "legs_won": 111,
    "legs_rate": 92,
-   "roi": -32,
-   "pending": 3
+   "roi": -42,
+   "pending": 2
   },
   "semi": {
    "played": 8,
    "won": 1,
    "rate": 12,
-   "legs": 122,
-   "legs_won": 97,
-   "legs_rate": 80,
+   "legs": 124,
+   "legs_won": 98,
+   "legs_rate": 79,
    "roi": -84,
    "pending": 1
   },
@@ -41239,9 +41236,9 @@
    "played": 8,
    "won": 0,
    "rate": 0,
-   "legs": 125,
-   "legs_won": 82,
-   "legs_rate": 66,
+   "legs": 127,
+   "legs_won": 83,
+   "legs_rate": 65,
    "roi": -100,
    "pending": 1
   },
@@ -41264,12 +41261,12 @@
  },
  "diag": {
   "events_received": 441,
-  "events_upcoming": 182,
-  "analysed": 180,
-  "with_stats": 166,
-  "stats_calls": 277,
+  "events_upcoming": 179,
+  "analysed": 177,
+  "with_stats": 164,
+  "stats_calls": 81,
   "stats_errors": 72,
-  "settled": 0,
+  "settled": 6,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
  },
