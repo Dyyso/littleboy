@@ -2135,7 +2135,8 @@
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1288072011472896",
@@ -13990,7 +13991,8 @@
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1288133639430144",
@@ -14580,7 +14582,8 @@
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1288133639430144",
@@ -15226,7 +15229,8 @@
       "id": "401875017",
       "swap": false,
       "day": "20261206"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1288133639430144",
@@ -15937,7 +15941,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-06T11:29:06.637228+00:00",
+   "created": "2026-12-06T12:20:31.552273+00:00",
    "single": true
   },
   "2026-12-07-safe": {
@@ -16011,7 +16015,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T11:29:06.637228+00:00"
+   "created": "2026-12-06T12:20:31.552273+00:00"
   },
   "2026-12-07-semi": {
    "cat": "semi",
@@ -16088,7 +16092,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T11:29:06.637228+00:00"
+   "created": "2026-12-06T12:20:31.552273+00:00"
   },
   "2026-12-07-hard": {
    "cat": "hard",
@@ -16164,7 +16168,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-06T11:29:06.637228+00:00"
+   "created": "2026-12-06T12:20:31.552273+00:00"
   }
  },
  "log": [
@@ -16229,7 +16233,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-06T11:29:06.637228+00:00",
+ "last_run": "2026-12-06T12:20:31.552273+00:00",
  "analysed": {
   "bc-1293290597023744": {
    "id": "bc-1293290597023744",
@@ -33319,366 +33323,6 @@
      },
      "kind": "player",
      "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1293923261644800": {
-   "id": "bc-1293923261644800",
-   "sport": "football",
-   "competition": "Japon J-League • J18",
-   "start": "2026-12-05T06:00:00.000Z",
-   "home": "Cerezo Osaka",
-   "away": "Mito Hollyhock",
-   "lg": "jpn.1",
-   "why": "Cerezo Osaka 15e vs Mito Hollyhock 13e · forme 4/15 vs 9/15 · écart moyen en défaite 1.83",
-   "n_markets": 88,
-   "safe": {
-    "label": "Mito Hollyhock ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Mito Hollyhock ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.07,
-    "p": 0.922,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Mito Hollyhock ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Mito Hollyhock ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.07,
-     "p": 0.922,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Mito Hollyhock ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Mito Hollyhock ne perd pas ou perd de 1 but exactement",
-     "odds": 1.26,
-     "p": 0.8092,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.7798,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Fernandes ou P. Sabbag buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Fernandes / P. Sabbag",
-     "odds": 1.32,
-     "p": 0.7444,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "L. Fernandes",
-       "P. Sabbag"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Fernandes ou S. Sakuragawa buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Fernandes / S. Sakuragawa",
-     "odds": 1.34,
-     "p": 0.7333,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "L. Fernandes",
-       "S. Sakuragawa"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "P. Sabbag ou S. Sakuragawa buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "P. Sabbag / S. Sakuragawa",
-     "odds": 1.3,
-     "p": 0.7206,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "P. Sabbag",
-       "S. Sakuragawa"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "T. de Andrade ou P. Sabbag buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. de Andrade / P. Sabbag",
-     "odds": 1.34,
-     "p": 0.691,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. de Andrade",
-       "P. Sabbag"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Cerezo Osaka ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Cerezo Osaka ou Nul",
-     "odds": 1.22,
-     "p": 0.66,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1293923360198656": {
-   "id": "bc-1293923360198656",
-   "sport": "football",
-   "competition": "Japon J-League • J18",
-   "start": "2026-12-05T06:00:00.000Z",
-   "home": "V-Varen Nagasaki",
-   "away": "Shimizu S-Pulse",
-   "lg": "jpn.1",
-   "why": "V-Varen Nagasaki 19e vs Shimizu S-Pulse 14e · forme 2/15 vs 4/15 · écart moyen en défaite 2.09 · 2 confrontations",
-   "n_markets": 99,
-   "safe": {
-    "label": "Shimizu S-Pulse ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Shimizu S-Pulse ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9133,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Shimizu S-Pulse ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Shimizu S-Pulse ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9133,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.04,
-     "p": 0.8823,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Shimizu S-Pulse ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Shimizu S-Pulse ne perd pas ou perd de 1 but exactement",
-     "odds": 1.11,
-     "p": 0.7852,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.32,
-     "p": 0.6664,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Shimizu S-Pulse ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Shimizu S-Pulse",
-     "odds": 1.39,
-     "p": 0.6458,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "V-Varen Nagasaki ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "V-Varen Nagasaki ou Nul",
-     "odds": 1.42,
-     "p": 0.6333,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Kou ou Jonathan buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Kou / Jonathan",
-     "odds": 1.52,
-     "p": 0.6092,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Kou",
-       "Jonathan"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.63,
-     "p": 0.6073,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
