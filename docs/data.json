@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:15:05.235889+00:00",
+ "generated": "2026-12-07T01:44:47.096402+00:00",
  "today": "2026-12-07",
  "coupons": [
   {
@@ -46,7 +46,7 @@
     "2026-12-20"
    ],
    "status": "pending",
-   "created": "2026-12-07T00:15:05.235889+00:00",
+   "created": "2026-12-07T01:44:47.096402+00:00",
    "name": "Long safe"
   },
   {
@@ -124,7 +124,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-07T00:15:05.235889+00:00",
+   "created": "2026-12-07T01:44:47.096402+00:00",
    "name": "Semi-safe"
   },
   {
@@ -198,7 +198,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-07T00:15:05.235889+00:00",
+   "created": "2026-12-07T01:44:47.096402+00:00",
    "name": "Safe"
   },
   {
@@ -275,7 +275,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-07T00:15:05.235889+00:00",
+   "created": "2026-12-07T01:44:47.096402+00:00",
    "name": "Hard"
   },
   {
@@ -16252,207 +16252,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1288187783696384",
-   "sport": "football",
-   "competition": "Pays-Bas Eredivisie • J15",
-   "start": "2026-12-05T19:00:00.000Z",
-   "home": "AZ",
-   "away": "PSV Eindhoven",
-   "lg": "ned.1",
-   "why": "PSV Eindhoven 1e vs AZ 4e · forme 13/15 vs 7/15 · écart moyen en défaite 1.67 · 2 confrontations",
-   "n_markets": 91,
-   "safe": {
-    "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "PSV Eindhoven ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.03,
-    "p": 0.9146,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "PSV Eindhoven ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9146,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.08,
-     "p": 0.9141,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "PSV Eindhoven ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "PSV Eindhoven ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.8426,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.34,
-     "p": 0.7697,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.35,
-     "p": 0.7449,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Meerdink ou S. Mijnans buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Meerdink / S. Mijnans",
-     "odds": 1.28,
-     "p": 0.7234,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Meerdink",
-       "S. Mijnans"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Meerdink ou M. Bro Hansen buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Meerdink / M. Bro Hansen",
-     "odds": 1.29,
-     "p": 0.7178,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Meerdink",
-       "M. Bro Hansen"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Meerdink ou G. Til buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Meerdink / G. Til",
-     "odds": 1.3,
-     "p": 0.7123,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Meerdink",
-       "G. Til"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "long",
-     "date": "2026-12-04",
-     "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-05",
-     "label": "PSV Eindhoven ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-05",
-     "label": "Plus de 2.5 buts"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-05",
-     "label": "Plus de 2.5 buts"
-    }
-   ]
-  },
-  {
    "id": "bc-1288070699704320",
    "sport": "football",
    "competition": "Italie Serie A",
@@ -26927,20 +26726,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -26951,14 +26750,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -30962,7 +30761,7 @@
   "events_upcoming": 152,
   "analysed": 150,
   "with_stats": 141,
-  "stats_calls": 88,
+  "stats_calls": 92,
   "stats_errors": 72,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
