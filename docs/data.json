@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:10:00.700172+00:00",
+ "generated": "2026-12-07T18:10:06.849291+00:00",
  "today": "2026-12-07",
  "coupons": [
   {
@@ -34,7 +34,8 @@
       "id": "401875011",
       "swap": false,
       "day": "20261207"
-     }
+     },
+     "live": "0-1 · 39'"
     }
    ],
    "odds": 1.04,
@@ -83,7 +84,8 @@
       "id": "401875011",
       "swap": false,
       "day": "20261207"
-     }
+     },
+     "live": "0-1 · 39'"
     },
     {
      "event_id": "bc-1288754035699712",
@@ -159,7 +161,8 @@
       "id": "401875011",
       "swap": false,
       "day": "20261207"
-     }
+     },
+     "live": "0-1 · 39'"
     },
     {
      "event_id": "bc-1288754035699712",
@@ -235,7 +238,8 @@
       "id": "401875011",
       "swap": false,
       "day": "20261207"
-     }
+     },
+     "live": "0-1 · 39'"
     },
     {
      "event_id": "bc-1288754035699712",
@@ -11490,8 +11494,8 @@
      },
      "kind": "other",
      "why": "proba 79 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Örgryte ne perd pas ou perd de 2 buts ou moins",
      "lg": "swe.1",
@@ -11813,8 +11817,8 @@
      },
      "kind": "small_cap",
      "why": "proba 93 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "swe.1",
      "warned": true
     },
@@ -12130,8 +12134,8 @@
      },
      "kind": "other",
      "why": "proba 79 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "repris",
      "lg": "swe.1",
      "warned": true
@@ -16251,280 +16255,6 @@
   }
  ],
  "matches": [
-  {
-   "id": "bc-1288187853963376",
-   "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
-   "start": "2026-12-06T11:15:00.000Z",
-   "home": "Heerenveen",
-   "away": "Cambuur Leeuwarden",
-   "lg": "ned.1",
-   "why": "Heerenveen 4e vs Cambuur Leeuwarden 8e · forme 15/15 vs 10/15 · écart moyen en défaite 3.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Heerenveen",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Heerenveen",
-     "odds": 1.51,
-     "p": 0.524,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1288071345639424",
-   "sport": "football",
-   "competition": "Italie Serie A",
-   "start": "2026-12-06T11:30:00.000Z",
-   "home": "Genoa",
-   "away": "Torino",
-   "lg": "ita.1",
-   "why": "Genoa 11e vs Torino 13e · forme 9/15 vs 1/15 · Torino : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 83,
-   "safe": {
-    "label": "Torino ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Torino ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.03,
-    "p": 0.9741,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Torino ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Torino ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9741,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.02,
-     "p": 0.9593,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.05,
-     "p": 0.9057,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.07,
-     "p": 0.894,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Genoa ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Genoa ne perd pas ou perd de 1 but exactement",
-     "odds": 1.05,
-     "p": 0.851,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Torino ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Torino ne perd pas ou perd de 1 but exactement",
-     "odds": 1.16,
-     "p": 0.7749,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.22,
-     "p": 0.7623,
-     "cond": {
-      "k": "total",
-      "under": 3.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.34,
-     "p": 0.718,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "long",
-     "date": "2026-12-04",
-     "label": "Torino ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-06",
-     "label": "Torino ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-06",
-     "label": "Moins de 3.5 buts"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-06",
-     "label": "Plus de 1.5 buts"
-    }
-   ]
-  },
-  {
-   "id": "bc-1293453429346306",
-   "sport": "football",
-   "competition": "Angl. Championship",
-   "start": "2026-12-06T12:00:00.000Z",
-   "home": "Burnley",
-   "away": "Preston North End",
-   "lg": "eng.2",
-   "why": "Burnley 22e vs Preston North End 23e · forme 5/15 vs 8/15 · écart moyen en défaite 1.67 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Burnley",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Burnley",
-     "odds": 1.64,
-     "p": 0.3999,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 4.0,
-     "p": 0.3216,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    }
-   ],
-   "in": []
-  },
   {
    "id": "bc-1278863336280064",
    "sport": "football",
@@ -27899,10 +27629,10 @@
  },
  "diag": {
   "events_received": 441,
-  "events_upcoming": 146,
-  "analysed": 144,
-  "with_stats": 135,
-  "stats_calls": 77,
+  "events_upcoming": 143,
+  "analysed": 141,
+  "with_stats": 132,
+  "stats_calls": 86,
   "stats_errors": 72,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
