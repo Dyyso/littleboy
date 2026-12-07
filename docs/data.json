@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:37:20.719314+00:00",
+ "generated": "2026-12-07T12:37:02.617402+00:00",
  "today": "2026-12-07",
  "coupons": [
   {
@@ -46,7 +46,7 @@
     "2026-12-20"
    ],
    "status": "pending",
-   "created": "2026-12-07T11:37:20.719314+00:00",
+   "created": "2026-12-07T12:37:02.617402+00:00",
    "name": "Long safe"
   },
   {
@@ -124,7 +124,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-07T11:37:20.719314+00:00",
+   "created": "2026-12-07T12:37:02.617402+00:00",
    "name": "Semi-safe"
   },
   {
@@ -198,7 +198,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-07T11:37:20.719314+00:00",
+   "created": "2026-12-07T12:37:02.617402+00:00",
    "name": "Safe"
   },
   {
@@ -275,7 +275,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-07T11:37:20.719314+00:00",
+   "created": "2026-12-07T12:37:02.617402+00:00",
    "name": "Hard"
   },
   {
@@ -16252,58 +16252,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1293981133606912",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-06T06:00:00.000Z",
-   "home": "Gamba Osaka",
-   "away": "Yokohama Marinos",
-   "lg": "jpn.1",
-   "why": "Yokohama Marinos 7e vs Gamba Osaka 19e · forme 9/15 vs 5/15 · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.58,
-     "p": 0.42,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Yokohama Marinos",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Yokohama Marinos",
-     "odds": 2.8,
-     "p": 0.3979,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1294017519181824",
    "sport": "football",
    "competition": "Japon J-League",
@@ -28062,7 +28010,7 @@
   "events_upcoming": 152,
   "analysed": 150,
   "with_stats": 141,
-  "stats_calls": 139,
+  "stats_calls": 78,
   "stats_errors": 72,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",

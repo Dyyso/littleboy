@@ -16011,7 +16011,7 @@
    "id": "2026-12-07-safe",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-07T11:37:20.719314+00:00"
+   "created": "2026-12-07T12:37:02.617402+00:00"
   },
   "2026-12-07-semi": {
    "cat": "semi",
@@ -16088,7 +16088,7 @@
    "id": "2026-12-07-semi",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-07T11:37:20.719314+00:00"
+   "created": "2026-12-07T12:37:02.617402+00:00"
   },
   "2026-12-07-hard": {
    "cat": "hard",
@@ -16164,7 +16164,7 @@
    "id": "2026-12-07-hard",
    "date": "2026-12-07",
    "status": "pending",
-   "created": "2026-12-07T11:37:20.719314+00:00"
+   "created": "2026-12-07T12:37:02.617402+00:00"
   },
   "week-2026-12-11": {
    "cat": "long",
@@ -16210,7 +16210,7 @@
     "2026-12-20"
    ],
    "status": "pending",
-   "created": "2026-12-07T11:37:20.719314+00:00"
+   "created": "2026-12-07T12:37:02.617402+00:00"
   }
  },
  "log": [
@@ -16275,7 +16275,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261203 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-07T11:37:20.719314+00:00",
+ "last_run": "2026-12-07T12:37:02.617402+00:00",
  "analysed": {
   "bc-1293464694185984": {
    "id": "bc-1293464694185984",
@@ -21604,57 +21604,6 @@
       "max": null
      },
      "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1293981133606912": {
-   "id": "bc-1293981133606912",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-06T06:00:00.000Z",
-   "home": "Gamba Osaka",
-   "away": "Yokohama Marinos",
-   "lg": "jpn.1",
-   "why": "Yokohama Marinos 7e vs Gamba Osaka 19e · forme 9/15 vs 5/15 · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.58,
-     "p": 0.42,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Yokohama Marinos",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Yokohama Marinos",
-     "odds": 2.8,
-     "p": 0.3979,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
