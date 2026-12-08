@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T05:00:00.013188+00:00",
+ "generated": "2026-12-08T05:58:42.348426+00:00",
  "today": "2026-12-08",
  "coupons": [
   {
@@ -83,7 +83,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-08T05:00:00.013188+00:00",
+   "created": "2026-12-08T05:58:42.348426+00:00",
    "name": "Hard"
   },
   {
@@ -19011,20 +19011,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -19035,14 +19035,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -23031,7 +23031,7 @@
   "events_upcoming": 135,
   "analysed": 133,
   "with_stats": 125,
-  "stats_calls": 124,
+  "stats_calls": 72,
   "stats_errors": 72,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
