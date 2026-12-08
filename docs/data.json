@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:26:25.054056+00:00",
+ "generated": "2026-12-08T20:24:58.968767+00:00",
  "today": "2026-12-08",
  "coupons": [
   {
@@ -89,7 +89,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-08T19:26:25.054056+00:00",
+   "created": "2026-12-08T20:24:58.968767+00:00",
    "name": "Hard"
   },
   {
@@ -16295,92 +16295,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1292359888297984",
-   "sport": "football",
-   "competition": "Arabie Saoudite PL",
-   "start": "2026-12-07T13:40:00.000Z",
-   "home": "Abha",
-   "away": "Al Kholood",
-   "lg": "ksa.1",
-   "why": "Al Kholood 9e vs Abha 18e · forme 6/15 vs 1/15 · Abha : 2 défaites de suite · écart moyen en défaite 1.4",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Al Kholood",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al Kholood",
-     "odds": 2.15,
-     "p": 0.5606,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1297721602347008",
-   "sport": "football",
-   "competition": "Ligue des Champions Asiatique",
-   "start": "2026-12-07T13:45:00.000Z",
-   "home": "Pakhtakor Tashkent",
-   "away": "Tractor Sazi",
-   "lg": "afc.champions",
-   "why": "Tractor Sazi 13e vs Pakhtakor Tashkent 15e · forme 2/15 vs 2/15 · Pakhtakor Tashkent : 3 défaites de suite · écart moyen en défaite 2.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Tractor Sazi",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Tractor Sazi",
-     "odds": 2.18,
-     "p": 0.4195,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.12,
-     "p": 0.3423,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1295207459999744",
    "sport": "football",
    "competition": "Espagne LaLiga 2",
@@ -19017,20 +18931,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -19041,14 +18955,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -23034,10 +22948,10 @@
  },
  "diag": {
   "events_received": 441,
-  "events_upcoming": 131,
-  "analysed": 130,
-  "with_stats": 122,
-  "stats_calls": 49,
+  "events_upcoming": 116,
+  "analysed": 115,
+  "with_stats": 108,
+  "stats_calls": 59,
   "stats_errors": 48,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
