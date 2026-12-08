@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:03:11.791486+00:00",
+ "generated": "2026-12-08T15:12:01.706189+00:00",
  "today": "2026-12-08",
  "coupons": [
   {
@@ -89,7 +89,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-08T14:03:11.791486+00:00",
+   "created": "2026-12-08T15:12:01.706189+00:00",
    "name": "Hard"
   },
   {
@@ -9412,8 +9412,8 @@
      },
      "kind": "vn",
      "why": "US Biskra 16e vs USM Khenchela 15e · forme 4/15 vs 3/15 · proba 77 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "USM Khenchela ne perd pas ou perd de 2 buts ou moins",
      "lg": "alg.1",
@@ -10121,8 +10121,8 @@
      },
      "kind": "small_cap",
      "why": "US Biskra 16e vs USM Khenchela 15e · forme 4/15 vs 3/15 · proba 93 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "alg.1",
      "warned": true
     },
@@ -10805,8 +10805,8 @@
      },
      "kind": "vn",
      "why": "US Biskra 16e vs USM Khenchela 15e · forme 4/15 vs 3/15 · proba 77 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "repris",
      "lg": "alg.1",
      "warned": true
@@ -23037,8 +23037,8 @@
   "events_upcoming": 135,
   "analysed": 133,
   "with_stats": 125,
-  "stats_calls": 125,
-  "stats_errors": 72,
+  "stats_calls": 70,
+  "stats_errors": 69,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
