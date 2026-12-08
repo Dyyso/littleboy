@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:20:47.821509+00:00",
+ "generated": "2026-12-08T23:23:15.645627+00:00",
  "today": "2026-12-08",
  "coupons": [
   {
@@ -89,7 +89,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-08T22:20:47.821509+00:00",
+   "created": "2026-12-08T23:23:15.645627+00:00",
    "name": "Hard"
   },
   {
@@ -16295,58 +16295,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1295032302735360",
-   "sport": "football",
-   "competition": "Turquie Super Lig",
-   "start": "2026-12-07T17:00:00.000Z",
-   "home": "Kasimpasa",
-   "away": "Goztepe",
-   "lg": "tur.1",
-   "why": "Kasimpasa 8e vs Goztepe 10e · forme 10/15 vs 9/15 · Goztepe : 1 défaites de suite · écart moyen en défaite 1.57 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Kasimpasa",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kasimpasa",
-     "odds": 2.42,
-     "p": 0.3978,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Goztepe",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Goztepe",
-     "odds": 2.6,
-     "p": 0.3162,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1288119850668032",
    "sport": "football",
    "competition": "Italie Serie A",
@@ -22831,7 +22779,7 @@
   "events_upcoming": 116,
   "analysed": 115,
   "with_stats": 108,
-  "stats_calls": 98,
+  "stats_calls": 49,
   "stats_errors": 48,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
