@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:31:08.211648+00:00",
+ "generated": "2026-12-08T01:54:52.095019+00:00",
  "today": "2026-12-08",
  "coupons": [
   {
@@ -83,7 +83,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-08T00:31:08.211648+00:00",
+   "created": "2026-12-08T01:54:52.095019+00:00",
    "name": "Hard"
   },
   {
@@ -16289,419 +16289,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1288117933858816",
-   "sport": "football",
-   "competition": "Italie Serie A • J14",
-   "start": "2026-12-06T19:45:00.000Z",
-   "home": "Milan AC",
-   "away": "Parme",
-   "lg": "ita.1",
-   "why": "Milan AC 4e vs Parme 19e · forme 12/15 vs 4/15 · Parme : 3 défaites de suite · écart moyen en défaite 1.91 · 2 confrontations",
-   "n_markets": 84,
-   "safe": {
-    "label": "Parme ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Parme ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.15,
-    "p": 0.8719,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Parme ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Parme ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.04,
-     "p": 0.9571,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Parme ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Parme ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.15,
-     "p": 0.8719,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Milan AC ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Milan AC ou Nul",
-     "odds": 1.04,
-     "p": 0.8711,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.14,
-     "p": 0.871,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.09,
-     "p": 0.8431,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Pulisic ou A. Rabiot buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Pulisic / A. Rabiot",
-     "odds": 1.22,
-     "p": 0.8375,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Pulisic",
-       "A. Rabiot"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Rabiot ou G. Ramos buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Rabiot / G. Ramos",
-     "odds": 1.2,
-     "p": 0.8354,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Rabiot",
-       "G. Ramos"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Moreira ou C. Pulisic buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Moreira / C. Pulisic",
-     "odds": 1.23,
-     "p": 0.8215,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Moreira",
-       "C. Pulisic"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-06",
-     "label": "Parme ne perd pas ou perd de 3 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-06",
-     "label": "Parme ne perd pas ou perd de 3 buts ou moins"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-06",
-     "label": "E. Valeri ou A. Rabiot buteur ou passeur décisif (au moins un)"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-06",
-     "label": "D. Moreira ou E. Valeri buteur ou passeur décisif (au moins un)"
-    }
-   ]
-  },
-  {
-   "id": "bc-1287942778683392",
-   "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J13",
-   "start": "2026-12-06T19:45:00.000Z",
-   "home": "Marseille",
-   "away": "OGC Nice",
-   "lg": "fra.1",
-   "why": "Marseille 5e vs OGC Nice 7e · forme 12/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations",
-   "n_markets": 112,
-   "safe": {
-    "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "OGC Nice ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.08,
-    "p": 0.8842,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "OGC Nice ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "OGC Nice ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9571,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "OGC Nice ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.08,
-     "p": 0.8842,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.13,
-     "p": 0.8753,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Gouiri ou I. Paixão buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Gouiri / I. Paixão",
-     "odds": 1.26,
-     "p": 0.7949,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Gouiri",
-       "I. Paixão"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "K. Abdallah ou A. Gouiri buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "K. Abdallah / A. Gouiri",
-     "odds": 1.27,
-     "p": 0.7561,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "K. Abdallah",
-       "A. Gouiri"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Gouiri ou N. Maupay buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Gouiri / N. Maupay",
-     "odds": 1.26,
-     "p": 0.7536,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Gouiri",
-       "N. Maupay"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Gouiri ou F. Pemi Moumbagna buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Gouiri / F. Pemi Moumbagna",
-     "odds": 1.27,
-     "p": 0.7365,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Gouiri",
-       "F. Pemi Moumbagna"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Gouiri ou E. Wahi buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Gouiri / E. Wahi",
-     "odds": 1.26,
-     "p": 0.7349,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Gouiri",
-       "E. Wahi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-06",
-     "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-06",
-     "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-06",
-     "label": "Amine Gouiri buteur ou passeur décisif"
-    }
-   ]
-  },
-  {
    "id": "bc-1288133681381376",
    "sport": "football",
    "competition": "Espagne LaLiga • J15",
@@ -19875,20 +19462,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -19899,14 +19486,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -23895,7 +23482,7 @@
   "events_upcoming": 135,
   "analysed": 133,
   "with_stats": 125,
-  "stats_calls": 267,
+  "stats_calls": 73,
   "stats_errors": 72,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
