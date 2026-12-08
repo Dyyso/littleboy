@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:16:46.245012+00:00",
+ "generated": "2026-12-08T17:27:25.551779+00:00",
  "today": "2026-12-08",
  "coupons": [
   {
@@ -89,7 +89,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-08T16:16:46.245012+00:00",
+   "created": "2026-12-08T17:27:25.551779+00:00",
    "name": "Hard"
   },
   {
@@ -9473,8 +9473,8 @@
      },
      "kind": "small_cap",
      "why": "Setif 11e vs JS El Biar 8e · forme 6/15 vs 8/15 · proba 89 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "repris",
      "lg": "alg.1",
      "warned": true
@@ -10178,8 +10178,8 @@
      },
      "kind": "small_cap",
      "why": "Setif 11e vs JS El Biar 8e · forme 6/15 vs 8/15 · proba 89 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "alg.1",
      "warned": true
     },
@@ -10684,7 +10684,7 @@
    "p": 0.1417,
    "id": "2026-12-04-safe",
    "date": "2026-12-04",
-   "status": "pending",
+   "status": "won",
    "created": "2026-12-04T09:28:06.838633+00:00",
    "name": "Safe"
   },
@@ -10862,8 +10862,8 @@
      },
      "kind": "other",
      "why": "Setif 11e vs JS El Biar 8e · forme 6/15 vs 8/15 · proba 63 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "JS El Biar ne perd pas ou perd de 2 buts ou moins",
      "lg": "alg.1",
@@ -22986,14 +22986,14 @@
  ],
  "stats": {
   "safe": {
-   "played": 8,
-   "won": 4,
-   "rate": 50,
+   "played": 9,
+   "won": 5,
+   "rate": 56,
    "legs": 137,
    "legs_won": 125,
    "legs_rate": 91,
-   "roi": -35,
-   "pending": 1
+   "roi": -9,
+   "pending": 0
   },
   "semi": {
    "played": 9,
@@ -23037,8 +23037,8 @@
   "events_upcoming": 134,
   "analysed": 132,
   "with_stats": 124,
-  "stats_calls": 62,
-  "stats_errors": 60,
+  "stats_calls": 258,
+  "stats_errors": 57,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
   "skipped": []
