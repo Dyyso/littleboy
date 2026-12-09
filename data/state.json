@@ -16345,15 +16345,46 @@
       "swap": false,
       "day": "20261209"
      }
+    },
+    {
+     "event_id": "bc-1290932671508480",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "RC Lens",
+     "away": "Bodø/Glimt",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.42,
+     "p": 0.6934,
+     "p_market": 0.6603,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Bodø/Glimt 24e vs RC Lens 35e · forme 7/15 vs 3/15 · RC Lens : 4 défaites de suite · écart moyen en défaite 3.75 · proba 69 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Bodø/Glimt ne perd pas ou perd de 1 but ou moins",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915370",
+      "swap": false,
+      "day": "20261209"
+     }
     }
    ],
-   "odds": 5.64,
-   "p": 0.2109,
+   "odds": 8.01,
+   "p": 0.1462,
    "based_on": "2026-12-09-semi",
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T11:57:00.006395+00:00"
+   "created": "2026-12-09T12:00:19.299607+00:00"
   },
   "2026-12-10-hard": {
    "cat": "hard",
@@ -16395,7 +16426,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T11:57:00.006395+00:00"
+   "created": "2026-12-09T12:00:19.299607+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -16523,14 +16554,45 @@
       "swap": false,
       "day": "20261209"
      }
+    },
+    {
+     "event_id": "bc-1290932671508480",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "RC Lens",
+     "away": "Bodø/Glimt",
+     "label": "Bodø/Glimt ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bodø/Glimt ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9319,
+     "p_market": 0.9106,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Bodø/Glimt 24e vs RC Lens 35e · forme 7/15 vs 3/15 · RC Lens : 4 défaites de suite · écart moyen en défaite 3.75 · proba 93 %",
+     "result": null,
+     "score": "",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915370",
+      "swap": false,
+      "day": "20261209"
+     }
     }
    ],
-   "odds": 1.16,
-   "p": 0.6953,
+   "odds": 1.22,
+   "p": 0.648,
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T11:57:00.006395+00:00"
+   "created": "2026-12-09T12:00:19.299607+00:00"
   },
   "2026-12-09-semi": {
    "cat": "semi",
@@ -16661,15 +16723,48 @@
       "swap": false,
       "day": "20261209"
      }
+    },
+    {
+     "event_id": "bc-1290932671508480",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "RC Lens",
+     "away": "Bodø/Glimt",
+     "label": "Bodø/Glimt ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bodø/Glimt ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.8333,
+     "p_market": 0.7901,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Bodø/Glimt 24e vs RC Lens 35e · forme 7/15 vs 3/15 · RC Lens : 4 défaites de suite · écart moyen en défaite 3.75 · proba 83 % · cote sous-estimée (Betclic 79 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Bodø/Glimt ne perd pas ou perd de 2 buts ou moins",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915370",
+      "swap": false,
+      "day": "20261209"
+     }
     }
    ],
-   "odds": 1.65,
-   "p": 0.5164,
+   "odds": 1.95,
+   "p": 0.4303,
    "based_on": "2026-12-09-safe",
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T11:57:00.006395+00:00"
+   "created": "2026-12-09T12:00:19.299607+00:00"
   }
  },
  "log": [
@@ -16734,7 +16829,7 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-09T11:57:00.006395+00:00",
+ "last_run": "2026-12-09T12:00:19.299607+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -17510,47 +17605,165 @@
   "bc-1290932596019200": {
    "id": "bc-1290932596019200",
    "sport": "football",
-   "competition": "Ligue des Champions",
+   "competition": "Ligue des Champions • J6",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "PSV Eindhoven",
    "away": "Atlético Madrid",
    "lg": "uefa.champions",
    "why": "Atlético Madrid 20e vs PSV Eindhoven 31e · forme 7/15 vs 4/15 · PSV Eindhoven : 2 défaites de suite · écart moyen en défaite 2.29",
-   "n_markets": 1,
+   "n_markets": 166,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Victoire Atlético Madrid",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Atlético Madrid",
-     "odds": 1.85,
-     "p": 0.4996,
+     "label": "Atlético Madrid ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Atlético Madrid ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8568,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire PSV Eindhoven",
-     "market": "Résultat du match (t. rég)",
-     "sel": "PSV Eindhoven",
-     "odds": 3.7,
-     "p": 0.3243,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.12,
+     "p": 0.7697,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.3,
+     "p": 0.7123,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Álvarez ou J. David buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Álvarez / J. David",
+     "odds": 1.22,
+     "p": 0.7066,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Álvarez",
+       "J. David"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Á. Baena ou J. Álvarez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Á. Baena / J. Álvarez",
+     "odds": 1.28,
+     "p": 0.7023,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Á. Baena",
+       "J. Álvarez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Álvarez ou G. Til ou R. Pepi marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "J. Álvarez / G. Til / R. Pepi",
+     "odds": 1.33,
+     "p": 0.6962,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "J. Álvarez",
+       "G. Til",
+       "R. Pepi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Kang-in ou J. Álvarez ou G. Til marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "L. Kang-in / J. Álvarez / G. Til",
+     "odds": 1.37,
+     "p": 0.6759,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "L. Kang-in",
+       "J. Álvarez",
+       "G. Til"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Atlético Madrid ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Atlético Madrid",
+     "odds": 1.25,
+     "p": 0.6754,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": 0,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
@@ -17561,49 +17774,186 @@
   "bc-1290932671508480": {
    "id": "bc-1290932671508480",
    "sport": "football",
-   "competition": "Ligue des Champions",
+   "competition": "Ligue des Champions • J6",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "RC Lens",
    "away": "Bodø/Glimt",
    "lg": "uefa.champions",
    "why": "Bodø/Glimt 24e vs RC Lens 35e · forme 7/15 vs 3/15 · RC Lens : 4 défaites de suite · écart moyen en défaite 3.75",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 118,
+   "safe": {
+    "label": "Bodø/Glimt ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Bodø/Glimt ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.05,
+    "p": 0.9319,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Bodø/Glimt",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Bodø/Glimt",
-     "odds": 2.62,
-     "p": 0.4423,
+     "label": "Bodø/Glimt ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bodø/Glimt ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9319,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.11,
+     "p": 0.8786,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire RC Lens",
-     "market": "Résultat du match (t. rég)",
-     "sel": "RC Lens",
-     "odds": 2.4,
-     "p": 0.327,
+     "label": "Bodø/Glimt ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bodø/Glimt ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.8333,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
      "cats": [
+      "safe",
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "RC Lens ou Bodø ou Glimt marque (au moins un)",
+     "market": "Double chance (t. rég)",
+     "sel": "RC Lens ou Bodø/Glimt",
+     "odds": 1.24,
+     "p": 0.7467,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "RC Lens ou Bodø",
+       "Glimt"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.25,
+     "p": 0.7407,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Thauvin ou A. Sima buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Thauvin / A. Sima",
+     "odds": 1.26,
+     "p": 0.7349,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Thauvin",
+       "A. Sima"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Hazard ou F. Thauvin buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Hazard / F. Thauvin",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Hazard",
+       "F. Thauvin"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "RC Lens ou Bodø ou Glimt marque (au moins un)",
+     "market": "Double chance",
+     "sel": "RC Lens ou Bodø/Glimt – 2ème MT (seule)",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "RC Lens ou Bodø",
+       "Glimt"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -18975,20 +19325,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3822,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3879,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -18999,14 +19349,14 @@
      ]
     },
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3667,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3801,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
