@@ -16447,7 +16447,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:03:57.440393+00:00"
+   "created": "2026-12-09T12:06:02.455274+00:00"
   },
   "2026-12-10-hard": {
    "cat": "hard",
@@ -16489,7 +16489,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:03:57.440393+00:00"
+   "created": "2026-12-09T12:06:02.455274+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -16686,7 +16686,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:03:57.440393+00:00"
+   "created": "2026-12-09T12:06:02.455274+00:00"
   },
   "2026-12-09-semi": {
    "cat": "semi",
@@ -16920,7 +16920,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:03:57.440393+00:00"
+   "created": "2026-12-09T12:06:02.455274+00:00"
   }
  },
  "log": [
@@ -16985,7 +16985,7 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-09T12:03:57.440393+00:00",
+ "last_run": "2026-12-09T12:06:02.455274+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -18525,7 +18525,7 @@
    "away": "Real Madrid",
    "lg": "uefa.champions",
    "why": "Arsenal 7e vs Real Madrid 2e · forme 11/15 vs 15/15 · écart moyen en défaite 1.67 · 2 confrontations",
-   "n_markets": 53,
+   "n_markets": 118,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -18618,6 +18618,26 @@
      ]
     },
     {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.33,
+     "p": 0.6962,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "K. Mbappé ou K. Havertz buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "K. Mbappé / K. Havertz",
@@ -18649,26 +18669,6 @@
       "players": [
        "K. Mbappé",
        "C. Tzolis"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Eze ou K. Mbappé buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Eze / K. Mbappé",
-     "odds": 1.37,
-     "p": 0.6759,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Eze",
-       "K. Mbappé"
       ],
       "min": 1
      },
