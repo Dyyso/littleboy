@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:41:14.374558+00:00",
+ "generated": "2026-12-09T14:43:31.149261+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -213,7 +213,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-09T14:41:14.374558+00:00",
+   "created": "2026-12-09T14:43:31.149261+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -426,14 +426,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8782,
+     "p": 0.8314,
      "p_market": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 88 % · cote sous-estimée (Betclic 83 %)",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 83 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -862,12 +862,12 @@
     }
    ],
    "odds": 42.27,
-   "p": 0.0174,
+   "p": 0.0165,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:41:14.374558+00:00",
+   "created": "2026-12-09T14:43:31.149261+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1070,7 +1070,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9007,
+     "p": 0.9151,
      "p_market": 0.9468,
      "cond": {
       "k": "diff",
@@ -1079,7 +1079,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 90 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 92 %",
      "result": null,
      "score": "",
      "lg": "uefa.europa",
@@ -1464,11 +1464,11 @@
     }
    ],
    "odds": 3.51,
-   "p": 0.1343,
+   "p": 0.1364,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:41:14.374558+00:00",
+   "created": "2026-12-09T14:43:31.149261+00:00",
    "name": "Safe"
   },
   {
@@ -1679,18 +1679,20 @@
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Omonia Nicosie",
      "away": "Celtic Glasgow",
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.53,
-     "p": 0.7014,
-     "p_market": 0.6031,
+     "label": "Omonia Nicosie ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Omonia Nicosie ou Nul",
+     "odds": 1.61,
+     "p": 0.6372,
+     "p_market": 0.5658,
      "cond": {
-      "k": "total",
-      "over": 2.5
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
      },
-     "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 70 % · cote sous-estimée (Betclic 60 %)",
+     "kind": "vn",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 64 % · cote sous-estimée (Betclic 57 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2115,13 +2117,13 @@
      }
     }
    ],
-   "odds": 760.06,
-   "p": 0.0016,
+   "odds": 799.8,
+   "p": 0.0015,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:41:14.374558+00:00",
+   "created": "2026-12-09T14:43:31.149261+00:00",
    "name": "Hard"
   },
   {
@@ -2454,7 +2456,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:41:14.374558+00:00",
+   "created": "2026-12-09T14:43:31.149261+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2745,7 +2747,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:41:14.374558+00:00",
+   "created": "2026-12-09T14:43:31.149261+00:00",
    "name": "Safe"
   },
   {
@@ -3077,7 +3079,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:41:14.374558+00:00",
+   "created": "2026-12-09T14:43:31.149261+00:00",
    "name": "Hard"
   },
   {
@@ -23823,14 +23825,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 112,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9007,
+    "p": 0.9151,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -23852,7 +23854,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9637,
+     "p": 0.9491,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23868,7 +23870,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9007,
+     "p": 0.9151,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23887,7 +23889,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8782,
+     "p": 0.8314,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23903,7 +23905,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7865,
+     "p": 0.7972,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23914,26 +23916,6 @@
      "cats": [
       "safe",
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.31,
-     "p": 0.7409,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -23996,13 +23978,33 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-10",
-     "label": "Plus de 2.5 buts"
+     "label": "Omonia Nicosie ou nul (VN)"
     },
     {
      "cat": "safe",
@@ -28289,6 +28291,159 @@
    "in": []
   },
   {
+   "id": "bc-1300266408235010",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-12T05:00:00.000Z",
+   "home": "Shimizu S-Pulse",
+   "away": "Vissel Kobe",
+   "lg": "jpn.1",
+   "why": "Vissel Kobe 4e vs Shimizu S-Pulse 15e · forme 10/15 vs 5/15 · écart moyen en défaite 2.2 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Vissel Kobe",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Vissel Kobe",
+     "odds": 2.0,
+     "p": 0.5347,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300340570882048",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-12T05:00:00.000Z",
+   "home": "Cerezo Osaka",
+   "away": "Machida Zelvia",
+   "lg": "jpn.1",
+   "why": "Machida Zelvia 3e vs Cerezo Osaka 16e · forme 7/15 vs 5/15 · écart moyen en défaite 2.86 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Machida Zelvia",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Machida Zelvia",
+     "odds": 1.83,
+     "p": 0.4957,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.4,
+     "p": 0.382,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300304506146816",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-12T07:00:00.000Z",
+   "home": "Gamba Osaka",
+   "away": "Tokyo Verdy",
+   "lg": "jpn.1",
+   "why": "Gamba Osaka 18e vs Tokyo Verdy 17e · forme 5/15 vs 7/15 · écart moyen en défaite 2.22 · 4 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Gamba Osaka",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Gamba Osaka",
+     "odds": 1.58,
+     "p": 0.3773,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.63,
+     "p": 0.3126,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    },
+    {
+     "label": "Victoire Tokyo Verdy",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Tokyo Verdy",
+     "odds": 4.75,
+     "p": 0.3101,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1299662257549312",
    "sport": "football",
    "competition": "Arabie Saoudite PL",
@@ -29828,6 +29983,298 @@
      "cond": {
       "k": "diff",
       "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300304556486656",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-13T04:00:00.000Z",
+   "home": "Yokohama Marinos",
+   "away": "V-Varen Nagasaki",
+   "lg": "jpn.1",
+   "why": "Yokohama Marinos 6e vs V-Varen Nagasaki 19e · forme 7/15 vs 3/15 · écart moyen en défaite 1.56",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Yokohama Marinos",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Yokohama Marinos",
+     "odds": 1.62,
+     "p": 0.4369,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300291485990912",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-13T05:00:00.000Z",
+   "home": "Sanfrecce Hiroshima",
+   "away": "Kashima Antlers",
+   "lg": "jpn.1",
+   "why": "Sanfrecce Hiroshima 5e vs Kashima Antlers 8e · forme 3/15 vs 5/15 · Kashima Antlers : 1 défaites de suite · écart moyen en défaite 1.86 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Sanfrecce Hiroshima",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Sanfrecce Hiroshima",
+     "odds": 1.9,
+     "p": 0.4677,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300291499622401",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-13T05:00:00.000Z",
+   "home": "Kyoto",
+   "away": "JEF United Chiba",
+   "lg": "jpn.1",
+   "why": "Kyoto 11e vs JEF United Chiba 13e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Kyoto",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Kyoto",
+     "odds": 1.92,
+     "p": 0.4402,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire JEF United Chiba",
+     "market": "Résultat du match (t. rég)",
+     "sel": "JEF United Chiba",
+     "odds": 3.37,
+     "p": 0.3228,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300340718718976",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-13T05:00:00.000Z",
+   "home": "Fagiano Okayama",
+   "away": "Kashiwa Reysol",
+   "lg": "jpn.1",
+   "why": "Kashiwa Reysol 2e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Kashiwa Reysol",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Kashiwa Reysol",
+     "odds": 1.71,
+     "p": 0.5257,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Fagiano Okayama",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Fagiano Okayama",
+     "odds": 4.0,
+     "p": 0.302,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300321543409779",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-13T06:00:00.000Z",
+   "home": "Nagoya Grampus",
+   "away": "Mito Hollyhock",
+   "lg": "jpn.1",
+   "why": "Nagoya Grampus 12e vs Mito Hollyhock 14e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Nagoya Grampus",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nagoya Grampus",
+     "odds": 1.61,
+     "p": 0.4565,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300321608429568",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-13T06:00:00.000Z",
+   "home": "Urawa Red Diamonds",
+   "away": "Kawasaki Frontale",
+   "lg": "jpn.1",
+   "why": "Kawasaki Frontale 7e vs Urawa Red Diamonds 10e · forme 6/15 vs 3/15 · écart moyen en défaite 2.0 · 4 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Kawasaki Frontale",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Kawasaki Frontale",
+     "odds": 2.58,
+     "p": 0.4265,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Urawa Red Diamonds",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Urawa Red Diamonds",
+     "odds": 2.2,
+     "p": 0.4073,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300340689358848",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-13T06:00:00.000Z",
+   "home": "Avispa Fukuoka",
+   "away": "FC Tokyo",
+   "lg": "jpn.1",
+   "why": "FC Tokyo 1e vs Avispa Fukuoka 20e · forme 11/15 vs 1/15 · Avispa Fukuoka : 4 défaites de suite · écart moyen en défaite 1.36 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire FC Tokyo",
+     "market": "Résultat du match (t. rég)",
+     "sel": "FC Tokyo",
+     "odds": 1.37,
+     "p": 0.7556,
+     "cond": {
+      "k": "diff",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -31759,17 +32206,21 @@
   }
  },
  "diag": {
-  "events_received": 479,
-  "events_upcoming": 153,
-  "analysed": 152,
-  "with_stats": 140,
-  "stats_calls": 43,
+  "events_received": 490,
+  "events_upcoming": 163,
+  "analysed": 162,
+  "with_stats": 150,
+  "stats_calls": 78,
   "stats_errors": 37,
   "settled": 0,
-  "last_odds": "2026-12-09T14:40:58.702Z",
+  "last_odds": "2026-12-09T14:43:12.759Z",
   "skipped": [
    [
     "Matchs Amicaux",
+    1
+   ],
+   [
+    "Maroc Botola Pro",
     1
    ]
   ]
