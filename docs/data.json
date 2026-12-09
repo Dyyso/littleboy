@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T11:23:08.576338+00:00",
+ "generated": "2026-12-09T11:53:58.218504+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -89,12 +89,326 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T11:23:08.576338+00:00",
+   "created": "2026-12-09T11:53:58.218504+00:00",
    "name": "Hard"
+  },
+  {
+   "cat": "semi",
+   "legs": [
+    {
+     "event_id": "bc-1290930294386688",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T17:45:00.000Z",
+     "home": "Slovan Bratislava",
+     "away": "Shakhtar Donetsk",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7584,
+     "p_market": 0.8,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Shakhtar Donetsk 28e vs Slovan Bratislava 36e · forme 4/15 vs 0/15 · Slovan Bratislava : 13 défaites de suite · écart moyen en défaite 2.92 · proba 76 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Shakhtar Donetsk ne perd pas ou perd de 1 but ou moins",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915282",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1290932936790016",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T17:45:00.000Z",
+     "home": "Betis",
+     "away": "Côme",
+     "label": "Côme ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Côme ne perd pas ou perd de 1 but exactement",
+     "odds": 1.16,
+     "p": 0.8395,
+     "p_market": 0.8146,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Côme 4e vs Betis 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.0 · proba 84 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Côme ne perd pas ou perd de 2 buts ou moins",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915283",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1290932461785088",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Borussia Dortmund",
+     "away": "Inter Milan",
+     "label": "Inter Milan ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Inter Milan ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9087,
+     "p_market": 0.9297,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Inter Milan 13e vs Borussia Dortmund 11e · forme 9/15 vs 10/15 · écart moyen en défaite 2.0 · proba 91 % · historique compatible : Internazionale 14/15, Borussia Dortmund 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915368",
+      "swap": false,
+      "day": "20261209"
+     }
+    }
+   ],
+   "odds": 1.43,
+   "p": 0.5785,
+   "based_on": "2026-12-09-safe",
+   "id": "2026-12-09-semi",
+   "date": "2026-12-09",
+   "status": "pending",
+   "created": "2026-12-09T11:53:58.218504+00:00",
+   "name": "Semi-safe"
+  },
+  {
+   "cat": "safe",
+   "legs": [
+    {
+     "event_id": "bc-1290930294386688",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T17:45:00.000Z",
+     "home": "Slovan Bratislava",
+     "away": "Shakhtar Donetsk",
+     "label": "Shakhtar Donetsk ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Shakhtar Donetsk ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9105,
+     "p_market": 0.9303,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Shakhtar Donetsk 28e vs Slovan Bratislava 36e · forme 4/15 vs 0/15 · Slovan Bratislava : 13 défaites de suite · écart moyen en défaite 2.92 · proba 91 % · historique compatible : Shakhtar Donetsk 10/13, Slovan Bratislava 13/13",
+     "result": null,
+     "score": "",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915282",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1290932936790016",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T17:45:00.000Z",
+     "home": "Betis",
+     "away": "Côme",
+     "label": "Côme ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Côme ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.9346,
+     "p_market": 0.9258,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Côme 4e vs Betis 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.0 · proba 93 %",
+     "result": null,
+     "score": "",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915283",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1290932461785088",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Borussia Dortmund",
+     "away": "Inter Milan",
+     "label": "Inter Milan ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Inter Milan ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9087,
+     "p_market": 0.9297,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Inter Milan 13e vs Borussia Dortmund 11e · forme 9/15 vs 10/15 · écart moyen en défaite 2.0 · proba 91 % · historique compatible : Internazionale 14/15, Borussia Dortmund 13/15",
+     "result": null,
+     "score": "",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915368",
+      "swap": false,
+      "day": "20261209"
+     }
+    }
+   ],
+   "odds": 1.1,
+   "p": 0.7733,
+   "id": "2026-12-09-safe",
+   "date": "2026-12-09",
+   "status": "pending",
+   "created": "2026-12-09T11:53:58.218504+00:00",
+   "name": "Safe"
   },
   {
    "cat": "hard",
    "legs": [
+    {
+     "event_id": "bc-1290930294386688",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T17:45:00.000Z",
+     "home": "Slovan Bratislava",
+     "away": "Shakhtar Donetsk",
+     "label": "Victoire Shakhtar Donetsk",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Shakhtar Donetsk",
+     "odds": 1.64,
+     "p": 0.6266,
+     "p_market": 0.5754,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "why": "Shakhtar Donetsk 28e vs Slovan Bratislava 36e · forme 4/15 vs 0/15 · Slovan Bratislava : 13 défaites de suite · écart moyen en défaite 2.92 · proba 63 % · cote sous-estimée (Betclic 58 %) · historique compatible : Shakhtar Donetsk 3/13, Slovan Bratislava 13/13",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915282",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1290932936790016",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T17:45:00.000Z",
+     "home": "Betis",
+     "away": "Côme",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.48,
+     "p": 0.7225,
+     "p_market": 0.6284,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Côme 4e vs Betis 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.0 · proba 72 % · cote sous-estimée (Betclic 63 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Côme ne perd pas ou perd de 1 but ou moins",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915283",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1290932461785088",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Borussia Dortmund",
+     "away": "Inter Milan",
+     "label": "Lau. Martínez ou S. Guirassy marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "Lau. Martínez / S. Guirassy",
+     "odds": 1.4,
+     "p": 0.692,
+     "p_market": 0.6614,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Lau. Martínez",
+       "S. Guirassy"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Inter Milan 13e vs Borussia Dortmund 11e · forme 9/15 vs 10/15 · écart moyen en défaite 2.0 · proba 69 % · Lautaro Martínez : 6 but(s) sur 8 matchs joués (5 derniers : 4) · Serhou Guirassy : 7 but(s) sur 10 matchs joués (5 derniers : 4)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Inter Milan ne perd pas ou perd de 2 buts ou moins",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915368",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
     {
      "event_id": "bc-1290932571897856",
      "sport": "football",
@@ -105,9 +419,9 @@
      "label": "Victoire Liverpool",
      "market": "Résultat du match (t. rég)",
      "sel": "Liverpool",
-     "odds": 1.43,
-     "p": 0.7282,
-     "p_market": 0.6345,
+     "odds": 1.51,
+     "p": 0.7254,
+     "p_market": 0.6241,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -115,9 +429,10 @@
       "max": null
      },
      "kind": "big_win",
-     "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 73 % · cote sous-estimée (Betclic 63 %) · historique compatible : Liverpool 12/15",
+     "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 73 % · cote sous-estimée (Betclic 62 %) · historique compatible : Liverpool 12/15",
      "result": null,
      "score": "",
+     "evo": "ajouté",
      "lg": "uefa.champions",
      "espn": {
       "lg": "uefa.champions",
@@ -127,12 +442,13 @@
      }
     }
    ],
-   "odds": 1.43,
-   "p": 0.7282,
+   "odds": 5.13,
+   "p": 0.2273,
+   "based_on": "2026-12-09-semi",
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T11:23:08.576338+00:00",
+   "created": "2026-12-09T11:53:58.218504+00:00",
    "name": "Hard"
   },
   {
@@ -17160,56 +17476,150 @@
   {
    "id": "bc-1290930294386688",
    "sport": "football",
-   "competition": "Ligue des Champions",
+   "competition": "Ligue des Champions • J6",
    "start": "2026-12-09T17:45:00.000Z",
    "home": "Slovan Bratislava",
    "away": "Shakhtar Donetsk",
    "lg": "uefa.champions",
    "why": "Shakhtar Donetsk 28e vs Slovan Bratislava 36e · forme 4/15 vs 0/15 · Slovan Bratislava : 13 défaites de suite · écart moyen en défaite 2.92",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 118,
+   "safe": {
+    "label": "Shakhtar Donetsk ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Shakhtar Donetsk ne perd pas ou perd de 1 but exactement",
+    "odds": 1.03,
+    "p": 0.9105,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Shakhtar Donetsk",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Shakhtar Donetsk",
-     "odds": 1.6,
-     "p": 0.6254,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9245,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1290932936790016",
-   "sport": "football",
-   "competition": "Ligue des Champions",
-   "start": "2026-12-09T17:45:00.000Z",
-   "home": "Betis",
-   "away": "Côme",
-   "lg": "uefa.champions",
-   "why": "Côme 4e vs Betis 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
+    },
     {
-     "label": "Victoire Côme",
+     "label": "Shakhtar Donetsk ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Shakhtar Donetsk ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9105,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7584,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Shakhtar Donetsk ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Shakhtar Donetsk",
+     "odds": 1.16,
+     "p": 0.7556,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.25,
+     "p": 0.7407,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Isaque ou L. Traore buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Isaque / L. Traore",
+     "odds": 1.35,
+     "p": 0.6339,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Isaque",
+       "L. Traore"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Shakhtar Donetsk",
      "market": "Résultat du match (t. rég)",
-     "sel": "Côme",
-     "odds": 2.27,
-     "p": 0.4711,
+     "sel": "Shakhtar Donetsk",
+     "odds": 1.64,
+     "p": 0.6266,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17223,25 +17633,236 @@
      ]
     },
     {
-     "label": "Victoire Betis",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Betis",
-     "odds": 2.58,
-     "p": 0.3089,
+     "label": "A. Santana ou L. Traore buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Santana / L. Traore",
+     "odds": 1.35,
+     "p": 0.5847,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Santana",
+       "L. Traore"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-09",
+     "label": "Victoire Shakhtar Donetsk"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-09",
+     "label": "Shakhtar Donetsk ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-09",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
+  },
+  {
+   "id": "bc-1290932936790016",
+   "sport": "football",
+   "competition": "Ligue des Champions • J6",
+   "start": "2026-12-09T17:45:00.000Z",
+   "home": "Betis",
+   "away": "Côme",
+   "lg": "uefa.champions",
+   "why": "Côme 4e vs Betis 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.0",
+   "n_markets": 118,
+   "safe": {
+    "label": "Côme ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Côme ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.04,
+    "p": 0.9346,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9676,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Côme ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Côme ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.9346,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.14,
+     "p": 0.8897,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Côme ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Côme ne perd pas ou perd de 1 but exactement",
+     "odds": 1.16,
+     "p": 0.8395,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.48,
+     "p": 0.7225,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.45,
+     "p": 0.7164,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Parrott ou N. Paz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Parrott / N. Paz",
+     "odds": 1.34,
+     "p": 0.691,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Parrott",
+       "N. Paz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Cucho Hernandez ou N. Paz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Cucho Hernandez / N. Paz",
+     "odds": 1.34,
+     "p": 0.691,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Cucho Hernandez",
+       "N. Paz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    }
+   ],
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-09",
+     "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-09",
+     "label": "Côme ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-09",
+     "label": "Côme ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1297190739775488",
@@ -17365,54 +17986,206 @@
   {
    "id": "bc-1290932461785088",
    "sport": "football",
-   "competition": "Ligue des Champions",
+   "competition": "Ligue des Champions • J6",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "Borussia Dortmund",
    "away": "Inter Milan",
    "lg": "uefa.champions",
-   "why": "Borussia Dortmund 11e vs Inter Milan 13e · forme 10/15 vs 9/15 · écart moyen en défaite 2.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "Inter Milan 13e vs Borussia Dortmund 11e · forme 9/15 vs 10/15 · écart moyen en défaite 2.0",
+   "n_markets": 53,
+   "safe": {
+    "label": "Inter Milan ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Inter Milan ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.9087,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Inter Milan",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Inter Milan",
-     "odds": 2.4,
-     "p": 0.4115,
+     "label": "Inter Milan ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Inter Milan ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9087,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.12,
+     "p": 0.8385,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Borussia Dortmund",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Borussia Dortmund",
-     "odds": 2.48,
-     "p": 0.3921,
+     "label": "Inter Milan ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Inter Milan ne perd pas ou perd de 1 but exactement",
+     "odds": 1.14,
+     "p": 0.8271,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "S. Guirassy ou Lau. Martínez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Guirassy / Lau. Martínez",
+     "odds": 1.23,
+     "p": 0.7631,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Guirassy",
+       "Lau. Martínez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Silva ou Lau. Martínez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Silva / Lau. Martínez",
+     "odds": 1.31,
+     "p": 0.7126,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Silva",
+       "Lau. Martínez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Guirassy ou F. Esposito buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Guirassy / F. Esposito",
+     "odds": 1.29,
+     "p": 0.7001,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Guirassy",
+       "F. Esposito"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Esposito ou Lau. Martínez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Esposito / Lau. Martínez",
+     "odds": 1.28,
+     "p": 0.6977,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Esposito",
+       "Lau. Martínez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Lau. Martínez ou S. Guirassy marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "Lau. Martínez / S. Guirassy",
+     "odds": 1.4,
+     "p": 0.692,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Lau. Martínez",
+       "S. Guirassy"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-09",
+     "label": "Lau. Martínez ou S. Guirassy marque (au moins un)"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-09",
+     "label": "Inter Milan ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-09",
+     "label": "Inter Milan ne perd pas ou perd de 2 buts ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1290932571897856",
@@ -17431,8 +18204,8 @@
      "label": "Victoire Liverpool",
      "market": "Résultat du match (t. rég)",
      "sel": "Liverpool",
-     "odds": 1.43,
-     "p": 0.7282,
+     "odds": 1.51,
+     "p": 0.7254,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17471,8 +18244,8 @@
      "label": "Victoire Atlético Madrid",
      "market": "Résultat du match (t. rég)",
      "sel": "Atlético Madrid",
-     "odds": 1.88,
-     "p": 0.4948,
+     "odds": 1.85,
+     "p": 0.4996,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17489,8 +18262,8 @@
      "label": "Victoire PSV Eindhoven",
      "market": "Résultat du match (t. rég)",
      "sel": "PSV Eindhoven",
-     "odds": 3.25,
-     "p": 0.3287,
+     "odds": 3.7,
+     "p": 0.3243,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17523,8 +18296,8 @@
      "label": "Victoire Bodø/Glimt",
      "market": "Résultat du match (t. rég)",
      "sel": "Bodø/Glimt",
-     "odds": 2.83,
-     "p": 0.4202,
+     "odds": 2.62,
+     "p": 0.4423,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17541,8 +18314,8 @@
      "label": "Victoire RC Lens",
      "market": "Résultat du match (t. rég)",
      "sel": "RC Lens",
-     "odds": 2.12,
-     "p": 0.3475,
+     "odds": 2.4,
+     "p": 0.327,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17575,8 +18348,8 @@
      "label": "Victoire LASK Linz",
      "market": "Résultat du match (t. rég)",
      "sel": "LASK Linz",
-     "odds": 2.72,
-     "p": 0.4719,
+     "odds": 2.87,
+     "p": 0.468,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17594,7 +18367,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Fenerbahçe",
      "odds": 2.23,
-     "p": 0.3101,
+     "p": 0.3193,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17627,8 +18400,8 @@
      "label": "Victoire Stuttgart",
      "market": "Résultat du match (t. rég)",
      "sel": "Stuttgart",
-     "odds": 1.67,
-     "p": 0.4614,
+     "odds": 1.98,
+     "p": 0.4485,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17645,8 +18418,8 @@
      "label": "Victoire Lille",
      "market": "Résultat du match (t. rég)",
      "sel": "Lille",
-     "odds": 3.98,
-     "p": 0.3468,
+     "odds": 3.38,
+     "p": 0.3564,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -17679,8 +18452,8 @@
      "label": "Victoire Arsenal",
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
-     "odds": 2.1,
-     "p": 0.4654,
+     "odds": 2.28,
+     "p": 0.4625,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -17697,8 +18470,8 @@
      "label": "Victoire Real Madrid",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Madrid",
-     "odds": 2.85,
-     "p": 0.3906,
+     "odds": 2.87,
+     "p": 0.3921,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22060,7 +22833,7 @@
    "legs_won": 125,
    "legs_rate": 91,
    "roi": -9,
-   "pending": 0
+   "pending": 1
   },
   "semi": {
    "played": 9,
@@ -22070,7 +22843,7 @@
    "legs_won": 109,
    "legs_rate": 78,
    "roi": -72,
-   "pending": 0
+   "pending": 1
   },
   "hard": {
    "played": 9,
@@ -22104,10 +22877,10 @@
   "events_upcoming": 116,
   "analysed": 115,
   "with_stats": 108,
-  "stats_calls": 247,
+  "stats_calls": 85,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-05T14:57:42.521Z",
+  "last_odds": "2026-12-09T11:53:45.822Z",
   "skipped": []
  },
  "log": [
