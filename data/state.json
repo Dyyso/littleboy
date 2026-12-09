@@ -16300,8 +16300,8 @@
      },
      "kind": "player",
      "why": "Inter Milan 13e vs Borussia Dortmund 11e · forme 9/15 vs 10/15 · écart moyen en défaite 2.0 · proba 69 % · Lautaro Martínez : 6 but(s) sur 8 matchs joués (5 derniers : 4) · Serhou Guirassy : 7 but(s) sur 10 matchs joués (5 derniers : 4)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0 but(s), 1 passe(s), 2 tirs (0 cadrés) | 1 but(s), 0 passe(s), 1 tirs (1 cadrés)",
      "evo": "modifié",
      "prev": "Inter Milan ne perd pas ou perd de 2 buts ou moins",
      "lg": "uefa.champions",
@@ -16333,8 +16333,8 @@
      },
      "kind": "big_win",
      "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 72 % · cote sous-estimée (Betclic 62 %) · historique compatible : Liverpool 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-2",
      "evo": "modifié",
      "prev": "FC Porto ne perd pas ou perd de 3 buts ou moins",
      "lg": "uefa.champions",
@@ -16343,8 +16343,7 @@
       "id": "401915369",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "0-0 · 58'"
+     }
     },
     {
      "event_id": "bc-1290932671508480",
@@ -16365,8 +16364,8 @@
      },
      "kind": "other",
      "why": "Bodø/Glimt 24e vs RC Lens 35e · forme 7/15 vs 3/15 · RC Lens : 4 défaites de suite · écart moyen en défaite 3.75 · proba 69 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-0",
      "evo": "modifié",
      "prev": "Bodø/Glimt ne perd pas ou perd de 1 but ou moins",
      "lg": "uefa.champions",
@@ -16375,8 +16374,7 @@
       "id": "401915370",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "2-0 · 58'"
+     }
     },
     {
      "event_id": "bc-1290932825657344",
@@ -16399,8 +16397,8 @@
      },
      "kind": "small_cap",
      "why": "Stuttgart 19e vs Lille 30e · forme 7/15 vs 4/15 · écart moyen en défaite 1.67 · proba 87 % · historique compatible : Lille 14/15, VfB Stuttgart 11/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "evo": "repris",
      "lg": "uefa.champions",
      "espn": {
@@ -16408,8 +16406,7 @@
       "id": "401915365",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "0-1 · 61'"
+     }
     },
     {
      "event_id": "bc-1295933188870144",
@@ -16430,8 +16427,8 @@
      },
      "kind": "other",
      "why": "CD Castellon 2e vs Eibar 7e · forme 11/15 vs 6/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 46 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "evo": "modifié",
      "prev": "Eibar ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -16440,8 +16437,7 @@
       "id": "401883120",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "2-0 · 54'"
+     }
     },
     {
      "event_id": "bc-1295933344067584",
@@ -16462,8 +16458,8 @@
      },
      "kind": "other",
      "why": "Grenade 3e vs Tenerife 15e · forme 11/15 vs 6/15 · écart moyen en défaite 2.14 · 2 confrontations · proba 71 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "Grenade ou nul (VN)",
      "lg": "esp.2",
@@ -16472,8 +16468,7 @@
       "id": "401883142",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "0-1 · 60'"
+     }
     },
     {
      "event_id": "bc-1295933483532289",
@@ -16496,8 +16491,8 @@
      },
      "kind": "vn",
      "why": "Majorque 8e vs FC Andorra 21e · forme 8/15 vs 9/15 · proba 67 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Majorque ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.2",
@@ -16506,8 +16501,7 @@
       "id": "401883122",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "1-0 · 57'"
+     }
     },
     {
      "event_id": "bc-1290932864450560",
@@ -16528,8 +16522,8 @@
      },
      "kind": "other",
      "why": "Arsenal 7e vs Real Madrid 2e · forme 11/15 vs 15/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 65 % · cote sous-estimée (Betclic 55 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-4",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "uefa.champions",
@@ -16538,8 +16532,7 @@
       "id": "401915367",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "2-4 · 57'"
+     }
     }
    ],
    "odds": 36.63,
@@ -16758,18 +16751,20 @@
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Omonia Nicosie",
      "away": "Celtic Glasgow",
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.53,
-     "p": 0.7014,
-     "p_market": 0.6031,
+     "label": "Omonia Nicosie ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Omonia Nicosie ou Nul",
+     "odds": 1.61,
+     "p": 0.6372,
+     "p_market": 0.5658,
      "cond": {
-      "k": "total",
-      "over": 2.5
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
      },
-     "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 70 % · cote sous-estimée (Betclic 60 %)",
+     "kind": "vn",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 64 % · cote sous-estimée (Betclic 57 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -17219,13 +17214,13 @@
      }
     }
    ],
-   "odds": 1048.88,
-   "p": 0.0011,
+   "odds": 1103.73,
+   "p": 0.001,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T21:17:03.603685+00:00"
+   "created": "2026-12-09T22:30:22.612396+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -17313,16 +17308,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Inter Milan 13e vs Borussia Dortmund 11e · forme 9/15 vs 10/15 · écart moyen en défaite 2.0 · proba 91 % · historique compatible : Internazionale 14/15, Borussia Dortmund 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "uefa.champions",
      "espn": {
       "lg": "uefa.champions",
       "id": "401915368",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "0-1 · 55'"
+     }
     },
     {
      "event_id": "bc-1290932571897856",
@@ -17345,16 +17339,15 @@
      },
      "kind": "small_cap",
      "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 90 % · historique compatible : Liverpool 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "lg": "uefa.champions",
      "espn": {
       "lg": "uefa.champions",
       "id": "401915369",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "0-0 · 58'"
+     }
     },
     {
      "event_id": "bc-1290932671508480",
@@ -17377,16 +17370,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Bodø/Glimt 24e vs RC Lens 35e · forme 7/15 vs 3/15 · RC Lens : 4 défaites de suite · écart moyen en défaite 3.75 · proba 93 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "4-0",
      "lg": "uefa.champions",
      "espn": {
       "lg": "uefa.champions",
       "id": "401915370",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "2-0 · 58'"
+     }
     },
     {
      "event_id": "bc-1290932825657344",
@@ -17409,16 +17401,15 @@
      },
      "kind": "small_cap",
      "why": "Stuttgart 19e vs Lille 30e · forme 7/15 vs 4/15 · écart moyen en défaite 1.67 · proba 87 % · historique compatible : Lille 14/15, VfB Stuttgart 11/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "uefa.champions",
      "espn": {
       "lg": "uefa.champions",
       "id": "401915365",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "0-1 · 61'"
+     }
     },
     {
      "event_id": "bc-1295933188870144",
@@ -17441,16 +17432,15 @@
      },
      "kind": "small_cap",
      "why": "CD Castellon 2e vs Eibar 7e · forme 11/15 vs 6/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 87 % · cote sous-estimée (Betclic 80 %) · historique compatible : Eibar 15/15, Castellón 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883120",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "2-0 · 54'"
+     }
     },
     {
      "event_id": "bc-1295933344067584",
@@ -17473,16 +17463,15 @@
      },
      "kind": "small_cap",
      "why": "Grenade 3e vs Tenerife 15e · forme 11/15 vs 6/15 · écart moyen en défaite 2.14 · 2 confrontations · proba 90 % · historique compatible : Tenerife 13/15, Granada 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883142",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "0-1 · 60'"
+     }
     },
     {
      "event_id": "bc-1295933483532289",
@@ -17505,23 +17494,22 @@
      },
      "kind": "big_not_lose_by",
      "why": "Majorque 8e vs FC Andorra 21e · forme 8/15 vs 9/15 · proba 86 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883122",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "1-0 · 57'"
+     }
     }
    ],
    "odds": 1.7,
    "p": 0.3832,
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-09T16:25:56.804670+00:00"
   },
   "2026-12-09-semi": {
@@ -17612,8 +17600,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Inter Milan 13e vs Borussia Dortmund 11e · forme 9/15 vs 10/15 · écart moyen en défaite 2.0 · proba 91 % · historique compatible : Internazionale 14/15, Borussia Dortmund 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "repris",
      "lg": "uefa.champions",
      "espn": {
@@ -17621,8 +17609,7 @@
       "id": "401915368",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "0-1 · 55'"
+     }
     },
     {
      "event_id": "bc-1290932571897856",
@@ -17645,8 +17632,8 @@
      },
      "kind": "small_cap",
      "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 90 % · historique compatible : Liverpool 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "evo": "repris",
      "lg": "uefa.champions",
      "espn": {
@@ -17654,8 +17641,7 @@
       "id": "401915369",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "0-0 · 58'"
+     }
     },
     {
      "event_id": "bc-1290932671508480",
@@ -17678,8 +17664,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Bodø/Glimt 24e vs RC Lens 35e · forme 7/15 vs 3/15 · RC Lens : 4 défaites de suite · écart moyen en défaite 3.75 · proba 83 % · cote sous-estimée (Betclic 79 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "4-0",
      "evo": "modifié",
      "prev": "Bodø/Glimt ne perd pas ou perd de 2 buts ou moins",
      "lg": "uefa.champions",
@@ -17688,8 +17674,7 @@
       "id": "401915370",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "2-0 · 58'"
+     }
     },
     {
      "event_id": "bc-1290932825657344",
@@ -17712,8 +17697,8 @@
      },
      "kind": "small_cap",
      "why": "Stuttgart 19e vs Lille 30e · forme 7/15 vs 4/15 · écart moyen en défaite 1.67 · proba 87 % · historique compatible : Lille 14/15, VfB Stuttgart 11/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "evo": "repris",
      "lg": "uefa.champions",
      "espn": {
@@ -17721,8 +17706,7 @@
       "id": "401915365",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "0-1 · 61'"
+     }
     },
     {
      "event_id": "bc-1295933188870144",
@@ -17745,8 +17729,8 @@
      },
      "kind": "small_cap",
      "why": "CD Castellon 2e vs Eibar 7e · forme 11/15 vs 6/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 87 % · cote sous-estimée (Betclic 80 %) · historique compatible : Eibar 15/15, Castellón 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "evo": "repris",
      "lg": "esp.2",
      "espn": {
@@ -17754,8 +17738,7 @@
       "id": "401883120",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "2-0 · 54'"
+     }
     },
     {
      "event_id": "bc-1295933344067584",
@@ -17778,8 +17761,8 @@
      },
      "kind": "vn",
      "why": "Grenade 3e vs Tenerife 15e · forme 11/15 vs 6/15 · écart moyen en défaite 2.14 · 2 confrontations · proba 81 % · historique compatible : Granada 12/15, Tenerife 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "Tenerife ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -17788,8 +17771,7 @@
       "id": "401883142",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "0-1 · 60'"
+     }
     },
     {
      "event_id": "bc-1295933483532289",
@@ -17812,8 +17794,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Majorque 8e vs FC Andorra 21e · forme 8/15 vs 9/15 · proba 86 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "repris",
      "lg": "esp.2",
      "espn": {
@@ -17821,8 +17803,7 @@
       "id": "401883122",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "1-0 · 57'"
+     }
     },
     {
      "event_id": "bc-1290932864450560",
@@ -17843,8 +17824,8 @@
      },
      "kind": "other",
      "why": "Arsenal 7e vs Real Madrid 2e · forme 11/15 vs 15/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 79 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-4",
      "evo": "ajouté",
      "lg": "uefa.champions",
      "espn": {
@@ -17852,8 +17833,7 @@
       "id": "401915367",
       "swap": false,
       "day": "20261209"
-     },
-     "live": "2-4 · 57'"
+     }
     }
    ],
    "odds": 3.55,
@@ -17861,7 +17841,7 @@
    "based_on": "2026-12-09-safe",
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-09T16:25:56.804670+00:00"
   },
   "2026-12-10-safe": {
@@ -18064,7 +18044,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9007,
+     "p": 0.9151,
      "p_market": 0.9468,
      "cond": {
       "k": "diff",
@@ -18073,7 +18053,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 90 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 92 %",
      "result": null,
      "score": "",
      "lg": "uefa.europa",
@@ -18483,11 +18463,11 @@
     }
    ],
    "odds": 3.61,
-   "p": 0.123,
+   "p": 0.125,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T21:17:03.603685+00:00"
+   "created": "2026-12-09T22:30:22.612396+00:00"
   },
   "2026-12-10-semi": {
    "cat": "semi",
@@ -18698,14 +18678,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8782,
+     "p": 0.8314,
      "p_market": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 88 % · cote sous-estimée (Betclic 83 %)",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 83 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -19160,12 +19140,12 @@
     }
    ],
    "odds": 43.54,
-   "p": 0.016,
+   "p": 0.0151,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T21:17:03.603685+00:00"
+   "created": "2026-12-09T22:30:22.612396+00:00"
   },
   "2026-12-10-shots": {
    "id": "2026-12-10-shots",
@@ -19331,7 +19311,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-09T21:17:03.603685+00:00",
+   "created": "2026-12-09T22:30:22.612396+00:00",
    "single": true
   }
  },
@@ -19397,7 +19377,7 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-09T21:17:03.603685+00:00",
+ "last_run": "2026-12-09T22:30:22.612396+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -23153,14 +23133,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 112,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9007,
+    "p": 0.9151,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -23182,7 +23162,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9637,
+     "p": 0.9491,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23198,7 +23178,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9007,
+     "p": 0.9151,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23217,7 +23197,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8782,
+     "p": 0.8314,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23233,7 +23213,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7865,
+     "p": 0.7972,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23244,26 +23224,6 @@
      "cats": [
       "safe",
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.31,
-     "p": 0.7409,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -23319,6 +23279,26 @@
       "players": [
        "A. Kakoullis",
        "C. Durán"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
       ],
       "min": 1
      },
@@ -26087,39 +26067,6 @@
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1297721554124800": {
-   "id": "bc-1297721554124800",
-   "sport": "football",
-   "competition": "Ligue des Champions Asiatique",
-   "start": "2026-12-08T16:00:00.000Z",
-   "home": "Al-Gharafa SC",
-   "away": "Al-Nassr",
-   "lg": "afc.champions",
-   "why": "Al-Nassr 6e vs Al-Gharafa SC 16e · forme 9/15 vs 0/15 · Al-Gharafa SC : 6 défaites de suite · écart moyen en défaite 2.0 · 1 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Al-Nassr",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al-Nassr",
-     "odds": 1.17,
-     "p": 0.7372,
-     "cond": {
-      "k": "diff",
-      "side": "away",
       "min": 1,
       "max": null
      },
