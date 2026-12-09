@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:56:50.667401+00:00",
+ "generated": "2026-12-09T18:54:06.826420+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -213,7 +213,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-09T17:56:50.667401+00:00",
+   "created": "2026-12-09T18:54:06.826420+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -893,7 +893,7 @@
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T17:56:50.667401+00:00",
+   "created": "2026-12-09T18:54:06.826420+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1519,7 +1519,7 @@
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T17:56:50.667401+00:00",
+   "created": "2026-12-09T18:54:06.826420+00:00",
    "name": "Safe"
   },
   {
@@ -2199,7 +2199,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T17:56:50.667401+00:00",
+   "created": "2026-12-09T18:54:06.826420+00:00",
    "name": "Hard"
   },
   {
@@ -2235,7 +2235,7 @@
       "swap": false,
       "day": "20261209"
      },
-     "live": "0-1 · 12'"
+     "live": "0-1 · 53'"
     },
     {
      "event_id": "bc-1290932936790016",
@@ -2269,7 +2269,7 @@
       "swap": false,
       "day": "20261209"
      },
-     "live": "0-0 · 12'"
+     "live": "0-0 · 52'"
     },
     {
      "event_id": "bc-1290932461785088",
@@ -2570,7 +2570,7 @@
       "swap": false,
       "day": "20261209"
      },
-     "live": "0-1 · 12'"
+     "live": "0-1 · 53'"
     },
     {
      "event_id": "bc-1290932936790016",
@@ -2602,7 +2602,7 @@
       "swap": false,
       "day": "20261209"
      },
-     "live": "0-0 · 12'"
+     "live": "0-0 · 52'"
     },
     {
      "event_id": "bc-1290932461785088",
@@ -2862,7 +2862,7 @@
       "swap": false,
       "day": "20261209"
      },
-     "live": "0-1 · 12'"
+     "live": "0-1 · 53'"
     },
     {
      "event_id": "bc-1290932936790016",
@@ -2894,7 +2894,7 @@
       "swap": false,
       "day": "20261209"
      },
-     "live": "0-0 · 12'"
+     "live": "0-0 · 52'"
     },
     {
      "event_id": "bc-1290932461785088",
@@ -33576,8 +33576,8 @@
   "events_upcoming": 189,
   "analysed": 188,
   "with_stats": 175,
-  "stats_calls": 42,
-  "stats_errors": 38,
+  "stats_calls": 33,
+  "stats_errors": 29,
   "settled": 0,
   "last_odds": "2026-12-09T14:46:07.746Z",
   "skipped": [
@@ -33594,15 +33594,15 @@
  "log": [
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
