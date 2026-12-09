@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T22:30:22.612396+00:00",
+ "generated": "2026-12-09T23:38:02.968035+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -213,7 +213,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-09T22:30:22.612396+00:00",
+   "created": "2026-12-09T23:38:02.968035+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -426,14 +426,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "p_market": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 83 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 88 % · cote sous-estimée (Betclic 83 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -888,12 +888,12 @@
     }
    ],
    "odds": 43.54,
-   "p": 0.0151,
+   "p": 0.016,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T22:30:22.612396+00:00",
+   "created": "2026-12-09T23:38:02.968035+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1096,7 +1096,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "p_market": 0.9468,
      "cond": {
       "k": "diff",
@@ -1105,7 +1105,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 92 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 90 %",
      "result": null,
      "score": "",
      "lg": "uefa.europa",
@@ -1515,11 +1515,11 @@
     }
    ],
    "odds": 3.61,
-   "p": 0.125,
+   "p": 0.123,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T22:30:22.612396+00:00",
+   "created": "2026-12-09T23:38:02.968035+00:00",
    "name": "Safe"
   },
   {
@@ -1730,20 +1730,18 @@
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Omonia Nicosie",
      "away": "Celtic Glasgow",
-     "label": "Omonia Nicosie ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Omonia Nicosie ou Nul",
-     "odds": 1.61,
-     "p": 0.6372,
-     "p_market": 0.5658,
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.53,
+     "p": 0.7014,
+     "p_market": 0.6031,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
+      "k": "total",
+      "over": 2.5
      },
-     "kind": "vn",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 64 % · cote sous-estimée (Betclic 57 %)",
+     "kind": "other",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 70 % · cote sous-estimée (Betclic 60 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2193,13 +2191,13 @@
      }
     }
    ],
-   "odds": 1103.73,
-   "p": 0.001,
+   "odds": 1048.88,
+   "p": 0.0011,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T22:30:22.612396+00:00",
+   "created": "2026-12-09T23:38:02.968035+00:00",
    "name": "Hard"
   },
   {
@@ -23867,14 +23865,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
    "n_markets": 112,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9151,
+    "p": 0.9007,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -23896,7 +23894,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9491,
+     "p": 0.9637,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23912,7 +23910,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23931,7 +23929,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23947,7 +23945,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7972,
+     "p": 0.7865,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23958,6 +23956,26 @@
      "cats": [
       "safe",
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.31,
+     "p": 0.7409,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -24020,33 +24038,13 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.31,
-     "p": 0.7068,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-10",
-     "label": "Omonia Nicosie ou nul (VN)"
+     "label": "Plus de 2.5 buts"
     },
     {
      "cat": "safe",
@@ -32620,7 +32618,7 @@
    "home": "Club Deportivo Eldense",
    "away": "FC Andorra",
    "lg": "esp.2",
-   "why": "Club Deportivo Eldense 14e vs FC Andorra 21e · forme 7/15 vs 4/15 · écart moyen en défaite 1.7",
+   "why": "Club Deportivo Eldense 14e vs FC Andorra 21e · forme 7/15 vs 6/15 · écart moyen en défaite 1.7",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -32630,7 +32628,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Club Deportivo Eldense",
      "odds": 2.3,
-     "p": 0.5029,
+     "p": 0.4778,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32648,7 +32646,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "FC Andorra",
      "odds": 2.72,
-     "p": 0.3194,
+     "p": 0.3442,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33536,17 +33534,13 @@
   "events_upcoming": 175,
   "analysed": 174,
   "with_stats": 162,
-  "stats_calls": 84,
+  "stats_calls": 98,
   "stats_errors": 29,
-  "settled": 23,
+  "settled": 0,
   "last_odds": "2026-12-09T14:46:07.746Z",
   "skipped": [
    [
     "Matchs Amicaux",
-    1
-   ],
-   [
-    "Maroc Botola Pro",
     1
    ]
   ]
