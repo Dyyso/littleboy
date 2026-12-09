@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:28:59.960481+00:00",
+ "generated": "2026-12-09T12:32:19.633192+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -315,7 +315,7 @@
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:28:59.960481+00:00",
+   "created": "2026-12-09T12:32:19.633192+00:00",
    "name": "Semi-safe"
   },
   {
@@ -544,7 +544,7 @@
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:28:59.960481+00:00",
+   "created": "2026-12-09T12:32:19.633192+00:00",
    "name": "Safe"
   },
   {
@@ -811,7 +811,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:28:59.960481+00:00",
+   "created": "2026-12-09T12:32:19.633192+00:00",
    "name": "Hard"
   },
   {
@@ -948,7 +948,7 @@
     {
      "event_id": "bc-1290932671508480",
      "sport": "football",
-     "competition": "Ligue des Champions",
+     "competition": "Ligue des Champions • J6",
      "start": "2026-12-09T20:00:00.000Z",
      "home": "RC Lens",
      "away": "Bodø/Glimt",
@@ -1047,7 +1047,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:28:59.960481+00:00",
+   "created": "2026-12-09T12:32:19.633192+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1180,7 +1180,7 @@
     {
      "event_id": "bc-1290932671508480",
      "sport": "football",
-     "competition": "Ligue des Champions",
+     "competition": "Ligue des Champions • J6",
      "start": "2026-12-09T20:00:00.000Z",
      "home": "RC Lens",
      "away": "Bodø/Glimt",
@@ -1245,7 +1245,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:28:59.960481+00:00",
+   "created": "2026-12-09T12:32:19.633192+00:00",
    "name": "Safe"
   },
   {
@@ -1384,7 +1384,7 @@
     {
      "event_id": "bc-1290932671508480",
      "sport": "football",
-     "competition": "Ligue des Champions",
+     "competition": "Ligue des Champions • J6",
      "start": "2026-12-09T20:00:00.000Z",
      "home": "RC Lens",
      "away": "Bodø/Glimt",
@@ -1482,7 +1482,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:28:59.960481+00:00",
+   "created": "2026-12-09T12:32:19.633192+00:00",
    "name": "Hard"
   },
   {
@@ -19433,13 +19433,13 @@
   {
    "id": "bc-1290932596019200",
    "sport": "football",
-   "competition": "Ligue des Champions",
+   "competition": "Ligue des Champions • J6",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "PSV Eindhoven",
    "away": "Atlético Madrid",
    "lg": "uefa.champions",
    "why": "Atlético Madrid 20e vs PSV Eindhoven 31e · forme 7/15 vs 4/15 · PSV Eindhoven : 2 défaites de suite · écart moyen en défaite 2.29",
-   "n_markets": 166,
+   "n_markets": 167,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -19603,7 +19603,7 @@
   {
    "id": "bc-1290932671508480",
    "sport": "football",
-   "competition": "Ligue des Champions",
+   "competition": "Ligue des Champions • J6",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "RC Lens",
    "away": "Bodø/Glimt",
@@ -26152,10 +26152,10 @@
   "events_upcoming": 116,
   "analysed": 115,
   "with_stats": 108,
-  "stats_calls": 38,
+  "stats_calls": 36,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-09T12:28:47.098Z",
+  "last_odds": "2026-12-09T12:32:05.555Z",
   "skipped": []
  },
  "log": [
