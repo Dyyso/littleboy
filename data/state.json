@@ -16446,11 +16446,42 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:02:23.467853+00:00"
+   "created": "2026-12-09T14:03:24.427848+00:00"
   },
   "2026-12-10-hard": {
    "cat": "hard",
    "legs": [
+    {
+     "event_id": "bc-1291894280704000",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T15:30:00.000Z",
+     "home": "Kairat Almaty",
+     "away": "CS Universitatea Craiova",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.32,
+     "p": 0.7452,
+     "p_market": 0.7229,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "CS Universitatea Craiova 15e vs Kairat Almaty 23e · forme 7/15 vs 5/15 · écart moyen en défaite 4.0 · proba 75 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "CS Universitatea Craiova ne perd pas ou perd de 1 but ou moins",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915737",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
     {
      "event_id": "bc-1291918626541568",
      "sport": "football",
@@ -16708,13 +16739,13 @@
      }
     }
    ],
-   "odds": 18.1,
-   "p": 0.0628,
+   "odds": 23.89,
+   "p": 0.0468,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:02:23.467853+00:00"
+   "created": "2026-12-09T14:03:24.427848+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -16911,7 +16942,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:02:23.467853+00:00"
+   "created": "2026-12-09T14:03:24.427848+00:00"
   },
   "2026-12-09-semi": {
    "cat": "semi",
@@ -17146,11 +17177,42 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:02:23.467853+00:00"
+   "created": "2026-12-09T14:03:24.427848+00:00"
   },
   "2026-12-10-safe": {
    "cat": "safe",
    "legs": [
+    {
+     "event_id": "bc-1291894280704000",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T15:30:00.000Z",
+     "home": "Kairat Almaty",
+     "away": "CS Universitatea Craiova",
+     "label": "CS Universitatea Craiova ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "CS Universitatea Craiova ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8654,
+     "p_market": 0.8683,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "CS Universitatea Craiova 15e vs Kairat Almaty 23e · forme 7/15 vs 5/15 · écart moyen en défaite 4.0 · proba 87 %",
+     "result": null,
+     "score": "",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915737",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
     {
      "event_id": "bc-1291918626541568",
      "sport": "football",
@@ -17369,16 +17431,48 @@
      }
     }
    ],
-   "odds": 1.5,
-   "p": 0.5173,
+   "odds": 1.62,
+   "p": 0.4476,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:02:23.467853+00:00"
+   "created": "2026-12-09T14:03:24.427848+00:00"
   },
   "2026-12-10-semi": {
    "cat": "semi",
    "legs": [
+    {
+     "event_id": "bc-1291894280704000",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T15:30:00.000Z",
+     "home": "Kairat Almaty",
+     "away": "CS Universitatea Craiova",
+     "label": "CS Universitatea Craiova ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "CS Universitatea Craiova ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8654,
+     "p_market": 0.8683,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "CS Universitatea Craiova 15e vs Kairat Almaty 23e · forme 7/15 vs 5/15 · écart moyen en défaite 4.0 · proba 87 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915737",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
     {
      "event_id": "bc-1291918626541568",
      "sport": "football",
@@ -17636,13 +17730,116 @@
      }
     }
    ],
-   "odds": 4.87,
-   "p": 0.1983,
+   "odds": 5.26,
+   "p": 0.1716,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:02:23.467853+00:00"
+   "created": "2026-12-09T14:03:24.427848+00:00"
+  },
+  "2026-12-10-shots": {
+   "id": "2026-12-10-shots",
+   "cat": "shot",
+   "date": "2026-12-10",
+   "legs": [
+    {
+     "event_id": "bc-1291918788038656",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Marseille",
+     "away": "Celta Vigo",
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 2.02,
+     "p": 0.567,
+     "p_market": 0.46,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "why": "Marseille 24e vs Celta Vigo 32e · forme 6/15 vs 3/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.0 · proba 57 % · cote sous-estimée (Betclic 46 %)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915495",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1291949105508353",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Ararat-Armenia",
+     "away": "NEC Nimègue",
+     "label": "Bryan Linssen marque",
+     "market": "Buteur (t. rég) - Extra gains à chaque but du joueur",
+     "sel": "Bryan Linssen",
+     "odds": 1.87,
+     "p": 0.5709,
+     "p_market": 0.4951,
+     "cond": {
+      "k": "player",
+      "stat": "goals",
+      "player": "Bryan Linssen",
+      "min": 1,
+      "sub": false
+     },
+     "kind": "player",
+     "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 57 % · cote sous-estimée (Betclic 50 %) · Bryan Linssen : 5 but(s) sur 5 matchs joués (5 derniers : 5)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915500",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1291918709395456",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Rennes",
+     "away": "Dinamo Zagreb",
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 2.25,
+     "p": 0.5289,
+     "p_market": 0.4143,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "why": "Rennes 22e vs Dinamo Zagreb 17e · forme 6/15 vs 7/15 · Dinamo Zagreb : 1 défaites de suite · écart moyen en défaite 2.0 · proba 53 % · cote sous-estimée (Betclic 41 %)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915497",
+      "swap": false,
+      "day": "20261210"
+     }
+    }
+   ],
+   "status": "pending",
+   "created": "2026-12-09T14:03:24.427848+00:00",
+   "single": true
   }
  },
  "log": [
@@ -17707,7 +17904,7 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-09T14:02:23.467853+00:00",
+ "last_run": "2026-12-09T14:03:24.427848+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -25745,6 +25942,804 @@
      "cond": {
       "k": "diff",
       "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291882032291840": {
+   "id": "bc-1291882032291840",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Fribourg",
+   "away": "Panathinaikos",
+   "lg": "uefa.europa.conf",
+   "why": "Fribourg 9e vs Panathinaikos 5e · forme 9/15 vs 9/15 · Panathinaikos : 1 défaites de suite · écart moyen en défaite 1.6",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Fribourg",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Fribourg",
+     "odds": 1.78,
+     "p": 0.4102,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291894280704000": {
+   "id": "bc-1291894280704000",
+   "sport": "football",
+   "competition": "Ligue Conférence • J5",
+   "start": "2026-12-10T15:30:00.000Z",
+   "home": "Kairat Almaty",
+   "away": "CS Universitatea Craiova",
+   "lg": "uefa.europa.conf",
+   "why": "CS Universitatea Craiova 15e vs Kairat Almaty 23e · forme 7/15 vs 5/15 · écart moyen en défaite 4.0",
+   "n_markets": 106,
+   "safe": {
+    "label": "CS Universitatea Craiova ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "CS Universitatea Craiova ne perd pas ou perd de 1 but exactement",
+    "odds": 1.08,
+    "p": 0.8654,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.9164,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "CS Universitatea Craiova ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "CS Universitatea Craiova ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8654,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.32,
+     "p": 0.7452,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "CS Universitatea Craiova ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou CS Universitatea Craiova",
+     "odds": 1.35,
+     "p": 0.6875,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Al Hamlawi ou S. Nsimba buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Al Hamlawi / S. Nsimba",
+     "odds": 1.49,
+     "p": 0.6214,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Al Hamlawi",
+       "S. Nsimba"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Elisor ou A. Al Hamlawi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Elisor / A. Al Hamlawi",
+     "odds": 1.54,
+     "p": 0.6013,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Elisor",
+       "A. Al Hamlawi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Baiaram ou A. Al Hamlawi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Baiaram / A. Al Hamlawi",
+     "odds": 1.54,
+     "p": 0.6013,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Baiaram",
+       "A. Al Hamlawi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Al Hamlawi ou M. Gual buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Al Hamlawi / M. Gual",
+     "odds": 1.54,
+     "p": 0.6013,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Al Hamlawi",
+       "M. Gual"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291894280720384": {
+   "id": "bc-1291894280720384",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Trabzonspor",
+   "away": "FK Jablonec",
+   "lg": "uefa.europa.conf",
+   "why": "Trabzonspor 8e vs FK Jablonec 18e · forme 9/15 vs 5/15 · écart moyen en défaite 1.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Trabzonspor",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Trabzonspor",
+     "odds": 1.4,
+     "p": 0.6162,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291895526416384": {
+   "id": "bc-1291895526416384",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Brann-Bergen",
+   "away": "Sporting Braga",
+   "lg": "uefa.europa.conf",
+   "why": "Sporting Braga 10e vs Brann-Bergen 13e · forme 7/15 vs 7/15 · Brann-Bergen : 1 défaites de suite · écart moyen en défaite 3.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Sporting Braga",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Sporting Braga",
+     "odds": 1.8,
+     "p": 0.4841,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291896798343168": {
+   "id": "bc-1291896798343168",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Copenhague",
+   "away": "Lugano",
+   "lg": "uefa.europa.conf",
+   "why": "Copenhague 12e vs Lugano 6e · forme 2/15 vs 8/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Copenhague",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Copenhague",
+     "odds": 1.84,
+     "p": 0.5007,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291898680541184": {
+   "id": "bc-1291898680541184",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "FC Thun",
+   "away": "La Gantoise",
+   "lg": "uefa.europa.conf",
+   "why": "La Gantoise 22e vs FC Thun 30e · forme 5/15 vs 7/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire La Gantoise",
+     "market": "Résultat du match (t. rég)",
+     "sel": "La Gantoise",
+     "odds": 1.9,
+     "p": 0.487,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291898687885312": {
+   "id": "bc-1291898687885312",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Lincoln Red Imps FC",
+   "away": "FC Midtjylland",
+   "lg": "uefa.europa.conf",
+   "why": "FC Midtjylland 25e vs Lincoln Red Imps FC 29e · forme 4/15 vs 3/15 · Lincoln Red Imps FC : 1 défaites de suite · écart moyen en défaite 1.67",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire FC Midtjylland",
+     "market": "Résultat du match (t. rég)",
+     "sel": "FC Midtjylland",
+     "odds": 1.28,
+     "p": 0.5967,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291900139110400": {
+   "id": "bc-1291900139110400",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Sint-Truidense VV",
+   "away": "Ajax Amsterdam",
+   "lg": "uefa.europa.conf",
+   "why": "Ajax Amsterdam 4e vs Sint-Truidense VV 3e · forme 9/15 vs 10/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Ajax Amsterdam",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Ajax Amsterdam",
+     "odds": 1.98,
+     "p": 0.4208,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Sint-Truidense VV",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Sint-Truidense VV",
+     "odds": 3.3,
+     "p": 0.3065,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291900171603968": {
+   "id": "bc-1291900171603968",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "AGF Aarhus",
+   "away": "Twente",
+   "lg": "uefa.europa.conf",
+   "why": "Twente 7e vs AGF Aarhus 17e · forme 9/15 vs 5/15 · écart moyen en défaite 1.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Twente",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Twente",
+     "odds": 1.96,
+     "p": 0.4399,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291900233486336": {
+   "id": "bc-1291900233486336",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Hajduk Split",
+   "away": "FC Nordsjaelland",
+   "lg": "uefa.europa.conf",
+   "why": "Hajduk Split 16e vs FC Nordsjaelland 20e · forme 6/15 vs 5/15 · écart moyen en défaite 2.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Hajduk Split",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Hajduk Split",
+     "odds": 2.17,
+     "p": 0.4155,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire FC Nordsjaelland",
+     "market": "Résultat du match (t. rég)",
+     "sel": "FC Nordsjaelland",
+     "odds": 3.03,
+     "p": 0.3064,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291901789573121": {
+   "id": "bc-1291901789573121",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Mjallby AIF",
+   "away": "Pafos FC",
+   "lg": "uefa.europa.conf",
+   "why": "Mjallby AIF 11e vs Pafos FC 35e · forme 7/15 vs 1/15 · Pafos FC : 2 défaites de suite · écart moyen en défaite 1.83",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Mjallby AIF",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Mjallby AIF",
+     "odds": 2.4,
+     "p": 0.4633,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Pafos FC",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Pafos FC",
+     "odds": 2.75,
+     "p": 0.3045,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291907472846848": {
+   "id": "bc-1291907472846848",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Brighton",
+   "away": "AS Monaco",
+   "lg": "uefa.europa.conf",
+   "why": "Brighton 2e vs AS Monaco 1e · forme 10/15 vs 12/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Brighton",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Brighton",
+     "odds": 1.44,
+     "p": 0.6282,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291945884286976": {
+   "id": "bc-1291945884286976",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Riga FC",
+   "away": "Atalanta",
+   "lg": "uefa.europa.conf",
+   "why": "Atalanta 14e vs Riga FC 27e · forme 7/15 vs 3/15 · Riga FC : 1 défaites de suite · écart moyen en défaite 2.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Atalanta",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Atalanta",
+     "odds": 1.56,
+     "p": 0.5423,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291947825201152": {
+   "id": "bc-1291947825201152",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "KF Egnatia Rrogozhine",
+   "away": "Zalgiris Kaunas",
+   "lg": "uefa.europa.conf",
+   "why": "KF Egnatia Rrogozhine 21e vs Zalgiris Kaunas 31e · forme 5/15 vs 3/15 · écart moyen en défaite 3.33",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire KF Egnatia Rrogozhine",
+     "market": "Résultat du match (t. rég)",
+     "sel": "KF Egnatia Rrogozhine",
+     "odds": 1.76,
+     "p": 0.5699,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291947877629952": {
+   "id": "bc-1291947877629952",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T20:00:00.000Z",
+   "home": "Heart of Midlothian",
+   "away": "Borac Banja Luka",
+   "lg": "uefa.europa.conf",
+   "why": "Heart of Midlothian 33e vs Borac Banja Luka 26e · forme 2/15 vs 3/15 · Borac Banja Luka : 2 défaites de suite · écart moyen en défaite 1.67",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Heart of Midlothian",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Heart of Midlothian",
+     "odds": 1.4,
+     "p": 0.4052,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291947929014272": {
+   "id": "bc-1291947929014272",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Getafe",
+   "away": "Inter Club de Escaldes",
+   "lg": "uefa.europa.conf",
+   "why": "Getafe 34e vs Inter Club de Escaldes 28e · forme 1/15 vs 3/15 · écart moyen en défaite 1.67",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Getafe",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Getafe",
+     "odds": 1.18,
+     "p": 0.6519,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1291947969904640": {
+   "id": "bc-1291947969904640",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "FC Iberia 1999",
+   "away": "Étoile Rouge Belgrade",
+   "lg": "uefa.europa.conf",
+   "why": "Étoile Rouge Belgrade 19e vs FC Iberia 1999 24e · forme 5/15 vs 4/15 · écart moyen en défaite 1.5",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Étoile Rouge Belgrade",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Étoile Rouge Belgrade",
+     "odds": 1.46,
+     "p": 0.564,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1292228371705856": {
+   "id": "bc-1292228371705856",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Kuopio PS",
+   "away": "CSKA Sofia",
+   "lg": "uefa.europa.conf",
+   "why": "CSKA Sofia 32e vs Kuopio PS 36e · forme 7/15 vs 4/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire CSKA Sofia",
+     "market": "Résultat du match (t. rég)",
+     "sel": "CSKA Sofia",
+     "odds": 1.78,
+     "p": 0.5193,
+     "cond": {
+      "k": "diff",
+      "side": "away",
       "min": 1,
       "max": null
      },
