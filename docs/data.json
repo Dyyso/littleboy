@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:12:27.967923+00:00",
+ "generated": "2026-12-09T14:15:26.960131+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -213,7 +213,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-09T14:12:27.967923+00:00",
+   "created": "2026-12-09T14:15:26.960131+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -638,6 +638,38 @@
      }
     },
     {
+     "event_id": "bc-1291947929014272",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Getafe",
+     "away": "Inter Club de Escaldes",
+     "label": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.14,
+     "p": 0.8765,
+     "p_market": 0.8296,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Getafe 34e vs Inter Club de Escaldes 28e · forme 1/15 vs 3/15 · écart moyen en défaite 1.67 · proba 88 % · cote sous-estimée (Betclic 83 %)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915736",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
      "event_id": "bc-1291882520940544",
      "sport": "football",
      "competition": "Ligue Europa • J6",
@@ -670,13 +702,13 @@
      }
     }
    ],
-   "odds": 13.92,
-   "p": 0.0554,
+   "odds": 15.87,
+   "p": 0.0485,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:12:27.967923+00:00",
+   "created": "2026-12-09T14:15:26.960131+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1084,14 +1116,45 @@
       "swap": false,
       "day": "20261210"
      }
+    },
+    {
+     "event_id": "bc-1291947929014272",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Getafe",
+     "away": "Inter Club de Escaldes",
+     "label": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.14,
+     "p": 0.8765,
+     "p_market": 0.8296,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Getafe 34e vs Inter Club de Escaldes 28e · forme 1/15 vs 3/15 · écart moyen en défaite 1.67 · proba 88 % · cote sous-estimée (Betclic 83 %)",
+     "result": null,
+     "score": "",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915736",
+      "swap": false,
+      "day": "20261210"
+     }
     }
    ],
-   "odds": 2.2,
-   "p": 0.2633,
+   "odds": 2.51,
+   "p": 0.2308,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:12:27.967923+00:00",
+   "created": "2026-12-09T14:15:26.960131+00:00",
    "name": "Safe"
   },
   {
@@ -1513,6 +1576,39 @@
      }
     },
     {
+     "event_id": "bc-1291947929014272",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Getafe",
+     "away": "Inter Club de Escaldes",
+     "label": "Inter Club de Escaldes ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Inter Club de Escaldes ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.41,
+     "p": 0.7471,
+     "p_market": 0.6606,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Getafe 34e vs Inter Club de Escaldes 28e · forme 1/15 vs 3/15 · écart moyen en défaite 1.67 · proba 75 % · cote sous-estimée (Betclic 66 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou moins",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915736",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
      "event_id": "bc-1291882520940544",
      "sport": "football",
      "competition": "Ligue Europa • J6",
@@ -1545,13 +1641,13 @@
      }
     }
    ],
-   "odds": 81.73,
-   "p": 0.0119,
+   "odds": 115.24,
+   "p": 0.0089,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:12:27.967923+00:00",
+   "created": "2026-12-09T14:15:26.960131+00:00",
    "name": "Hard"
   },
   {
@@ -1787,7 +1883,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:12:27.967923+00:00",
+   "created": "2026-12-09T14:15:26.960131+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1985,7 +2081,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:12:27.967923+00:00",
+   "created": "2026-12-09T14:15:26.960131+00:00",
    "name": "Safe"
   },
   {
@@ -2222,7 +2318,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:12:27.967923+00:00",
+   "created": "2026-12-09T14:15:26.960131+00:00",
    "name": "Hard"
   },
   {
@@ -24176,7 +24272,7 @@
    "away": "Atalanta",
    "lg": "uefa.europa.conf",
    "why": "Atalanta 14e vs Riga FC 27e · forme 7/15 vs 3/15 · Riga FC : 1 défaites de suite · écart moyen en défaite 2.0",
-   "n_markets": 52,
+   "n_markets": 112,
    "safe": {
     "label": "Atalanta ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -24293,6 +24389,26 @@
      ]
     },
     {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.33,
+     "p": 0.6962,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "C. De Ketelaere ou N. Krstovic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "C. De Ketelaere / N. Krstovic",
@@ -24331,26 +24447,6 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "N. Krstovic ou N. Zalewski buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Krstovic / N. Zalewski",
-     "odds": 1.27,
-     "p": 0.6511,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Krstovic",
-       "N. Zalewski"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
@@ -24374,36 +24470,208 @@
   {
    "id": "bc-1291947929014272",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Getafe",
    "away": "Inter Club de Escaldes",
    "lg": "uefa.europa.conf",
    "why": "Getafe 34e vs Inter Club de Escaldes 28e · forme 1/15 vs 3/15 · écart moyen en défaite 1.67",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 110,
+   "safe": {
+    "label": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.14,
+    "p": 0.8765,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Getafe",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Getafe",
-     "odds": 1.18,
-     "p": 0.6519,
+     "label": "Inter Club de Escaldes ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Inter Club de Escaldes ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.03,
+     "p": 0.948,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -4,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9364,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.14,
+     "p": 0.8765,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Getafe ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Getafe ou Nul",
+     "odds": 1.04,
+     "p": 0.8456,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Azón ou E. Unal buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Azón / E. Unal",
+     "odds": 1.13,
+     "p": 0.8194,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Azón",
+       "E. Unal"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Unal ou I. Danfakha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Unal / I. Danfakha",
+     "odds": 1.15,
+     "p": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Unal",
+       "I. Danfakha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Satriano ou I. Azón buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Satriano / I. Azón",
+     "odds": 1.15,
+     "p": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Satriano",
+       "I. Azón"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Azón ou B. Mayoral buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Azón / B. Mayoral",
+     "odds": 1.16,
+     "p": 0.7982,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Azón",
+       "B. Mayoral"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-10",
+     "label": "Inter Club de Escaldes ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-10",
+     "label": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-10",
+     "label": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1291947969904640",
@@ -28721,10 +28989,10 @@
   "events_upcoming": 134,
   "analysed": 133,
   "with_stats": 123,
-  "stats_calls": 51,
+  "stats_calls": 42,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-09T14:12:14.438Z",
+  "last_odds": "2026-12-09T14:15:14.463Z",
   "skipped": []
  },
  "log": [
