@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:35:00.051629+00:00",
+ "generated": "2026-12-09T14:38:11.687458+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -213,7 +213,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-09T14:35:00.051629+00:00",
+   "created": "2026-12-09T14:38:11.687458+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -426,14 +426,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "p_market": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 83 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 88 % · cote sous-estimée (Betclic 83 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -862,12 +862,12 @@
     }
    ],
    "odds": 42.27,
-   "p": 0.0165,
+   "p": 0.0174,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:35:00.051629+00:00",
+   "created": "2026-12-09T14:38:11.687458+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1070,7 +1070,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "p_market": 0.9468,
      "cond": {
       "k": "diff",
@@ -1079,7 +1079,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 92 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 90 %",
      "result": null,
      "score": "",
      "lg": "uefa.europa",
@@ -1464,11 +1464,11 @@
     }
    ],
    "odds": 3.51,
-   "p": 0.1364,
+   "p": 0.1343,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:35:00.051629+00:00",
+   "created": "2026-12-09T14:38:11.687458+00:00",
    "name": "Safe"
   },
   {
@@ -1679,20 +1679,18 @@
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Omonia Nicosie",
      "away": "Celtic Glasgow",
-     "label": "Omonia Nicosie ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Omonia Nicosie ou Nul",
-     "odds": 1.61,
-     "p": 0.6372,
-     "p_market": 0.5658,
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.53,
+     "p": 0.7014,
+     "p_market": 0.6031,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
+      "k": "total",
+      "over": 2.5
      },
-     "kind": "vn",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 64 % · cote sous-estimée (Betclic 57 %)",
+     "kind": "other",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 70 % · cote sous-estimée (Betclic 60 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2117,13 +2115,13 @@
      }
     }
    ],
-   "odds": 799.8,
-   "p": 0.0015,
+   "odds": 760.06,
+   "p": 0.0016,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:35:00.051629+00:00",
+   "created": "2026-12-09T14:38:11.687458+00:00",
    "name": "Hard"
   },
   {
@@ -2323,6 +2321,103 @@
      }
     },
     {
+     "event_id": "bc-1295933188870144",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J13",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "CD Castellon",
+     "away": "Eibar",
+     "label": "Eibar ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eibar ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.15,
+     "p": 0.8699,
+     "p_market": 0.8036,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "CD Castellon 2e vs Eibar 7e · forme 11/15 vs 6/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 87 % · cote sous-estimée (Betclic 80 %) · historique compatible : Eibar 15/15, Castellón 12/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883120",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1295933344067584",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J13",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Grenade",
+     "away": "Tenerife",
+     "label": "Grenade ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Grenade ou Nul",
+     "odds": 1.21,
+     "p": 0.8133,
+     "p_market": 0.7912,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Grenade 3e vs Tenerife 15e · forme 11/15 vs 6/15 · écart moyen en défaite 2.14 · 2 confrontations · proba 81 % · historique compatible : Granada 12/15, Tenerife 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Tenerife ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883142",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1295933483532289",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J13",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "FC Andorra",
+     "away": "Majorque",
+     "label": "Majorque ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Majorque ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8609,
+     "p_market": 0.8609,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Majorque 8e vs FC Andorra 21e · forme 8/15 vs 9/15 · proba 86 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883122",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
      "event_id": "bc-1290932864450560",
      "sport": "football",
      "competition": "Ligue des Champions • J6",
@@ -2353,13 +2448,13 @@
      }
     }
    ],
-   "odds": 2.36,
-   "p": 0.3192,
+   "odds": 3.55,
+   "p": 0.1944,
    "based_on": "2026-12-09-safe",
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:35:00.051629+00:00",
+   "created": "2026-12-09T14:38:11.687458+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2550,14 +2645,107 @@
       "swap": false,
       "day": "20261209"
      }
+    },
+    {
+     "event_id": "bc-1295933188870144",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J13",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "CD Castellon",
+     "away": "Eibar",
+     "label": "Eibar ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eibar ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.15,
+     "p": 0.8699,
+     "p_market": 0.8036,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "CD Castellon 2e vs Eibar 7e · forme 11/15 vs 6/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 87 % · cote sous-estimée (Betclic 80 %) · historique compatible : Eibar 15/15, Castellón 12/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883120",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1295933344067584",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J13",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Grenade",
+     "away": "Tenerife",
+     "label": "Tenerife ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tenerife ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9037,
+     "p_market": 0.8953,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Grenade 3e vs Tenerife 15e · forme 11/15 vs 6/15 · écart moyen en défaite 2.14 · 2 confrontations · proba 90 % · historique compatible : Tenerife 13/15, Granada 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883142",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1295933483532289",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J13",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "FC Andorra",
+     "away": "Majorque",
+     "label": "Majorque ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Majorque ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8609,
+     "p_market": 0.8609,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Majorque 8e vs FC Andorra 21e · forme 8/15 vs 9/15 · proba 86 %",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883122",
+      "swap": false,
+      "day": "20261209"
+     }
     }
    ],
-   "odds": 1.3,
-   "p": 0.5662,
+   "odds": 1.7,
+   "p": 0.3832,
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:35:00.051629+00:00",
+   "created": "2026-12-09T14:38:11.687458+00:00",
    "name": "Safe"
   },
   {
@@ -2757,6 +2945,101 @@
      }
     },
     {
+     "event_id": "bc-1295933188870144",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J13",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "CD Castellon",
+     "away": "Eibar",
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.95,
+     "p": 0.6133,
+     "p_market": 0.4621,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "why": "CD Castellon 2e vs Eibar 7e · forme 11/15 vs 6/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 46 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Eibar ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883120",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1295933344067584",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J13",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Grenade",
+     "away": "Tenerife",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.35,
+     "p": 0.7088,
+     "p_market": 0.6881,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Grenade 3e vs Tenerife 15e · forme 11/15 vs 6/15 · écart moyen en défaite 2.14 · 2 confrontations · proba 71 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Grenade ou nul (VN)",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883142",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1295933483532289",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J13",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "FC Andorra",
+     "away": "Majorque",
+     "label": "Majorque ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Majorque",
+     "odds": 1.39,
+     "p": 0.672,
+     "p_market": 0.672,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Majorque 8e vs FC Andorra 21e · forme 8/15 vs 9/15 · proba 67 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Majorque ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883122",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
      "event_id": "bc-1290932864450560",
      "sport": "football",
      "competition": "Ligue des Champions • J6",
@@ -2788,13 +3071,13 @@
      }
     }
    ],
-   "odds": 10.01,
-   "p": 0.1071,
+   "odds": 36.63,
+   "p": 0.0313,
    "based_on": "2026-12-09-semi",
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:35:00.051629+00:00",
+   "created": "2026-12-09T14:38:11.687458+00:00",
    "name": "Hard"
   },
   {
@@ -21680,127 +21963,515 @@
   {
    "id": "bc-1295933188870144",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J13",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "CD Castellon",
    "away": "Eibar",
    "lg": "esp.2",
    "why": "CD Castellon 2e vs Eibar 7e · forme 11/15 vs 6/15 · écart moyen en défaite 1.6 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 99,
+   "safe": {
+    "label": "Eibar ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Eibar ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.15,
+    "p": 0.8699,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire CD Castellon",
-     "market": "Résultat du match (t. rég)",
-     "sel": "CD Castellon",
-     "odds": 1.49,
-     "p": 0.5047,
+     "label": "Eibar ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eibar ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.9305,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.8974,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Eibar ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eibar ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.15,
+     "p": 0.8699,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Nzanza ou J. Vizuete buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Nzanza / J. Vizuete",
+     "odds": 1.19,
+     "p": 0.7781,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Nzanza",
+       "J. Vizuete"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Vizuete ou O. N. Camara buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Vizuete / O. N. Camara",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Vizuete",
+       "O. N. Camara"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Vizuete ou Ó. Giner buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Vizuete / Ó. Giner",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Vizuete",
+       "Ó. Giner"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Vizuete ou I. Suero buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Vizuete / I. Suero",
+     "odds": 1.21,
+     "p": 0.7652,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Vizuete",
+       "I. Suero"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "CD Castellon ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "CD Castellon ou Nul",
+     "odds": 1.15,
+     "p": 0.7628,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-09",
+     "label": "Les deux équipes ne marquent pas toutes les deux"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-09",
+     "label": "Eibar ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-09",
+     "label": "Eibar ne perd pas ou perd de 2 buts ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1295933344067584",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J13",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "Grenade",
    "away": "Tenerife",
    "lg": "esp.2",
    "why": "Grenade 3e vs Tenerife 15e · forme 11/15 vs 6/15 · écart moyen en défaite 2.14 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 98,
+   "safe": {
+    "label": "Tenerife ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Tenerife ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.05,
+    "p": 0.9037,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Grenade",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Grenade",
-     "odds": 1.72,
-     "p": 0.4866,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.9039,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.35,
-     "p": 0.3257,
+     "label": "Tenerife ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tenerife ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9037,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Grenade ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Grenade ou Nul",
+     "odds": 1.21,
+     "p": 0.8133,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1295933483532289",
-   "sport": "football",
-   "competition": "Espagne LaLiga 2",
-   "start": "2026-12-09T20:00:00.000Z",
-   "home": "FC Andorra",
-   "away": "Majorque",
-   "lg": "esp.2",
-   "why": "Majorque 9e vs FC Andorra 21e · forme 6/15 vs 6/15 · FC Andorra : 1 défaites de suite",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Majorque",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Majorque",
-     "odds": 2.12,
-     "p": 0.4217,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire FC Andorra",
-     "market": "Résultat du match (t. rég)",
-     "sel": "FC Andorra",
-     "odds": 2.82,
-     "p": 0.3152,
+     "label": "Tenerife ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tenerife ne perd pas ou perd de 1 but exactement",
+     "odds": 1.23,
+     "p": 0.7315,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.35,
+     "p": 0.7088,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Pascual ou O. Emeka buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Pascual / O. Emeka",
+     "odds": 1.39,
+     "p": 0.6661,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Pascual",
+       "O. Emeka"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Pascual ou S. Rodelas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Pascual / S. Rodelas",
+     "odds": 1.41,
+     "p": 0.6567,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Pascual",
+       "S. Rodelas"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Pascual ou Jose Arnaiz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Pascual / Jose Arnaiz",
+     "odds": 1.45,
+     "p": 0.6386,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Pascual",
+       "Jose Arnaiz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    }
+   ],
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-09",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-09",
+     "label": "Tenerife ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-09",
+     "label": "Grenade ou nul (VN)"
+    }
+   ]
+  },
+  {
+   "id": "bc-1295933483532289",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2 • J13",
+   "start": "2026-12-09T20:00:00.000Z",
+   "home": "FC Andorra",
+   "away": "Majorque",
+   "lg": "esp.2",
+   "why": "Majorque 8e vs FC Andorra 21e · forme 8/15 vs 9/15",
+   "n_markets": 53,
+   "safe": {
+    "label": "Majorque ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Majorque ne perd pas ou perd de 1 but exactement",
+    "odds": 1.08,
+    "p": 0.8609,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.9007,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Majorque ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Majorque ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8609,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.32,
+     "p": 0.7063,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Majorque ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Majorque",
+     "odds": 1.39,
+     "p": 0.672,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "FC Andorra ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "FC Andorra ou Nul",
+     "odds": 1.47,
+     "p": 0.6237,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -21808,9 +22479,85 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "L. De Leon ou A. Fuentes buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. De Leon / A. Fuentes",
+     "odds": 1.55,
+     "p": 0.5974,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. De Leon",
+       "A. Fuentes"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Buksa ou A. Fuentes buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Buksa / A. Fuentes",
+     "odds": 1.56,
+     "p": 0.5935,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Buksa",
+       "A. Fuentes"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "L. De Leon ou A. Buksa buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. De Leon / A. Buksa",
+     "odds": 1.57,
+     "p": 0.5898,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. De Leon",
+       "A. Buksa"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-09",
+     "label": "Majorque ou nul (VN)"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-09",
+     "label": "Majorque ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-09",
+     "label": "Majorque ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1297201960599556",
@@ -23076,14 +23823,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
    "n_markets": 112,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9151,
+    "p": 0.9007,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -23105,7 +23852,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9491,
+     "p": 0.9637,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23121,7 +23868,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23140,7 +23887,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23156,7 +23903,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7972,
+     "p": 0.7865,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23167,6 +23914,26 @@
      "cats": [
       "safe",
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.31,
+     "p": 0.7409,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -23229,33 +23996,13 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.31,
-     "p": 0.7068,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-10",
-     "label": "Omonia Nicosie ou nul (VN)"
+     "label": "Plus de 2.5 buts"
     },
     {
      "cat": "safe",
@@ -27268,6 +28015,40 @@
    "in": []
   },
   {
+   "id": "bc-1298993872142336",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-11T19:30:00.000Z",
+   "home": "Almeria",
+   "away": "Albacete Balompie",
+   "lg": "esp.2",
+   "why": "Almeria 1e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Almeria",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Almeria",
+     "odds": 1.6,
+     "p": 0.6318,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1294233965203456",
    "sport": "football",
    "competition": "Italie Serie A",
@@ -27649,6 +28430,40 @@
      "cond": {
       "k": "diff",
       "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1299652487966720",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-12T13:00:00.000Z",
+   "home": "Leganes",
+   "away": "Ceuta",
+   "lg": "esp.2",
+   "why": "Leganes 16e vs Ceuta 22e · forme 7/15 vs 1/15 · écart moyen en défaite 2.08",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Leganes",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Leganes",
+     "odds": 1.72,
+     "p": 0.5236,
+     "cond": {
+      "k": "diff",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -28141,6 +28956,55 @@
    "in": []
   },
   {
+   "id": "bc-1299736925589539",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-12T15:15:00.000Z",
+   "home": "Cadix",
+   "away": "Sabadell",
+   "lg": "esp.2",
+   "why": "Cadix 20e vs Sabadell 13e · forme 4/15 vs 4/15 · écart moyen en défaite 1.5",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Sabadell",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Sabadell",
+     "odds": 2.48,
+     "p": 0.3934,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 2.98,
+     "p": 0.3304,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1294133440303104",
    "sport": "football",
    "competition": "Pays-Bas Eredivisie",
@@ -28469,6 +29333,40 @@
      "sel": "Al-Nassr",
      "odds": 1.37,
      "p": 0.538,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1299824947265536",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-12T17:30:00.000Z",
+   "home": "Real Oviedo",
+   "away": "Real Sociedad B",
+   "lg": "esp.2",
+   "why": "Real Oviedo 12e vs Real Sociedad B 18e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Real Oviedo",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Real Oviedo",
+     "odds": 1.8,
+     "p": 0.4796,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28927,6 +29825,40 @@
    "in": []
   },
   {
+   "id": "bc-1299925491019776",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-12T20:00:00.000Z",
+   "home": "Las Palmas",
+   "away": "Celta Fortuna",
+   "lg": "esp.2",
+   "why": "Las Palmas 9e vs Celta Fortuna 19e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Las Palmas",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Las Palmas",
+     "odds": 1.49,
+     "p": 0.5116,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1294133309239296",
    "sport": "football",
    "competition": "Pays-Bas Eredivisie",
@@ -29117,6 +30049,40 @@
      "sel": "Goztepe",
      "odds": 1.76,
      "p": 0.5206,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300569581977600",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-13T13:00:00.000Z",
+   "home": "Eibar",
+   "away": "Sporting Gijon",
+   "lg": "esp.2",
+   "why": "Eibar 7e vs Sporting Gijon 10e · forme 6/15 vs 2/15 · écart moyen en défaite 1.75 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Eibar",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Eibar",
+     "odds": 1.63,
+     "p": 0.5174,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29599,6 +30565,58 @@
    "in": []
   },
   {
+   "id": "bc-1300645836521472",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-13T15:15:00.000Z",
+   "home": "Grenade",
+   "away": "Gérone",
+   "lg": "esp.2",
+   "why": "Gérone 4e vs Grenade 3e · forme 9/15 vs 11/15 · écart moyen en défaite 1.6",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Grenade",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Grenade",
+     "odds": 2.75,
+     "p": 0.4078,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Gérone",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Gérone",
+     "odds": 2.15,
+     "p": 0.39,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1294133250510848",
    "sport": "football",
    "competition": "Pays-Bas Eredivisie",
@@ -29878,6 +30896,74 @@
      "cond": {
       "k": "diff",
       "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300729505513472",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-13T17:30:00.000Z",
+   "home": "Cordoue",
+   "away": "CD Castellon",
+   "lg": "esp.2",
+   "why": "CD Castellon 2e vs Cordoue 6e · forme 11/15 vs 13/15 · écart moyen en défaite 1.62 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire CD Castellon",
+     "market": "Résultat du match (t. rég)",
+     "sel": "CD Castellon",
+     "odds": 2.07,
+     "p": 0.5068,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300737165389824",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-13T17:30:00.000Z",
+   "home": "Majorque",
+   "away": "Real Burgos CF",
+   "lg": "esp.2",
+   "why": "Majorque 8e vs Real Burgos CF 5e · forme 8/15 vs 6/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Majorque",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Majorque",
+     "odds": 1.46,
+     "p": 0.6136,
+     "cond": {
+      "k": "diff",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -30201,6 +31287,55 @@
    "in": []
   },
   {
+   "id": "bc-1300821958459392",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-13T20:00:00.000Z",
+   "home": "Real Valladolid",
+   "away": "Tenerife",
+   "lg": "esp.2",
+   "why": "Real Valladolid 11e vs Tenerife 15e · forme 7/15 vs 6/15 · écart moyen en défaite 2.14",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Real Valladolid",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Real Valladolid",
+     "odds": 1.88,
+     "p": 0.3874,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.18,
+     "p": 0.3561,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1294218170503168",
    "sport": "football",
    "competition": "Italie Serie A",
@@ -30237,6 +31372,58 @@
      "sel": "Genoa",
      "odds": 3.95,
      "p": 0.331,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1301522633732096",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-14T19:30:00.000Z",
+   "home": "Club Deportivo Eldense",
+   "away": "FC Andorra",
+   "lg": "esp.2",
+   "why": "Club Deportivo Eldense 14e vs FC Andorra 21e · forme 7/15 vs 4/15 · écart moyen en défaite 1.7",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Club Deportivo Eldense",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Club Deportivo Eldense",
+     "odds": 2.3,
+     "p": 0.5029,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire FC Andorra",
+     "market": "Résultat du match (t. rég)",
+     "sel": "FC Andorra",
+     "odds": 2.72,
+     "p": 0.3194,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30538,14 +31725,14 @@
   }
  },
  "diag": {
-  "events_received": 466,
-  "events_upcoming": 141,
-  "analysed": 140,
-  "with_stats": 129,
-  "stats_calls": 41,
+  "events_received": 477,
+  "events_upcoming": 152,
+  "analysed": 151,
+  "with_stats": 139,
+  "stats_calls": 89,
   "stats_errors": 37,
   "settled": 0,
-  "last_odds": "2026-12-09T14:34:44.330Z",
+  "last_odds": "2026-12-09T14:37:57.704Z",
   "skipped": []
  },
  "log": [
