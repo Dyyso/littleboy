@@ -16315,26 +16315,28 @@
     {
      "event_id": "bc-1290932571897856",
      "sport": "football",
-     "competition": "Ligue des Champions",
+     "competition": "Ligue des Champions • J6",
      "start": "2026-12-09T20:00:00.000Z",
      "home": "Liverpool",
      "away": "FC Porto",
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.66,
-     "p": 0.6723,
-     "p_market": 0.5779,
+     "label": "Victoire Liverpool",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Liverpool",
+     "odds": 1.53,
+     "p": 0.7233,
+     "p_market": 0.6166,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
      },
-     "kind": "other",
-     "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 67 % · cote sous-estimée (Betclic 58 %)",
+     "kind": "big_win",
+     "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 72 % · cote sous-estimée (Betclic 62 %) · historique compatible : Liverpool 12/15",
      "result": null,
      "score": "",
      "evo": "modifié",
-     "prev": "Plus de 1.5 buts",
+     "prev": "FC Porto ne perd pas ou perd de 3 buts ou moins",
      "lg": "uefa.champions",
      "espn": {
       "lg": "uefa.champions",
@@ -16438,13 +16440,13 @@
      }
     }
    ],
-   "odds": 10.96,
-   "p": 0.0992,
+   "odds": 10.1,
+   "p": 0.1067,
    "based_on": "2026-12-09-semi",
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:25:59.244596+00:00"
+   "created": "2026-12-09T12:28:59.960481+00:00"
   },
   "2026-12-10-hard": {
    "cat": "hard",
@@ -16710,7 +16712,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:25:59.244596+00:00"
+   "created": "2026-12-09T12:28:59.960481+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -16811,7 +16813,7 @@
     {
      "event_id": "bc-1290932571897856",
      "sport": "football",
-     "competition": "Ligue des Champions",
+     "competition": "Ligue des Champions • J6",
      "start": "2026-12-09T20:00:00.000Z",
      "home": "Liverpool",
      "away": "FC Porto",
@@ -16819,8 +16821,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "FC Porto ne perd pas ou perd de 3 buts ou -",
      "odds": 1.05,
-     "p": 0.8999,
-     "p_market": 0.9113,
+     "p": 0.8992,
+     "p_market": 0.9089,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -16903,11 +16905,11 @@
     }
    ],
    "odds": 1.31,
-   "p": 0.5666,
+   "p": 0.5662,
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:25:59.244596+00:00"
+   "created": "2026-12-09T12:28:59.960481+00:00"
   },
   "2026-12-09-semi": {
    "cat": "semi",
@@ -17011,26 +17013,27 @@
     {
      "event_id": "bc-1290932571897856",
      "sport": "football",
-     "competition": "Ligue des Champions",
+     "competition": "Ligue des Champions • J6",
      "start": "2026-12-09T20:00:00.000Z",
      "home": "Liverpool",
      "away": "FC Porto",
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.8912,
-     "p_market": 0.8336,
+     "label": "FC Porto ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Porto ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.05,
+     "p": 0.8992,
+     "p_market": 0.9089,
      "cond": {
-      "k": "total",
-      "over": 1.5
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
      },
-     "kind": "other",
-     "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 89 % · cote sous-estimée (Betclic 83 %)",
+     "kind": "small_cap",
+     "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 90 % · historique compatible : Liverpool 14/15",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "FC Porto ne perd pas ou perd de 3 buts ou moins",
+     "evo": "repris",
      "lg": "uefa.champions",
      "espn": {
       "lg": "uefa.champions",
@@ -17135,13 +17138,13 @@
      }
     }
    ],
-   "odds": 2.61,
-   "p": 0.3157,
+   "odds": 2.38,
+   "p": 0.3186,
    "based_on": "2026-12-09-safe",
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:25:59.244596+00:00"
+   "created": "2026-12-09T12:28:59.960481+00:00"
   },
   "2026-12-10-safe": {
    "cat": "safe",
@@ -17369,7 +17372,7 @@
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:25:59.244596+00:00"
+   "created": "2026-12-09T12:28:59.960481+00:00"
   },
   "2026-12-10-semi": {
    "cat": "semi",
@@ -17637,7 +17640,7 @@
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:25:59.244596+00:00"
+   "created": "2026-12-09T12:28:59.960481+00:00"
   }
  },
  "log": [
@@ -17702,7 +17705,7 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-09T12:25:59.244596+00:00",
+ "last_run": "2026-12-09T12:28:59.960481+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -18246,7 +18249,7 @@
   "bc-1290932571897856": {
    "id": "bc-1290932571897856",
    "sport": "football",
-   "competition": "Ligue des Champions",
+   "competition": "Ligue des Champions • J6",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "Liverpool",
    "away": "FC Porto",
@@ -18258,7 +18261,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "FC Porto ne perd pas ou perd de 3 buts ou -",
     "odds": 1.05,
-    "p": 0.8999,
+    "p": 0.8992,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -18276,27 +18279,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9685,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "FC Porto ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "FC Porto ne perd pas ou perd de 3 buts ou -",
      "odds": 1.05,
-     "p": 0.8999,
+     "p": 0.8992,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -18314,8 +18301,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.8912,
+     "odds": 1.14,
+     "p": 0.8968,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -18330,8 +18317,8 @@
      "label": "Liverpool ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Liverpool ou Nul",
-     "odds": 1.13,
-     "p": 0.817,
+     "odds": 1.14,
+     "p": 0.816,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -18345,11 +18332,29 @@
      ]
     },
     {
+     "label": "FC Porto ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Porto ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.19,
+     "p": 0.769,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "A. Isak ou B. Barcola buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Isak / B. Barcola",
-     "odds": 1.2,
-     "p": 0.7716,
+     "odds": 1.21,
+     "p": 0.7669,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -18361,24 +18366,6 @@
      },
      "kind": "player",
      "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "FC Porto ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "FC Porto ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.19,
-     "p": 0.7698,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
       "hard"
      ]
     },
@@ -18406,14 +18393,34 @@
      "label": "L. Koumas ou A. Isak buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "L. Koumas / A. Isak",
-     "odds": 1.21,
-     "p": 0.7591,
+     "odds": 1.22,
+     "p": 0.7544,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "L. Koumas",
        "A. Isak"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Isak ou Rio Ngumoha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Isak / Rio Ngumoha",
+     "odds": 1.26,
+     "p": 0.7477,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Isak",
+       "Rio Ngumoha"
       ],
       "min": 1
      },
