@@ -16318,27 +16318,26 @@
     {
      "event_id": "bc-1290932571897856",
      "sport": "football",
-     "competition": "Ligue des Champions",
+     "competition": "Ligue des Champions • J6",
      "start": "2026-12-09T20:00:00.000Z",
      "home": "Liverpool",
      "away": "FC Porto",
-     "label": "Victoire Liverpool",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Liverpool",
-     "odds": 1.51,
-     "p": 0.7254,
-     "p_market": 0.6241,
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.66,
+     "p": 0.6731,
+     "p_market": 0.5793,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "btts",
+      "yes": true
      },
-     "kind": "big_win",
-     "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 73 % · cote sous-estimée (Betclic 62 %) · historique compatible : Liverpool 12/15",
+     "kind": "other",
+     "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 67 % · cote sous-estimée (Betclic 58 %)",
      "result": null,
      "score": "",
-     "evo": "ajouté",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
      "lg": "uefa.champions",
      "espn": {
       "lg": "uefa.champions",
@@ -16348,13 +16347,13 @@
      }
     }
    ],
-   "odds": 5.13,
-   "p": 0.2273,
+   "odds": 5.64,
+   "p": 0.2109,
    "based_on": "2026-12-09-semi",
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T11:53:58.218504+00:00"
+   "created": "2026-12-09T11:57:00.006395+00:00"
   },
   "2026-12-10-hard": {
    "cat": "hard",
@@ -16396,7 +16395,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T11:53:58.218504+00:00"
+   "created": "2026-12-09T11:57:00.006395+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -16493,14 +16492,45 @@
       "swap": false,
       "day": "20261209"
      }
+    },
+    {
+     "event_id": "bc-1290932571897856",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Liverpool",
+     "away": "FC Porto",
+     "label": "FC Porto ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Porto ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.05,
+     "p": 0.8992,
+     "p_market": 0.909,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 90 % · historique compatible : Liverpool 14/15",
+     "result": null,
+     "score": "",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915369",
+      "swap": false,
+      "day": "20261209"
+     }
     }
    ],
-   "odds": 1.1,
-   "p": 0.7733,
+   "odds": 1.16,
+   "p": 0.6953,
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T11:53:58.218504+00:00"
+   "created": "2026-12-09T11:57:00.006395+00:00"
   },
   "2026-12-09-semi": {
    "cat": "semi",
@@ -16600,15 +16630,46 @@
       "swap": false,
       "day": "20261209"
      }
+    },
+    {
+     "event_id": "bc-1290932571897856",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Liverpool",
+     "away": "FC Porto",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8926,
+     "p_market": 0.8361,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 89 % · cote sous-estimée (Betclic 84 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FC Porto ne perd pas ou perd de 3 buts ou moins",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915369",
+      "swap": false,
+      "day": "20261209"
+     }
     }
    ],
-   "odds": 1.43,
-   "p": 0.5785,
+   "odds": 1.65,
+   "p": 0.5164,
    "based_on": "2026-12-09-safe",
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T11:53:58.218504+00:00"
+   "created": "2026-12-09T11:57:00.006395+00:00"
   }
  },
  "log": [
@@ -16673,7 +16734,7 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-09T11:53:58.218504+00:00",
+ "last_run": "2026-12-09T11:57:00.006395+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -17033,7 +17094,7 @@
    "away": "Inter Milan",
    "lg": "uefa.champions",
    "why": "Inter Milan 13e vs Borussia Dortmund 11e · forme 9/15 vs 10/15 · écart moyen en défaite 2.0",
-   "n_markets": 53,
+   "n_markets": 166,
    "safe": {
     "label": "Inter Milan ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -17110,6 +17171,69 @@
      ]
     },
     {
+     "label": "F. Esposito ou Lau. Martínez ou S. Guirassy marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "F. Esposito / Lau. Martínez / S. Guirassy",
+     "odds": 1.19,
+     "p": 0.7826,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "F. Esposito",
+       "Lau. Martínez",
+       "S. Guirassy"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Thuram ou Lau. Martínez ou S. Guirassy marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "M. Thuram / Lau. Martínez / S. Guirassy",
+     "odds": 1.18,
+     "p": 0.7691,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "M. Thuram",
+       "Lau. Martínez",
+       "S. Guirassy"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Silva ou Lau. Martínez ou S. Guirassy marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "F. Silva / Lau. Martínez / S. Guirassy",
+     "odds": 1.22,
+     "p": 0.7655,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "F. Silva",
+       "Lau. Martínez",
+       "S. Guirassy"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "S. Guirassy ou Lau. Martínez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Guirassy / Lau. Martínez",
@@ -17148,97 +17272,185 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "S. Guirassy ou F. Esposito buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Guirassy / F. Esposito",
-     "odds": 1.29,
-     "p": 0.7001,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Guirassy",
-       "F. Esposito"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "F. Esposito ou Lau. Martínez buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "F. Esposito / Lau. Martínez",
-     "odds": 1.28,
-     "p": 0.6977,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "F. Esposito",
-       "Lau. Martínez"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Lau. Martínez ou S. Guirassy marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "Lau. Martínez / S. Guirassy",
-     "odds": 1.4,
-     "p": 0.692,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Lau. Martínez",
-       "S. Guirassy"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ]
   },
   "bc-1290932571897856": {
    "id": "bc-1290932571897856",
    "sport": "football",
-   "competition": "Ligue des Champions",
+   "competition": "Ligue des Champions • J6",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "Liverpool",
    "away": "FC Porto",
    "lg": "uefa.champions",
    "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 119,
+   "safe": {
+    "label": "FC Porto ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "FC Porto ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.05,
+    "p": 0.8992,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Liverpool",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Liverpool",
-     "odds": 1.51,
-     "p": 0.7254,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.969,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "FC Porto ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Porto ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.05,
+     "p": 0.8992,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8926,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Liverpool ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Liverpool ou Nul",
+     "odds": 1.13,
+     "p": 0.8176,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Isak ou B. Barcola buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Isak / B. Barcola",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Isak",
+       "B. Barcola"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "FC Porto ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Porto ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.19,
+     "p": 0.7688,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Wirtz ou A. Isak buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Wirtz / A. Isak",
+     "odds": 1.23,
+     "p": 0.7612,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Wirtz",
+       "A. Isak"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Koumas ou A. Isak buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Koumas / A. Isak",
+     "odds": 1.21,
+     "p": 0.7591,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Koumas",
+       "A. Isak"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -18763,20 +18975,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -18787,14 +18999,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
