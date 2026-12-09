@@ -16235,7 +16235,7 @@
       "max": null
      },
      "kind": "big_win",
-     "why": "Liverpool 5e vs FC Porto 22e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 73 % · cote sous-estimée (Betclic 63 %) · historique compatible : Liverpool 12/15",
+     "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33 · proba 73 % · cote sous-estimée (Betclic 63 %) · historique compatible : Liverpool 12/15",
      "result": null,
      "score": "",
      "lg": "uefa.champions",
@@ -16252,7 +16252,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T00:26:58.071911+00:00"
+   "created": "2026-12-09T01:52:51.329571+00:00"
   },
   "2026-12-10-hard": {
    "cat": "hard",
@@ -16288,7 +16288,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T00:26:58.071911+00:00"
+   "created": "2026-12-09T01:52:51.329571+00:00"
   }
  },
  "log": [
@@ -16353,41 +16353,8 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-09T00:26:58.071911+00:00",
+ "last_run": "2026-12-09T01:52:51.329571+00:00",
  "analysed": {
-  "bc-1288120476667904": {
-   "id": "bc-1288120476667904",
-   "sport": "football",
-   "competition": "Italie Serie A",
-   "start": "2026-12-07T19:45:00.000Z",
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "lg": "ita.1",
-   "why": "Fiorentina 16e vs Cagliari 12e · forme 5/15 vs 3/15 · Cagliari : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Fiorentina",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fiorentina",
-     "odds": 1.61,
-     "p": 0.4493,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1288136117215232": {
    "id": "bc-1288136117215232",
    "sport": "football",
@@ -16421,39 +16388,6 @@
     }
    ]
   },
-  "bc-1278863041634304": {
-   "id": "bc-1278863041634304",
-   "sport": "football",
-   "competition": "Angleterre FA Cup",
-   "start": "2026-12-07T19:30:00.000Z",
-   "home": "Guiseley",
-   "away": "Notts County",
-   "lg": "eng.fa",
-   "why": "proba 66 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Notts County",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Notts County",
-     "odds": 1.37,
-     "p": 0.6634,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
    "sport": "football",
@@ -16462,7 +16396,7 @@
    "home": "Slovan Bratislava",
    "away": "Shakhtar Donetsk",
    "lg": "uefa.champions",
-   "why": "Shakhtar Donetsk 26e vs Slovan Bratislava 36e · forme 4/15 vs 0/15 · Slovan Bratislava : 13 défaites de suite · écart moyen en défaite 2.92",
+   "why": "Shakhtar Donetsk 28e vs Slovan Bratislava 36e · forme 4/15 vs 0/15 · Slovan Bratislava : 13 défaites de suite · écart moyen en défaite 2.92",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -16663,7 +16597,7 @@
    "home": "Borussia Dortmund",
    "away": "Inter Milan",
    "lg": "uefa.champions",
-   "why": "Borussia Dortmund 10e vs Inter Milan 12e · forme 10/15 vs 9/15 · écart moyen en défaite 2.0",
+   "why": "Borussia Dortmund 11e vs Inter Milan 13e · forme 10/15 vs 9/15 · écart moyen en défaite 2.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -16714,7 +16648,7 @@
    "home": "Liverpool",
    "away": "FC Porto",
    "lg": "uefa.champions",
-   "why": "Liverpool 5e vs FC Porto 22e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33",
+   "why": "Liverpool 5e vs FC Porto 27e · forme 12/15 vs 6/15 · écart moyen en défaite 1.33",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -16798,7 +16732,7 @@
    "home": "PSV Eindhoven",
    "away": "Atlético Madrid",
    "lg": "uefa.champions",
-   "why": "Atlético Madrid 18e vs PSV Eindhoven 30e · forme 7/15 vs 4/15 · PSV Eindhoven : 2 défaites de suite · écart moyen en défaite 2.29",
+   "why": "Atlético Madrid 20e vs PSV Eindhoven 31e · forme 7/15 vs 4/15 · PSV Eindhoven : 2 défaites de suite · écart moyen en défaite 2.29",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -16849,7 +16783,7 @@
    "home": "RC Lens",
    "away": "Bodø/Glimt",
    "lg": "uefa.champions",
-   "why": "Bodø/Glimt 20e vs RC Lens 34e · forme 7/15 vs 3/15 · RC Lens : 4 défaites de suite · écart moyen en défaite 3.75",
+   "why": "Bodø/Glimt 24e vs RC Lens 35e · forme 7/15 vs 3/15 · RC Lens : 4 défaites de suite · écart moyen en défaite 3.75",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -16900,7 +16834,7 @@
    "home": "LASK Linz",
    "away": "Fenerbahçe",
    "lg": "uefa.champions",
-   "why": "LASK Linz 21e vs Fenerbahçe 16e · forme 6/15 vs 8/15 · écart moyen en défaite 6.0",
+   "why": "LASK Linz 26e vs Fenerbahçe 18e · forme 6/15 vs 8/15 · écart moyen en défaite 6.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -16984,7 +16918,7 @@
    "home": "Stuttgart",
    "away": "Lille",
    "lg": "uefa.champions",
-   "why": "Stuttgart 17e vs Lille 29e · forme 7/15 vs 4/15 · écart moyen en défaite 1.67",
+   "why": "Stuttgart 19e vs Lille 30e · forme 7/15 vs 4/15 · écart moyen en défaite 1.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -17035,7 +16969,7 @@
    "home": "Arsenal",
    "away": "Real Madrid",
    "lg": "uefa.champions",
-   "why": "Arsenal 7e vs Real Madrid 1e · forme 11/15 vs 15/15 · écart moyen en défaite 1.67 · 2 confrontations",
+   "why": "Arsenal 7e vs Real Madrid 2e · forme 11/15 vs 15/15 · écart moyen en défaite 1.67 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -17119,7 +17053,7 @@
    "home": "Betis",
    "away": "Côme",
    "lg": "uefa.champions",
-   "why": "Côme 3e vs Betis 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.0",
+   "why": "Côme 4e vs Betis 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -17221,178 +17155,6 @@
       "max": null
      },
      "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1288754035699712": {
-   "id": "bc-1288754035699712",
-   "sport": "football",
-   "competition": "Ligue 2 BKT®",
-   "start": "2026-12-07T19:45:00.000Z",
-   "home": "Rodez AF",
-   "away": "Reims",
-   "lg": "fra.2",
-   "why": "Reims 5e vs Rodez AF 14e · forme 7/15 vs 9/15 · écart moyen en défaite 1.75",
-   "n_markets": 71,
-   "safe": {
-    "label": "Reims ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Reims ne perd pas ou perd de 1 but exactement",
-    "odds": 1.09,
-    "p": 0.8786,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Reims ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Reims ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9571,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9568,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Reims ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Reims ne perd pas ou perd de 1 but exactement",
-     "odds": 1.09,
-     "p": 0.8786,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.14,
-     "p": 0.8553,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Reims ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Reims",
-     "odds": 1.33,
-     "p": 0.7294,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.48,
-     "p": 0.6659,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.52,
-     "p": 0.6543,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Rodez AF ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Rodez AF ou Nul",
-     "odds": 1.57,
-     "p": 0.5636,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -18356,20 +18118,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 3.03,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -18380,14 +18142,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.05,
+     "p": 0.3667,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -20178,7 +19940,7 @@
    "home": "Lincoln",
    "away": "Stoke",
    "lg": "eng.2",
-   "why": "Stoke 3e vs Lincoln 21e · forme 12/15 vs 1/15 · Lincoln : 1 défaites de suite · écart moyen en défaite 2.09",
+   "why": "Stoke 4e vs Lincoln 21e · forme 12/15 vs 1/15 · Lincoln : 1 défaites de suite · écart moyen en défaite 2.09",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -20192,7 +19954,7 @@
    "home": "Preston North End",
    "away": "Portsmouth",
    "lg": "eng.2",
-   "why": "Portsmouth 14e vs Preston North End 23e · forme 4/15 vs 9/15 · écart moyen en défaite 1.73 · 2 confrontations",
+   "why": "Portsmouth 15e vs Preston North End 23e · forme 4/15 vs 9/15 · écart moyen en défaite 1.73 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
