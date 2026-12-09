@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:22:06.381309+00:00",
+ "generated": "2026-12-09T14:25:22.378493+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -54,6 +54,38 @@
    "cat": "shot",
    "date": "2026-12-10",
    "legs": [
+    {
+     "event_id": "bc-1299642683772928",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J15",
+     "start": "2026-12-10T17:30:00.000Z",
+     "home": "Diriyah Club",
+     "away": "Al-Fayha",
+     "label": "Al-Fayha ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Al-Fayha",
+     "odds": 1.96,
+     "p": 0.6006,
+     "p_market": 0.4665,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 60 % · cote sous-estimée (Betclic 47 %) · historique compatible : Al Fayha 8/15, Al Diriyah 10/14",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900862",
+      "swap": true,
+      "day": "20261210"
+     }
+    },
     {
      "event_id": "bc-1291882032291840",
      "sport": "football",
@@ -178,42 +210,10 @@
       "swap": false,
       "day": "20261210"
      }
-    },
-    {
-     "event_id": "bc-1291895526416384",
-     "sport": "football",
-     "competition": "Ligue Conférence • J5",
-     "start": "2026-12-10T17:45:00.000Z",
-     "home": "Brann-Bergen",
-     "away": "Sporting Braga",
-     "label": "Pau Victor buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
-     "sel": "Pau Victor – 1 fois ou +",
-     "odds": 1.95,
-     "p": 0.5189,
-     "p_market": 0.4748,
-     "cond": {
-      "k": "player",
-      "stat": "ga",
-      "player": "Pau Victor",
-      "min": 1
-     },
-     "kind": "player",
-     "why": "Sporting Braga 10e vs Brann-Bergen 13e · forme 7/15 vs 7/15 · Brann-Bergen : 1 défaites de suite · écart moyen en défaite 3.0 · proba 52 % · cote sous-estimée (Betclic 47 %) · Pau Víctor : 4 but(s)/passe(s) déc. sur 4 matchs joués (5 derniers : 4)",
-     "result": null,
-     "score": "",
-     "surprise": false,
-     "lg": "uefa.europa.conf",
-     "espn": {
-      "lg": "uefa.europa.conf",
-      "id": "401915797",
-      "swap": false,
-      "day": "20261210"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-09T14:22:06.381309+00:00",
+   "created": "2026-12-09T14:25:22.378493+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -313,6 +313,39 @@
       "lg": "uefa.europa.conf",
       "id": "401915737",
       "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1299642683772928",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J15",
+     "start": "2026-12-10T17:30:00.000Z",
+     "home": "Diriyah Club",
+     "away": "Al-Fayha",
+     "label": "Al-Fayha ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Fayha ne perd pas ou perd de 1 but exactement",
+     "odds": 1.34,
+     "p": 0.8079,
+     "p_market": 0.6903,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 81 % · cote sous-estimée (Betclic 69 %) · historique compatible : Al Fayha 11/15, Al Diriyah 13/14",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Al-Fayha ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900862",
+      "swap": true,
       "day": "20261210"
      }
     },
@@ -828,13 +861,13 @@
      }
     }
    ],
-   "odds": 31.54,
-   "p": 0.0204,
+   "odds": 42.27,
+   "p": 0.0165,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:22:06.381309+00:00",
+   "created": "2026-12-09T14:25:22.378493+00:00",
    "name": "Semi-safe"
   },
   {
@@ -930,6 +963,37 @@
       "lg": "uefa.europa.conf",
       "id": "401915737",
       "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1299642683772928",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J15",
+     "start": "2026-12-10T17:30:00.000Z",
+     "home": "Diriyah Club",
+     "away": "Al-Fayha",
+     "label": "Al-Fayha ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Fayha ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.11,
+     "p": 0.9212,
+     "p_market": 0.856,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 92 % · cote sous-estimée (Betclic 86 %) · historique compatible : Al Fayha 14/15, Al Diriyah 13/14",
+     "result": null,
+     "score": "",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900862",
+      "swap": true,
       "day": "20261210"
      }
     },
@@ -1399,12 +1463,12 @@
      }
     }
    ],
-   "odds": 3.16,
-   "p": 0.1481,
+   "odds": 3.51,
+   "p": 0.1364,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:22:06.381309+00:00",
+   "created": "2026-12-09T14:25:22.378493+00:00",
    "name": "Safe"
   },
   {
@@ -1507,6 +1571,39 @@
       "lg": "uefa.europa.conf",
       "id": "401915737",
       "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1299642683772928",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J15",
+     "start": "2026-12-10T17:30:00.000Z",
+     "home": "Diriyah Club",
+     "away": "Al-Fayha",
+     "label": "Al-Fayha ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Al-Fayha",
+     "odds": 1.96,
+     "p": 0.6006,
+     "p_market": 0.4665,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 60 % · cote sous-estimée (Betclic 47 %) · historique compatible : Al Fayha 8/15, Al Diriyah 10/14",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Al-Fayha ne perd pas ou perd de 1 but ou moins",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900862",
+      "swap": true,
       "day": "20261210"
      }
     },
@@ -2020,13 +2117,13 @@
      }
     }
    ],
-   "odds": 408.06,
-   "p": 0.0024,
+   "odds": 799.8,
+   "p": 0.0015,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:22:06.381309+00:00",
+   "created": "2026-12-09T14:25:22.378493+00:00",
    "name": "Hard"
   },
   {
@@ -2262,7 +2359,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:22:06.381309+00:00",
+   "created": "2026-12-09T14:25:22.378493+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2460,7 +2557,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:22:06.381309+00:00",
+   "created": "2026-12-09T14:25:22.378493+00:00",
    "name": "Safe"
   },
   {
@@ -2697,7 +2794,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:22:06.381309+00:00",
+   "created": "2026-12-09T14:25:22.378493+00:00",
    "name": "Hard"
   },
   {
@@ -22362,54 +22459,206 @@
   {
    "id": "bc-1299642683772928",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J15",
    "start": "2026-12-10T17:30:00.000Z",
    "home": "Diriyah Club",
    "away": "Al-Fayha",
    "lg": "ksa.1",
    "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 91,
+   "safe": {
+    "label": "Al-Fayha ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Al-Fayha ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.11,
+    "p": 0.9212,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Diriyah Club",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Diriyah Club",
-     "odds": 1.73,
-     "p": 0.3994,
+     "label": "Al-Fayha ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Fayha ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.988,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Al-Fayha ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Fayha ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.11,
+     "p": 0.9212,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9203,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Al-Fayha",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al-Fayha",
-     "odds": 4.15,
-     "p": 0.3043,
+     "label": "Al-Fayha ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Fayha ne perd pas ou perd de 1 but exactement",
+     "odds": 1.34,
+     "p": 0.8079,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.7561,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Laborde ou D. Núñez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Laborde / D. Núñez",
+     "odds": 1.26,
+     "p": 0.7349,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Laborde",
+       "D. Núñez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Laborde ou A. Boulbina buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Laborde / A. Boulbina",
+     "odds": 1.29,
+     "p": 0.7178,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Laborde",
+       "A. Boulbina"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Al-Nemer ou D. Núñez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Al-Nemer / D. Núñez",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Al-Nemer",
+       "D. Núñez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-10",
+     "label": "Al-Fayha ou nul (VN)"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-10",
+     "label": "Al-Fayha ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-10",
+     "label": "Al-Fayha ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-10",
+     "label": "Al-Fayha ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1291918626541568",
@@ -24606,11 +24855,6 @@
      "cat": "semi",
      "date": "2026-12-10",
      "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-10",
-     "label": "Pau Victor buteur ou passeur décisif"
     }
    ]
   },
@@ -27221,6 +27465,40 @@
       "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1303261510389760",
+   "sport": "football",
+   "competition": "Corée du Sud K-League",
+   "start": "2026-12-12T05:00:00.000Z",
+   "home": "Gwangju FC",
+   "away": "Seoul E-Land FC",
+   "lg": "kor.1",
+   "why": "proba 50 %",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Gwangju FC",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Gwangju FC",
+     "odds": 1.82,
+     "p": 0.4991,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
@@ -30260,17 +30538,18 @@
   }
  },
  "diag": {
-  "events_received": 465,
-  "events_upcoming": 140,
-  "analysed": 139,
+  "events_received": 466,
+  "events_upcoming": 141,
+  "analysed": 140,
   "with_stats": 129,
-  "stats_calls": 41,
-  "stats_errors": 36,
+  "stats_calls": 42,
+  "stats_errors": 37,
   "settled": 0,
-  "last_odds": "2026-12-09T14:21:51.130Z",
+  "last_odds": "2026-12-09T14:25:07.327Z",
   "skipped": []
  },
  "log": [
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
@@ -30284,7 +30563,6 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request"
  ]
 }
