@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T01:52:51.329571+00:00",
+ "generated": "2026-12-09T02:54:39.402616+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -83,7 +83,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T01:52:51.329571+00:00",
+   "created": "2026-12-09T02:54:39.402616+00:00",
    "name": "Hard"
   },
   {
@@ -126,7 +126,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T01:52:51.329571+00:00",
+   "created": "2026-12-09T02:54:39.402616+00:00",
    "name": "Hard"
   },
   {
@@ -16332,92 +16332,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1288136117215232",
-   "sport": "football",
-   "competition": "Espagne LaLiga",
-   "start": "2026-12-07T20:00:00.000Z",
-   "home": "Séville",
-   "away": "Malaga",
-   "lg": "esp.1",
-   "why": "Séville 5e vs Malaga 20e · forme 8/15 vs 1/15 · Malaga : 4 défaites de suite · écart moyen en défaite 1.78",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Séville",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Séville",
-     "odds": 1.38,
-     "p": 0.5771,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1295036089139200",
-   "sport": "football",
-   "competition": "Liga Betclic",
-   "start": "2026-12-07T20:15:00.000Z",
-   "home": "Alverca Futebol",
-   "away": "Moreirense",
-   "lg": "por.1",
-   "why": "Alverca Futebol 10e vs Moreirense 11e · forme 7/15 vs 6/15 · Moreirense : 2 défaites de suite · écart moyen en défaite 2.11",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Alverca Futebol",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Alverca Futebol",
-     "odds": 1.87,
-     "p": 0.4481,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Moreirense",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Moreirense",
-     "odds": 3.83,
-     "p": 0.3155,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1297721554124800",
    "sport": "football",
    "competition": "Ligue des Champions Asiatique",
@@ -22184,7 +22098,7 @@
   "events_upcoming": 116,
   "analysed": 115,
   "with_stats": 108,
-  "stats_calls": 217,
+  "stats_calls": 49,
   "stats_errors": 48,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
