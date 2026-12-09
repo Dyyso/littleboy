@@ -21568,6 +21568,58 @@
    "in": []
   },
   {
+   "id": "bc-1301490597638144",
+   "sport": "football",
+   "competition": "Arabie Saoudite PL",
+   "start": "2026-12-10T12:30:00.000Z",
+   "home": "Abha",
+   "away": "Al-Riyadh",
+   "lg": "ksa.1",
+   "why": "Abha 18e vs Al-Riyadh 14e · forme 2/15 vs 3/15 · Al-Riyadh : 3 défaites de suite · écart moyen en défaite 2.5",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Al-Riyadh",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Al-Riyadh",
+     "odds": 2.95,
+     "p": 0.3969,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Abha",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Abha",
+     "odds": 2.2,
+     "p": 0.3498,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1298848837300288",
    "sport": "football",
    "competition": "Arabie Saoudite PL",
@@ -21584,7 +21636,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.38,
+     "odds": 3.45,
      "p": 0.3618,
      "cond": {
       "k": "diff",
@@ -21602,7 +21654,7 @@
      "label": "Victoire Al-Khaleej",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Khaleej",
-     "odds": 2.55,
+     "odds": 2.6,
      "p": 0.3551,
      "cond": {
       "k": "diff",
@@ -21836,8 +21888,8 @@
      "label": "Victoire Diriyah Club",
      "market": "Résultat du match (t. rég)",
      "sel": "Diriyah Club",
-     "odds": 1.63,
-     "p": 0.4036,
+     "odds": 1.73,
+     "p": 0.3994,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -21854,8 +21906,8 @@
      "label": "Victoire Al-Fayha",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Fayha",
-     "odds": 4.35,
-     "p": 0.3018,
+     "odds": 4.15,
+     "p": 0.3043,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26088,11 +26140,45 @@
      "label": "Victoire Al-Qadisiyah",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Qadisiyah",
-     "odds": 1.18,
-     "p": 0.7041,
+     "odds": 1.2,
+     "p": 0.7043,
      "cond": {
       "k": "diff",
       "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1301490638532608",
+   "sport": "football",
+   "competition": "Arabie Saoudite PL",
+   "start": "2026-12-11T14:50:00.000Z",
+   "home": "Al Kholood",
+   "away": "Al-Hilal",
+   "lg": "ksa.1",
+   "why": "Al-Hilal 1e vs Al Kholood 9e · forme 15/15 vs 7/15 · écart moyen en défaite 2.5 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Al-Hilal",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Al-Hilal",
+     "odds": 1.21,
+     "p": 0.6746,
+     "cond": {
+      "k": "diff",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -26586,8 +26672,8 @@
      "label": "Victoire Séville",
      "market": "Résultat du match (t. rég)",
      "sel": "Séville",
-     "odds": 2.1,
-     "p": 0.4958,
+     "odds": 1.87,
+     "p": 0.5058,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26706,8 +26792,8 @@
      "label": "Victoire Alaves",
      "market": "Résultat du match (t. rég)",
      "sel": "Alaves",
-     "odds": 2.68,
-     "p": 0.3995,
+     "odds": 2.48,
+     "p": 0.4053,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26724,8 +26810,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.25,
-     "p": 0.3322,
+     "odds": 3.23,
+     "p": 0.3325,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26878,8 +26964,8 @@
      "label": "Victoire Al Ettifaq",
      "market": "Résultat du match (t. rég)",
      "sel": "Al Ettifaq",
-     "odds": 1.72,
-     "p": 0.4622,
+     "odds": 1.83,
+     "p": 0.456,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27066,8 +27152,8 @@
      "label": "Victoire Newcastle",
      "market": "Résultat du match (t. rég)",
      "sel": "Newcastle",
-     "odds": 2.07,
-     "p": 0.4755,
+     "odds": 1.94,
+     "p": 0.4828,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27100,8 +27186,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.35,
-     "p": 0.4238,
+     "odds": 3.4,
+     "p": 0.4245,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27118,8 +27204,8 @@
      "label": "Victoire Brentford",
      "market": "Résultat du match (t. rég)",
      "sel": "Brentford",
-     "odds": 2.48,
-     "p": 0.3859,
+     "odds": 2.2,
+     "p": 0.3963,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27152,8 +27238,8 @@
      "label": "Victoire Liverpool",
      "market": "Résultat du match (t. rég)",
      "sel": "Liverpool",
-     "odds": 1.59,
-     "p": 0.3856,
+     "odds": 1.73,
+     "p": 0.3786,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27170,8 +27256,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.75,
-     "p": 0.321,
+     "odds": 3.65,
+     "p": 0.3232,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27253,8 +27339,8 @@
      "label": "Victoire Villarreal",
      "market": "Résultat du match (t. rég)",
      "sel": "Villarreal",
-     "odds": 1.57,
-     "p": 0.465,
+     "odds": 1.59,
+     "p": 0.4634,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27271,8 +27357,8 @@
      "label": "Victoire Rayo Vallecano",
      "market": "Résultat du match (t. rég)",
      "sel": "Rayo Vallecano",
-     "odds": 4.65,
-     "p": 0.3069,
+     "odds": 4.5,
+     "p": 0.3078,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27495,8 +27581,8 @@
      "label": "Victoire Barcelone",
      "market": "Résultat du match (t. rég)",
      "sel": "Barcelone",
-     "odds": 1.14,
-     "p": 0.8266,
+     "odds": 1.11,
+     "p": 0.8299,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27563,8 +27649,8 @@
      "label": "Victoire Manchester City",
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester City",
-     "odds": 1.44,
-     "p": 0.5445,
+     "odds": 1.51,
+     "p": 0.5416,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27581,8 +27667,8 @@
      "label": "Victoire Chelsea",
      "market": "Résultat du match (t. rég)",
      "sel": "Chelsea",
-     "odds": 5.0,
-     "p": 0.3029,
+     "odds": 4.8,
+     "p": 0.3048,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27590,6 +27676,40 @@
       "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1299831929700352",
+   "sport": "football",
+   "competition": "Arabie Saoudite PL",
+   "start": "2026-12-12T17:30:00.000Z",
+   "home": "Al-Nassr",
+   "away": "Al-Shabab",
+   "lg": "ksa.1",
+   "why": "Al-Nassr 2e vs Al-Shabab 7e · forme 12/15 vs 13/15 · écart moyen en défaite 1.6 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Al-Nassr",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Al-Nassr",
+     "odds": 1.37,
+     "p": 0.538,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
@@ -27971,8 +28091,8 @@
      "label": "Victoire Betis",
      "market": "Résultat du match (t. rég)",
      "sel": "Betis",
-     "odds": 1.36,
-     "p": 0.5851,
+     "odds": 1.35,
+     "p": 0.5853,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28195,8 +28315,8 @@
      "label": "Victoire Atlético Madrid",
      "market": "Résultat du match (t. rég)",
      "sel": "Atlético Madrid",
-     "odds": 1.27,
-     "p": 0.6235,
+     "odds": 1.28,
+     "p": 0.6251,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28453,8 +28573,8 @@
      "label": "Victoire Brighton",
      "market": "Résultat du match (t. rég)",
      "sel": "Brighton",
-     "odds": 1.55,
-     "p": 0.4831,
+     "odds": 1.59,
+     "p": 0.4823,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28488,7 +28608,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
      "odds": 1.52,
-     "p": 0.4818,
+     "p": 0.4836,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28521,8 +28641,8 @@
      "label": "Victoire Nottingham Forest",
      "market": "Résultat du match (t. rég)",
      "sel": "Nottingham Forest",
-     "odds": 2.22,
-     "p": 0.3825,
+     "odds": 2.3,
+     "p": 0.3815,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28539,8 +28659,8 @@
      "label": "Victoire Sunderland",
      "market": "Résultat du match (t. rég)",
      "sel": "Sunderland",
-     "odds": 2.88,
-     "p": 0.3278,
+     "odds": 3.02,
+     "p": 0.3262,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28659,8 +28779,8 @@
      "label": "Victoire Athletic Bilbao",
      "market": "Résultat du match (t. rég)",
      "sel": "Athletic Bilbao",
-     "odds": 2.12,
-     "p": 0.3622,
+     "odds": 2.17,
+     "p": 0.3624,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28677,8 +28797,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.2,
-     "p": 0.3372,
+     "odds": 3.27,
+     "p": 0.3367,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28695,8 +28815,8 @@
      "label": "Victoire Deportivo La Corogne",
      "market": "Résultat du match (t. rég)",
      "sel": "Deportivo La Corogne",
-     "odds": 2.98,
-     "p": 0.3006,
+     "odds": 3.02,
+     "p": 0.3009,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28849,8 +28969,8 @@
      "label": "Victoire Aston Villa",
      "market": "Résultat du match (t. rég)",
      "sel": "Aston Villa",
-     "odds": 1.82,
-     "p": 0.4568,
+     "odds": 1.87,
+     "p": 0.4558,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28867,7 +28987,7 @@
      "label": "Victoire Coventry",
      "market": "Résultat du match (t. rég)",
      "sel": "Coventry",
-     "odds": 3.42,
+     "odds": 3.48,
      "p": 0.3015,
      "cond": {
       "k": "diff",
@@ -28953,8 +29073,8 @@
      "label": "Victoire Real Sociedad",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Sociedad",
-     "odds": 1.51,
-     "p": 0.5305,
+     "odds": 1.5,
+     "p": 0.5338,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29125,8 +29245,8 @@
      "label": "Victoire Manchester United",
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester United",
-     "odds": 1.96,
-     "p": 0.4272,
+     "odds": 1.97,
+     "p": 0.428,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29143,8 +29263,8 @@
      "label": "Victoire Crystal Palace",
      "market": "Résultat du match (t. rég)",
      "sel": "Crystal Palace",
-     "odds": 3.03,
-     "p": 0.3183,
+     "odds": 3.15,
+     "p": 0.3174,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29297,8 +29417,8 @@
      "label": "Victoire Real Madrid",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Madrid",
-     "odds": 1.11,
-     "p": 0.6583,
+     "odds": 1.13,
+     "p": 0.6587,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29417,8 +29537,8 @@
      "label": "Victoire Espanyol",
      "market": "Résultat du match (t. rég)",
      "sel": "Espanyol",
-     "odds": 2.42,
-     "p": 0.3799,
+     "odds": 2.4,
+     "p": 0.3814,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29435,8 +29555,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.1,
-     "p": 0.3643,
+     "odds": 3.12,
+     "p": 0.3648,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29445,6 +29565,159 @@
      },
      "kind": "other",
      "cats": []
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1294254156578816",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-14T20:00:00.000Z",
+   "home": "Hull",
+   "away": "Tottenham",
+   "lg": "eng.1",
+   "why": "Tottenham 10e vs Hull 9e · forme 8/15 vs 10/15 · écart moyen en défaite 1.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.63,
+     "p": 0.3485,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Hull",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Hull",
+     "odds": 4.3,
+     "p": 0.3315,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Tottenham",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Tottenham",
+     "odds": 1.69,
+     "p": 0.32,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1299816728526848",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-19T12:30:00.000Z",
+   "home": "Brentford",
+   "away": "Newcastle",
+   "lg": "eng.1",
+   "why": "Brentford 6e vs Newcastle 12e · forme 8/15 vs 8/15 · Newcastle : 1 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Brentford",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Brentford",
+     "odds": 1.73,
+     "p": 0.4425,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.75,
+     "p": 0.3396,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1300878905593856",
+   "sport": "football",
+   "competition": "Espagne LaLiga",
+   "start": "2026-12-19T13:00:00.000Z",
+   "home": "Séville",
+   "away": "Racing Santander",
+   "lg": "esp.1",
+   "why": "Séville 5e vs Racing Santander 10e · forme 8/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Séville",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Séville",
+     "odds": 1.48,
+     "p": 0.5283,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
    "in": []
