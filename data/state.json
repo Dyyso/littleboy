@@ -16541,7 +16541,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:38:11.687458+00:00"
+   "created": "2026-12-09T14:41:14.374558+00:00"
   },
   "2026-12-10-hard": {
    "cat": "hard",
@@ -17193,7 +17193,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:38:11.687458+00:00"
+   "created": "2026-12-09T14:41:14.374558+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -17483,7 +17483,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:38:11.687458+00:00"
+   "created": "2026-12-09T14:41:14.374558+00:00"
   },
   "2026-12-09-semi": {
    "cat": "semi",
@@ -17815,7 +17815,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:38:11.687458+00:00"
+   "created": "2026-12-09T14:41:14.374558+00:00"
   },
   "2026-12-10-safe": {
    "cat": "safe",
@@ -18415,7 +18415,7 @@
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:38:11.687458+00:00"
+   "created": "2026-12-09T14:41:14.374558+00:00"
   },
   "2026-12-10-semi": {
    "cat": "semi",
@@ -19067,7 +19067,7 @@
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:38:11.687458+00:00"
+   "created": "2026-12-09T14:41:14.374558+00:00"
   },
   "2026-12-10-shots": {
    "id": "2026-12-10-shots",
@@ -19233,7 +19233,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-09T14:38:11.687458+00:00",
+   "created": "2026-12-09T14:41:14.374558+00:00",
    "single": true
   }
  },
@@ -19299,7 +19299,7 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-09T14:38:11.687458+00:00",
+ "last_run": "2026-12-09T14:41:14.374558+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -21391,8 +21391,8 @@
      "label": "Victoire Toulouse FC",
      "market": "Résultat du match (t. rég)",
      "sel": "Toulouse FC",
-     "odds": 1.82,
-     "p": 0.4683,
+     "odds": 1.77,
+     "p": 0.4708,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21409,7 +21409,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.53,
+     "odds": 3.55,
      "p": 0.3014,
      "cond": {
       "k": "diff",
@@ -21801,7 +21801,7 @@
    "away": "Majorque",
    "lg": "esp.2",
    "why": "Majorque 8e vs FC Andorra 21e · forme 8/15 vs 9/15",
-   "n_markets": 53,
+   "n_markets": 99,
    "safe": {
     "label": "Majorque ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -24366,8 +24366,8 @@
      "label": "Victoire FC Nantes",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Nantes",
-     "odds": 1.5,
-     "p": 0.4081,
+     "odds": 1.56,
+     "p": 0.4043,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24399,8 +24399,8 @@
      "label": "Victoire Nancy",
      "market": "Résultat du match (t. rég)",
      "sel": "Nancy",
-     "odds": 1.46,
-     "p": 0.4565,
+     "odds": 1.47,
+     "p": 0.4547,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24417,8 +24417,8 @@
      "label": "Victoire Clermont",
      "market": "Résultat du match (t. rég)",
      "sel": "Clermont",
-     "odds": 6.1,
-     "p": 0.3002,
+     "odds": 5.75,
+     "p": 0.3018,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24484,7 +24484,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "EA Guingamp",
      "odds": 2.1,
-     "p": 0.3943,
+     "p": 0.3942,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24501,8 +24501,8 @@
      "label": "Victoire Dijon FCO",
      "market": "Résultat du match (t. rég)",
      "sel": "Dijon FCO",
-     "odds": 3.08,
-     "p": 0.3801,
+     "odds": 2.95,
+     "p": 0.3825,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24525,7 +24525,7 @@
    "home": "Laval MFC",
    "away": "Dunkerque",
    "lg": "fra.2",
-   "why": "Laval MFC 15e vs Dunkerque 10e · forme 9/15 vs 7/15",
+   "why": "Laval MFC 15e vs Dunkerque 6e · forme 7/15 vs 9/15",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -24534,8 +24534,8 @@
      "label": "Victoire Laval MFC",
      "market": "Résultat du match (t. rég)",
      "sel": "Laval MFC",
-     "odds": 2.43,
-     "p": 0.375,
+     "odds": 2.2,
+     "p": 0.4109,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24552,8 +24552,8 @@
      "label": "Victoire Dunkerque",
      "market": "Résultat du match (t. rég)",
      "sel": "Dunkerque",
-     "odds": 2.6,
-     "p": 0.3474,
+     "odds": 2.85,
+     "p": 0.321,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24921,8 +24921,8 @@
      "label": "Victoire OGC Nice",
      "market": "Résultat du match (t. rég)",
      "sel": "OGC Nice",
-     "odds": 2.27,
-     "p": 0.4439,
+     "odds": 2.25,
+     "p": 0.4447,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24939,8 +24939,8 @@
      "label": "Victoire RC Lens",
      "market": "Résultat du match (t. rég)",
      "sel": "RC Lens",
-     "odds": 2.68,
-     "p": 0.364,
+     "odds": 2.7,
+     "p": 0.3631,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24972,8 +24972,8 @@
      "label": "Victoire Strasbourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Strasbourg",
-     "odds": 1.75,
-     "p": 0.4954,
+     "odds": 1.8,
+     "p": 0.4928,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24990,8 +24990,8 @@
      "label": "Victoire Angers SCO",
      "market": "Résultat du match (t. rég)",
      "sel": "Angers SCO",
-     "odds": 3.88,
-     "p": 0.3632,
+     "odds": 3.7,
+     "p": 0.3651,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25023,8 +25023,8 @@
      "label": "Victoire Paris SG",
      "market": "Résultat du match (t. rég)",
      "sel": "Paris SG",
-     "odds": 1.4,
-     "p": 0.4406,
+     "odds": 1.38,
+     "p": 0.4426,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25032,24 +25032,6 @@
       "max": null
      },
      "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Paris FC",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Paris FC",
-     "odds": 5.75,
-     "p": 0.3217,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -25074,8 +25056,8 @@
      "label": "Victoire Brest",
      "market": "Résultat du match (t. rég)",
      "sel": "Brest",
-     "odds": 1.77,
-     "p": 0.571,
+     "odds": 1.69,
+     "p": 0.5756,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25107,8 +25089,8 @@
      "label": "Victoire Le Mans",
      "market": "Résultat du match (t. rég)",
      "sel": "Le Mans",
-     "odds": 2.43,
-     "p": 0.4767,
+     "odds": 2.33,
+     "p": 0.4798,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -25819,8 +25801,8 @@
      "label": "Victoire Red Star FC",
      "market": "Résultat du match (t. rég)",
      "sel": "Red Star FC",
-     "odds": 1.46,
-     "p": 0.5535,
+     "odds": 1.57,
+     "p": 0.548,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25852,8 +25834,8 @@
      "label": "Victoire ASSE",
      "market": "Résultat du match (t. rég)",
      "sel": "ASSE",
-     "odds": 1.6,
-     "p": 0.572,
+     "odds": 1.7,
+     "p": 0.5675,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -25882,26 +25864,11 @@
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.32,
-     "p": 0.3374,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    },
-    {
      "label": "Victoire FC Metz",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Metz",
-     "odds": 2.55,
-     "p": 0.3343,
+     "odds": 2.38,
+     "p": 0.3403,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25915,11 +25882,26 @@
      ]
     },
     {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.4,
+     "p": 0.3372,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    },
+    {
      "label": "Victoire Reims",
      "market": "Résultat du match (t. rég)",
      "sel": "Reims",
-     "odds": 2.35,
-     "p": 0.3283,
+     "odds": 2.6,
+     "p": 0.3225,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26539,8 +26521,8 @@
      "label": "Victoire Lille",
      "market": "Résultat du match (t. rég)",
      "sel": "Lille",
-     "odds": 2.15,
-     "p": 0.384,
+     "odds": 2.32,
+     "p": 0.3778,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26557,8 +26539,8 @@
      "label": "Victoire FC Lorient",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Lorient",
-     "odds": 3.2,
-     "p": 0.3107,
+     "odds": 2.93,
+     "p": 0.3154,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26575,8 +26557,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.12,
-     "p": 0.3053,
+     "odds": 3.05,
+     "p": 0.3068,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26608,8 +26590,8 @@
      "label": "Victoire AS Monaco",
      "market": "Résultat du match (t. rég)",
      "sel": "AS Monaco",
-     "odds": 2.73,
-     "p": 0.4207,
+     "odds": 2.67,
+     "p": 0.4232,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26626,8 +26608,8 @@
      "label": "Victoire Rennes",
      "market": "Résultat du match (t. rég)",
      "sel": "Rennes",
-     "odds": 2.17,
-     "p": 0.3431,
+     "odds": 2.28,
+     "p": 0.3407,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26659,8 +26641,8 @@
      "label": "Victoire Marseille",
      "market": "Résultat du match (t. rég)",
      "sel": "Marseille",
-     "odds": 3.2,
-     "p": 0.4423,
+     "odds": 3.0,
+     "p": 0.4468,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26677,8 +26659,8 @@
      "label": "Victoire Lyon",
      "market": "Résultat du match (t. rég)",
      "sel": "Lyon",
-     "odds": 1.93,
-     "p": 0.4269,
+     "odds": 2.08,
+     "p": 0.4218,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31021,6 +31003,57 @@
       "side": "away",
       "min": 1,
       "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1294287392243712": {
+   "id": "bc-1294287392243712",
+   "sport": "football",
+   "competition": "Ligue 2 BKT®",
+   "start": "2026-12-14T19:45:00.000Z",
+   "home": "FC Sochaux",
+   "away": "Montpellier",
+   "lg": "fra.2",
+   "why": "Montpellier 3e vs FC Sochaux 16e · forme 7/15 vs 1/15 · écart moyen en défaite 1.67",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Montpellier",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Montpellier",
+     "odds": 2.0,
+     "p": 0.4719,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.3,
+     "p": 0.3384,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
      },
      "kind": "small_bet",
      "cats": [
