@@ -16446,7 +16446,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T13:53:40.611238+00:00"
+   "created": "2026-12-09T13:56:42.457044+00:00"
   },
   "2026-12-10-hard": {
    "cat": "hard",
@@ -16613,41 +16613,9 @@
      }
     },
     {
-     "event_id": "bc-1291919006142464",
-     "sport": "football",
-     "competition": "Ligue Europa",
-     "start": "2026-12-10T17:45:00.000Z",
-     "home": "NK Celje",
-     "away": "Olympiakos",
-     "label": "NK Celje ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "NK Celje ne perd pas ou perd de 1 but exactement",
-     "odds": 1.51,
-     "p": 0.777,
-     "p_market": 0.6119,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "why": "Olympiakos 9e vs NK Celje 28e · forme 10/15 vs 5/15 · écart moyen en défaite 2.5 · proba 78 % · cote sous-estimée (Betclic 61 %) · historique compatible : Olympiacos 13/15",
-     "result": null,
-     "score": "",
-     "evo": "repris",
-     "lg": "uefa.europa",
-     "espn": {
-      "lg": "uefa.europa",
-      "id": "401915495",
-      "swap": true,
-      "day": "20261210"
-     }
-    },
-    {
      "event_id": "bc-1291949105508353",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Ararat-Armenia",
      "away": "NEC Nimègue",
@@ -16738,13 +16706,13 @@
      }
     }
    ],
-   "odds": 25.97,
-   "p": 0.0537,
+   "odds": 17.2,
+   "p": 0.0691,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T13:53:40.611238+00:00"
+   "created": "2026-12-09T13:56:42.457044+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -16941,7 +16909,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T13:53:40.611238+00:00"
+   "created": "2026-12-09T13:56:42.457044+00:00"
   },
   "2026-12-09-semi": {
    "cat": "semi",
@@ -17176,7 +17144,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T13:53:40.611238+00:00"
+   "created": "2026-12-09T13:56:42.457044+00:00"
   },
   "2026-12-10-safe": {
    "cat": "safe",
@@ -17337,40 +17305,9 @@
      }
     },
     {
-     "event_id": "bc-1291919006142464",
-     "sport": "football",
-     "competition": "Ligue Europa",
-     "start": "2026-12-10T17:45:00.000Z",
-     "home": "NK Celje",
-     "away": "Olympiakos",
-     "label": "NK Celje ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "NK Celje ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.17,
-     "p": 0.8607,
-     "p_market": 0.8036,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "why": "Olympiakos 9e vs NK Celje 28e · forme 10/15 vs 5/15 · écart moyen en défaite 2.5 · proba 86 % · cote sous-estimée (Betclic 80 %) · historique compatible : Olympiacos 13/15",
-     "result": null,
-     "score": "",
-     "lg": "uefa.europa",
-     "espn": {
-      "lg": "uefa.europa",
-      "id": "401915495",
-      "swap": true,
-      "day": "20261210"
-     }
-    },
-    {
      "event_id": "bc-1291949105508353",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Ararat-Armenia",
      "away": "NEC Nimègue",
@@ -17430,12 +17367,12 @@
      }
     }
    ],
-   "odds": 1.75,
-   "p": 0.4382,
+   "odds": 1.5,
+   "p": 0.5091,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T13:53:40.611238+00:00"
+   "created": "2026-12-09T13:56:42.457044+00:00"
   },
   "2026-12-10-semi": {
    "cat": "semi",
@@ -17603,42 +17540,9 @@
      }
     },
     {
-     "event_id": "bc-1291919006142464",
-     "sport": "football",
-     "competition": "Ligue Europa",
-     "start": "2026-12-10T17:45:00.000Z",
-     "home": "NK Celje",
-     "away": "Olympiakos",
-     "label": "NK Celje ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "NK Celje ne perd pas ou perd de 1 but exactement",
-     "odds": 1.51,
-     "p": 0.777,
-     "p_market": 0.6119,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "why": "Olympiakos 9e vs NK Celje 28e · forme 10/15 vs 5/15 · écart moyen en défaite 2.5 · proba 78 % · cote sous-estimée (Betclic 61 %) · historique compatible : Olympiacos 13/15",
-     "result": null,
-     "score": "",
-     "evo": "modifié",
-     "prev": "NK Celje ne perd pas ou perd de 2 buts ou moins",
-     "lg": "uefa.europa",
-     "espn": {
-      "lg": "uefa.europa",
-      "id": "401915495",
-      "swap": true,
-      "day": "20261210"
-     }
-    },
-    {
      "event_id": "bc-1291949105508353",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Ararat-Armenia",
      "away": "NEC Nimègue",
@@ -17730,13 +17634,13 @@
      }
     }
    ],
-   "odds": 7.36,
-   "p": 0.1627,
+   "odds": 4.87,
+   "p": 0.2094,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T13:53:40.611238+00:00"
+   "created": "2026-12-09T13:56:42.457044+00:00"
   }
  },
  "log": [
@@ -17801,7 +17705,7 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-09T13:53:40.611238+00:00",
+ "last_run": "2026-12-09T13:56:42.457044+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -21789,70 +21693,16 @@
   "bc-1291919006142464": {
    "id": "bc-1291919006142464",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "NK Celje",
    "away": "Olympiakos",
    "lg": "uefa.europa",
    "why": "Olympiakos 9e vs NK Celje 28e · forme 10/15 vs 5/15 · écart moyen en défaite 2.5",
    "n_markets": 112,
-   "safe": {
-    "label": "NK Celje ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "NK Celje ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.17,
-    "p": 0.8607,
-    "cond": {
-     "k": "diff",
-     "side": "home",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
+   "safe": null,
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
-    {
-     "label": "NK Celje ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "NK Celje ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.04,
-     "p": 0.9716,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.06,
-     "p": 0.9394,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
     {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
@@ -21888,41 +21738,6 @@
      ]
     },
     {
-     "label": "NK Celje ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "NK Celje ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.17,
-     "p": 0.8607,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.18,
-     "p": 0.8582,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Olympiakos ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Olympiakos",
@@ -21952,6 +21767,86 @@
       "players": [
        "R. Yaremchuk",
        "Marius M."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Arm. Gonzalez ou Marius M. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Arm. Gonzalez / Marius M.",
+     "odds": 1.18,
+     "p": 0.7847,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Arm. Gonzalez",
+       "Marius M."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Fortounis ou Marius M. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Fortounis / Marius M.",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Fortounis",
+       "Marius M."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Arm. Gonzalez ou Clayton F. S. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Arm. Gonzalez / Clayton F. S.",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Arm. Gonzalez",
+       "Clayton F. S."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Marius M. ou Clayton F. S. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Marius M. / Clayton F. S.",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Marius M.",
+       "Clayton F. S."
       ],
       "min": 1
      },
@@ -22031,7 +21926,7 @@
   "bc-1291949105508353": {
    "id": "bc-1291949105508353",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Ararat-Armenia",
    "away": "NEC Nimègue",
