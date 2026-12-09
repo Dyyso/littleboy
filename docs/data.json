@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:15:26.960131+00:00",
+ "generated": "2026-12-09T14:18:41.277184+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -213,7 +213,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-09T14:15:26.960131+00:00",
+   "created": "2026-12-09T14:18:41.277184+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -329,14 +329,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "p_market": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 83 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 88 % · cote sous-estimée (Betclic 83 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -670,6 +670,68 @@
      }
     },
     {
+     "event_id": "bc-1291947969904640",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "FC Iberia 1999",
+     "away": "Étoile Rouge Belgrade",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8013,
+     "p_market": 0.8227,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Étoile Rouge Belgrade 19e vs FC Iberia 1999 24e · forme 5/15 vs 4/15 · écart moyen en défaite 1.5 · proba 80 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Étoile Rouge Belgrade ne perd pas ou perd de 1 but ou moins",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915799",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1292228371705856",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Kuopio PS",
+     "away": "CSKA Sofia",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7942,
+     "p_market": 0.7942,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "CSKA Sofia 32e vs Kuopio PS 36e · forme 7/15 vs 4/15 · proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "CSKA Sofia ne perd pas ou perd de 1 but ou moins",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915735",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
      "event_id": "bc-1291882520940544",
      "sport": "football",
      "competition": "Ligue Europa • J6",
@@ -702,13 +764,13 @@
      }
     }
    ],
-   "odds": 15.87,
-   "p": 0.0485,
+   "odds": 22.09,
+   "p": 0.0326,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:15:26.960131+00:00",
+   "created": "2026-12-09T14:18:41.277184+00:00",
    "name": "Semi-safe"
   },
   {
@@ -818,7 +880,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "p_market": 0.9468,
      "cond": {
       "k": "diff",
@@ -827,7 +889,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 92 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 90 %",
      "result": null,
      "score": "",
      "lg": "uefa.europa",
@@ -1147,14 +1209,76 @@
       "swap": false,
       "day": "20261210"
      }
+    },
+    {
+     "event_id": "bc-1291947969904640",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "FC Iberia 1999",
+     "away": "Étoile Rouge Belgrade",
+     "label": "Étoile Rouge Belgrade ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Étoile Rouge Belgrade ne perd pas ou perd de 1 but exactement",
+     "odds": 1.02,
+     "p": 0.9195,
+     "p_market": 0.9471,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Étoile Rouge Belgrade 19e vs FC Iberia 1999 24e · forme 5/15 vs 4/15 · écart moyen en défaite 1.5 · proba 92 %",
+     "result": null,
+     "score": "",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915799",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1292228371705856",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Kuopio PS",
+     "away": "CSKA Sofia",
+     "label": "CSKA Sofia ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "CSKA Sofia ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.9086,
+     "p_market": 0.9086,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "CSKA Sofia 32e vs Kuopio PS 36e · forme 7/15 vs 4/15 · proba 91 %",
+     "result": null,
+     "score": "",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915735",
+      "swap": false,
+      "day": "20261210"
+     }
     }
    ],
-   "odds": 2.51,
-   "p": 0.2308,
+   "odds": 2.67,
+   "p": 0.1898,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:15:26.960131+00:00",
+   "created": "2026-12-09T14:18:41.277184+00:00",
    "name": "Safe"
   },
   {
@@ -1263,20 +1387,18 @@
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Omonia Nicosie",
      "away": "Celtic Glasgow",
-     "label": "Omonia Nicosie ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Omonia Nicosie ou Nul",
-     "odds": 1.61,
-     "p": 0.6372,
-     "p_market": 0.5658,
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.53,
+     "p": 0.7014,
+     "p_market": 0.6031,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
+      "k": "total",
+      "over": 2.5
      },
-     "kind": "vn",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 64 % · cote sous-estimée (Betclic 57 %)",
+     "kind": "other",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 70 % · cote sous-estimée (Betclic 60 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -1609,6 +1731,66 @@
      }
     },
     {
+     "event_id": "bc-1291947969904640",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "FC Iberia 1999",
+     "away": "Étoile Rouge Belgrade",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8013,
+     "p_market": 0.8227,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Étoile Rouge Belgrade 19e vs FC Iberia 1999 24e · forme 5/15 vs 4/15 · écart moyen en défaite 1.5 · proba 80 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915799",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1292228371705856",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Kuopio PS",
+     "away": "CSKA Sofia",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7942,
+     "p_market": 0.7942,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "CSKA Sofia 32e vs Kuopio PS 36e · forme 7/15 vs 4/15 · proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915735",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
      "event_id": "bc-1291882520940544",
      "sport": "football",
      "competition": "Ligue Europa • J6",
@@ -1641,13 +1823,13 @@
      }
     }
    ],
-   "odds": 115.24,
-   "p": 0.0089,
+   "odds": 152.44,
+   "p": 0.0062,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:15:26.960131+00:00",
+   "created": "2026-12-09T14:18:41.277184+00:00",
    "name": "Hard"
   },
   {
@@ -1883,7 +2065,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:15:26.960131+00:00",
+   "created": "2026-12-09T14:18:41.277184+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2081,7 +2263,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:15:26.960131+00:00",
+   "created": "2026-12-09T14:18:41.277184+00:00",
    "name": "Safe"
   },
   {
@@ -2318,7 +2500,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:15:26.960131+00:00",
+   "created": "2026-12-09T14:18:41.277184+00:00",
    "name": "Hard"
   },
   {
@@ -22105,14 +22287,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
    "n_markets": 112,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9151,
+    "p": 0.9007,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -22134,7 +22316,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9491,
+     "p": 0.9637,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -22150,7 +22332,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22169,7 +22351,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -22185,7 +22367,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7972,
+     "p": 0.7865,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22196,6 +22378,26 @@
      "cats": [
       "safe",
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.31,
+     "p": 0.7409,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -22258,33 +22460,13 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.31,
-     "p": 0.7068,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-10",
-     "label": "Omonia Nicosie ou nul (VN)"
+     "label": "Plus de 2.5 buts"
     },
     {
      "cat": "safe",
@@ -24676,70 +24858,402 @@
   {
    "id": "bc-1291947969904640",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "FC Iberia 1999",
    "away": "Étoile Rouge Belgrade",
    "lg": "uefa.europa.conf",
    "why": "Étoile Rouge Belgrade 19e vs FC Iberia 1999 24e · forme 5/15 vs 4/15 · écart moyen en défaite 1.5",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 111,
+   "safe": {
+    "label": "Étoile Rouge Belgrade ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Étoile Rouge Belgrade ne perd pas ou perd de 1 but exactement",
+    "odds": 1.02,
+    "p": 0.9195,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Étoile Rouge Belgrade",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Étoile Rouge Belgrade",
-     "odds": 1.46,
-     "p": 0.564,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.939,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Étoile Rouge Belgrade ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Étoile Rouge Belgrade ne perd pas ou perd de 1 but exactement",
+     "odds": 1.02,
+     "p": 0.9195,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8013,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Étoile Rouge Belgrade ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Étoile Rouge Belgrade",
+     "odds": 1.12,
+     "p": 0.7958,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Katai ou M. Arnautovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Katai / M. Arnautovic",
+     "odds": 1.18,
+     "p": 0.7847,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Katai",
+       "M. Arnautovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Dieng ou A. Katai buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Dieng / A. Katai",
+     "odds": 1.19,
+     "p": 0.7781,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Dieng",
+       "A. Katai"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Dieng ou M. Arnautovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Dieng / M. Arnautovic",
+     "odds": 1.19,
+     "p": 0.7781,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Dieng",
+       "M. Arnautovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Balov ou A. Katai buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Balov / A. Katai",
+     "odds": 1.23,
+     "p": 0.7528,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Balov",
+       "A. Katai"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-10",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-10",
+     "label": "Étoile Rouge Belgrade ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-10",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1292228371705856",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Kuopio PS",
    "away": "CSKA Sofia",
    "lg": "uefa.europa.conf",
    "why": "CSKA Sofia 32e vs Kuopio PS 36e · forme 7/15 vs 4/15",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 111,
+   "safe": {
+    "label": "CSKA Sofia ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "CSKA Sofia ne perd pas ou perd de 1 but exactement",
+    "odds": 1.04,
+    "p": 0.9086,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire CSKA Sofia",
-     "market": "Résultat du match (t. rég)",
-     "sel": "CSKA Sofia",
-     "odds": 1.78,
-     "p": 0.5193,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9362,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "CSKA Sofia ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "CSKA Sofia ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.9086,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7942,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "CSKA Sofia ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou CSKA Sofia",
+     "odds": 1.2,
+     "p": 0.7702,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Godoy ou J. Zwarts buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Godoy / J. Zwarts",
+     "odds": 1.28,
+     "p": 0.7234,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Godoy",
+       "J. Zwarts"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Pittas ou J. Zwarts buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Pittas / J. Zwarts",
+     "odds": 1.32,
+     "p": 0.7015,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Pittas",
+       "J. Zwarts"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Godoy ou I. Pittas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Godoy / I. Pittas",
+     "odds": 1.32,
+     "p": 0.7015,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Godoy",
+       "I. Pittas"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Sensi ou S. Godoy buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Sensi / S. Godoy",
+     "odds": 1.37,
+     "p": 0.6759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Sensi",
+       "S. Godoy"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-10",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-10",
+     "label": "CSKA Sofia ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-10",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1291882520940544",
@@ -28989,10 +29503,10 @@
   "events_upcoming": 134,
   "analysed": 133,
   "with_stats": 123,
-  "stats_calls": 42,
+  "stats_calls": 45,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-09T14:15:14.463Z",
+  "last_odds": "2026-12-09T14:18:25.683Z",
   "skipped": []
  },
  "log": [
