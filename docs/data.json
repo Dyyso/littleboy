@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:03:24.427848+00:00",
+ "generated": "2026-12-09T14:06:25.825886+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -54,6 +54,38 @@
    "cat": "shot",
    "date": "2026-12-10",
    "legs": [
+    {
+     "event_id": "bc-1291882032291840",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Fribourg",
+     "away": "Panathinaikos",
+     "label": "Panathinaikos ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Panathinaikos",
+     "odds": 1.9,
+     "p": 0.5898,
+     "p_market": 0.4808,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Fribourg 9e vs Panathinaikos 5e · forme 9/15 vs 9/15 · Panathinaikos : 1 défaites de suite · écart moyen en défaite 1.6 · proba 59 % · cote sous-estimée (Betclic 48 %) · historique compatible : Panathinaikos 9/14",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915733",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
     {
      "event_id": "bc-1291918788038656",
      "sport": "football",
@@ -149,7 +181,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-09T14:03:24.427848+00:00",
+   "created": "2026-12-09T14:06:25.825886+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -265,14 +297,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "p_market": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 83 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 88 % · cote sous-estimée (Betclic 83 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -413,6 +445,72 @@
      }
     },
     {
+     "event_id": "bc-1291882032291840",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Fribourg",
+     "away": "Panathinaikos",
+     "label": "Panathinaikos ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Panathinaikos ne perd pas ou perd de 1 but exactement",
+     "odds": 1.31,
+     "p": 0.8004,
+     "p_market": 0.7102,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Fribourg 9e vs Panathinaikos 5e · forme 9/15 vs 9/15 · Panathinaikos : 1 défaites de suite · écart moyen en défaite 1.6 · proba 80 % · cote sous-estimée (Betclic 71 %) · historique compatible : Panathinaikos 12/14",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Panathinaikos ne perd pas ou perd de 2 buts ou moins",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915733",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1291894280720384",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Trabzonspor",
+     "away": "FK Jablonec",
+     "label": "FK Jablonec ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FK Jablonec ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.24,
+     "p": 0.8023,
+     "p_market": 0.772,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Trabzonspor 8e vs FK Jablonec 18e · forme 9/15 vs 5/15 · écart moyen en défaite 1.0 · proba 80 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FK Jablonec ne perd pas ou perd de 3 buts ou moins",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915796",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
      "event_id": "bc-1291882520940544",
      "sport": "football",
      "competition": "Ligue Europa • J6",
@@ -445,13 +543,13 @@
      }
     }
    ],
-   "odds": 5.26,
-   "p": 0.1716,
+   "odds": 8.55,
+   "p": 0.1164,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:03:24.427848+00:00",
+   "created": "2026-12-09T14:06:25.825886+00:00",
    "name": "Semi-safe"
   },
   {
@@ -561,7 +659,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "p_market": 0.9468,
      "cond": {
       "k": "diff",
@@ -570,7 +668,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 92 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 90 %",
      "result": null,
      "score": "",
      "lg": "uefa.europa",
@@ -704,14 +802,76 @@
       "swap": false,
       "day": "20261210"
      }
+    },
+    {
+     "event_id": "bc-1291882032291840",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Fribourg",
+     "away": "Panathinaikos",
+     "label": "Panathinaikos ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Panathinaikos ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.9084,
+     "p_market": 0.8721,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Fribourg 9e vs Panathinaikos 5e · forme 9/15 vs 9/15 · Panathinaikos : 1 défaites de suite · écart moyen en défaite 1.6 · proba 91 % · historique compatible : Panathinaikos 13/14",
+     "result": null,
+     "score": "",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915733",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1291894280720384",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Trabzonspor",
+     "away": "FK Jablonec",
+     "label": "FK Jablonec ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FK Jablonec ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.07,
+     "p": 0.9143,
+     "p_market": 0.8969,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Trabzonspor 8e vs FK Jablonec 18e · forme 9/15 vs 5/15 · écart moyen en défaite 1.0 · proba 91 %",
+     "result": null,
+     "score": "",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915796",
+      "swap": false,
+      "day": "20261210"
+     }
     }
    ],
-   "odds": 1.62,
-   "p": 0.4476,
+   "odds": 1.89,
+   "p": 0.3659,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:03:24.427848+00:00",
+   "created": "2026-12-09T14:06:25.825886+00:00",
    "name": "Safe"
   },
   {
@@ -820,20 +980,18 @@
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Omonia Nicosie",
      "away": "Celtic Glasgow",
-     "label": "Omonia Nicosie ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Omonia Nicosie ou Nul",
-     "odds": 1.61,
-     "p": 0.6372,
-     "p_market": 0.5658,
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.53,
+     "p": 0.7014,
+     "p_market": 0.6031,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
+      "k": "total",
+      "over": 2.5
      },
-     "kind": "vn",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 64 % · cote sous-estimée (Betclic 57 %)",
+     "kind": "other",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 70 % · cote sous-estimée (Betclic 60 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -973,6 +1131,70 @@
      }
     },
     {
+     "event_id": "bc-1291882032291840",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Fribourg",
+     "away": "Panathinaikos",
+     "label": "Panathinaikos ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Panathinaikos ne perd pas ou perd de 1 but exactement",
+     "odds": 1.31,
+     "p": 0.8004,
+     "p_market": 0.7102,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Fribourg 9e vs Panathinaikos 5e · forme 9/15 vs 9/15 · Panathinaikos : 1 défaites de suite · écart moyen en défaite 1.6 · proba 80 % · cote sous-estimée (Betclic 71 %) · historique compatible : Panathinaikos 12/14",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915733",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1291894280720384",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Trabzonspor",
+     "away": "FK Jablonec",
+     "label": "FK Jablonec ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FK Jablonec ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.24,
+     "p": 0.8023,
+     "p_market": 0.772,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Trabzonspor 8e vs FK Jablonec 18e · forme 9/15 vs 5/15 · écart moyen en défaite 1.0 · proba 80 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915796",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
      "event_id": "bc-1291882520940544",
      "sport": "football",
      "competition": "Ligue Europa • J6",
@@ -1005,13 +1227,13 @@
      }
     }
    ],
-   "odds": 23.89,
-   "p": 0.0468,
+   "odds": 36.87,
+   "p": 0.0331,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T14:03:24.427848+00:00",
+   "created": "2026-12-09T14:06:25.825886+00:00",
    "name": "Hard"
   },
   {
@@ -1247,7 +1469,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:03:24.427848+00:00",
+   "created": "2026-12-09T14:06:25.825886+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1445,7 +1667,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:03:24.427848+00:00",
+   "created": "2026-12-09T14:06:25.825886+00:00",
    "name": "Safe"
   },
   {
@@ -1682,7 +1904,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T14:03:24.427848+00:00",
+   "created": "2026-12-09T14:06:25.825886+00:00",
    "name": "Hard"
   },
   {
@@ -20810,7 +21032,7 @@
    "away": "CS Universitatea Craiova",
    "lg": "uefa.europa.conf",
    "why": "CS Universitatea Craiova 15e vs Kairat Almaty 23e · forme 7/15 vs 5/15 · écart moyen en défaite 4.0",
-   "n_markets": 106,
+   "n_markets": 112,
    "safe": {
     "label": "CS Universitatea Craiova ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -21469,14 +21691,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
    "n_markets": 112,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9151,
+    "p": 0.9007,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -21498,7 +21720,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9491,
+     "p": 0.9637,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -21514,7 +21736,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21533,7 +21755,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -21549,7 +21771,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7972,
+     "p": 0.7865,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21560,6 +21782,26 @@
      "cats": [
       "safe",
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.31,
+     "p": 0.7409,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -21622,33 +21864,13 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.31,
-     "p": 0.7068,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-10",
-     "label": "Omonia Nicosie ou nul (VN)"
+     "label": "Plus de 2.5 buts"
     },
     {
      "cat": "safe",
@@ -22647,70 +22869,409 @@
   {
    "id": "bc-1291882032291840",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Fribourg",
    "away": "Panathinaikos",
    "lg": "uefa.europa.conf",
    "why": "Fribourg 9e vs Panathinaikos 5e · forme 9/15 vs 9/15 · Panathinaikos : 1 défaites de suite · écart moyen en défaite 1.6",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 106,
+   "safe": {
+    "label": "Panathinaikos ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Panathinaikos ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.09,
+    "p": 0.9084,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Fribourg",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fribourg",
-     "odds": 1.78,
-     "p": 0.4102,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9428,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Panathinaikos ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Panathinaikos ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.9084,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.23,
+     "p": 0.8158,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Panathinaikos ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Panathinaikos ne perd pas ou perd de 1 but exactement",
+     "odds": 1.31,
+     "p": 0.8004,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Matanovic ou Keisuke Goto buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Matanovic / Keisuke Goto",
+     "odds": 1.41,
+     "p": 0.6567,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Matanovic",
+       "Keisuke Goto"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.5,
+     "p": 0.6173,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.73,
+     "p": 0.6054,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.75,
+     "p": 0.5952,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-10",
+     "label": "Panathinaikos ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-10",
+     "label": "Panathinaikos ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-10",
+     "label": "Panathinaikos ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-10",
+     "label": "Panathinaikos ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1291894280720384",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Trabzonspor",
    "away": "FK Jablonec",
    "lg": "uefa.europa.conf",
    "why": "Trabzonspor 8e vs FK Jablonec 18e · forme 9/15 vs 5/15 · écart moyen en défaite 1.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 52,
+   "safe": {
+    "label": "FK Jablonec ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "FK Jablonec ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.07,
+    "p": 0.9143,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Trabzonspor",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Trabzonspor",
-     "odds": 1.4,
-     "p": 0.6162,
+     "label": "FK Jablonec ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FK Jablonec ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.07,
+     "p": 0.9143,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Trabzonspor ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Trabzonspor ou Nul",
+     "odds": 1.1,
+     "p": 0.8344,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Salah ou Franculino buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Salah / Franculino",
+     "odds": 1.12,
+     "p": 0.8267,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Salah",
+       "Franculino"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Salah ou A. Habeşoğlu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Salah / A. Habeşoğlu",
+     "odds": 1.12,
+     "p": 0.8267,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Salah",
+       "A. Habeşoğlu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.14,
+     "p": 0.811,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Salah ou P. Onuachu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Salah / P. Onuachu",
+     "odds": 1.11,
+     "p": 0.8085,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Salah",
+       "P. Onuachu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Salah ou M. Mimaroglu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Salah / M. Mimaroglu",
+     "odds": 1.15,
+     "p": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Salah",
+       "M. Mimaroglu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Salah ou M. Nayir buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Salah / M. Nayir",
+     "odds": 1.15,
+     "p": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Salah",
+       "M. Nayir"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-10",
+     "label": "FK Jablonec ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-10",
+     "label": "FK Jablonec ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-10",
+     "label": "FK Jablonec ne perd pas ou perd de 2 buts ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1291895526416384",
@@ -27190,7 +27751,7 @@
    "played": 23,
    "won": 7,
    "rate": 30,
-   "pending": 3
+   "pending": 4
   }
  },
  "diag": {
@@ -27198,10 +27759,10 @@
   "events_upcoming": 134,
   "analysed": 133,
   "with_stats": 123,
-  "stats_calls": 108,
+  "stats_calls": 55,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-09T14:03:08.869Z",
+  "last_odds": "2026-12-09T14:06:10.316Z",
   "skipped": []
  },
  "log": [
