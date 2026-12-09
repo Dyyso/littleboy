@@ -17157,6 +17157,31 @@
      }
     },
     {
+     "event_id": "bc-1301690758209536",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J6",
+     "start": "2026-12-10T19:00:00.000Z",
+     "home": "MC Alger",
+     "away": "Setif",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.38,
+     "p": 0.6807,
+     "p_market": 0.6807,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "MC Alger 6e vs Setif 10e · forme 4/15 vs 7/15 · proba 68 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Setif ne perd pas ou perd de 3 buts ou moins",
+     "lg": "alg.1"
+    },
+    {
      "event_id": "bc-1291882520940544",
      "sport": "football",
      "competition": "Ligue Europa • J6",
@@ -18410,6 +18435,31 @@
       "swap": false,
       "day": "20261210"
      }
+    },
+    {
+     "event_id": "bc-1301690758209536",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J6",
+     "start": "2026-12-10T19:00:00.000Z",
+     "home": "MC Alger",
+     "away": "Setif",
+     "label": "Setif ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Setif ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9162,
+     "p_market": 0.9162,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "MC Alger 6e vs Setif 10e · forme 4/15 vs 7/15 · proba 92 %",
+     "result": null,
+     "score": "",
+     "lg": "alg.1"
     }
    ],
    "odds": 3.51,
@@ -19031,6 +19081,32 @@
      }
     },
     {
+     "event_id": "bc-1301690758209536",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J6",
+     "start": "2026-12-10T19:00:00.000Z",
+     "home": "MC Alger",
+     "away": "Setif",
+     "label": "Setif ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Setif ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9162,
+     "p_market": 0.9162,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "MC Alger 6e vs Setif 10e · forme 4/15 vs 7/15 · proba 92 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "alg.1"
+    },
+    {
      "event_id": "bc-1291882520940544",
      "sport": "football",
      "competition": "Ligue Europa • J6",
@@ -19241,6 +19317,7 @@
  },
  "log": [
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261204 : HTTP Error 400: Bad Request",
@@ -19277,6 +19354,9 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
@@ -19295,11 +19375,7 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
  ],
  "last_run": "2026-12-09T14:43:31.149261+00:00",
  "analysed": {
