@@ -16376,15 +16376,78 @@
       "swap": false,
       "day": "20261209"
      }
+    },
+    {
+     "event_id": "bc-1290932825657344",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Stuttgart",
+     "away": "Lille",
+     "label": "Lille ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lille ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8699,
+     "p_market": 0.8744,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Stuttgart 19e vs Lille 30e · forme 7/15 vs 4/15 · écart moyen en défaite 1.67 · proba 87 % · historique compatible : Lille 14/15, VfB Stuttgart 11/13",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915365",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1290932864450560",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Arsenal",
+     "away": "Real Madrid",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.7,
+     "p": 0.647,
+     "p_market": 0.5494,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Arsenal 7e vs Real Madrid 2e · forme 11/15 vs 15/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 65 % · cote sous-estimée (Betclic 55 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915367",
+      "swap": false,
+      "day": "20261209"
+     }
     }
    ],
-   "odds": 8.01,
-   "p": 0.1462,
+   "odds": 14.84,
+   "p": 0.0823,
    "based_on": "2026-12-09-semi",
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:00:19.299607+00:00"
+   "created": "2026-12-09T12:03:57.440393+00:00"
   },
   "2026-12-10-hard": {
    "cat": "hard",
@@ -16426,7 +16489,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:00:19.299607+00:00"
+   "created": "2026-12-09T12:03:57.440393+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -16585,14 +16648,45 @@
       "swap": false,
       "day": "20261209"
      }
+    },
+    {
+     "event_id": "bc-1290932825657344",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Stuttgart",
+     "away": "Lille",
+     "label": "Lille ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lille ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8699,
+     "p_market": 0.8744,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Stuttgart 19e vs Lille 30e · forme 7/15 vs 4/15 · écart moyen en défaite 1.67 · proba 87 % · historique compatible : Lille 14/15, VfB Stuttgart 11/13",
+     "result": null,
+     "score": "",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915365",
+      "swap": false,
+      "day": "20261209"
+     }
     }
    ],
-   "odds": 1.22,
-   "p": 0.648,
+   "odds": 1.33,
+   "p": 0.5637,
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:00:19.299607+00:00"
+   "created": "2026-12-09T12:03:57.440393+00:00"
   },
   "2026-12-09-semi": {
    "cat": "semi",
@@ -16756,15 +16850,77 @@
       "swap": false,
       "day": "20261209"
      }
+    },
+    {
+     "event_id": "bc-1290932825657344",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Stuttgart",
+     "away": "Lille",
+     "label": "Lille ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lille ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8699,
+     "p_market": 0.8744,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Stuttgart 19e vs Lille 30e · forme 7/15 vs 4/15 · écart moyen en défaite 1.67 · proba 87 % · historique compatible : Lille 14/15, VfB Stuttgart 11/13",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915365",
+      "swap": false,
+      "day": "20261209"
+     }
+    },
+    {
+     "event_id": "bc-1290932864450560",
+     "sport": "football",
+     "competition": "Ligue des Champions • J6",
+     "start": "2026-12-09T20:00:00.000Z",
+     "home": "Arsenal",
+     "away": "Real Madrid",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8476,
+     "p_market": 0.7915,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Arsenal 7e vs Real Madrid 2e · forme 11/15 vs 15/15 · écart moyen en défaite 1.67 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 79 %)",
+     "result": null,
+     "score": "",
+     "evo": "ajouté",
+     "lg": "uefa.champions",
+     "espn": {
+      "lg": "uefa.champions",
+      "id": "401915367",
+      "swap": false,
+      "day": "20261209"
+     }
     }
    ],
-   "odds": 1.95,
-   "p": 0.4303,
+   "odds": 2.59,
+   "p": 0.3173,
    "based_on": "2026-12-09-safe",
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:00:19.299607+00:00"
+   "created": "2026-12-09T12:03:57.440393+00:00"
   }
  },
  "log": [
@@ -16829,7 +16985,7 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-09T12:00:19.299607+00:00",
+ "last_run": "2026-12-09T12:03:57.440393+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -17962,48 +18118,177 @@
   "bc-1290932751192064": {
    "id": "bc-1290932751192064",
    "sport": "football",
-   "competition": "Ligue des Champions",
+   "competition": "Ligue des Champions • J6",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "LASK Linz",
    "away": "Fenerbahçe",
    "lg": "uefa.champions",
    "why": "LASK Linz 26e vs Fenerbahçe 18e · forme 6/15 vs 8/15 · écart moyen en défaite 6.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 119,
+   "safe": {
+    "label": "Fenerbahçe ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Fenerbahçe ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.8392,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": false
+   },
+   "reason": "Sous le seuil du Safe (84 % < 86 %)",
    "picks": [
     {
-     "label": "Victoire LASK Linz",
-     "market": "Résultat du match (t. rég)",
-     "sel": "LASK Linz",
-     "odds": 2.87,
-     "p": 0.468,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.12,
+     "p": 0.9002,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Fenerbahçe",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fenerbahçe",
-     "odds": 2.23,
-     "p": 0.3193,
+     "label": "Fenerbahçe ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fenerbahçe ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.8392,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
      "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.42,
+     "p": 0.7415,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Muriqi ou M. Greenwood buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Muriqi / M. Greenwood",
+     "odds": 1.23,
+     "p": 0.7398,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Muriqi",
+       "M. Greenwood"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Dorgeles ou M. Greenwood buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Dorgeles / M. Greenwood",
+     "odds": 1.27,
+     "p": 0.7291,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Dorgeles",
+       "M. Greenwood"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.41,
+     "p": 0.7189,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.3,
+     "p": 0.7123,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Fenerbahçe ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fenerbahçe ne perd pas ou perd de 1 but exactement",
+     "odds": 1.13,
+     "p": 0.7058,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
       "semi",
       "hard"
      ]
@@ -18046,49 +18331,186 @@
   "bc-1290932825657344": {
    "id": "bc-1290932825657344",
    "sport": "football",
-   "competition": "Ligue des Champions",
+   "competition": "Ligue des Champions • J6",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "Stuttgart",
    "away": "Lille",
    "lg": "uefa.champions",
    "why": "Stuttgart 19e vs Lille 30e · forme 7/15 vs 4/15 · écart moyen en défaite 1.67",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 118,
+   "safe": {
+    "label": "Lille ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Lille ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.09,
+    "p": 0.8699,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Stuttgart",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Stuttgart",
-     "odds": 1.98,
-     "p": 0.4485,
+     "label": "Lille ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lille ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.951,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Lille ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lille ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8699,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.13,
+     "p": 0.8473,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Lille",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Lille",
-     "odds": 3.38,
-     "p": 0.3564,
+     "label": "D. Undav ou E. Demirović buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Undav / E. Demirović",
+     "odds": 1.23,
+     "p": 0.7967,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Undav",
+       "E. Demirović"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.25,
+     "p": 0.7407,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Ueda ou E. Demirović buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Ueda / E. Demirović",
+     "odds": 1.31,
+     "p": 0.7253,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Ueda",
+       "E. Demirović"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Undav ou T. Tomas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Undav / T. Tomas",
+     "odds": 1.28,
+     "p": 0.7234,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Undav",
+       "T. Tomas"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Undav ou A. Ueda buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Undav / A. Ueda",
+     "odds": 1.29,
+     "p": 0.7219,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Undav",
+       "A. Ueda"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -18097,49 +18519,161 @@
   "bc-1290932864450560": {
    "id": "bc-1290932864450560",
    "sport": "football",
-   "competition": "Ligue des Champions",
+   "competition": "Ligue des Champions • J6",
    "start": "2026-12-09T20:00:00.000Z",
    "home": "Arsenal",
    "away": "Real Madrid",
    "lg": "uefa.champions",
    "why": "Arsenal 7e vs Real Madrid 2e · forme 11/15 vs 15/15 · écart moyen en défaite 1.67 · 2 confrontations",
-   "n_markets": 1,
+   "n_markets": 53,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Victoire Arsenal",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Arsenal",
-     "odds": 2.28,
-     "p": 0.4625,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9535,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Real Madrid",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Real Madrid",
-     "odds": 2.87,
-     "p": 0.3921,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8476,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Real Madrid ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Madrid ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.8053,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Real Madrid ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Madrid ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.7375,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Gyökeres ou K. Mbappé buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Gyökeres / K. Mbappé",
+     "odds": 1.31,
+     "p": 0.7342,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Gyökeres",
+       "K. Mbappé"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Mbappé ou K. Havertz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Mbappé / K. Havertz",
+     "odds": 1.34,
+     "p": 0.6849,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Mbappé",
+       "K. Havertz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Mbappé ou C. Tzolis buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Mbappé / C. Tzolis",
+     "odds": 1.35,
+     "p": 0.681,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Mbappé",
+       "C. Tzolis"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Eze ou K. Mbappé buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Eze / K. Mbappé",
+     "odds": 1.37,
+     "p": 0.6759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Eze",
+       "K. Mbappé"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
