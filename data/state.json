@@ -16447,7 +16447,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:10:01.877947+00:00"
+   "created": "2026-12-09T12:13:58.981270+00:00"
   },
   "2026-12-10-hard": {
    "cat": "hard",
@@ -16524,20 +16524,18 @@
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Omonia Nicosie",
      "away": "Celtic Glasgow",
-     "label": "Omonia Nicosie ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Omonia Nicosie ou Nul",
-     "odds": 1.61,
-     "p": 0.6372,
-     "p_market": 0.5658,
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.53,
+     "p": 0.7014,
+     "p_market": 0.6031,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
+      "k": "total",
+      "over": 2.5
      },
-     "kind": "vn",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 64 % · cote sous-estimée (Betclic 57 %)",
+     "kind": "other",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 70 % · cote sous-estimée (Betclic 60 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -16546,6 +16544,71 @@
      "espn": {
       "lg": "uefa.europa",
       "id": "401915495",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1291918788038656",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Marseille",
+     "away": "Celta Vigo",
+     "label": "Celta Vigo ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Vigo ne perd pas ou perd de 1 but exactement",
+     "odds": 1.19,
+     "p": 0.8138,
+     "p_market": 0.7791,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Marseille 24e vs Celta Vigo 32e · forme 6/15 vs 3/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.0 · proba 81 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915495",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1291918986203136",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Anderlecht",
+     "away": "Hoffenheim",
+     "label": "Anderlecht ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Anderlecht ou Nul",
+     "odds": 1.48,
+     "p": 0.6809,
+     "p_market": 0.6113,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Anderlecht 11e vs Hoffenheim 15e · forme 9/15 vs 7/15 · écart moyen en défaite 1.8 · 1 confrontations · proba 68 % · cote sous-estimée (Betclic 61 %) · historique compatible : Anderlecht 10/15, TSG Hoffenheim 9/13",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Hoffenheim ne perd pas ou perd de 2 buts ou moins",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915511",
       "swap": false,
       "day": "20261210"
      }
@@ -16583,13 +16646,13 @@
      }
     }
    ],
-   "odds": 5.11,
-   "p": 0.2052,
+   "odds": 8.56,
+   "p": 0.1252,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:10:01.877947+00:00"
+   "created": "2026-12-09T12:13:58.981270+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -16786,7 +16849,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:10:01.877947+00:00"
+   "created": "2026-12-09T12:13:58.981270+00:00"
   },
   "2026-12-09-semi": {
    "cat": "semi",
@@ -17020,7 +17083,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:10:01.877947+00:00"
+   "created": "2026-12-09T12:13:58.981270+00:00"
   },
   "2026-12-10-safe": {
    "cat": "safe",
@@ -17098,7 +17161,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "p_market": 0.9468,
      "cond": {
       "k": "diff",
@@ -17107,7 +17170,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 92 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 90 %",
      "result": null,
      "score": "",
      "lg": "uefa.europa",
@@ -17117,14 +17180,76 @@
       "swap": false,
       "day": "20261210"
      }
+    },
+    {
+     "event_id": "bc-1291918788038656",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Marseille",
+     "away": "Celta Vigo",
+     "label": "Celta Vigo ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Vigo ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9322,
+     "p_market": 0.911,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Marseille 24e vs Celta Vigo 32e · forme 6/15 vs 3/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.0 · proba 93 %",
+     "result": null,
+     "score": "",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915495",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1291918986203136",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Anderlecht",
+     "away": "Hoffenheim",
+     "label": "Hoffenheim ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hoffenheim ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.917,
+     "p_market": 0.9268,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Anderlecht 11e vs Hoffenheim 15e · forme 9/15 vs 7/15 · écart moyen en défaite 1.8 · 1 confrontations · proba 92 % · historique compatible : TSG Hoffenheim 12/13, Anderlecht 14/15",
+     "result": null,
+     "score": "",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915511",
+      "swap": false,
+      "day": "20261210"
+     }
     }
    ],
-   "odds": 1.2,
-   "p": 0.7626,
+   "odds": 1.3,
+   "p": 0.6416,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:10:01.877947+00:00"
+   "created": "2026-12-09T12:13:58.981270+00:00"
   },
   "2026-12-10-semi": {
    "cat": "semi",
@@ -17206,14 +17331,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "p_market": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 83 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 88 % · cote sous-estimée (Betclic 83 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -17225,15 +17350,80 @@
       "swap": false,
       "day": "20261210"
      }
+    },
+    {
+     "event_id": "bc-1291918788038656",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Marseille",
+     "away": "Celta Vigo",
+     "label": "Celta Vigo ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Vigo ne perd pas ou perd de 1 but exactement",
+     "odds": 1.19,
+     "p": 0.8138,
+     "p_market": 0.7791,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Marseille 24e vs Celta Vigo 32e · forme 6/15 vs 3/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.0 · proba 81 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Celta Vigo ne perd pas ou perd de 2 buts ou moins",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915495",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1291918986203136",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Anderlecht",
+     "away": "Hoffenheim",
+     "label": "Hoffenheim ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hoffenheim ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.917,
+     "p_market": 0.9268,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Anderlecht 11e vs Hoffenheim 15e · forme 9/15 vs 7/15 · écart moyen en défaite 1.8 · 1 confrontations · proba 92 % · historique compatible : TSG Hoffenheim 12/13, Anderlecht 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915511",
+      "swap": false,
+      "day": "20261210"
+     }
     }
    ],
-   "odds": 1.94,
-   "p": 0.4972,
+   "odds": 2.38,
+   "p": 0.3919,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:10:01.877947+00:00"
+   "created": "2026-12-09T12:13:58.981270+00:00"
   }
  },
  "log": [
@@ -17298,7 +17488,7 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-09T12:10:01.877947+00:00",
+ "last_run": "2026-12-09T12:13:58.981270+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -20456,14 +20646,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
    "n_markets": 112,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9151,
+    "p": 0.9007,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -20485,7 +20675,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9491,
+     "p": 0.9637,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -20501,7 +20691,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20520,7 +20710,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -20536,7 +20726,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7972,
+     "p": 0.7865,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20547,6 +20737,26 @@
      "cats": [
       "safe",
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.31,
+     "p": 0.7409,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -20609,19 +20819,141 @@
      "cats": [
       "hard"
      ]
+    }
+   ]
+  },
+  "bc-1291918788038656": {
+   "id": "bc-1291918788038656",
+   "sport": "football",
+   "competition": "Ligue Europa • J6",
+   "start": "2026-12-10T17:45:00.000Z",
+   "home": "Marseille",
+   "away": "Celta Vigo",
+   "lg": "uefa.europa",
+   "why": "Marseille 24e vs Celta Vigo 32e · forme 6/15 vs 3/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.0",
+   "n_markets": 112,
+   "safe": {
+    "label": "Celta Vigo ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Celta Vigo ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.05,
+    "p": 0.9322,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "Celta Vigo ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Vigo ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9322,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
     },
     {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.892,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Celta Vigo ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Vigo ne perd pas ou perd de 1 but exactement",
+     "odds": 1.19,
+     "p": 0.8138,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Marseille ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Marseille ou Nul",
+     "odds": 1.33,
+     "p": 0.6974,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.6941,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Pemi Moumbagna ou A. Gouiri buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.31,
-     "p": 0.7068,
+     "sel": "F. Pemi Moumbagna / A. Gouiri",
+     "odds": 1.37,
+     "p": 0.6759,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "C. Durán",
-       "Callum Osmand"
+       "F. Pemi Moumbagna",
+       "A. Gouiri"
       ],
       "min": 1
      },
@@ -20629,55 +20961,44 @@
      "cats": [
       "hard"
      ]
-    }
-   ]
-  },
-  "bc-1291918788038656": {
-   "id": "bc-1291918788038656",
-   "sport": "football",
-   "competition": "Ligue Europa",
-   "start": "2026-12-10T17:45:00.000Z",
-   "home": "Marseille",
-   "away": "Celta Vigo",
-   "lg": "uefa.europa",
-   "why": "Marseille 24e vs Celta Vigo 32e · forme 6/15 vs 3/15 · Celta Vigo : 2 défaites de suite · écart moyen en défaite 1.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
+    },
     {
-     "label": "Victoire Marseille",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Marseille",
-     "odds": 2.15,
-     "p": 0.3991,
+     "label": "U. Kadmiri ou A. Gouiri buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "U. Kadmiri / A. Gouiri",
+     "odds": 1.38,
+     "p": 0.671,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "U. Kadmiri",
+       "A. Gouiri"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Celta Vigo",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Celta Vigo",
-     "odds": 3.05,
-     "p": 0.3026,
+     "label": "B. Iglesias ou A. Gouiri buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Iglesias / A. Gouiri",
+     "odds": 1.39,
+     "p": 0.6661,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Iglesias",
+       "A. Gouiri"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -20788,49 +21109,183 @@
   "bc-1291918986203136": {
    "id": "bc-1291918986203136",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Anderlecht",
    "away": "Hoffenheim",
    "lg": "uefa.europa",
    "why": "Anderlecht 11e vs Hoffenheim 15e · forme 9/15 vs 7/15 · écart moyen en défaite 1.8 · 1 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 112,
+   "safe": {
+    "label": "Hoffenheim ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Hoffenheim ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.917,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Anderlecht",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Anderlecht",
-     "odds": 2.55,
-     "p": 0.4317,
+     "label": "Hoffenheim ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hoffenheim ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.917,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.13,
+     "p": 0.8283,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Hoffenheim",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Hoffenheim",
-     "odds": 2.4,
-     "p": 0.3186,
+     "label": "Hoffenheim ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hoffenheim ne perd pas ou perd de 1 but exactement",
+     "odds": 1.15,
+     "p": 0.7537,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.33,
+     "p": 0.6962,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Anderlecht ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Anderlecht ou Nul",
+     "odds": 1.48,
+     "p": 0.6809,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Kramaric ou A. Bertaccini buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Kramaric / A. Bertaccini",
+     "odds": 1.34,
+     "p": 0.6545,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Kramaric",
+       "A. Bertaccini"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Kramaric ou T. Bentayeb buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Kramaric / T. Bentayeb",
+     "odds": 1.36,
+     "p": 0.6367,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Kramaric",
+       "T. Bentayeb"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Asllani ou A. Kramaric buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Asllani / A. Kramaric",
+     "odds": 1.34,
+     "p": 0.6271,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Asllani",
+       "A. Kramaric"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -20839,31 +21294,165 @@
   "bc-1291919006142464": {
    "id": "bc-1291919006142464",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "NK Celje",
    "away": "Olympiakos",
    "lg": "uefa.europa",
    "why": "Olympiakos 9e vs NK Celje 28e · forme 10/15 vs 5/15 · écart moyen en défaite 2.5",
-   "n_markets": 1,
+   "n_markets": 52,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Victoire Olympiakos",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Olympiakos",
-     "odds": 1.49,
-     "p": 0.5386,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9216,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Olympiakos ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Olympiakos ne perd pas ou perd de 1 but exactement",
+     "odds": 1.02,
+     "p": 0.8631,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Olympiakos ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Olympiakos",
+     "odds": 1.13,
+     "p": 0.7985,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Yaremchuk ou Marius M. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "R. Yaremchuk / Marius M.",
+     "odds": 1.18,
+     "p": 0.7847,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Yaremchuk",
+       "Marius M."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Arm. Gonzalez ou Marius M. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Arm. Gonzalez / Marius M.",
+     "odds": 1.18,
+     "p": 0.7847,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Arm. Gonzalez",
+       "Marius M."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Fortounis ou Marius M. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Fortounis / Marius M.",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Fortounis",
+       "Marius M."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Arm. Gonzalez ou Clayton F. S. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Arm. Gonzalez / Clayton F. S.",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Arm. Gonzalez",
+       "Clayton F. S."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Marius M. ou Clayton F. S. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Marius M. / Clayton F. S.",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Marius M.",
+       "Clayton F. S."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
