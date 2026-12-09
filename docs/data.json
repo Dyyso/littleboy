@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T04:21:08.316534+00:00",
+ "generated": "2026-12-09T05:59:45.420083+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -75,7 +75,13 @@
      "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 71 % · cote sous-estimée (Betclic 67 %)",
      "result": null,
      "score": "",
-     "lg": "uefa.europa"
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915500",
+      "swap": false,
+      "day": "20261210"
+     }
     }
    ],
    "odds": 1.36,
@@ -83,7 +89,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T04:21:08.316534+00:00",
+   "created": "2026-12-09T05:59:45.420083+00:00",
    "name": "Hard"
   },
   {
@@ -126,7 +132,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T04:21:08.316534+00:00",
+   "created": "2026-12-09T05:59:45.420083+00:00",
    "name": "Hard"
   },
   {
@@ -22098,7 +22104,7 @@
   "events_upcoming": 116,
   "analysed": 115,
   "with_stats": 108,
-  "stats_calls": 49,
+  "stats_calls": 60,
   "stats_errors": 48,
   "settled": 0,
   "last_odds": "2026-12-05T14:57:42.521Z",
