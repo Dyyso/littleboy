@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:44:06.542496+00:00",
+ "generated": "2026-12-09T13:47:04.296875+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -129,14 +129,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "p_market": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 83 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 88 % · cote sous-estimée (Betclic 83 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -152,7 +152,7 @@
     {
      "event_id": "bc-1291918788038656",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Marseille",
      "away": "Celta Vigo",
@@ -185,7 +185,7 @@
     {
      "event_id": "bc-1291918986203136",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Anderlecht",
      "away": "Hoffenheim",
@@ -217,7 +217,7 @@
     {
      "event_id": "bc-1291949105508353",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Ararat-Armenia",
      "away": "NEC Nimègue",
@@ -248,7 +248,7 @@
     {
      "event_id": "bc-1291949659148288",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Jagiellonia Bialystok",
      "away": "Crystal Palace",
@@ -279,7 +279,7 @@
     {
      "event_id": "bc-1291882520940544",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T20:00:00.000Z",
      "home": "Salzbourg",
      "away": "Sparta Prague",
@@ -310,12 +310,12 @@
     }
    ],
    "odds": 4.87,
-   "p": 0.1983,
+   "p": 0.2094,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T13:44:06.542496+00:00",
+   "created": "2026-12-09T13:47:04.296875+00:00",
    "name": "Semi-safe"
   },
   {
@@ -394,7 +394,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "p_market": 0.9468,
      "cond": {
       "k": "diff",
@@ -403,7 +403,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 92 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 90 %",
      "result": null,
      "score": "",
      "lg": "uefa.europa",
@@ -417,7 +417,7 @@
     {
      "event_id": "bc-1291918788038656",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Marseille",
      "away": "Celta Vigo",
@@ -448,7 +448,7 @@
     {
      "event_id": "bc-1291918986203136",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Anderlecht",
      "away": "Hoffenheim",
@@ -479,7 +479,7 @@
     {
      "event_id": "bc-1291949105508353",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Ararat-Armenia",
      "away": "NEC Nimègue",
@@ -510,7 +510,7 @@
     {
      "event_id": "bc-1291949659148288",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Jagiellonia Bialystok",
      "away": "Crystal Palace",
@@ -540,11 +540,11 @@
     }
    ],
    "odds": 1.5,
-   "p": 0.5173,
+   "p": 0.5091,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T13:44:06.542496+00:00",
+   "created": "2026-12-09T13:47:04.296875+00:00",
    "name": "Safe"
   },
   {
@@ -622,20 +622,18 @@
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Omonia Nicosie",
      "away": "Celtic Glasgow",
-     "label": "Omonia Nicosie ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Omonia Nicosie ou Nul",
-     "odds": 1.61,
-     "p": 0.6372,
-     "p_market": 0.5658,
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.53,
+     "p": 0.7014,
+     "p_market": 0.6031,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
+      "k": "total",
+      "over": 2.5
      },
-     "kind": "vn",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 64 % · cote sous-estimée (Betclic 57 %)",
+     "kind": "other",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 70 % · cote sous-estimée (Betclic 60 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -651,7 +649,7 @@
     {
      "event_id": "bc-1291918788038656",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Marseille",
      "away": "Celta Vigo",
@@ -683,7 +681,7 @@
     {
      "event_id": "bc-1291918986203136",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Anderlecht",
      "away": "Hoffenheim",
@@ -716,7 +714,7 @@
     {
      "event_id": "bc-1291949105508353",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Ararat-Armenia",
      "away": "NEC Nimègue",
@@ -746,7 +744,7 @@
     {
      "event_id": "bc-1291949659148288",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Jagiellonia Bialystok",
      "away": "Crystal Palace",
@@ -777,7 +775,7 @@
     {
      "event_id": "bc-1291882520940544",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Europa",
      "start": "2026-12-10T20:00:00.000Z",
      "home": "Salzbourg",
      "away": "Sparta Prague",
@@ -807,13 +805,13 @@
      }
     }
    ],
-   "odds": 18.1,
-   "p": 0.0628,
+   "odds": 17.2,
+   "p": 0.0691,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T13:44:06.542496+00:00",
+   "created": "2026-12-09T13:47:04.296875+00:00",
    "name": "Hard"
   },
   {
@@ -1049,7 +1047,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T13:44:06.542496+00:00",
+   "created": "2026-12-09T13:47:04.296875+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1247,7 +1245,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T13:44:06.542496+00:00",
+   "created": "2026-12-09T13:47:04.296875+00:00",
    "name": "Safe"
   },
   {
@@ -1484,7 +1482,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T13:44:06.542496+00:00",
+   "created": "2026-12-09T13:47:04.296875+00:00",
    "name": "Hard"
   },
   {
@@ -21066,14 +21064,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
    "n_markets": 112,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9151,
+    "p": 0.9007,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -21095,7 +21093,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9491,
+     "p": 0.9637,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -21111,7 +21109,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21130,7 +21128,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8314,
+     "p": 0.8782,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -21146,7 +21144,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7972,
+     "p": 0.7865,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21157,6 +21155,26 @@
      "cats": [
       "safe",
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.31,
+     "p": 0.7409,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -21219,33 +21237,13 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.31,
-     "p": 0.7068,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-10",
-     "label": "Omonia Nicosie ou nul (VN)"
+     "label": "Plus de 2.5 buts"
     },
     {
      "cat": "safe",
@@ -21262,7 +21260,7 @@
   {
    "id": "bc-1291918788038656",
    "sport": "football",
-   "competition": "Ligue Europa • J6",
+   "competition": "Ligue Europa",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Marseille",
    "away": "Celta Vigo",
@@ -21461,7 +21459,7 @@
   {
    "id": "bc-1291918986203136",
    "sport": "football",
-   "competition": "Ligue Europa • J6",
+   "competition": "Ligue Europa",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Anderlecht",
    "away": "Hoffenheim",
@@ -21663,7 +21661,7 @@
   {
    "id": "bc-1291919006142464",
    "sport": "football",
-   "competition": "Ligue Europa • J6",
+   "competition": "Ligue Europa",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "NK Celje",
    "away": "Olympiakos",
@@ -21831,7 +21829,7 @@
   {
    "id": "bc-1291949105508353",
    "sport": "football",
-   "competition": "Ligue Europa • J6",
+   "competition": "Ligue Europa",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Ararat-Armenia",
    "away": "NEC Nimègue",
@@ -22034,7 +22032,7 @@
   {
    "id": "bc-1291949659148288",
    "sport": "football",
-   "competition": "Ligue Europa • J6",
+   "competition": "Ligue Europa",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Jagiellonia Bialystok",
    "away": "Crystal Palace",
@@ -22234,7 +22232,7 @@
   {
    "id": "bc-1291882520940544",
    "sport": "football",
-   "competition": "Ligue Europa • J6",
+   "competition": "Ligue Europa",
    "start": "2026-12-10T20:00:00.000Z",
    "home": "Salzbourg",
    "away": "Sparta Prague",
@@ -22704,8 +22702,8 @@
      "label": "Victoire Bournemouth",
      "market": "Résultat du match (t. rég)",
      "sel": "Bournemouth",
-     "odds": 1.22,
-     "p": 0.6149,
+     "odds": 1.24,
+     "p": 0.6119,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26153,10 +26151,10 @@
   "events_upcoming": 116,
   "analysed": 115,
   "with_stats": 108,
-  "stats_calls": 38,
+  "stats_calls": 36,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-09T13:43:44.271Z",
+  "last_odds": "2026-12-09T13:46:49.278Z",
   "skipped": []
  },
  "log": [
