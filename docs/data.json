@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:16:59.842510+00:00",
+ "generated": "2026-12-09T12:20:00.792849+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -129,14 +129,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8782,
+     "p": 0.8314,
      "p_market": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 88 % · cote sous-estimée (Betclic 83 %)",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 83 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -244,15 +244,78 @@
       "swap": false,
       "day": "20261210"
      }
+    },
+    {
+     "event_id": "bc-1291949659148288",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Jagiellonia Bialystok",
+     "away": "Crystal Palace",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8394,
+     "p_market": 0.834,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Crystal Palace 12e vs Jagiellonia Bialystok 30e · forme 8/15 vs 4/15 · écart moyen en défaite 1.67 · proba 84 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Crystal Palace ne perd pas ou perd de 1 but ou moins",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915496",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1291882520940544",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T20:00:00.000Z",
+     "home": "Salzbourg",
+     "away": "Sparta Prague",
+     "label": "Salzbourg ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Salzbourg ou Nul",
+     "odds": 1.3,
+     "p": 0.8298,
+     "p_market": 0.7157,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Salzbourg 1e vs Sparta Prague 29e · forme 15/15 vs 4/15 · Sparta Prague : 3 défaites de suite · écart moyen en défaite 1.67 · 1 confrontations · proba 83 % · cote sous-estimée (Betclic 72 %)",
+     "result": null,
+     "score": "",
+     "evo": "ajouté",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915488",
+      "swap": false,
+      "day": "20261210"
+     }
     }
    ],
-   "odds": 3.26,
-   "p": 0.3007,
+   "odds": 4.87,
+   "p": 0.1983,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:16:59.842510+00:00",
+   "created": "2026-12-09T12:20:00.792849+00:00",
    "name": "Semi-safe"
   },
   {
@@ -331,7 +394,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9007,
+     "p": 0.9151,
      "p_market": 0.9468,
      "cond": {
       "k": "diff",
@@ -340,7 +403,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 90 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 92 %",
      "result": null,
      "score": "",
      "lg": "uefa.europa",
@@ -443,14 +506,45 @@
       "swap": false,
       "day": "20261210"
      }
+    },
+    {
+     "event_id": "bc-1291949659148288",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Jagiellonia Bialystok",
+     "away": "Crystal Palace",
+     "label": "Crystal Palace ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Crystal Palace ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.9115,
+     "p_market": 0.9176,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Crystal Palace 12e vs Jagiellonia Bialystok 30e · forme 8/15 vs 4/15 · écart moyen en défaite 1.67 · proba 91 %",
+     "result": null,
+     "score": "",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915496",
+      "swap": false,
+      "day": "20261210"
+     }
     }
    ],
-   "odds": 1.44,
-   "p": 0.5585,
+   "odds": 1.5,
+   "p": 0.5173,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:16:59.842510+00:00",
+   "created": "2026-12-09T12:20:00.792849+00:00",
    "name": "Safe"
   },
   {
@@ -528,18 +622,20 @@
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Omonia Nicosie",
      "away": "Celtic Glasgow",
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.53,
-     "p": 0.7014,
-     "p_market": 0.6031,
+     "label": "Omonia Nicosie ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Omonia Nicosie ou Nul",
+     "odds": 1.61,
+     "p": 0.6372,
+     "p_market": 0.5658,
      "cond": {
-      "k": "total",
-      "over": 2.5
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
      },
-     "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 70 % · cote sous-estimée (Betclic 60 %)",
+     "kind": "vn",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 64 % · cote sous-estimée (Betclic 57 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -646,15 +742,78 @@
       "swap": false,
       "day": "20261210"
      }
+    },
+    {
+     "event_id": "bc-1291949659148288",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Jagiellonia Bialystok",
+     "away": "Crystal Palace",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.58,
+     "p": 0.6145,
+     "p_market": 0.6032,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "Crystal Palace 12e vs Jagiellonia Bialystok 30e · forme 8/15 vs 4/15 · écart moyen en défaite 1.67 · proba 61 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915496",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
+     "event_id": "bc-1291882520940544",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T20:00:00.000Z",
+     "home": "Salzbourg",
+     "away": "Sparta Prague",
+     "label": "Salzbourg ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Salzbourg ou Nul",
+     "odds": 1.3,
+     "p": 0.8298,
+     "p_market": 0.7157,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Salzbourg 1e vs Sparta Prague 29e · forme 15/15 vs 4/15 · Sparta Prague : 3 défaites de suite · écart moyen en défaite 1.67 · 1 confrontations · proba 83 % · cote sous-estimée (Betclic 72 %)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915488",
+      "swap": false,
+      "day": "20261210"
+     }
     }
    ],
-   "odds": 8.37,
-   "p": 0.1355,
+   "odds": 18.1,
+   "p": 0.0628,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:16:59.842510+00:00",
+   "created": "2026-12-09T12:20:00.792849+00:00",
    "name": "Hard"
   },
   {
@@ -889,7 +1048,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:16:59.842510+00:00",
+   "created": "2026-12-09T12:20:00.792849+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1087,7 +1246,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:16:59.842510+00:00",
+   "created": "2026-12-09T12:20:00.792849+00:00",
    "name": "Safe"
   },
   {
@@ -1325,7 +1484,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:16:59.842510+00:00",
+   "created": "2026-12-09T12:20:00.792849+00:00",
    "name": "Hard"
   },
   {
@@ -20900,14 +21059,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 112,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9007,
+    "p": 0.9151,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -20929,7 +21088,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9637,
+     "p": 0.9491,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -20945,7 +21104,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9007,
+     "p": 0.9151,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20964,7 +21123,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8782,
+     "p": 0.8314,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -20980,7 +21139,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7865,
+     "p": 0.7972,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20991,26 +21150,6 @@
      "cats": [
       "safe",
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.31,
-     "p": 0.7409,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -21073,13 +21212,33 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-10",
-     "label": "Plus de 2.5 buts"
+     "label": "Omonia Nicosie ou nul (VN)"
     },
     {
      "cat": "safe",
@@ -21868,51 +22027,403 @@
   {
    "id": "bc-1291949659148288",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Jagiellonia Bialystok",
    "away": "Crystal Palace",
    "lg": "uefa.europa",
    "why": "Crystal Palace 12e vs Jagiellonia Bialystok 30e · forme 8/15 vs 4/15 · écart moyen en défaite 1.67",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 111,
+   "safe": {
+    "label": "Crystal Palace ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Crystal Palace ne perd pas ou perd de 1 but exactement",
+    "odds": 1.04,
+    "p": 0.9115,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Crystal Palace",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Crystal Palace",
-     "odds": 1.63,
-     "p": 0.5568,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9524,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Crystal Palace ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Crystal Palace ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.9115,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8394,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Crystal Palace ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Crystal Palace",
+     "odds": 1.18,
+     "p": 0.784,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. S. Larsen ou J. Mateta buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. S. Larsen / J. Mateta",
+     "odds": 1.18,
+     "p": 0.7529,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. S. Larsen",
+       "J. Mateta"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Mateta ou E. Guessand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Mateta / E. Guessand",
+     "odds": 1.24,
+     "p": 0.7467,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Mateta",
+       "E. Guessand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. S. Larsen ou E. Guessand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. S. Larsen / E. Guessand",
+     "odds": 1.26,
+     "p": 0.7349,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. S. Larsen",
+       "E. Guessand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Z. Gozo ou J. Mateta buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Z. Gozo / J. Mateta",
+     "odds": 1.26,
+     "p": 0.7349,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Z. Gozo",
+       "J. Mateta"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-10",
+     "label": "Les deux équipes marquent"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-10",
+     "label": "Crystal Palace ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-10",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1291882520940544",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T20:00:00.000Z",
    "home": "Salzbourg",
    "away": "Sparta Prague",
    "lg": "uefa.europa",
    "why": "Salzbourg 1e vs Sparta Prague 29e · forme 15/15 vs 4/15 · Sparta Prague : 3 défaites de suite · écart moyen en défaite 1.67 · 1 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [],
-   "in": []
+   "n_markets": 52,
+   "safe": {
+    "label": "Salzbourg ou nul (VN)",
+    "market": "Double chance (t. rég)",
+    "sel": "Salzbourg ou Nul",
+    "odds": 1.3,
+    "p": 0.8298,
+    "cond": {
+     "k": "diff",
+     "side": "home",
+     "min": 0,
+     "max": null
+    },
+    "kind": "vn",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": false
+   },
+   "reason": "Sous le seuil du Safe (83 % < 86 %)",
+   "picks": [
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.14,
+     "p": 0.8779,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Salzbourg ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Salzbourg ou Nul",
+     "odds": 1.3,
+     "p": 0.8298,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Konate ou H. Tabaković buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Konate / H. Tabaković",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Konate",
+       "H. Tabaković"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Camara ou H. Tabaković buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Camara / H. Tabaković",
+     "odds": 1.23,
+     "p": 0.7528,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Camara",
+       "H. Tabaković"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "H. Tabaković ou E. Aguilar buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "H. Tabaković / E. Aguilar",
+     "odds": 1.25,
+     "p": 0.7407,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "H. Tabaković",
+       "E. Aguilar"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Brunes ou H. Tabaković buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Brunes / H. Tabaković",
+     "odds": 1.26,
+     "p": 0.7349,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Brunes",
+       "H. Tabaković"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Vertessen ou H. Tabaković buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Vertessen / H. Tabaković",
+     "odds": 1.27,
+     "p": 0.7291,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Vertessen",
+       "H. Tabaković"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Camara ou K. Konate buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Camara / K. Konate",
+     "odds": 1.27,
+     "p": 0.7291,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Camara",
+       "K. Konate"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    }
+   ],
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-10",
+     "label": "Salzbourg ou nul (VN)"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-10",
+     "label": "Salzbourg ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1291918446202880",
@@ -25635,10 +26146,10 @@
   "events_upcoming": 116,
   "analysed": 115,
   "with_stats": 108,
-  "stats_calls": 42,
+  "stats_calls": 48,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-09T12:16:47.035Z",
+  "last_odds": "2026-12-09T12:19:48.024Z",
   "skipped": []
  },
  "log": [
