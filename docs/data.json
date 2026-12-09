@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:06:02.455274+00:00",
+ "generated": "2026-12-09T12:07:00.264639+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -50,8 +50,130 @@
    "name": "Long safe"
   },
   {
+   "cat": "semi",
+   "legs": [
+    {
+     "event_id": "bc-1291918626541568",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Hapoel Beer Sheva",
+     "away": "Juventus",
+     "label": "Victoire Juventus",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Juventus",
+     "odds": 1.25,
+     "p": 0.7942,
+     "p_market": 0.7412,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "why": "Juventus 2e vs Hapoel Beer Sheva 35e · forme 13/15 vs 1/15 · Hapoel Beer Sheva : 4 défaites de suite · écart moyen en défaite 2.0 · proba 79 % · cote sous-estimée (Betclic 74 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Juventus ou nul (VN)",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915499",
+      "swap": false,
+      "day": "20261210"
+     }
+    }
+   ],
+   "odds": 1.25,
+   "p": 0.7942,
+   "based_on": "2026-12-10-safe",
+   "id": "2026-12-10-semi",
+   "date": "2026-12-10",
+   "status": "pending",
+   "created": "2026-12-09T12:07:00.264639+00:00",
+   "name": "Semi-safe"
+  },
+  {
+   "cat": "safe",
+   "legs": [
+    {
+     "event_id": "bc-1291918626541568",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Hapoel Beer Sheva",
+     "away": "Juventus",
+     "label": "Juventus ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Juventus",
+     "odds": 1.06,
+     "p": 0.9303,
+     "p_market": 0.9047,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Juventus 2e vs Hapoel Beer Sheva 35e · forme 13/15 vs 1/15 · Hapoel Beer Sheva : 4 défaites de suite · écart moyen en défaite 2.0 · proba 93 %",
+     "result": null,
+     "score": "",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915499",
+      "swap": false,
+      "day": "20261210"
+     }
+    }
+   ],
+   "odds": 1.06,
+   "p": 0.9303,
+   "id": "2026-12-10-safe",
+   "date": "2026-12-10",
+   "status": "pending",
+   "created": "2026-12-09T12:07:00.264639+00:00",
+   "name": "Safe"
+  },
+  {
    "cat": "hard",
    "legs": [
+    {
+     "event_id": "bc-1291918626541568",
+     "sport": "football",
+     "competition": "Ligue Europa • J6",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Hapoel Beer Sheva",
+     "away": "Juventus",
+     "label": "Juventus gagne de 2 buts ou +",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Juventus gagne de 2 buts ou +",
+     "odds": 1.68,
+     "p": 0.6036,
+     "p_market": 0.5325,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 2,
+      "max": null
+     },
+     "kind": "big_win",
+     "why": "Juventus 2e vs Hapoel Beer Sheva 35e · forme 13/15 vs 1/15 · Hapoel Beer Sheva : 4 défaites de suite · écart moyen en défaite 2.0 · proba 60 % · cote sous-estimée (Betclic 53 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Victoire Juventus",
+     "lg": "uefa.europa",
+     "espn": {
+      "lg": "uefa.europa",
+      "id": "401915499",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
     {
      "event_id": "bc-1291949105508353",
      "sport": "football",
@@ -62,9 +184,9 @@
      "label": "Victoire NEC Nimègue",
      "market": "Résultat du match (t. rég)",
      "sel": "NEC Nimègue",
-     "odds": 1.36,
-     "p": 0.7136,
-     "p_market": 0.6716,
+     "odds": 1.4,
+     "p": 0.7086,
+     "p_market": 0.6626,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -72,9 +194,10 @@
       "max": null
      },
      "kind": "big_win",
-     "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 71 % · cote sous-estimée (Betclic 67 %)",
+     "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 71 % · cote sous-estimée (Betclic 66 %)",
      "result": null,
      "score": "",
+     "evo": "ajouté",
      "lg": "uefa.europa",
      "espn": {
       "lg": "uefa.europa",
@@ -84,12 +207,13 @@
      }
     }
    ],
-   "odds": 1.36,
-   "p": 0.7136,
+   "odds": 2.35,
+   "p": 0.4277,
+   "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T12:06:02.455274+00:00",
+   "created": "2026-12-09T12:07:00.264639+00:00",
    "name": "Hard"
   },
   {
@@ -324,7 +448,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:06:02.455274+00:00",
+   "created": "2026-12-09T12:07:00.264639+00:00",
    "name": "Semi-safe"
   },
   {
@@ -522,7 +646,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:06:02.455274+00:00",
+   "created": "2026-12-09T12:07:00.264639+00:00",
    "name": "Safe"
   },
   {
@@ -760,7 +884,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T12:06:02.455274+00:00",
+   "created": "2026-12-09T12:07:00.264639+00:00",
    "name": "Hard"
   },
   {
@@ -19927,22 +20051,97 @@
   {
    "id": "bc-1291918626541568",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Hapoel Beer Sheva",
    "away": "Juventus",
    "lg": "uefa.europa",
    "why": "Juventus 2e vs Hapoel Beer Sheva 35e · forme 13/15 vs 1/15 · Hapoel Beer Sheva : 4 défaites de suite · écart moyen en défaite 2.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 105,
+   "safe": {
+    "label": "Juventus ou nul (VN)",
+    "market": "Double chance (t. rég)",
+    "sel": "Nul ou Juventus",
+    "odds": 1.06,
+    "p": 0.9303,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": 0,
+     "max": null
+    },
+    "kind": "vn",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Juventus ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Juventus",
+     "odds": 1.06,
+     "p": 0.9303,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.11,
+     "p": 0.8757,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Woltemade ou R. Kolo Muani buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Woltemade / R. Kolo Muani",
+     "odds": 1.16,
+     "p": 0.8174,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Woltemade",
+       "R. Kolo Muani"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire Juventus",
      "market": "Résultat du match (t. rég)",
      "sel": "Juventus",
-     "odds": 1.28,
-     "p": 0.7774,
+     "odds": 1.25,
+     "p": 0.7942,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19954,9 +20153,105 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "J. Ekhator ou N. Woltemade buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Ekhator / N. Woltemade",
+     "odds": 1.17,
+     "p": 0.7914,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Ekhator",
+       "N. Woltemade"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Boga ou N. Woltemade buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Boga / N. Woltemade",
+     "odds": 1.16,
+     "p": 0.7862,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Boga",
+       "N. Woltemade"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Boga ou R. Kolo Muani buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Boga / R. Kolo Muani",
+     "odds": 1.16,
+     "p": 0.7862,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Boga",
+       "R. Kolo Muani"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Ekhator ou R. Kolo Muani buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Ekhator / R. Kolo Muani",
+     "odds": 1.18,
+     "p": 0.7847,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Ekhator",
+       "R. Kolo Muani"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-10",
+     "label": "Juventus gagne de 2 buts ou +"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-10",
+     "label": "Juventus ou nul (VN)"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-10",
+     "label": "Victoire Juventus"
+    }
+   ]
   },
   {
    "id": "bc-1291918709395456",
@@ -19975,7 +20270,7 @@
      "label": "Victoire Rennes",
      "market": "Résultat du match (t. rég)",
      "sel": "Rennes",
-     "odds": 1.7,
+     "odds": 1.73,
      "p": 0.4712,
      "cond": {
       "k": "diff",
@@ -20000,20 +20295,20 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Celtic Glasgow",
+     "label": "Victoire Omonia Nicosie",
      "market": "Résultat du match (t. rég)",
-     "sel": "Celtic Glasgow",
-     "odds": 2.05,
-     "p": 0.3879,
+     "sel": "Omonia Nicosie",
+     "odds": 2.98,
+     "p": 0.3846,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -20024,14 +20319,14 @@
      ]
     },
     {
-     "label": "Victoire Omonia Nicosie",
+     "label": "Victoire Celtic Glasgow",
      "market": "Résultat du match (t. rég)",
-     "sel": "Omonia Nicosie",
-     "odds": 3.03,
-     "p": 0.3801,
+     "sel": "Celtic Glasgow",
+     "odds": 2.15,
+     "p": 0.3829,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -20061,8 +20356,8 @@
      "label": "Victoire Marseille",
      "market": "Résultat du match (t. rég)",
      "sel": "Marseille",
-     "odds": 2.28,
-     "p": 0.3817,
+     "odds": 2.15,
+     "p": 0.3991,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20079,8 +20374,8 @@
      "label": "Victoire Celta Vigo",
      "market": "Résultat du match (t. rég)",
      "sel": "Celta Vigo",
-     "odds": 2.8,
-     "p": 0.3138,
+     "odds": 3.05,
+     "p": 0.3026,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20092,21 +20387,6 @@
       "semi",
       "hard"
      ]
-    },
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.27,
-     "p": 0.3045,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
     }
    ],
    "in": []
@@ -20128,7 +20408,7 @@
      "label": "Victoire Anderlecht",
      "market": "Résultat du match (t. rég)",
      "sel": "Anderlecht",
-     "odds": 2.52,
+     "odds": 2.55,
      "p": 0.4317,
      "cond": {
       "k": "diff",
@@ -20146,7 +20426,7 @@
      "label": "Victoire Hoffenheim",
      "market": "Résultat du match (t. rég)",
      "sel": "Hoffenheim",
-     "odds": 2.37,
+     "odds": 2.4,
      "p": 0.3186,
      "cond": {
       "k": "diff",
@@ -20180,8 +20460,8 @@
      "label": "Victoire Olympiakos",
      "market": "Résultat du match (t. rég)",
      "sel": "Olympiakos",
-     "odds": 1.53,
-     "p": 0.5308,
+     "odds": 1.49,
+     "p": 0.5386,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20214,8 +20494,8 @@
      "label": "Victoire NEC Nimègue",
      "market": "Résultat du match (t. rég)",
      "sel": "NEC Nimègue",
-     "odds": 1.36,
-     "p": 0.7136,
+     "odds": 1.4,
+     "p": 0.7086,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20254,8 +20534,8 @@
      "label": "Victoire Crystal Palace",
      "market": "Résultat du match (t. rég)",
      "sel": "Crystal Palace",
-     "odds": 1.58,
-     "p": 0.5616,
+     "odds": 1.63,
+     "p": 0.5568,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20283,26 +20563,7 @@
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Salzbourg",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Salzbourg",
-     "odds": 1.9,
-     "p": 0.6638,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
+   "picks": [],
    "in": []
   },
   {
@@ -20322,8 +20583,8 @@
      "label": "Victoire Milan AC",
      "market": "Résultat du match (t. rég)",
      "sel": "Milan AC",
-     "odds": 1.78,
-     "p": 0.4593,
+     "odds": 1.71,
+     "p": 0.4777,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20356,8 +20617,8 @@
      "label": "Victoire Real Sociedad",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Sociedad",
-     "odds": 1.18,
-     "p": 0.6064,
+     "odds": 1.12,
+     "p": 0.622,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20390,8 +20651,8 @@
      "label": "Victoire Bayer Leverkusen",
      "market": "Résultat du match (t. rég)",
      "sel": "Bayer Leverkusen",
-     "odds": 1.5,
-     "p": 0.5742,
+     "odds": 1.46,
+     "p": 0.5831,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20424,8 +20685,8 @@
      "label": "Victoire Union Saint-Gilloise",
      "market": "Résultat du match (t. rég)",
      "sel": "Union Saint-Gilloise",
-     "odds": 3.15,
-     "p": 0.3644,
+     "odds": 2.92,
+     "p": 0.3696,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20442,8 +20703,8 @@
      "label": "Victoire Lyon",
      "market": "Résultat du match (t. rég)",
      "sel": "Lyon",
-     "odds": 2.03,
-     "p": 0.3306,
+     "odds": 2.27,
+     "p": 0.3231,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20460,8 +20721,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.45,
-     "p": 0.305,
+     "odds": 3.37,
+     "p": 0.3073,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20494,8 +20755,8 @@
      "label": "Victoire Benfica",
      "market": "Résultat du match (t. rég)",
      "sel": "Benfica",
-     "odds": 1.09,
-     "p": 0.7661,
+     "odds": 1.1,
+     "p": 0.7685,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20528,8 +20789,8 @@
      "label": "Victoire Levski Sofia",
      "market": "Résultat du match (t. rég)",
      "sel": "Levski Sofia",
-     "odds": 1.64,
-     "p": 0.5836,
+     "odds": 1.69,
+     "p": 0.5812,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20577,8 +20838,8 @@
      "label": "Victoire Bournemouth",
      "market": "Résultat du match (t. rég)",
      "sel": "Bournemouth",
-     "odds": 1.17,
-     "p": 0.6206,
+     "odds": 1.22,
+     "p": 0.6149,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -23982,7 +24243,7 @@
    "legs_won": 125,
    "legs_rate": 91,
    "roi": -9,
-   "pending": 1
+   "pending": 2
   },
   "semi": {
    "played": 9,
@@ -23992,7 +24253,7 @@
    "legs_won": 109,
    "legs_rate": 78,
    "roi": -72,
-   "pending": 1
+   "pending": 2
   },
   "hard": {
    "played": 9,
@@ -24026,10 +24287,10 @@
   "events_upcoming": 116,
   "analysed": 115,
   "with_stats": 108,
-  "stats_calls": 36,
+  "stats_calls": 48,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-09T12:05:49.938Z",
+  "last_odds": "2026-12-09T12:06:47.942Z",
   "skipped": []
  },
  "log": [
