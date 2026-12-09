@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:59:55.041381+00:00",
+ "generated": "2026-12-09T14:02:23.467853+00:00",
  "today": "2026-12-09",
  "coupons": [
   {
@@ -279,7 +279,7 @@
     {
      "event_id": "bc-1291882520940544",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T20:00:00.000Z",
      "home": "Salzbourg",
      "away": "Sparta Prague",
@@ -315,7 +315,7 @@
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T13:59:55.041381+00:00",
+   "created": "2026-12-09T14:02:23.467853+00:00",
    "name": "Semi-safe"
   },
   {
@@ -544,7 +544,7 @@
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T13:59:55.041381+00:00",
+   "created": "2026-12-09T14:02:23.467853+00:00",
    "name": "Safe"
   },
   {
@@ -777,7 +777,7 @@
     {
      "event_id": "bc-1291882520940544",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T20:00:00.000Z",
      "home": "Salzbourg",
      "away": "Sparta Prague",
@@ -813,7 +813,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T13:59:55.041381+00:00",
+   "created": "2026-12-09T14:02:23.467853+00:00",
    "name": "Hard"
   },
   {
@@ -1049,7 +1049,7 @@
    "id": "2026-12-09-semi",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T13:59:55.041381+00:00",
+   "created": "2026-12-09T14:02:23.467853+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1247,7 +1247,7 @@
    "id": "2026-12-09-safe",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T13:59:55.041381+00:00",
+   "created": "2026-12-09T14:02:23.467853+00:00",
    "name": "Safe"
   },
   {
@@ -1484,7 +1484,7 @@
    "id": "2026-12-09-hard",
    "date": "2026-12-09",
    "status": "pending",
-   "created": "2026-12-09T13:59:55.041381+00:00",
+   "created": "2026-12-09T14:02:23.467853+00:00",
    "name": "Hard"
   },
   {
@@ -22234,13 +22234,13 @@
   {
    "id": "bc-1291882520940544",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T20:00:00.000Z",
    "home": "Salzbourg",
    "away": "Sparta Prague",
    "lg": "uefa.europa",
    "why": "Salzbourg 1e vs Sparta Prague 29e · forme 15/15 vs 4/15 · Sparta Prague : 3 défaites de suite · écart moyen en défaite 1.67 · 1 confrontations",
-   "n_markets": 112,
+   "n_markets": 113,
    "safe": {
     "label": "Salzbourg ou nul (VN)",
     "market": "Double chance (t. rég)",
@@ -26153,10 +26153,10 @@
   "events_upcoming": 116,
   "analysed": 115,
   "with_stats": 108,
-  "stats_calls": 46,
+  "stats_calls": 36,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-09T13:59:34.129Z",
+  "last_odds": "2026-12-09T14:02:06.239Z",
   "skipped": []
  },
  "log": [
