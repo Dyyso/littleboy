@@ -19312,7 +19312,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T14:19:04.480751+00:00",
+   "created": "2026-12-10T14:20:18.099304+00:00",
    "single": true
   }
  },
@@ -19378,7 +19378,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-10T14:19:04.480751+00:00",
+ "last_run": "2026-12-10T14:20:18.099304+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -29266,7 +29266,7 @@
    "away": "CSKA Sofia",
    "lg": "uefa.europa.conf",
    "why": "CSKA Sofia 32e vs Kuopio PS 36e · forme 7/15 vs 4/15",
-   "n_markets": 112,
+   "n_markets": 118,
    "safe": {
     "label": "CSKA Sofia ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
