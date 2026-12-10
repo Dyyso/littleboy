@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:28:27.201136+00:00",
+ "generated": "2026-12-10T14:30:05.548282+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -127,7 +127,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T14:28:27.201136+00:00",
+   "created": "2026-12-10T14:30:05.548282+00:00",
    "name": "Semi-safe"
   },
   {
@@ -201,7 +201,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T14:28:27.201136+00:00",
+   "created": "2026-12-10T14:30:05.548282+00:00",
    "name": "Safe"
   },
   {
@@ -282,7 +282,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T14:28:27.201136+00:00",
+   "created": "2026-12-10T14:30:05.548282+00:00",
    "name": "Hard"
   },
   {
@@ -449,7 +449,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T14:28:27.201136+00:00",
+   "created": "2026-12-10T14:30:05.548282+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -27732,7 +27732,7 @@
    "away": "Al-Ahli",
    "lg": "ksa.1",
    "why": "Al-Ittihad 5e vs Al-Ahli 4e · forme 11/15 vs 12/15 · écart moyen en défaite 2.5 · 2 confrontations",
-   "n_markets": 50,
+   "n_markets": 90,
    "safe": {
     "label": "Al-Ahli ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -27891,17 +27891,17 @@
      ]
     },
     {
-     "label": "I. Toney ou E. Spertsyan buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Toney / E. Spertsyan",
-     "odds": 1.21,
-     "p": 0.7721,
+     "label": "I. Toney ou Y. En-Nesyri marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "I. Toney / Y. En-Nesyri",
+     "odds": 1.31,
+     "p": 0.7794,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
        "I. Toney",
-       "E. Spertsyan"
+       "Y. En-Nesyri"
       ],
       "min": 1
      },
@@ -34076,10 +34076,10 @@
   "events_upcoming": 185,
   "analysed": 184,
   "with_stats": 172,
-  "stats_calls": 14,
+  "stats_calls": 5,
   "stats_errors": 5,
   "settled": 0,
-  "last_odds": "2026-12-10T14:28:05.514Z",
+  "last_odds": "2026-12-10T14:29:44.170Z",
   "skipped": []
  },
  "log": [
