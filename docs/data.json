@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T15:53:01.581875+00:00",
+ "generated": "2026-12-10T16:39:00.858938+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -374,7 +374,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T15:53:01.581875+00:00",
+   "created": "2026-12-10T16:39:00.858938+00:00",
    "name": "Semi-safe"
   },
   {
@@ -684,7 +684,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T15:53:01.581875+00:00",
+   "created": "2026-12-10T16:39:00.858938+00:00",
    "name": "Safe"
   },
   {
@@ -1006,7 +1006,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T15:53:01.581875+00:00",
+   "created": "2026-12-10T16:39:00.858938+00:00",
    "name": "Hard"
   },
   {
@@ -1111,25 +1111,24 @@
     {
      "event_id": "bc-1291949105508353",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Ararat-Armenia",
      "away": "NEC Nimègue",
-     "label": "Bryan Linssen marque",
-     "market": "Buteur (t. rég) - Extra gains à chaque but du joueur",
-     "sel": "Bryan Linssen",
-     "odds": 1.91,
-     "p": 0.5631,
-     "p_market": 0.4848,
+     "label": "Tjaronn Chery buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "sel": "Tjaronn Chery – 1 fois ou +",
+     "odds": 1.8,
+     "p": 0.5663,
+     "p_market": 0.5144,
      "cond": {
       "k": "player",
-      "stat": "goals",
-      "player": "Bryan Linssen",
-      "min": 1,
-      "sub": false
+      "stat": "ga",
+      "player": "Tjaronn Chery",
+      "min": 1
      },
      "kind": "player",
-     "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 56 % · cote sous-estimée (Betclic 48 %) · Bryan Linssen : 5 but(s) sur 5 matchs joués (5 derniers : 5)",
+     "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 57 % · cote sous-estimée (Betclic 51 %) · Tjaronn Chery : 4 but(s)/passe(s) déc. sur 5 matchs joués (5 derniers : 4)",
      "result": null,
      "score": "",
      "surprise": true,
@@ -1173,7 +1172,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T15:53:01.581875+00:00",
+   "created": "2026-12-10T16:39:00.858938+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1232,8 +1231,8 @@
      },
      "kind": "other",
      "why": "Al-Khaleej 10e vs Al Faisaly FC 15e · forme 7/15 vs 4/15 · Al Faisaly FC : 1 défaites de suite · écart moyen en défaite 2.0 · proba 81 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Al-Khaleej ne perd pas ou perd de 1 but ou moins",
      "lg": "ksa.1",
@@ -1242,8 +1241,7 @@
       "id": "401900439",
       "swap": false,
       "day": "20261210"
-     },
-     "live": "2-0 · 50'"
+     }
     },
     {
      "event_id": "bc-1291894280704000",
@@ -1276,7 +1274,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-2 · 23'"
+     "live": "0-2 · 52'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -1912,16 +1910,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Al-Khaleej 10e vs Al Faisaly FC 15e · forme 7/15 vs 4/15 · Al Faisaly FC : 1 défaites de suite · écart moyen en défaite 2.0 · proba 87 % · cote sous-estimée (Betclic 82 %) · historique compatible : Al Khaleej 12/15, Al Faisaly 14/14",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900439",
       "swap": false,
       "day": "20261210"
-     },
-     "live": "2-0 · 50'"
+     }
     },
     {
      "event_id": "bc-1291894280704000",
@@ -1953,7 +1950,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-2 · 23'"
+     "live": "0-2 · 52'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -2481,7 +2478,7 @@
    "p": 0.1222,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-10T11:43:51.465843+00:00",
    "name": "Safe"
   },
@@ -2545,8 +2542,8 @@
      },
      "kind": "player",
      "why": "Al-Khaleej 10e vs Al Faisaly FC 15e · forme 7/15 vs 4/15 · Al Faisaly FC : 1 défaites de suite · écart moyen en défaite 2.0 · proba 66 % · cote sous-estimée (Betclic 58 %) · Joshua King : 5 but(s) sur 7 matchs joués (5 derniers : 3) · Musa Barrow : 3 but(s) sur 9 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 8 tirs (5 cadrés) | 0 but(s), 0 passe(s), 6 tirs (1 cadrés)",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "ksa.1",
@@ -2587,7 +2584,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-2 · 23'"
+     "live": "0-2 · 52'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -3161,7 +3158,7 @@
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-10T11:43:51.465843+00:00",
    "name": "Hard"
   },
@@ -23873,7 +23870,7 @@
   {
    "id": "bc-1291918709395456",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Rennes",
    "away": "Dinamo Zagreb",
@@ -23922,41 +23919,6 @@
      ]
     },
     {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.12,
-     "p": 0.925,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Rennes ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Rennes ne perd pas ou perd de 1 but exactement",
-     "odds": 1.06,
-     "p": 0.8996,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Dinamo Zagreb ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Dinamo Zagreb ne perd pas ou perd de 2 buts ou -",
@@ -23971,22 +23933,6 @@
      "kind": "small_cap",
      "cats": [
       "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.29,
-     "p": 0.8405,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
       "semi",
       "hard"
      ]
@@ -24045,6 +23991,62 @@
      "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.12,
+     "p": 0.7451,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Lepaul ou E. Legendre buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Lepaul / E. Legendre",
+     "odds": 1.25,
+     "p": 0.7407,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Lepaul",
+       "E. Legendre"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Lepaul ou B. Dia marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "E. Lepaul / B. Dia",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "E. Lepaul",
+       "B. Dia"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -24471,7 +24473,7 @@
   {
    "id": "bc-1291918986203136",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Anderlecht",
    "away": "Hoffenheim",
@@ -24483,7 +24485,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Hoffenheim ne perd pas ou perd de 2 buts ou -",
     "odds": 1.04,
-    "p": 0.9153,
+    "p": 0.9149,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -24505,7 +24507,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Hoffenheim ne perd pas ou perd de 2 buts ou -",
      "odds": 1.04,
-     "p": 0.9153,
+     "p": 0.9149,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24524,7 +24526,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.13,
-     "p": 0.8296,
+     "p": 0.8309,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -24539,8 +24541,8 @@
      "label": "Hoffenheim ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Hoffenheim ne perd pas ou perd de 1 but exactement",
-     "odds": 1.18,
-     "p": 0.7507,
+     "odds": 1.17,
+     "p": 0.7499,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24577,8 +24579,8 @@
      "label": "Anderlecht ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Anderlecht ou Nul",
-     "odds": 1.45,
-     "p": 0.6849,
+     "odds": 1.47,
+     "p": 0.6856,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24595,8 +24597,8 @@
      "label": "A. Kramaric ou A. Bertaccini buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Kramaric / A. Bertaccini",
-     "odds": 1.38,
-     "p": 0.6395,
+     "odds": 1.36,
+     "p": 0.6469,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24615,8 +24617,8 @@
      "label": "A. Kramaric ou T. Bentayeb buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Kramaric / T. Bentayeb",
-     "odds": 1.36,
-     "p": 0.6367,
+     "odds": 1.37,
+     "p": 0.633,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24635,8 +24637,8 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.44,
-     "p": 0.6237,
+     "odds": 1.43,
+     "p": 0.6253,
      "cond": {
       "k": "btts",
       "yes": true
@@ -24669,7 +24671,7 @@
   {
    "id": "bc-1291919006142464",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "NK Celje",
    "away": "Olympiakos",
@@ -24735,8 +24737,8 @@
      "label": "Arm. Gonzalez ou Marius M. buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Arm. Gonzalez / Marius M.",
-     "odds": 1.18,
-     "p": 0.7847,
+     "odds": 1.17,
+     "p": 0.7914,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24772,6 +24774,26 @@
      ]
     },
     {
+     "label": "K. Fortounis ou Marius M. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Fortounis / Marius M.",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Fortounis",
+       "Marius M."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Arm. Gonzalez ou Clayton F. S. buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Arm. Gonzalez / Clayton F. S.",
@@ -24792,30 +24814,10 @@
      ]
     },
     {
-     "label": "Marius M. ou Clayton F. S. buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Marius M. / Clayton F. S.",
-     "odds": 1.2,
-     "p": 0.7716,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Marius M.",
-       "Clayton F. S."
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.2,
+     "odds": 1.19,
      "p": 0.7585,
      "cond": {
       "k": "total",
@@ -24833,7 +24835,7 @@
   {
    "id": "bc-1291949105508353",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Ararat-Armenia",
    "away": "NEC Nimègue",
@@ -24844,7 +24846,7 @@
     "label": "NEC Nimègue ou nul (VN)",
     "market": "Double chance (t. rég)",
     "sel": "Nul ou NEC Nimègue",
-    "odds": 1.12,
+    "odds": 1.13,
     "p": 0.8652,
     "cond": {
      "k": "diff",
@@ -24901,7 +24903,7 @@
      "label": "NEC Nimègue ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou NEC Nimègue",
-     "odds": 1.12,
+     "odds": 1.13,
      "p": 0.8652,
      "cond": {
       "k": "diff",
@@ -24920,8 +24922,8 @@
      "label": "B. Linssen ou T. Chery buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "B. Linssen / T. Chery",
-     "odds": 1.19,
-     "p": 0.8195,
+     "odds": 1.2,
+     "p": 0.8147,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24961,8 +24963,8 @@
      "label": "B. Linssen ou D. Tadic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "B. Linssen / D. Tadic",
-     "odds": 1.2,
-     "p": 0.7949,
+     "odds": 1.22,
+     "p": 0.7854,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24978,31 +24980,11 @@
      ]
     },
     {
-     "label": "D. Tadic ou T. Chery buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Tadic / T. Chery",
-     "odds": 1.21,
-     "p": 0.7773,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Tadic",
-       "T. Chery"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "T. Chery ou K. Sierhuis buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "T. Chery / K. Sierhuis",
-     "odds": 1.17,
-     "p": 0.7747,
+     "odds": 1.18,
+     "p": 0.7697,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -25014,6 +24996,22 @@
      },
      "kind": "player",
      "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.42,
+     "p": 0.7568,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
       "hard"
      ]
     }
@@ -25037,7 +25035,7 @@
     {
      "cat": "shot",
      "date": "2026-12-10",
-     "label": "Bryan Linssen marque"
+     "label": "Tjaronn Chery buteur ou passeur décisif"
     }
    ]
   },
@@ -37120,34 +37118,34 @@
  ],
  "stats": {
   "safe": {
-   "played": 10,
+   "played": 11,
    "won": 5,
-   "rate": 50,
-   "legs": 147,
+   "rate": 45,
+   "legs": 148,
    "legs_won": 134,
    "legs_rate": 91,
-   "roi": -18,
-   "pending": 2
+   "roi": -26,
+   "pending": 1
   },
   "semi": {
    "played": 10,
    "won": 2,
    "rate": 20,
-   "legs": 151,
-   "legs_won": 118,
+   "legs": 152,
+   "legs_won": 119,
    "legs_rate": 78,
    "roi": -75,
    "pending": 2
   },
   "hard": {
-   "played": 10,
+   "played": 11,
    "won": 0,
    "rate": 0,
-   "legs": 154,
+   "legs": 155,
    "legs_won": 97,
    "legs_rate": 63,
    "roi": -100,
-   "pending": 2
+   "pending": 1
   },
   "long": {
    "played": 3,
@@ -37171,10 +37169,10 @@
   "events_upcoming": 208,
   "analysed": 207,
   "with_stats": 186,
-  "stats_calls": 30,
+  "stats_calls": 141,
   "stats_errors": 20,
-  "settled": 0,
-  "last_odds": "2026-12-10T15:52:46.745Z",
+  "settled": 3,
+  "last_odds": "2026-12-10T16:38:45.772Z",
   "skipped": []
  },
  "log": [
