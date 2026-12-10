@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:39:18.549899+00:00",
+ "generated": "2026-12-10T17:41:17.412190+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -536,7 +536,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:39:18.549899+00:00",
+   "created": "2026-12-10T17:41:17.412190+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1001,7 +1001,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:39:18.549899+00:00",
+   "created": "2026-12-10T17:41:17.412190+00:00",
    "name": "Safe"
   },
   {
@@ -1484,7 +1484,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:39:18.549899+00:00",
+   "created": "2026-12-10T17:41:17.412190+00:00",
    "name": "Hard"
   },
   {
@@ -32296,49 +32296,181 @@
   {
    "id": "bc-1300340570882048",
    "sport": "football",
-   "competition": "Japon J-League",
+   "competition": "Japon J-League • J19",
    "start": "2026-12-12T05:00:00.000Z",
    "home": "Cerezo Osaka",
    "away": "Machida Zelvia",
    "lg": "jpn.1",
    "why": "Machida Zelvia 3e vs Cerezo Osaka 16e · forme 7/15 vs 5/15 · écart moyen en défaite 2.86 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 86,
+   "safe": {
+    "label": "Machida Zelvia ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Machida Zelvia ne perd pas ou perd de 1 but exactement",
+    "odds": 1.04,
+    "p": 0.9361,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Machida Zelvia",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Machida Zelvia",
-     "odds": 1.83,
-     "p": 0.4975,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9361,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.53,
-     "p": 0.381,
+     "label": "Machida Zelvia ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Machida Zelvia ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.9361,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
+      "side": "away",
+      "min": -1,
+      "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Machida Zelvia ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Machida Zelvia",
+     "odds": 1.23,
+     "p": 0.8799,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.21,
+     "p": 0.7908,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Soma ou T. Yengi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Soma / T. Yengi",
+     "odds": 1.45,
+     "p": 0.6661,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Soma",
+       "T. Yengi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Duke ou T. Yengi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Duke / T. Yengi",
+     "odds": 1.44,
+     "p": 0.6423,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Duke",
+       "T. Yengi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Matsuo ou M. Duke buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Matsuo / M. Duke",
+     "odds": 1.47,
+     "p": 0.6299,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Matsuo",
+       "M. Duke"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Soma ou M. Duke buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Soma / M. Duke",
+     "odds": 1.4,
+     "p": 0.6154,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Soma",
+       "M. Duke"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -38791,10 +38923,10 @@
   "events_upcoming": 209,
   "analysed": 208,
   "with_stats": 187,
-  "stats_calls": 31,
+  "stats_calls": 28,
   "stats_errors": 20,
   "settled": 0,
-  "last_odds": "2026-12-10T17:39:04.552Z",
+  "last_odds": "2026-12-10T17:41:04.067Z",
   "skipped": []
  },
  "log": [
