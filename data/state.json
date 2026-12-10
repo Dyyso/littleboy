@@ -16644,7 +16644,8 @@
       "id": "401915737",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 2'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -17907,7 +17908,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "1-0 · 42'"
+     "live": "2-0 · HT"
     },
     {
      "event_id": "bc-1291894280704000",
@@ -17938,7 +17939,8 @@
       "id": "401915737",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 2'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -18535,7 +18537,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "1-0 · 42'"
+     "live": "2-0 · HT"
     },
     {
      "event_id": "bc-1291894280704000",
@@ -18567,7 +18569,8 @@
       "id": "401915737",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 2'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -19311,7 +19314,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T15:30:03.885182+00:00",
+   "created": "2026-12-10T15:33:11.496064+00:00",
    "single": true
   },
   "2026-12-11-safe": {
@@ -19492,6 +19495,37 @@
      }
     },
     {
+     "event_id": "bc-1294233965203456",
+     "sport": "football",
+     "competition": "Italie Serie A • J15",
+     "start": "2026-12-11T19:45:00.000Z",
+     "home": "Udinese",
+     "away": "Frosinone",
+     "label": "Frosinone ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Frosinone ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.9176,
+     "p_market": 0.856,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Frosinone 6e vs Udinese 19e · forme 7/15 vs 4/15 · Udinese : 1 défaites de suite · écart moyen en défaite 1.85 · proba 92 % · cote sous-estimée (Betclic 86 %) · historique compatible : Frosinone 12/14, Udinese 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874775",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
      "event_id": "bc-1294287351336960",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -19523,12 +19557,12 @@
      }
     }
    ],
-   "odds": 1.39,
-   "p": 0.4947,
+   "odds": 1.53,
+   "p": 0.4539,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T15:30:03.885182+00:00"
+   "created": "2026-12-10T15:33:11.496064+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -19722,6 +19756,39 @@
      }
     },
     {
+     "event_id": "bc-1294233965203456",
+     "sport": "football",
+     "competition": "Italie Serie A • J15",
+     "start": "2026-12-11T19:45:00.000Z",
+     "home": "Udinese",
+     "away": "Frosinone",
+     "label": "Frosinone ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Frosinone",
+     "odds": 1.33,
+     "p": 0.7831,
+     "p_market": 0.694,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Frosinone 6e vs Udinese 19e · forme 7/15 vs 4/15 · Udinese : 1 défaites de suite · écart moyen en défaite 1.85 · proba 78 % · cote sous-estimée (Betclic 69 %) · historique compatible : Frosinone 10/14, Udinese 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Frosinone ne perd pas ou perd de 1 but ou moins",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874775",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
      "event_id": "bc-1294287351336960",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -19753,13 +19820,13 @@
      }
     }
    ],
-   "odds": 2.54,
-   "p": 0.3029,
+   "odds": 3.38,
+   "p": 0.2372,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T15:30:03.885182+00:00"
+   "created": "2026-12-10T15:33:11.496064+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -19950,6 +20017,38 @@
      }
     },
     {
+     "event_id": "bc-1294233965203456",
+     "sport": "football",
+     "competition": "Italie Serie A • J15",
+     "start": "2026-12-11T19:45:00.000Z",
+     "home": "Udinese",
+     "away": "Frosinone",
+     "label": "Frosinone ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Frosinone",
+     "odds": 1.33,
+     "p": 0.7831,
+     "p_market": 0.694,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Frosinone 6e vs Udinese 19e · forme 7/15 vs 4/15 · Udinese : 1 défaites de suite · écart moyen en défaite 1.85 · proba 78 % · cote sous-estimée (Betclic 69 %) · historique compatible : Frosinone 10/14, Udinese 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874775",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
      "event_id": "bc-1294287351336960",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -19980,16 +20079,36 @@
      }
     }
    ],
-   "odds": 10.57,
-   "p": 0.096,
+   "odds": 14.06,
+   "p": 0.0751,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T15:30:03.885182+00:00"
+   "created": "2026-12-10T15:33:11.496064+00:00"
   }
  },
  "log": [
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
@@ -20029,29 +20148,9 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-10T15:30:03.885182+00:00",
+ "last_run": "2026-12-10T15:33:11.496064+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -21875,31 +21974,184 @@
   "bc-1294233965203456": {
    "id": "bc-1294233965203456",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J15",
    "start": "2026-12-11T19:45:00.000Z",
    "home": "Udinese",
    "away": "Frosinone",
    "lg": "ita.1",
    "why": "Frosinone 6e vs Udinese 19e · forme 7/15 vs 4/15 · Udinese : 1 défaites de suite · écart moyen en défaite 1.85",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 111,
+   "safe": {
+    "label": "Frosinone ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Frosinone ne perd pas ou perd de 1 but exactement",
+    "odds": 1.1,
+    "p": 0.9176,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Frosinone",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Frosinone",
-     "odds": 2.02,
-     "p": 0.5764,
+     "label": "Frosinone ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Frosinone ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9412,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Frosinone ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Frosinone ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.9176,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.12,
+     "p": 0.8897,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Bobcek ou A. Raimondo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Bobcek / A. Raimondo",
+     "odds": 1.24,
+     "p": 0.792,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Bobcek",
+       "A. Raimondo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Bobcek ou D. Birligea buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Bobcek / D. Birligea",
+     "odds": 1.23,
+     "p": 0.7873,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Bobcek",
+       "D. Birligea"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Frosinone ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Frosinone",
+     "odds": 1.33,
+     "p": 0.7831,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Bobcek ou G. Kvernadze buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Bobcek / G. Kvernadze",
+     "odds": 1.26,
+     "p": 0.7785,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Bobcek",
+       "G. Kvernadze"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Zaniolo ou T. Bobcek buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Zaniolo / T. Bobcek",
+     "odds": 1.28,
+     "p": 0.7705,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Zaniolo",
+       "T. Bobcek"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -23477,21 +23729,21 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 113,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9021,
+    "p": 0.9166,
     "cond": {
      "k": "diff",
      "side": "away",
      "min": -2,
      "max": null
     },
-    "kind": "big_not_lose_by",
+    "kind": "small_cap",
     "cats": [
      "safe",
      "semi",
@@ -23506,7 +23758,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9638,
+     "p": 0.9491,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23522,14 +23774,14 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9021,
+     "p": 0.9166,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -2,
       "max": null
      },
-     "kind": "big_not_lose_by",
+     "kind": "small_cap",
      "cats": [
       "safe",
       "semi",
@@ -23541,7 +23793,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8782,
+     "p": 0.8314,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23557,37 +23809,17 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7894,
+     "p": 0.8001,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -1,
       "max": null
      },
-     "kind": "big_not_lose_by",
+     "kind": "small_cap",
      "cats": [
       "safe",
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.35,
-     "p": 0.7252,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -23612,22 +23844,6 @@
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.51,
-     "p": 0.703,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Shumaira Mheuka ou C. Durán buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Shumaira Mheuka / C. Durán",
@@ -23639,6 +23855,46 @@
       "players": [
        "Shumaira Mheuka",
        "C. Durán"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Kakoullis ou C. Durán buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Kakoullis / C. Durán",
+     "odds": 1.33,
+     "p": 0.6962,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Kakoullis",
+       "C. Durán"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou B. Nygren buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / B. Nygren",
+     "odds": 1.34,
+     "p": 0.691,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "B. Nygren"
       ],
       "min": 1
      },
@@ -25181,8 +25437,8 @@
      "label": "Victoire Cagliari",
      "market": "Résultat du match (t. rég)",
      "sel": "Cagliari",
-     "odds": 2.47,
-     "p": 0.4931,
+     "odds": 2.52,
+     "p": 0.4929,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25199,8 +25455,8 @@
      "label": "Victoire Venezia",
      "market": "Résultat du match (t. rég)",
      "sel": "Venezia",
-     "odds": 2.65,
-     "p": 0.3612,
+     "odds": 2.7,
+     "p": 0.3609,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -25233,7 +25489,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Côme",
      "odds": 1.52,
-     "p": 0.4887,
+     "p": 0.4882,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25265,8 +25521,8 @@
      "label": "Victoire Lecce",
      "market": "Résultat du match (t. rég)",
      "sel": "Lecce",
-     "odds": 2.43,
-     "p": 0.4619,
+     "odds": 2.45,
+     "p": 0.4615,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25283,8 +25539,8 @@
      "label": "Victoire Sassuolo",
      "market": "Résultat du match (t. rég)",
      "sel": "Sassuolo",
-     "odds": 2.57,
-     "p": 0.3605,
+     "odds": 2.58,
+     "p": 0.36,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26445,8 +26701,8 @@
      "label": "Victoire Milan AC",
      "market": "Résultat du match (t. rég)",
      "sel": "Milan AC",
-     "odds": 2.93,
-     "p": 0.479,
+     "odds": 3.0,
+     "p": 0.4777,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26478,8 +26734,8 @@
      "label": "Victoire Fiorentina",
      "market": "Résultat du match (t. rég)",
      "sel": "Fiorentina",
-     "odds": 1.53,
-     "p": 0.4954,
+     "odds": 1.51,
+     "p": 0.4972,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26496,8 +26752,8 @@
      "label": "Victoire Parme",
      "market": "Résultat du match (t. rég)",
      "sel": "Parme",
-     "odds": 5.1,
-     "p": 0.315,
+     "odds": 5.4,
+     "p": 0.3131,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26529,8 +26785,8 @@
      "label": "Victoire Roma",
      "market": "Résultat du match (t. rég)",
      "sel": "Roma",
-     "odds": 1.96,
-     "p": 0.4162,
+     "odds": 1.94,
+     "p": 0.4171,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26547,8 +26803,8 @@
      "label": "Victoire Lazio",
      "market": "Résultat du match (t. rég)",
      "sel": "Lazio",
-     "odds": 3.35,
-     "p": 0.3646,
+     "odds": 3.4,
+     "p": 0.364,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27653,8 +27909,8 @@
      "label": "Victoire Atalanta",
      "market": "Résultat du match (t. rég)",
      "sel": "Atalanta",
-     "odds": 1.74,
-     "p": 0.462,
+     "odds": 1.72,
+     "p": 0.4628,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27671,8 +27927,8 @@
      "label": "Victoire Genoa",
      "market": "Résultat du match (t. rég)",
      "sel": "Genoa",
-     "odds": 3.98,
-     "p": 0.3313,
+     "odds": 4.05,
+     "p": 0.3308,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27705,7 +27961,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Juventus",
      "odds": 1.36,
-     "p": 0.6359,
+     "p": 0.6366,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27785,8 +28041,8 @@
      "label": "Victoire Arouca",
      "market": "Résultat du match (t. rég)",
      "sel": "Arouca",
-     "odds": 2.43,
-     "p": 0.4095,
+     "odds": 2.55,
+     "p": 0.407,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27803,8 +28059,8 @@
      "label": "Victoire Académico Viseu",
      "market": "Résultat du match (t. rég)",
      "sel": "Académico Viseu",
-     "odds": 2.62,
-     "p": 0.346,
+     "odds": 2.63,
+     "p": 0.347,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32876,7 +33132,7 @@
      "label": "Victoire Santa Clara",
      "market": "Résultat du match (t. rég)",
      "sel": "Santa Clara",
-     "odds": 2.33,
+     "odds": 2.38,
      "p": 0.5109,
      "cond": {
       "k": "diff",
@@ -32909,8 +33165,8 @@
      "label": "Victoire Maritimo",
      "market": "Résultat du match (t. rég)",
      "sel": "Maritimo",
-     "odds": 2.07,
-     "p": 0.3952,
+     "odds": 2.02,
+     "p": 0.3972,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32927,8 +33183,8 @@
      "label": "Victoire Rio Ave FC",
      "market": "Résultat du match (t. rég)",
      "sel": "Rio Ave FC",
-     "odds": 3.25,
-     "p": 0.3402,
+     "odds": 3.37,
+     "p": 0.3385,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33212,8 +33468,8 @@
      "label": "Victoire Alverca Futebol",
      "market": "Résultat du match (t. rég)",
      "sel": "Alverca Futebol",
-     "odds": 3.48,
-     "p": 0.4025,
+     "odds": 3.58,
+     "p": 0.4005,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33230,8 +33486,8 @@
      "label": "Victoire Vitoria Guimaraes",
      "market": "Résultat du match (t. rég)",
      "sel": "Vitoria Guimaraes",
-     "odds": 1.95,
-     "p": 0.3097,
+     "odds": 1.92,
+     "p": 0.3115,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33296,8 +33552,8 @@
      "label": "Victoire Inter Milan",
      "market": "Résultat du match (t. rég)",
      "sel": "Inter Milan",
-     "odds": 1.27,
-     "p": 0.6979,
+     "odds": 1.25,
+     "p": 0.6995,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33498,7 +33754,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Lazio",
      "odds": 2.17,
-     "p": 0.5051,
+     "p": 0.5053,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33531,7 +33787,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Sassuolo",
      "odds": 1.68,
-     "p": 0.4508,
+     "p": 0.4499,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33548,8 +33804,8 @@
      "label": "Victoire Parme",
      "market": "Résultat du match (t. rég)",
      "sel": "Parme",
-     "odds": 4.1,
-     "p": 0.3505,
+     "odds": 4.05,
+     "p": 0.3514,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34910,6 +35166,243 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1300878920253440": {
+   "id": "bc-1300878920253440",
+   "sport": "football",
+   "competition": "Italie Serie A",
+   "start": "2026-12-19T19:45:00.000Z",
+   "home": "Roma",
+   "away": "Juventus",
+   "lg": "ita.1",
+   "why": "Roma 2e vs Juventus 7e · forme 12/15 vs 10/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Roma",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Roma",
+     "odds": 1.87,
+     "p": 0.5255,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1300879128920064": {
+   "id": "bc-1300879128920064",
+   "sport": "football",
+   "competition": "Italie Serie A",
+   "start": "2026-12-19T17:00:00.000Z",
+   "home": "Milan AC",
+   "away": "Côme",
+   "lg": "ita.1",
+   "why": "Milan AC 4e vs Côme 5e · forme 15/15 vs 9/15 · Côme : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Milan AC",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Milan AC",
+     "odds": 2.5,
+     "p": 0.4809,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Côme",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Côme",
+     "odds": 2.38,
+     "p": 0.3207,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1300879522168832": {
+   "id": "bc-1300879522168832",
+   "sport": "football",
+   "competition": "Italie Serie A",
+   "start": "2026-12-20T11:30:00.000Z",
+   "home": "Fiorentina",
+   "away": "Bologne",
+   "lg": "ita.1",
+   "why": "Bologne 8e vs Fiorentina 16e · forme 11/15 vs 7/15 · écart moyen en défaite 1.8 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Bologne",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Bologne",
+     "odds": 2.93,
+     "p": 0.4426,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Fiorentina",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Fiorentina",
+     "odds": 2.13,
+     "p": 0.315,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1300879847227392": {
+   "id": "bc-1300879847227392",
+   "sport": "football",
+   "competition": "Italie Serie A",
+   "start": "2026-12-20T14:00:00.000Z",
+   "home": "Venezia",
+   "away": "Monza",
+   "lg": "ita.1",
+   "why": "Monza 14e vs Venezia 17e · forme 6/15 vs 7/15 · écart moyen en défaite 1.92 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Monza",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Monza",
+     "odds": 2.87,
+     "p": 0.4636,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Venezia",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Venezia",
+     "odds": 2.13,
+     "p": 0.4063,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1300879932157952": {
+   "id": "bc-1300879932157952",
+   "sport": "football",
+   "competition": "Italie Serie A",
+   "start": "2026-12-20T14:00:00.000Z",
+   "home": "Torino",
+   "away": "Cagliari",
+   "lg": "ita.1",
+   "why": "Torino 13e vs Cagliari 12e · forme 2/15 vs 3/15 · Cagliari : 3 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Torino",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Torino",
+     "odds": 1.96,
+     "p": 0.4558,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Cagliari",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Cagliari",
+     "odds": 3.43,
+     "p": 0.3627,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
