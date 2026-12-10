@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:39:00.858938+00:00",
+ "generated": "2026-12-10T16:42:04.755163+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -374,7 +374,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T16:39:00.858938+00:00",
+   "created": "2026-12-10T16:42:04.755163+00:00",
    "name": "Semi-safe"
   },
   {
@@ -684,7 +684,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T16:39:00.858938+00:00",
+   "created": "2026-12-10T16:42:04.755163+00:00",
    "name": "Safe"
   },
   {
@@ -1006,7 +1006,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T16:39:00.858938+00:00",
+   "created": "2026-12-10T16:42:04.755163+00:00",
    "name": "Hard"
   },
   {
@@ -1172,7 +1172,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T16:39:00.858938+00:00",
+   "created": "2026-12-10T16:42:04.755163+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -24077,14 +24077,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 113,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9007,
+    "p": 0.9151,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -24106,7 +24106,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9637,
+     "p": 0.9491,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -24122,7 +24122,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9007,
+     "p": 0.9151,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24141,7 +24141,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8782,
+     "p": 0.8314,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -24157,7 +24157,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7865,
+     "p": 0.7972,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24168,26 +24168,6 @@
      "cats": [
       "safe",
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.35,
-     "p": 0.7252,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -24212,22 +24192,6 @@
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.51,
-     "p": 0.7037,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Shumaira Mheuka ou C. Durán buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Shumaira Mheuka / C. Durán",
@@ -24239,6 +24203,46 @@
       "players": [
        "Shumaira Mheuka",
        "C. Durán"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Kakoullis ou C. Durán buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Kakoullis / C. Durán",
+     "odds": 1.33,
+     "p": 0.6962,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Kakoullis",
+       "C. Durán"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou B. Nygren buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / B. Nygren",
+     "odds": 1.34,
+     "p": 0.691,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "B. Nygren"
       ],
       "min": 1
      },
@@ -25053,8 +25057,8 @@
     "label": "Crystal Palace ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Crystal Palace ne perd pas ou perd de 1 but exactement",
-    "odds": 1.04,
-    "p": 0.9155,
+    "odds": 1.05,
+    "p": 0.9046,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -25076,7 +25080,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9488,
+     "p": 0.9486,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -25088,11 +25092,30 @@
      ]
     },
     {
+     "label": "Jagiellonia Bialystok ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Jagiellonia Bialystok ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9409,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Crystal Palace ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Crystal Palace ne perd pas ou perd de 1 but exactement",
-     "odds": 1.04,
-     "p": 0.9155,
+     "odds": 1.05,
+     "p": 0.9046,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -25107,11 +25130,46 @@
      ]
     },
     {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.07,
+     "p": 0.9002,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Jagiellonia Bialystok ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Jagiellonia Bialystok ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.1,
+     "p": 0.851,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.18,
-     "p": 0.8289,
+     "p": 0.829,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -25123,11 +25181,27 @@
      ]
     },
     {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.2,
+     "p": 0.7899,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Crystal Palace ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Crystal Palace",
-     "odds": 1.19,
-     "p": 0.7894,
+     "odds": 1.22,
+     "p": 0.7698,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -25137,86 +25211,6 @@
      "kind": "vn",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. S. Larsen ou J. Mateta buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. S. Larsen / J. Mateta",
-     "odds": 1.2,
-     "p": 0.7431,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. S. Larsen",
-       "J. Mateta"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Mateta ou E. Guessand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Mateta / E. Guessand",
-     "odds": 1.29,
-     "p": 0.7178,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Mateta",
-       "E. Guessand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Z. Gozo ou J. Mateta buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Z. Gozo / J. Mateta",
-     "odds": 1.29,
-     "p": 0.7178,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Z. Gozo",
-       "J. Mateta"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. Pino ou J. Mateta buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Y. Pino / J. Mateta",
-     "odds": 1.29,
-     "p": 0.7102,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Y. Pino",
-       "J. Mateta"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
@@ -37169,10 +37163,10 @@
   "events_upcoming": 208,
   "analysed": 207,
   "with_stats": 186,
-  "stats_calls": 141,
+  "stats_calls": 20,
   "stats_errors": 20,
-  "settled": 3,
-  "last_odds": "2026-12-10T16:38:45.772Z",
+  "settled": 0,
+  "last_odds": "2026-12-10T16:41:46.457Z",
   "skipped": []
  },
  "log": [
