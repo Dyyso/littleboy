@@ -16645,7 +16645,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-2 · 77'"
+     "live": "0-3 · 84'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -17939,7 +17939,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-2 · 77'"
+     "live": "0-3 · 84'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -18568,7 +18568,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-2 · 77'"
+     "live": "0-3 · 84'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -26287,7 +26287,7 @@
      "label": "Victoire Newcastle",
      "market": "Résultat du match (t. rég)",
      "sel": "Newcastle",
-     "odds": 1.94,
+     "odds": 1.98,
      "p": 0.4828,
      "cond": {
       "k": "diff",
@@ -26320,8 +26320,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.35,
-     "p": 0.425,
+     "odds": 3.42,
+     "p": 0.4246,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26338,8 +26338,8 @@
      "label": "Victoire Brentford",
      "market": "Résultat du match (t. rég)",
      "sel": "Brentford",
-     "odds": 2.18,
-     "p": 0.3969,
+     "odds": 2.22,
+     "p": 0.3971,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26371,7 +26371,7 @@
      "label": "Victoire Liverpool",
      "market": "Résultat du match (t. rég)",
      "sel": "Liverpool",
-     "odds": 1.74,
+     "odds": 1.77,
      "p": 0.3786,
      "cond": {
       "k": "diff",
@@ -26389,8 +26389,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.65,
-     "p": 0.3232,
+     "odds": 3.73,
+     "p": 0.3228,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27674,8 +27674,8 @@
      "label": "Victoire Aston Villa",
      "market": "Résultat du match (t. rég)",
      "sel": "Aston Villa",
-     "odds": 1.9,
-     "p": 0.454,
+     "odds": 1.89,
+     "p": 0.4549,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27692,8 +27692,8 @@
      "label": "Victoire Coventry",
      "market": "Résultat du match (t. rég)",
      "sel": "Coventry",
-     "odds": 3.43,
-     "p": 0.3026,
+     "odds": 3.45,
+     "p": 0.3021,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27758,8 +27758,8 @@
      "label": "Victoire Arsenal",
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
-     "odds": 1.53,
-     "p": 0.4828,
+     "odds": 1.54,
+     "p": 0.482,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31561,8 +31561,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.6,
-     "p": 0.3485,
+     "odds": 3.58,
+     "p": 0.3496,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31579,8 +31579,8 @@
      "label": "Victoire Hull",
      "market": "Résultat du match (t. rég)",
      "sel": "Hull",
-     "odds": 4.4,
-     "p": 0.3307,
+     "odds": 4.35,
+     "p": 0.3313,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31597,8 +31597,8 @@
      "label": "Victoire Tottenham",
      "market": "Résultat du match (t. rég)",
      "sel": "Tottenham",
-     "odds": 1.68,
-     "p": 0.3209,
+     "odds": 1.7,
+     "p": 0.3191,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36246,6 +36246,39 @@
       "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1299816417095680": {
+   "id": "bc-1299816417095680",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-20T16:30:00.000Z",
+   "home": "Arsenal",
+   "away": "Manchester United",
+   "lg": "eng.1",
+   "why": "Arsenal 1e vs Manchester United 19e · forme 7/15 vs 4/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Arsenal",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Arsenal",
+     "odds": 1.4,
+     "p": 0.6107,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
