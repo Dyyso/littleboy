@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:13:04.316021+00:00",
+ "generated": "2026-12-10T14:16:09.309932+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -83,38 +83,6 @@
       "lg": "ksa.1",
       "id": "401900862",
       "swap": true,
-      "day": "20261210"
-     }
-    },
-    {
-     "event_id": "bc-1291898687885312",
-     "sport": "football",
-     "competition": "Ligue Conférence",
-     "start": "2026-12-10T17:45:00.000Z",
-     "home": "Lincoln Red Imps FC",
-     "away": "FC Midtjylland",
-     "label": "Lincoln Red Imps FC ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Lincoln Red Imps FC ne perd pas ou perd de 1 but exactement",
-     "odds": 2.05,
-     "p": 0.5749,
-     "p_market": 0.4505,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "why": "FC Midtjylland 25e vs Lincoln Red Imps FC 29e · forme 4/15 vs 3/15 · Lincoln Red Imps FC : 1 défaites de suite · écart moyen en défaite 1.67 · proba 57 % · cote sous-estimée (Betclic 45 %)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "uefa.europa.conf",
-     "espn": {
-      "lg": "uefa.europa.conf",
-      "id": "401915798",
-      "swap": false,
       "day": "20261210"
      }
     },
@@ -212,10 +180,40 @@
       "swap": false,
       "day": "20261210"
      }
+    },
+    {
+     "event_id": "bc-1291898687885312",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Lincoln Red Imps FC",
+     "away": "FC Midtjylland",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.83,
+     "p": 0.5487,
+     "p_market": 0.5251,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "FC Midtjylland 25e vs Lincoln Red Imps FC 29e · forme 4/15 vs 3/15 · Lincoln Red Imps FC : 1 défaites de suite · écart moyen en défaite 1.67 · proba 55 %",
+     "result": null,
+     "score": "",
+     "surprise": false,
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915798",
+      "swap": false,
+      "day": "20261210"
+     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T14:13:04.316021+00:00",
+   "created": "2026-12-10T14:16:09.309932+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -254,7 +252,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-0 · 76'"
+     "live": "0-0 · 82'"
     },
     {
      "event_id": "bc-1298848837300288",
@@ -931,7 +929,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-0 · 76'"
+     "live": "0-0 · 82'"
     },
     {
      "event_id": "bc-1298848837300288",
@@ -1560,7 +1558,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-0 · 76'"
+     "live": "0-0 · 82'"
     },
     {
      "event_id": "bc-1298848837300288",
@@ -23117,21 +23115,21 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 113,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9021,
+    "p": 0.9166,
     "cond": {
      "k": "diff",
      "side": "away",
      "min": -2,
      "max": null
     },
-    "kind": "big_not_lose_by",
+    "kind": "small_cap",
     "cats": [
      "safe",
      "semi",
@@ -23146,7 +23144,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9638,
+     "p": 0.9491,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23162,14 +23160,14 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9021,
+     "p": 0.9166,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -2,
       "max": null
      },
-     "kind": "big_not_lose_by",
+     "kind": "small_cap",
      "cats": [
       "safe",
       "semi",
@@ -23181,7 +23179,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8782,
+     "p": 0.8314,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23197,37 +23195,17 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7894,
+     "p": 0.8001,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -1,
       "max": null
      },
-     "kind": "big_not_lose_by",
+     "kind": "small_cap",
      "cats": [
       "safe",
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.35,
-     "p": 0.7252,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -23252,22 +23230,6 @@
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.51,
-     "p": 0.703,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Shumaira Mheuka ou C. Durán buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Shumaira Mheuka / C. Durán",
@@ -23279,6 +23241,46 @@
       "players": [
        "Shumaira Mheuka",
        "C. Durán"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Kakoullis ou C. Durán buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Kakoullis / C. Durán",
+     "odds": 1.33,
+     "p": 0.6962,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Kakoullis",
+       "C. Durán"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou B. Nygren buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / B. Nygren",
+     "odds": 1.34,
+     "p": 0.691,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "B. Nygren"
       ],
       "min": 1
      },
@@ -25096,89 +25098,16 @@
   {
    "id": "bc-1291898687885312",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Lincoln Red Imps FC",
    "away": "FC Midtjylland",
    "lg": "uefa.europa.conf",
    "why": "FC Midtjylland 25e vs Lincoln Red Imps FC 29e · forme 4/15 vs 3/15 · Lincoln Red Imps FC : 1 défaites de suite · écart moyen en défaite 1.67",
-   "n_markets": 113,
-   "safe": {
-    "label": "Lincoln Red Imps FC ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Lincoln Red Imps FC ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.15,
-    "p": 0.8736,
-    "cond": {
-     "k": "diff",
-     "side": "home",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
+   "n_markets": 119,
+   "safe": null,
+   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
    "picks": [
-    {
-     "label": "Lincoln Red Imps FC ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Lincoln Red Imps FC ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.04,
-     "p": 0.9443,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.13,
-     "p": 0.8793,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Lincoln Red Imps FC ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Lincoln Red Imps FC ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.15,
-     "p": 0.8736,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
     {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
@@ -25275,32 +25204,92 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "M. Rajovic ou Etim buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Rajovic / Etim",
+     "odds": 1.12,
+     "p": 0.755,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Rajovic",
+       "Etim"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.3,
+     "p": 0.7123,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Uhre ou M. Rajovic marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "M. Uhre / M. Rajovic",
+     "odds": 1.32,
+     "p": 0.7015,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "M. Uhre",
+       "M. Rajovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
    "in": [
     {
      "cat": "shot",
      "date": "2026-12-10",
-     "label": "Lincoln Red Imps FC ne perd pas ou perd de 1 but ou moins"
+     "label": "Les deux équipes marquent"
     }
    ]
   },
   {
    "id": "bc-1291945884286976",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Riga FC",
    "away": "Atalanta",
    "lg": "uefa.europa.conf",
    "why": "Atalanta 14e vs Riga FC 27e · forme 7/15 vs 3/15 · Riga FC : 1 défaites de suite · écart moyen en défaite 2.0",
-   "n_markets": 112,
+   "n_markets": 120,
    "safe": {
     "label": "Atalanta ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Atalanta ne perd pas ou perd de 1 but exactement",
-    "odds": 1.03,
-    "p": 0.9298,
+    "odds": 1.02,
+    "p": 0.9302,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -25318,11 +25307,27 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9373,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Atalanta ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Atalanta ne perd pas ou perd de 1 but exactement",
-     "odds": 1.03,
-     "p": 0.9298,
+     "odds": 1.02,
+     "p": 0.9302,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -25340,7 +25345,7 @@
      "label": "Atalanta ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Atalanta",
-     "odds": 1.16,
+     "odds": 1.11,
      "p": 0.8135,
      "cond": {
       "k": "diff",
@@ -25358,8 +25363,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.14,
-     "p": 0.8026,
+     "odds": 1.16,
+     "p": 0.7971,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -25374,8 +25379,8 @@
      "label": "K. Sulemana ou N. Krstovic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "K. Sulemana / N. Krstovic",
-     "odds": 1.24,
-     "p": 0.7467,
+     "odds": 1.21,
+     "p": 0.7652,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -25391,11 +25396,31 @@
      ]
     },
     {
+     "label": "G. Scamacca ou K. Sulemana buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Scamacca / K. Sulemana",
+     "odds": 1.24,
+     "p": 0.7467,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Scamacca",
+       "K. Sulemana"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "G. Scamacca ou N. Krstovic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "G. Scamacca / N. Krstovic",
-     "odds": 1.18,
-     "p": 0.7178,
+     "odds": 1.15,
+     "p": 0.7332,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -25411,57 +25436,17 @@
      ]
     },
     {
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.33,
-     "p": 0.6962,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Tête",
-       "Pénalty"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "C. De Ketelaere ou N. Krstovic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "C. De Ketelaere / N. Krstovic",
-     "odds": 1.23,
-     "p": 0.6939,
+     "odds": 1.21,
+     "p": 0.7032,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "C. De Ketelaere",
        "N. Krstovic"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "N. Krstovic ou J. Rowe buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Krstovic / J. Rowe",
-     "odds": 1.23,
-     "p": 0.6688,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Krstovic",
-       "J. Rowe"
       ],
       "min": 1
      },
@@ -25492,19 +25477,19 @@
   {
    "id": "bc-1291947929014272",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Getafe",
    "away": "Inter Club de Escaldes",
    "lg": "uefa.europa.conf",
    "why": "Getafe 34e vs Inter Club de Escaldes 28e · forme 1/15 vs 3/15 · écart moyen en défaite 1.67",
-   "n_markets": 110,
+   "n_markets": 112,
    "safe": {
     "label": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou -",
     "odds": 1.14,
-    "p": 0.8765,
+    "p": 0.8775,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -25526,7 +25511,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Inter Club de Escaldes ne perd pas ou perd de 4 buts ou -",
      "odds": 1.03,
-     "p": 0.948,
+     "p": 0.9487,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -25545,7 +25530,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9364,
+     "p": 0.935,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -25561,7 +25546,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Inter Club de Escaldes ne perd pas ou perd de 3 buts ou -",
      "odds": 1.14,
-     "p": 0.8765,
+     "p": 0.8775,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -25580,7 +25565,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Getafe ou Nul",
      "odds": 1.04,
-     "p": 0.8456,
+     "p": 0.8468,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -25597,8 +25582,8 @@
      "label": "I. Azón ou E. Unal buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "I. Azón / E. Unal",
-     "odds": 1.13,
-     "p": 0.8194,
+     "odds": 1.15,
+     "p": 0.8052,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -25618,8 +25603,8 @@
      "label": "E. Unal ou I. Danfakha buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "E. Unal / I. Danfakha",
-     "odds": 1.15,
-     "p": 0.8052,
+     "odds": 1.16,
+     "p": 0.7982,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -25631,7 +25616,6 @@
      },
      "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
@@ -25639,8 +25623,8 @@
      "label": "M. Satriano ou I. Azón buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Satriano / I. Azón",
-     "odds": 1.15,
-     "p": 0.8052,
+     "odds": 1.16,
+     "p": 0.7982,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -25652,7 +25636,6 @@
      },
      "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
@@ -25660,8 +25643,8 @@
      "label": "I. Azón ou B. Mayoral buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "I. Azón / B. Mayoral",
-     "odds": 1.16,
-     "p": 0.7982,
+     "odds": 1.17,
+     "p": 0.7914,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -32765,10 +32748,10 @@
   "events_upcoming": 174,
   "analysed": 173,
   "with_stats": 161,
-  "stats_calls": 5,
+  "stats_calls": 8,
   "stats_errors": 5,
   "settled": 0,
-  "last_odds": "2026-12-10T14:12:47.327Z",
+  "last_odds": "2026-12-10T14:15:48.315Z",
   "skipped": []
  },
  "log": [
