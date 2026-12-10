@@ -33115,8 +33115,8 @@
      "label": "Victoire PSV Eindhoven",
      "market": "Résultat du match (t. rég)",
      "sel": "PSV Eindhoven",
-     "odds": 1.08,
-     "p": 0.7198,
+     "odds": 1.1,
+     "p": 0.7178,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34696,8 +34696,8 @@
      "label": "Victoire Ajax Amsterdam",
      "market": "Résultat du match (t. rég)",
      "sel": "Ajax Amsterdam",
-     "odds": 1.3,
-     "p": 0.5932,
+     "odds": 1.33,
+     "p": 0.5901,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -36314,6 +36314,40 @@
      "sel": "RB Leipzig",
      "odds": 2.05,
      "p": 0.3273,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1301390472261632",
+   "sport": "football",
+   "competition": "Pays-Bas Eredivisie",
+   "start": "2026-12-19T17:45:00.000Z",
+   "home": "Fortuna Sittard",
+   "away": "Sparta Rotterdam",
+   "lg": "ned.1",
+   "why": "Fortuna Sittard 7e vs Sparta Rotterdam 15e · forme 6/15 vs 4/15 · Sparta Rotterdam : 1 défaites de suite · écart moyen en défaite 2.3 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Fortuna Sittard",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Fortuna Sittard",
+     "odds": 2.07,
+     "p": 0.4836,
      "cond": {
       "k": "diff",
       "side": "home",
