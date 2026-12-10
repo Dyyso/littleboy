@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:29:59.394229+00:00",
+ "generated": "2026-12-10T17:33:07.834391+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -206,6 +206,104 @@
      "lg": "mar.1"
     },
     {
+     "event_id": "bc-1294287912325120",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-11T19:00:00.000Z",
+     "home": "FC Nantes",
+     "away": "FC Annecy",
+     "label": "FC Annecy ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Annecy ne perd pas ou perd de 1 but exactement",
+     "odds": 1.44,
+     "p": 0.8063,
+     "p_market": 0.641,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Nantes 13e vs FC Annecy 8e · forme 8/15 vs 7/15 · écart moyen en défaite 1.71 · proba 81 % · cote sous-estimée (Betclic 64 %) · historique compatible : Annecy 12/15, Nantes 13/14",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FC Annecy ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876668",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
+     "event_id": "bc-1294287974199296",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-11T19:00:00.000Z",
+     "home": "Nancy",
+     "away": "Clermont",
+     "label": "Clermont ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Clermont ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.15,
+     "p": 0.9371,
+     "p_market": 0.8193,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Nancy 2e vs Clermont 3e · forme 13/15 vs 7/15 · écart moyen en défaite 1.33 · 1 confrontations · proba 94 % · cote sous-estimée (Betclic 82 %) · historique compatible : Montpellier 14/14, AS Nancy Lorraine 13/14",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876669",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
+     "event_id": "bc-1294288097927168",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-11T19:00:00.000Z",
+     "home": "Boulogne",
+     "away": "Rodez AF",
+     "label": "Rodez AF ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Rodez AF ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.7811,
+     "p_market": 0.7844,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Boulogne 12e vs Rodez AF 14e · forme 7/15 vs 9/15 · Rodez AF : 1 défaites de suite · écart moyen en défaite 1.67 · proba 78 % · historique compatible : Rodez Aveyron 11/15, Boulogne 12/14",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Rodez AF ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876673",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
      "event_id": "bc-1294347759804416",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J13",
@@ -368,13 +466,13 @@
      }
     }
    ],
-   "odds": 4.54,
-   "p": 0.186,
+   "odds": 8.87,
+   "p": 0.1098,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:29:59.394229+00:00",
+   "created": "2026-12-10T17:33:07.834391+00:00",
    "name": "Semi-safe"
   },
   {
@@ -522,6 +620,99 @@
      "result": null,
      "score": "",
      "lg": "mar.1"
+    },
+    {
+     "event_id": "bc-1294287912325120",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-11T19:00:00.000Z",
+     "home": "FC Nantes",
+     "away": "FC Annecy",
+     "label": "FC Annecy ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Annecy ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.14,
+     "p": 0.9072,
+     "p_market": 0.8262,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Nantes 13e vs FC Annecy 8e · forme 8/15 vs 7/15 · écart moyen en défaite 1.71 · proba 91 % · cote sous-estimée (Betclic 83 %) · historique compatible : Annecy 13/15, Nantes 14/14",
+     "result": null,
+     "score": "",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876668",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
+     "event_id": "bc-1294287974199296",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-11T19:00:00.000Z",
+     "home": "Nancy",
+     "away": "Clermont",
+     "label": "Clermont ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Clermont ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.15,
+     "p": 0.9371,
+     "p_market": 0.8193,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Nancy 2e vs Clermont 3e · forme 13/15 vs 7/15 · écart moyen en défaite 1.33 · 1 confrontations · proba 94 % · cote sous-estimée (Betclic 82 %) · historique compatible : Montpellier 14/14, AS Nancy Lorraine 13/14",
+     "result": null,
+     "score": "",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876669",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
+     "event_id": "bc-1294288097927168",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-11T19:00:00.000Z",
+     "home": "Boulogne",
+     "away": "Rodez AF",
+     "label": "Rodez AF ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Rodez AF ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.8984,
+     "p_market": 0.9154,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Boulogne 12e vs Rodez AF 14e · forme 7/15 vs 9/15 · Rodez AF : 1 défaites de suite · écart moyen en défaite 1.67 · proba 90 % · historique compatible : Rodez Aveyron 13/15, Boulogne 13/14",
+     "result": null,
+     "score": "",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876673",
+      "swap": false,
+      "day": "20261211"
+     }
     },
     {
      "event_id": "bc-1294347759804416",
@@ -679,12 +870,12 @@
      }
     }
    ],
-   "odds": 1.77,
-   "p": 0.3744,
+   "odds": 2.41,
+   "p": 0.2859,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:29:59.394229+00:00",
+   "created": "2026-12-10T17:33:07.834391+00:00",
    "name": "Safe"
   },
   {
@@ -838,6 +1029,105 @@
      "evo": "modifié",
      "prev": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou moins",
      "lg": "mar.1"
+    },
+    {
+     "event_id": "bc-1294287912325120",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-11T19:00:00.000Z",
+     "home": "FC Nantes",
+     "away": "FC Annecy",
+     "label": "FC Annecy ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Annecy ne perd pas ou perd de 1 but exactement",
+     "odds": 1.44,
+     "p": 0.8063,
+     "p_market": 0.641,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Nantes 13e vs FC Annecy 8e · forme 8/15 vs 7/15 · écart moyen en défaite 1.71 · proba 81 % · cote sous-estimée (Betclic 64 %) · historique compatible : Annecy 12/15, Nantes 13/14",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876668",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
+     "event_id": "bc-1294287974199296",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-11T19:00:00.000Z",
+     "home": "Nancy",
+     "away": "Clermont",
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.9,
+     "p": 0.6324,
+     "p_market": 0.4839,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "why": "Nancy 2e vs Clermont 3e · forme 13/15 vs 7/15 · écart moyen en défaite 1.33 · 1 confrontations · proba 63 % · cote sous-estimée (Betclic 48 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Clermont ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876669",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
+     "event_id": "bc-1294288097927168",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-11T19:00:00.000Z",
+     "home": "Boulogne",
+     "away": "Rodez AF",
+     "label": "T. Epailly ou Abdel Hbouch buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Epailly / Abdel Hbouch",
+     "odds": 1.66,
+     "p": 0.6317,
+     "p_market": 0.5578,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Epailly",
+       "Abdel Hbouch"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Boulogne 12e vs Rodez AF 14e · forme 7/15 vs 9/15 · Rodez AF : 1 défaites de suite · écart moyen en défaite 1.67 · proba 63 % · cote sous-estimée (Betclic 56 %) · Théo Épailly : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3) · Abdel Hbouch : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Rodez AF ne perd pas ou perd de 1 but ou moins",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876673",
+      "swap": false,
+      "day": "20261211"
+     }
     },
     {
      "event_id": "bc-1294347759804416",
@@ -1001,13 +1291,13 @@
      }
     }
    ],
-   "odds": 26.3,
-   "p": 0.0432,
+   "odds": 119.44,
+   "p": 0.0139,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:29:59.394229+00:00",
+   "created": "2026-12-10T17:33:07.834391+00:00",
    "name": "Hard"
   },
   {
@@ -1036,8 +1326,8 @@
      },
      "kind": "small_bet",
      "why": "Diriyah Club 10e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 61 % · cote sous-estimée (Betclic 51 %) · historique compatible : Al Fayha 8/15, Al Diriyah 10/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "surprise": true,
      "lg": "ksa.1",
      "espn": {
@@ -1297,8 +1587,8 @@
      },
      "kind": "small_cap",
      "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 81 % · cote sous-estimée (Betclic 69 %) · historique compatible : Al Fayha 11/15, Al Diriyah 13/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Al-Fayha ne perd pas ou perd de 2 buts ou moins",
      "lg": "ksa.1",
@@ -1972,8 +2262,8 @@
      },
      "kind": "small_cap",
      "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 92 % · cote sous-estimée (Betclic 86 %) · historique compatible : Al Fayha 14/15, Al Diriyah 13/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
@@ -2605,8 +2895,8 @@
      },
      "kind": "small_bet",
      "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 60 % · cote sous-estimée (Betclic 47 %) · historique compatible : Al Fayha 8/15, Al Diriyah 10/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Al-Fayha ne perd pas ou perd de 1 but ou moins",
      "lg": "ksa.1",
@@ -29227,78 +29517,551 @@
   {
    "id": "bc-1294287912325120",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J15",
    "start": "2026-12-11T19:00:00.000Z",
    "home": "FC Nantes",
    "away": "FC Annecy",
    "lg": "fra.2",
    "why": "FC Nantes 13e vs FC Annecy 8e · forme 8/15 vs 7/15 · écart moyen en défaite 1.71",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 88,
+   "safe": {
+    "label": "FC Annecy ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "FC Annecy ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.14,
+    "p": 0.9072,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire FC Nantes",
-     "market": "Résultat du match (t. rég)",
-     "sel": "FC Nantes",
-     "odds": 1.56,
-     "p": 0.4043,
+     "label": "FC Annecy ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Annecy ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9819,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
      "cats": [
+      "safe",
       "semi",
       "hard"
      ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1294287974199296",
-   "sport": "football",
-   "competition": "Ligue 2 BKT®",
-   "start": "2026-12-11T19:00:00.000Z",
-   "home": "Nancy",
-   "away": "Clermont",
-   "lg": "fra.2",
-   "why": "Nancy 2e vs Clermont 3e · forme 13/15 vs 7/15 · écart moyen en défaite 1.33 · 1 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
+    },
     {
-     "label": "Victoire Nancy",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nancy",
-     "odds": 1.47,
-     "p": 0.4547,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9364,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Clermont",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Clermont",
-     "odds": 5.75,
-     "p": 0.3018,
+     "label": "FC Annecy ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Annecy ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.14,
+     "p": 0.9072,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "FC Annecy ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FC Annecy ne perd pas ou perd de 1 but exactement",
+     "odds": 1.44,
+     "p": 0.8063,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.21,
+     "p": 0.794,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Corredor ou I. Ganago buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Corredor / I. Ganago",
+     "odds": 1.32,
+     "p": 0.6449,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Corredor",
+       "I. Ganago"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Leroux ou K. Corredor buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Leroux / K. Corredor",
+     "odds": 1.44,
+     "p": 0.6402,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Leroux",
+       "K. Corredor"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Assoumani ou K. Corredor buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Assoumani / K. Corredor",
+     "odds": 1.47,
+     "p": 0.6299,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Assoumani",
+       "K. Corredor"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    }
+   ],
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-11",
+     "label": "FC Annecy ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-11",
+     "label": "FC Annecy ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-11",
+     "label": "FC Annecy ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
+  },
+  {
+   "id": "bc-1294287974199296",
+   "sport": "football",
+   "competition": "Ligue 2 BKT® • J15",
+   "start": "2026-12-11T19:00:00.000Z",
+   "home": "Nancy",
+   "away": "Clermont",
+   "lg": "fra.2",
+   "why": "Nancy 2e vs Clermont 3e · forme 13/15 vs 7/15 · écart moyen en défaite 1.33 · 1 confrontations",
+   "n_markets": 88,
+   "safe": {
+    "label": "Clermont ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Clermont ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.15,
+    "p": 0.9371,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "Clermont ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Clermont ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9852,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Clermont ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Clermont ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.15,
+     "p": 0.9371,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.853,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Pape Ba ou I. Housni buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Pape Ba / I. Housni",
+     "odds": 1.26,
+     "p": 0.7349,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Pape Ba",
+       "I. Housni"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Pape Ba ou Z. Fdaouch buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Pape Ba / Z. Fdaouch",
+     "odds": 1.29,
+     "p": 0.7178,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Pape Ba",
+       "Z. Fdaouch"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Nancy ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nancy ou Nul",
+     "odds": 1.12,
+     "p": 0.6994,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Pape Ba ou N. Kandil buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Pape Ba / N. Kandil",
+     "odds": 1.37,
+     "p": 0.6759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Pape Ba",
+       "N. Kandil"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.9,
+     "p": 0.6324,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-11",
+     "label": "Clermont ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-11",
+     "label": "Clermont ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-11",
+     "label": "Moins de 2.5 buts"
+    }
+   ]
+  },
+  {
+   "id": "bc-1294288097927168",
+   "sport": "football",
+   "competition": "Ligue 2 BKT® • J15",
+   "start": "2026-12-11T19:00:00.000Z",
+   "home": "Boulogne",
+   "away": "Rodez AF",
+   "lg": "fra.2",
+   "why": "Boulogne 12e vs Rodez AF 14e · forme 7/15 vs 9/15 · Rodez AF : 1 défaites de suite · écart moyen en défaite 1.67",
+   "n_markets": 51,
+   "safe": {
+    "label": "Rodez AF ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Rodez AF ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.04,
+    "p": 0.8984,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9179,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Rodez AF ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Rodez AF ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.8984,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Rodez AF ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Rodez AF ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.7811,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.25,
+     "p": 0.7472,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Boulogne ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Boulogne ou Nul",
+     "odds": 1.32,
+     "p": 0.7063,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Epailly ou Abdel Hbouch buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Epailly / Abdel Hbouch",
+     "odds": 1.66,
+     "p": 0.6317,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Epailly",
+       "Abdel Hbouch"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Rodez AF ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Rodez AF",
+     "odds": 1.58,
+     "p": 0.5912,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -29306,43 +30069,45 @@
       "semi",
       "hard"
      ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1294288097927168",
-   "sport": "football",
-   "competition": "Ligue 2 BKT®",
-   "start": "2026-12-11T19:00:00.000Z",
-   "home": "Boulogne",
-   "away": "Rodez AF",
-   "lg": "fra.2",
-   "why": "Boulogne 12e vs Rodez AF 14e · forme 7/15 vs 9/15 · Rodez AF : 1 défaites de suite · écart moyen en défaite 1.67",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
+    },
     {
-     "label": "Victoire Boulogne",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Boulogne",
-     "odds": 2.15,
-     "p": 0.4082,
+     "label": "N. Fatar ou Abdel Hbouch buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Fatar / Abdel Hbouch",
+     "odds": 1.61,
+     "p": 0.5799,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Fatar",
+       "Abdel Hbouch"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-11",
+     "label": "Rodez AF ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-11",
+     "label": "Rodez AF ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-11",
+     "label": "T. Epailly ou Abdel Hbouch buteur ou passeur décisif (au moins un)"
+    }
+   ]
   },
   {
    "id": "bc-1294288241582080",
@@ -29361,8 +30126,8 @@
      "label": "Victoire EA Guingamp",
      "market": "Résultat du match (t. rég)",
      "sel": "EA Guingamp",
-     "odds": 2.1,
-     "p": 0.3942,
+     "odds": 2.15,
+     "p": 0.3938,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29379,8 +30144,8 @@
      "label": "Victoire Dijon FCO",
      "market": "Résultat du match (t. rég)",
      "sel": "Dijon FCO",
-     "odds": 2.95,
-     "p": 0.3825,
+     "odds": 3.05,
+     "p": 0.3817,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29413,7 +30178,7 @@
      "label": "Victoire Laval MFC",
      "market": "Résultat du match (t. rég)",
      "sel": "Laval MFC",
-     "odds": 2.2,
+     "odds": 2.25,
      "p": 0.4109,
      "cond": {
       "k": "diff",
@@ -29431,7 +30196,7 @@
      "label": "Victoire Dunkerque",
      "market": "Résultat du match (t. rég)",
      "sel": "Dunkerque",
-     "odds": 2.85,
+     "odds": 2.9,
      "p": 0.321,
      "cond": {
       "k": "diff",
@@ -31163,8 +31928,8 @@
      "label": "Victoire Red Star FC",
      "market": "Résultat du match (t. rég)",
      "sel": "Red Star FC",
-     "odds": 1.57,
-     "p": 0.548,
+     "odds": 1.59,
+     "p": 0.5488,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31197,8 +31962,8 @@
      "label": "Victoire ASSE",
      "market": "Résultat du match (t. rég)",
      "sel": "ASSE",
-     "odds": 1.7,
-     "p": 0.5675,
+     "odds": 1.77,
+     "p": 0.5657,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35304,8 +36069,8 @@
      "label": "Victoire Montpellier",
      "market": "Résultat du match (t. rég)",
      "sel": "Montpellier",
-     "odds": 2.0,
-     "p": 0.4719,
+     "odds": 1.96,
+     "p": 0.4737,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35322,8 +36087,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.3,
-     "p": 0.3384,
+     "odds": 3.27,
+     "p": 0.3386,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -37357,8 +38122,8 @@
    "played": 11,
    "won": 5,
    "rate": 45,
-   "legs": 149,
-   "legs_won": 135,
+   "legs": 150,
+   "legs_won": 136,
    "legs_rate": 91,
    "roi": -26,
    "pending": 1
@@ -37367,9 +38132,9 @@
    "played": 10,
    "won": 2,
    "rate": 20,
-   "legs": 153,
-   "legs_won": 120,
-   "legs_rate": 78,
+   "legs": 154,
+   "legs_won": 121,
+   "legs_rate": 79,
    "roi": -75,
    "pending": 2
   },
@@ -37377,8 +38142,8 @@
    "played": 11,
    "won": 0,
    "rate": 0,
-   "legs": 156,
-   "legs_won": 98,
+   "legs": 157,
+   "legs_won": 99,
    "legs_rate": 63,
    "roi": -100,
    "pending": 1
@@ -37394,21 +38159,21 @@
    "pending": 0
   },
   "shot": {
-   "played": 23,
-   "won": 7,
-   "rate": 30,
-   "pending": 5
+   "played": 24,
+   "won": 8,
+   "rate": 33,
+   "pending": 4
   }
  },
  "diag": {
   "events_received": 557,
-  "events_upcoming": 210,
-  "analysed": 209,
-  "with_stats": 188,
-  "stats_calls": 20,
+  "events_upcoming": 209,
+  "analysed": 208,
+  "with_stats": 187,
+  "stats_calls": 29,
   "stats_errors": 20,
-  "settled": 0,
-  "last_odds": "2026-12-10T17:29:44.212Z",
+  "settled": 4,
+  "last_odds": "2026-12-10T17:32:51.331Z",
   "skipped": []
  },
  "log": [
