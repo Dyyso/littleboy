@@ -19389,7 +19389,7 @@
     {
      "event_id": "bc-1302520840335360",
      "sport": "football",
-     "competition": "Algérie Ligue 1",
+     "competition": "Algérie Ligue 1 • J9",
      "start": "2026-12-11T17:00:00.000Z",
      "home": "USM Alger",
      "away": "MC Oran",
@@ -19808,7 +19808,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:46:02.887878+00:00"
+   "created": "2026-12-10T17:49:25.278379+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -19879,7 +19879,7 @@
     {
      "event_id": "bc-1302520840335360",
      "sport": "football",
-     "competition": "Algérie Ligue 1",
+     "competition": "Algérie Ligue 1 • J9",
      "start": "2026-12-11T17:00:00.000Z",
      "home": "USM Alger",
      "away": "MC Oran",
@@ -20323,7 +20323,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:46:02.887878+00:00"
+   "created": "2026-12-10T17:49:25.278379+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -20394,19 +20394,19 @@
     {
      "event_id": "bc-1302520840335360",
      "sport": "football",
-     "competition": "Algérie Ligue 1",
+     "competition": "Algérie Ligue 1 • J9",
      "start": "2026-12-11T17:00:00.000Z",
      "home": "USM Alger",
      "away": "MC Oran",
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
      "odds": 1.49,
-     "p": 0.614,
-     "p_market": 0.614,
+     "p": 0.6146,
+     "p_market": 0.6146,
      "cond": {
-      "k": "btts",
-      "yes": false
+      "k": "total",
+      "over": 1.5
      },
      "kind": "other",
      "why": "USM Alger 7e vs MC Oran 5e · forme 12/15 vs 5/15 · MC Oran : 1 défaites de suite · proba 61 %",
@@ -20830,7 +20830,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:46:02.887878+00:00"
+   "created": "2026-12-10T17:49:25.278379+00:00"
   }
  },
  "log": [
@@ -20895,7 +20895,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-10T17:46:02.887878+00:00",
+ "last_run": "2026-12-10T17:49:25.278379+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -23642,7 +23642,7 @@
    "away": "Schalke 04",
    "lg": "ger.1",
    "why": "Hamburger SV 11e vs Schalke 04 16e · forme 7/15 vs 1/15 · Schalke 04 : 2 défaites de suite · écart moyen en défaite 2.29",
-   "n_markets": 112,
+   "n_markets": 114,
    "safe": {
     "label": "Schalke 04 ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -27461,8 +27461,8 @@
      "label": "Victoire Eintracht Francfort",
      "market": "Résultat du match (t. rég)",
      "sel": "Eintracht Francfort",
-     "odds": 2.15,
-     "p": 0.5463,
+     "odds": 2.18,
+     "p": 0.5464,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27495,7 +27495,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Stuttgart",
      "odds": 1.36,
-     "p": 0.5816,
+     "p": 0.5815,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28557,8 +28557,8 @@
      "label": "Victoire Mayence",
      "market": "Résultat du match (t. rég)",
      "sel": "Mayence",
-     "odds": 2.23,
-     "p": 0.4067,
+     "odds": 2.22,
+     "p": 0.4109,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28575,8 +28575,8 @@
      "label": "Victoire Fribourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Fribourg",
-     "odds": 2.8,
-     "p": 0.326,
+     "odds": 2.82,
+     "p": 0.321,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37270,8 +37270,8 @@
      "label": "Victoire Fribourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Fribourg",
-     "odds": 1.98,
-     "p": 0.4972,
+     "odds": 1.95,
+     "p": 0.4988,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -37289,13 +37289,13 @@
   "bc-1302520840335360": {
    "id": "bc-1302520840335360",
    "sport": "football",
-   "competition": "Algérie Ligue 1",
+   "competition": "Algérie Ligue 1 • J9",
    "start": "2026-12-11T17:00:00.000Z",
    "home": "USM Alger",
    "away": "MC Oran",
    "lg": "alg.1",
    "why": "USM Alger 7e vs MC Oran 5e · forme 12/15 vs 5/15 · MC Oran : 1 défaites de suite",
-   "n_markets": 74,
+   "n_markets": 75,
    "safe": {
     "label": "MC Oran ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -37410,7 +37410,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.47,
+     "odds": 1.49,
      "p": 0.6146,
      "cond": {
       "k": "total",
@@ -37426,7 +37426,7 @@
      "label": "Les deux équipes ne marquent pas toutes les deux",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Non",
-     "odds": 1.49,
+     "odds": 1.47,
      "p": 0.614,
      "cond": {
       "k": "btts",
@@ -38123,6 +38123,57 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1300880458547200": {
+   "id": "bc-1300880458547200",
+   "sport": "football",
+   "competition": "Allemagne Bundesliga",
+   "start": "2026-12-20T16:30:00.000Z",
+   "home": "Union Berlin",
+   "away": "Hoffenheim",
+   "lg": "ger.1",
+   "why": "Hoffenheim 15e vs Union Berlin 17e · forme 4/15 vs 1/15 · Union Berlin : 4 défaites de suite · écart moyen en défaite 3.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Hoffenheim",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Hoffenheim",
+     "odds": 1.82,
+     "p": 0.4301,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Union Berlin",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Union Berlin",
+     "odds": 3.28,
+     "p": 0.3145,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
