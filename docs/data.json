@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:30:05.548282+00:00",
+ "generated": "2026-12-10T14:31:19.307541+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -91,23 +91,24 @@
      "start": "2026-12-11T17:30:00.000Z",
      "home": "Al-Ittihad",
      "away": "Al-Ahli",
-     "label": "I. Toney ou Y. En-Nesyri buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Toney / Y. En-Nesyri",
-     "odds": 1.19,
-     "p": 0.8337,
-     "p_market": 0.7781,
+     "label": "G. Ilenikhena ou Y. En-Nesyri ou I. Toney marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "G. Ilenikhena / Y. En-Nesyri / I. Toney",
+     "odds": 1.18,
+     "p": 0.8463,
+     "p_market": 0.7847,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
-       "I. Toney",
-       "Y. En-Nesyri"
+       "G. Ilenikhena",
+       "Y. En-Nesyri",
+       "I. Toney"
       ],
       "min": 1
      },
      "kind": "player",
-     "why": "Al-Ittihad 5e vs Al-Ahli 4e · forme 11/15 vs 12/15 · écart moyen en défaite 2.5 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 78 %) · Ivan Toney : 18 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 11) · contre cet adversaire : 1 en 2 · Youssef En-Nesyri : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 5)",
+     "why": "Al-Ittihad 5e vs Al-Ahli 4e · forme 11/15 vs 12/15 · écart moyen en défaite 2.5 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 78 %) · George Ilenikhena : 5 but(s) sur 9 matchs joués (5 derniers : 2) · Youssef En-Nesyri : 9 but(s) sur 10 matchs joués (5 derniers : 5) · Ivan Toney : 14 but(s) sur 8 matchs joués (5 derniers : 8) · contre cet adversaire : 1 en 2",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -121,13 +122,13 @@
      }
     }
    ],
-   "odds": 1.29,
-   "p": 0.7442,
+   "odds": 1.27,
+   "p": 0.7554,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T14:30:05.548282+00:00",
+   "created": "2026-12-10T14:31:19.307541+00:00",
    "name": "Semi-safe"
   },
   {
@@ -201,7 +202,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T14:30:05.548282+00:00",
+   "created": "2026-12-10T14:31:19.307541+00:00",
    "name": "Safe"
   },
   {
@@ -247,23 +248,24 @@
      "start": "2026-12-11T17:30:00.000Z",
      "home": "Al-Ittihad",
      "away": "Al-Ahli",
-     "label": "I. Toney ou Y. En-Nesyri buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Toney / Y. En-Nesyri",
-     "odds": 1.19,
-     "p": 0.8337,
-     "p_market": 0.7781,
+     "label": "G. Ilenikhena ou Y. En-Nesyri ou I. Toney marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "G. Ilenikhena / Y. En-Nesyri / I. Toney",
+     "odds": 1.18,
+     "p": 0.8463,
+     "p_market": 0.7847,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
-       "I. Toney",
-       "Y. En-Nesyri"
+       "G. Ilenikhena",
+       "Y. En-Nesyri",
+       "I. Toney"
       ],
       "min": 1
      },
      "kind": "player",
-     "why": "Al-Ittihad 5e vs Al-Ahli 4e · forme 11/15 vs 12/15 · écart moyen en défaite 2.5 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 78 %) · Ivan Toney : 18 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 11) · contre cet adversaire : 1 en 2 · Youssef En-Nesyri : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 5)",
+     "why": "Al-Ittihad 5e vs Al-Ahli 4e · forme 11/15 vs 12/15 · écart moyen en défaite 2.5 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 78 %) · George Ilenikhena : 5 but(s) sur 9 matchs joués (5 derniers : 2) · Youssef En-Nesyri : 9 but(s) sur 10 matchs joués (5 derniers : 5) · Ivan Toney : 14 but(s) sur 8 matchs joués (5 derniers : 8) · contre cet adversaire : 1 en 2",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -276,13 +278,13 @@
      }
     }
    ],
-   "odds": 1.83,
-   "p": 0.6185,
+   "odds": 1.82,
+   "p": 0.6279,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T14:30:05.548282+00:00",
+   "created": "2026-12-10T14:31:19.307541+00:00",
    "name": "Hard"
   },
   {
@@ -449,7 +451,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T14:30:05.548282+00:00",
+   "created": "2026-12-10T14:31:19.307541+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -477,8 +479,8 @@
      },
      "kind": "small_cap",
      "why": "Abha 18e vs Al-Riyadh 14e · forme 2/15 vs 3/15 · Al-Riyadh : 3 défaites de suite · écart moyen en défaite 2.5 · proba 81 % · historique compatible : Al Riyadh 10/15, Abha 14/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Al-Riyadh ne perd pas ou perd de 2 buts ou moins",
      "lg": "ksa.1",
@@ -487,8 +489,7 @@
       "id": "401900862",
       "swap": false,
       "day": "20261210"
-     },
-     "live": "0-0 · 90'+1'"
+     }
     },
     {
      "event_id": "bc-1298848837300288",
@@ -1156,16 +1157,15 @@
      },
      "kind": "small_cap",
      "why": "Abha 18e vs Al-Riyadh 14e · forme 2/15 vs 3/15 · Al-Riyadh : 3 défaites de suite · écart moyen en défaite 2.5 · proba 88 % · historique compatible : Al Riyadh 11/15, Abha 14/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900862",
       "swap": false,
       "day": "20261210"
-     },
-     "live": "0-0 · 90'+1'"
+     }
     },
     {
      "event_id": "bc-1298848837300288",
@@ -1783,8 +1783,8 @@
      },
      "kind": "small_bet",
      "why": "Abha 18e vs Al-Riyadh 14e · forme 2/15 vs 3/15 · Al-Riyadh : 3 défaites de suite · écart moyen en défaite 2.5 · proba 65 % · cote sous-estimée (Betclic 58 %) · historique compatible : Al Riyadh 6/15, Abha 14/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Al-Riyadh ne perd pas ou perd de 1 but ou moins",
      "lg": "ksa.1",
@@ -1793,8 +1793,7 @@
       "id": "401900862",
       "swap": false,
       "day": "20261210"
-     },
-     "live": "0-0 · 90'+1'"
+     }
     },
     {
      "event_id": "bc-1298848837300288",
@@ -23350,21 +23349,21 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 113,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9166,
+    "p": 0.9021,
     "cond": {
      "k": "diff",
      "side": "away",
      "min": -2,
      "max": null
     },
-    "kind": "small_cap",
+    "kind": "big_not_lose_by",
     "cats": [
      "safe",
      "semi",
@@ -23379,7 +23378,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9491,
+     "p": 0.9638,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23395,14 +23394,14 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9166,
+     "p": 0.9021,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -2,
       "max": null
      },
-     "kind": "small_cap",
+     "kind": "big_not_lose_by",
      "cats": [
       "safe",
       "semi",
@@ -23414,7 +23413,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8314,
+     "p": 0.8782,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23430,17 +23429,37 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.8001,
+     "p": 0.7894,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -1,
       "max": null
      },
-     "kind": "small_cap",
+     "kind": "big_not_lose_by",
      "cats": [
       "safe",
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.35,
+     "p": 0.7252,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -23465,6 +23484,22 @@
      ]
     },
     {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.51,
+     "p": 0.703,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Shumaira Mheuka ou C. Durán buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Shumaira Mheuka / C. Durán",
@@ -23476,46 +23511,6 @@
       "players": [
        "Shumaira Mheuka",
        "C. Durán"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Kakoullis ou C. Durán buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Kakoullis / C. Durán",
-     "odds": 1.33,
-     "p": 0.6962,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Kakoullis",
-       "C. Durán"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Durán ou B. Nygren buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / B. Nygren",
-     "odds": 1.34,
-     "p": 0.691,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "B. Nygren"
       ],
       "min": 1
      },
@@ -27732,7 +27727,7 @@
    "away": "Al-Ahli",
    "lg": "ksa.1",
    "why": "Al-Ittihad 5e vs Al-Ahli 4e · forme 11/15 vs 12/15 · écart moyen en défaite 2.5 · 2 confrontations",
-   "n_markets": 90,
+   "n_markets": 111,
    "safe": {
     "label": "Al-Ahli ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -27785,6 +27780,28 @@
       "over": 1.5
      },
      "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Ilenikhena ou Y. En-Nesyri ou I. Toney marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "G. Ilenikhena / Y. En-Nesyri / I. Toney",
+     "odds": 1.18,
+     "p": 0.8463,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "G. Ilenikhena",
+       "Y. En-Nesyri",
+       "I. Toney"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
@@ -27889,26 +27906,6 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "I. Toney ou Y. En-Nesyri marque (au moins un)",
-     "market": "Double chance buteur (remplaçants inclus - t. rég)",
-     "sel": "I. Toney / Y. En-Nesyri",
-     "odds": 1.31,
-     "p": 0.7794,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "I. Toney",
-       "Y. En-Nesyri"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
@@ -27920,12 +27917,12 @@
     {
      "cat": "semi",
      "date": "2026-12-11",
-     "label": "I. Toney ou Y. En-Nesyri buteur ou passeur décisif (au moins un)"
+     "label": "G. Ilenikhena ou Y. En-Nesyri ou I. Toney marque (au moins un)"
     },
     {
      "cat": "hard",
      "date": "2026-12-11",
-     "label": "I. Toney ou Y. En-Nesyri buteur ou passeur décisif (au moins un)"
+     "label": "G. Ilenikhena ou Y. En-Nesyri ou I. Toney marque (au moins un)"
     }
    ]
   },
@@ -28565,7 +28562,7 @@
    "home": "Gwangju FC",
    "away": "Seoul E-Land FC",
    "lg": "kor.1",
-   "why": "proba 50 %",
+   "why": "proba 48 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -28574,8 +28571,8 @@
      "label": "Victoire Gwangju FC",
      "market": "Résultat du match (t. rég)",
      "sel": "Gwangju FC",
-     "odds": 1.82,
-     "p": 0.4991,
+     "odds": 1.94,
+     "p": 0.4797,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34028,8 +34025,8 @@
    "played": 10,
    "won": 5,
    "rate": 50,
-   "legs": 146,
-   "legs_won": 133,
+   "legs": 147,
+   "legs_won": 134,
    "legs_rate": 91,
    "roi": -18,
    "pending": 2
@@ -34038,8 +34035,8 @@
    "played": 10,
    "won": 2,
    "rate": 20,
-   "legs": 150,
-   "legs_won": 117,
+   "legs": 151,
+   "legs_won": 118,
    "legs_rate": 78,
    "roi": -75,
    "pending": 2
@@ -34048,8 +34045,8 @@
    "played": 10,
    "won": 0,
    "rate": 0,
-   "legs": 153,
-   "legs_won": 96,
+   "legs": 154,
+   "legs_won": 97,
    "legs_rate": 63,
    "roi": -100,
    "pending": 2
@@ -34076,10 +34073,10 @@
   "events_upcoming": 185,
   "analysed": 184,
   "with_stats": 172,
-  "stats_calls": 5,
+  "stats_calls": 8,
   "stats_errors": 5,
-  "settled": 0,
-  "last_odds": "2026-12-10T14:29:44.170Z",
+  "settled": 3,
+  "last_odds": "2026-12-10T14:31:07.398Z",
   "skipped": []
  },
  "log": [
