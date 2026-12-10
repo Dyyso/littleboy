@@ -16577,7 +16577,8 @@
       "id": "401900862",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 45'+3'"
     },
     {
      "event_id": "bc-1298848837300288",
@@ -17875,7 +17876,8 @@
       "id": "401900862",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 45'+3'"
     },
     {
      "event_id": "bc-1298848837300288",
@@ -18502,7 +18504,8 @@
       "id": "401900862",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 45'+3'"
     },
     {
      "event_id": "bc-1298848837300288",
@@ -19311,7 +19314,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T11:43:51.465843+00:00",
+   "created": "2026-12-10T13:17:19.110497+00:00",
    "single": true
   }
  },
@@ -19358,6 +19361,11 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
@@ -19370,14 +19378,9 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-10T11:43:51.465843+00:00",
+ "last_run": "2026-12-10T13:17:19.110497+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -22399,21 +22402,21 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 113,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9021,
+    "p": 0.9166,
     "cond": {
      "k": "diff",
      "side": "away",
      "min": -2,
      "max": null
     },
-    "kind": "big_not_lose_by",
+    "kind": "small_cap",
     "cats": [
      "safe",
      "semi",
@@ -22428,7 +22431,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9638,
+     "p": 0.9491,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -22444,14 +22447,14 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9021,
+     "p": 0.9166,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -2,
       "max": null
      },
-     "kind": "big_not_lose_by",
+     "kind": "small_cap",
      "cats": [
       "safe",
       "semi",
@@ -22463,7 +22466,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8782,
+     "p": 0.8314,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -22479,37 +22482,17 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7894,
+     "p": 0.8001,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -1,
       "max": null
      },
-     "kind": "big_not_lose_by",
+     "kind": "small_cap",
      "cats": [
       "safe",
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.35,
-     "p": 0.7252,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -22534,22 +22517,6 @@
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.51,
-     "p": 0.703,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Shumaira Mheuka ou C. Durán buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Shumaira Mheuka / C. Durán",
@@ -22561,6 +22528,46 @@
       "players": [
        "Shumaira Mheuka",
        "C. Durán"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Kakoullis ou C. Durán buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Kakoullis / C. Durán",
+     "odds": 1.33,
+     "p": 0.6962,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Kakoullis",
+       "C. Durán"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou B. Nygren buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / B. Nygren",
+     "odds": 1.34,
+     "p": 0.691,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "B. Nygren"
       ],
       "min": 1
      },
