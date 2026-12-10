@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:44:16.612532+00:00",
+ "generated": "2026-12-10T09:48:00.065979+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -151,16 +151,16 @@
     {
      "event_id": "bc-1291949105508353",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Ararat-Armenia",
      "away": "NEC Nimègue",
      "label": "Bryan Linssen marque",
      "market": "Buteur (t. rég) - Extra gains à chaque but du joueur",
      "sel": "Bryan Linssen",
-     "odds": 1.87,
-     "p": 0.5709,
-     "p_market": 0.4951,
+     "odds": 1.91,
+     "p": 0.5631,
+     "p_market": 0.4848,
      "cond": {
       "k": "player",
       "stat": "goals",
@@ -169,7 +169,7 @@
       "sub": false
      },
      "kind": "player",
-     "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 57 % · cote sous-estimée (Betclic 50 %) · Bryan Linssen : 5 but(s) sur 5 matchs joués (5 derniers : 5)",
+     "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 56 % · cote sous-estimée (Betclic 48 %) · Bryan Linssen : 5 but(s) sur 5 matchs joués (5 derniers : 5)",
      "result": null,
      "score": "",
      "surprise": true,
@@ -215,7 +215,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T09:44:16.612532+00:00",
+   "created": "2026-12-10T09:48:00.065979+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -515,27 +515,22 @@
     {
      "event_id": "bc-1291949105508353",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Ararat-Armenia",
      "away": "NEC Nimègue",
-     "label": "B. Linssen ou T. Chery buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "B. Linssen / T. Chery",
-     "odds": 1.18,
-     "p": 0.8245,
-     "p_market": 0.7847,
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.41,
+     "p": 0.7589,
+     "p_market": 0.6641,
      "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "B. Linssen",
-       "T. Chery"
-      ],
-      "min": 1
+      "k": "total",
+      "over": 2.5
      },
-     "kind": "player",
-     "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 82 % · Bryan Linssen : 5 but(s)/passe(s) déc. sur 5 matchs joués (5 derniers : 5) · Tjaronn Chery : 4 but(s)/passe(s) déc. sur 5 matchs joués (5 derniers : 4)",
+     "kind": "other",
+     "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 76 % · cote sous-estimée (Betclic 66 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -551,22 +546,22 @@
     {
      "event_id": "bc-1291949659148288",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Jagiellonia Bialystok",
      "away": "Crystal Palace",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.838,
-     "p_market": 0.8314,
+     "odds": 1.18,
+     "p": 0.8289,
+     "p_market": 0.815,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Crystal Palace 12e vs Jagiellonia Bialystok 30e · forme 8/15 vs 4/15 · écart moyen en défaite 1.67 · proba 84 %",
+     "why": "Crystal Palace 12e vs Jagiellonia Bialystok 30e · forme 8/15 vs 4/15 · écart moyen en défaite 1.67 · proba 83 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -893,13 +888,13 @@
      }
     }
    ],
-   "odds": 31.95,
-   "p": 0.0205,
+   "odds": 39.18,
+   "p": 0.0187,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T09:44:16.612532+00:00",
+   "created": "2026-12-10T09:48:00.065979+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1187,16 +1182,16 @@
     {
      "event_id": "bc-1291949105508353",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Ararat-Armenia",
      "away": "NEC Nimègue",
      "label": "NEC Nimègue ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou NEC Nimègue",
-     "odds": 1.11,
-     "p": 0.8664,
-     "p_market": 0.8462,
+     "odds": 1.12,
+     "p": 0.8663,
+     "p_market": 0.8459,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -1218,7 +1213,7 @@
     {
      "event_id": "bc-1291949659148288",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Jagiellonia Bialystok",
      "away": "Crystal Palace",
@@ -1226,8 +1221,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Crystal Palace ne perd pas ou perd de 1 but exactement",
      "odds": 1.04,
-     "p": 0.9088,
-     "p_market": 0.9126,
+     "p": 0.9113,
+     "p_market": 0.9172,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -1520,12 +1515,12 @@
      "lg": "alg.1"
     }
    ],
-   "odds": 3.68,
-   "p": 0.1218,
+   "odds": 3.71,
+   "p": 0.1222,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T09:44:16.612532+00:00",
+   "created": "2026-12-10T09:48:00.065979+00:00",
    "name": "Safe"
   },
   {
@@ -1829,27 +1824,22 @@
     {
      "event_id": "bc-1291949105508353",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Ararat-Armenia",
      "away": "NEC Nimègue",
-     "label": "B. Linssen ou T. Chery buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "B. Linssen / T. Chery",
-     "odds": 1.18,
-     "p": 0.8245,
-     "p_market": 0.7847,
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.41,
+     "p": 0.7589,
+     "p_market": 0.6641,
      "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "B. Linssen",
-       "T. Chery"
-      ],
-      "min": 1
+      "k": "total",
+      "over": 2.5
      },
-     "kind": "player",
-     "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 82 % · Bryan Linssen : 5 but(s)/passe(s) déc. sur 5 matchs joués (5 derniers : 5) · Tjaronn Chery : 4 but(s)/passe(s) déc. sur 5 matchs joués (5 derniers : 4)",
+     "kind": "other",
+     "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4 · proba 76 % · cote sous-estimée (Betclic 66 %)",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -1864,22 +1854,22 @@
     {
      "event_id": "bc-1291949659148288",
      "sport": "football",
-     "competition": "Ligue Europa",
+     "competition": "Ligue Europa • J6",
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Jagiellonia Bialystok",
      "away": "Crystal Palace",
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.58,
-     "p": 0.6154,
-     "p_market": 0.605,
+     "odds": 1.63,
+     "p": 0.6034,
+     "p_market": 0.5832,
      "cond": {
       "k": "btts",
       "yes": true
      },
      "kind": "other",
-     "why": "Crystal Palace 12e vs Jagiellonia Bialystok 30e · forme 8/15 vs 4/15 · écart moyen en défaite 1.67 · proba 62 %",
+     "why": "Crystal Palace 12e vs Jagiellonia Bialystok 30e · forme 8/15 vs 4/15 · écart moyen en défaite 1.67 · proba 60 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2203,13 +2193,13 @@
      }
     }
    ],
-   "odds": 908.9,
-   "p": 0.0012,
+   "odds": 1120.43,
+   "p": 0.0011,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T09:44:16.612532+00:00",
+   "created": "2026-12-10T09:48:00.065979+00:00",
    "name": "Hard"
   },
   {
@@ -23884,19 +23874,19 @@
   {
    "id": "bc-1291949105508353",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Ararat-Armenia",
    "away": "NEC Nimègue",
    "lg": "uefa.europa",
    "why": "NEC Nimègue 8e vs Ararat-Armenia 36e · forme 10/15 vs 0/15 · Ararat-Armenia : 5 défaites de suite · écart moyen en défaite 2.4",
-   "n_markets": 112,
+   "n_markets": 119,
    "safe": {
     "label": "NEC Nimègue ou nul (VN)",
     "market": "Double chance (t. rég)",
     "sel": "Nul ou NEC Nimègue",
-    "odds": 1.11,
-    "p": 0.8664,
+    "odds": 1.12,
+    "p": 0.8663,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -23918,7 +23908,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "NEC Nimègue ne perd pas ou perd de 1 but exactement",
      "odds": 1.02,
-     "p": 0.9483,
+     "p": 0.9485,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23936,8 +23926,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.1,
-     "p": 0.9106,
+     "odds": 1.12,
+     "p": 0.9071,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23952,8 +23942,8 @@
      "label": "NEC Nimègue ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou NEC Nimègue",
-     "odds": 1.11,
-     "p": 0.8664,
+     "odds": 1.12,
+     "p": 0.8663,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23971,8 +23961,8 @@
      "label": "B. Linssen ou T. Chery buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "B. Linssen / T. Chery",
-     "odds": 1.18,
-     "p": 0.8245,
+     "odds": 1.19,
+     "p": 0.8195,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -23992,8 +23982,8 @@
      "label": "B. Linssen ou K. Sierhuis buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "B. Linssen / K. Sierhuis",
-     "odds": 1.14,
-     "p": 0.8092,
+     "odds": 1.16,
+     "p": 0.7987,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24005,7 +23995,6 @@
      },
      "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
@@ -24030,11 +24019,31 @@
      ]
     },
     {
+     "label": "D. Tadic ou T. Chery buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Tadic / T. Chery",
+     "odds": 1.21,
+     "p": 0.7773,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Tadic",
+       "T. Chery"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "T. Chery ou K. Sierhuis buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "T. Chery / K. Sierhuis",
-     "odds": 1.15,
-     "p": 0.785,
+     "odds": 1.17,
+     "p": 0.7747,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24048,29 +24057,13 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.37,
-     "p": 0.7651,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-10",
-     "label": "B. Linssen ou T. Chery buteur ou passeur décisif (au moins un)"
+     "label": "Plus de 2.5 buts"
     },
     {
      "cat": "safe",
@@ -24080,7 +24073,7 @@
     {
      "cat": "semi",
      "date": "2026-12-10",
-     "label": "B. Linssen ou T. Chery buteur ou passeur décisif (au moins un)"
+     "label": "Plus de 2.5 buts"
     },
     {
      "cat": "shot",
@@ -24092,19 +24085,19 @@
   {
    "id": "bc-1291949659148288",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Jagiellonia Bialystok",
    "away": "Crystal Palace",
    "lg": "uefa.europa",
    "why": "Crystal Palace 12e vs Jagiellonia Bialystok 30e · forme 8/15 vs 4/15 · écart moyen en défaite 1.67",
-   "n_markets": 111,
+   "n_markets": 113,
    "safe": {
     "label": "Crystal Palace ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Crystal Palace ne perd pas ou perd de 1 but exactement",
     "odds": 1.04,
-    "p": 0.9088,
+    "p": 0.9113,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -24126,7 +24119,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9518,
+     "p": 0.9487,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -24142,7 +24135,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Crystal Palace ne perd pas ou perd de 1 but exactement",
      "odds": 1.04,
-     "p": 0.9088,
+     "p": 0.9113,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24160,8 +24153,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.838,
+     "odds": 1.18,
+     "p": 0.8289,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -24176,8 +24169,8 @@
      "label": "Crystal Palace ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Crystal Palace",
-     "odds": 1.18,
-     "p": 0.7788,
+     "odds": 1.19,
+     "p": 0.7817,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24194,8 +24187,8 @@
      "label": "J. S. Larsen ou J. Mateta buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. S. Larsen / J. Mateta",
-     "odds": 1.18,
-     "p": 0.7529,
+     "odds": 1.2,
+     "p": 0.7431,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24214,8 +24207,8 @@
      "label": "J. Mateta ou E. Guessand buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Mateta / E. Guessand",
-     "odds": 1.24,
-     "p": 0.7467,
+     "odds": 1.29,
+     "p": 0.7178,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -24231,17 +24224,17 @@
      ]
     },
     {
-     "label": "J. S. Larsen ou E. Guessand buteur ou passeur décisif (au moins un)",
+     "label": "Z. Gozo ou J. Mateta buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. S. Larsen / E. Guessand",
-     "odds": 1.26,
-     "p": 0.7349,
+     "sel": "Z. Gozo / J. Mateta",
+     "odds": 1.29,
+     "p": 0.7178,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "J. S. Larsen",
-       "E. Guessand"
+       "Z. Gozo",
+       "J. Mateta"
       ],
       "min": 1
      },
@@ -24251,16 +24244,16 @@
      ]
     },
     {
-     "label": "Z. Gozo ou J. Mateta buteur ou passeur décisif (au moins un)",
+     "label": "Y. Pino ou J. Mateta buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Z. Gozo / J. Mateta",
-     "odds": 1.26,
-     "p": 0.7349,
+     "sel": "Y. Pino / J. Mateta",
+     "odds": 1.29,
+     "p": 0.7102,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "Z. Gozo",
+       "Y. Pino",
        "J. Mateta"
       ],
       "min": 1
@@ -32747,10 +32740,10 @@
   "events_upcoming": 175,
   "analysed": 174,
   "with_stats": 162,
-  "stats_calls": 8,
+  "stats_calls": 9,
   "stats_errors": 5,
   "settled": 0,
-  "last_odds": "2026-12-10T09:44:03.638Z",
+  "last_odds": "2026-12-10T09:47:46.903Z",
   "skipped": []
  },
  "log": [
