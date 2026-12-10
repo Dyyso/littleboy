@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:43:02.218337+00:00",
+ "generated": "2026-12-10T17:46:02.887878+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -118,7 +118,7 @@
     {
      "event_id": "bc-1302520840335360",
      "sport": "football",
-     "competition": "Algérie Ligue 1 • J9",
+     "competition": "Algérie Ligue 1",
      "start": "2026-12-11T17:00:00.000Z",
      "home": "USM Alger",
      "away": "MC Oran",
@@ -562,7 +562,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:43:02.218337+00:00",
+   "created": "2026-12-10T17:46:02.887878+00:00",
    "name": "Semi-safe"
   },
   {
@@ -633,7 +633,7 @@
     {
      "event_id": "bc-1302520840335360",
      "sport": "football",
-     "competition": "Algérie Ligue 1 • J9",
+     "competition": "Algérie Ligue 1",
      "start": "2026-12-11T17:00:00.000Z",
      "home": "USM Alger",
      "away": "MC Oran",
@@ -1052,7 +1052,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:43:02.218337+00:00",
+   "created": "2026-12-10T17:46:02.887878+00:00",
    "name": "Safe"
   },
   {
@@ -1124,7 +1124,7 @@
     {
      "event_id": "bc-1302520840335360",
      "sport": "football",
-     "competition": "Algérie Ligue 1 • J9",
+     "competition": "Algérie Ligue 1",
      "start": "2026-12-11T17:00:00.000Z",
      "home": "USM Alger",
      "away": "MC Oran",
@@ -1560,7 +1560,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:43:02.218337+00:00",
+   "created": "2026-12-10T17:46:02.887878+00:00",
    "name": "Hard"
   },
   {
@@ -1722,7 +1722,8 @@
       "id": "401915798",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 1'"
     }
    ],
    "status": "pending",
@@ -2021,7 +2022,8 @@
       "id": "401915511",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1291949105508353",
@@ -2052,7 +2054,8 @@
       "id": "401915500",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1291949659148288",
@@ -2083,7 +2086,8 @@
       "id": "401915496",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1291882032291840",
@@ -2688,7 +2692,8 @@
       "id": "401915511",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1291949105508353",
@@ -2719,7 +2724,8 @@
       "id": "401915500",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1291949659148288",
@@ -2750,7 +2756,8 @@
       "id": "401915496",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1291882032291840",
@@ -3330,7 +3337,8 @@
       "id": "401915511",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1291949105508353",
@@ -3360,7 +3368,8 @@
       "id": "401915500",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1291949659148288",
@@ -3391,7 +3400,8 @@
       "id": "401915496",
       "swap": false,
       "day": "20261210"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1291882032291840",
@@ -27581,7 +27591,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Setif ne perd pas ou perd de 2 buts ou -",
     "odds": 1.12,
-    "p": 0.8133,
+    "p": 0.8176,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -27596,14 +27606,14 @@
     ],
     "ok": false
    },
-   "reason": "Sous le seuil du Safe (81 % < 86 %)",
+   "reason": "Sous le seuil du Safe (82 % < 86 %)",
    "picks": [
     {
      "label": "MC Alger ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "MC Alger ou Nul",
      "odds": 1.09,
-     "p": 0.9137,
+     "p": 0.9123,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27621,7 +27631,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.06,
-     "p": 0.8798,
+     "p": 0.8775,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -27637,7 +27647,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Setif ne perd pas ou perd de 2 buts ou -",
      "odds": 1.12,
-     "p": 0.8133,
+     "p": 0.8176,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27656,7 +27666,7 @@
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Non",
      "odds": 1.31,
-     "p": 0.6902,
+     "p": 0.6914,
      "cond": {
       "k": "btts",
       "yes": false
@@ -27671,8 +27681,8 @@
      "label": "Victoire MC Alger",
      "market": "Résultat du match (t. rég)",
      "sel": "MC Alger",
-     "odds": 1.36,
-     "p": 0.6776,
+     "odds": 1.37,
+     "p": 0.6731,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27690,7 +27700,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.48,
-     "p": 0.6477,
+     "p": 0.6428,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -27706,7 +27716,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
      "odds": 1.42,
-     "p": 0.6281,
+     "p": 0.6335,
      "cond": {
       "k": "total",
       "under": 2.5
@@ -27722,7 +27732,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Setif ne perd pas ou perd de 1 but exactement",
      "odds": 1.46,
-     "p": 0.5974,
+     "p": 0.6031,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29177,7 +29187,7 @@
   {
    "id": "bc-1302520840335360",
    "sport": "football",
-   "competition": "Algérie Ligue 1 • J9",
+   "competition": "Algérie Ligue 1",
    "start": "2026-12-11T17:00:00.000Z",
    "home": "USM Alger",
    "away": "MC Oran",
@@ -29330,7 +29340,7 @@
      "label": "Victoire USM Alger",
      "market": "Résultat du match (t. rég)",
      "sel": "USM Alger",
-     "odds": 1.84,
+     "odds": 1.83,
      "p": 0.5001,
      "cond": {
       "k": "diff",
@@ -31766,7 +31776,7 @@
    "away": "FUS Rabat",
    "lg": "mar.1",
    "why": "FUS Rabat 11e vs Wydad Temara 15e · forme 8/15 vs 7/15 · Wydad Temara : 1 défaites de suite",
-   "n_markets": 36,
+   "n_markets": 69,
    "safe": {
     "label": "FUS Rabat ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -39152,13 +39162,13 @@
  },
  "diag": {
   "events_received": 558,
-  "events_upcoming": 209,
-  "analysed": 208,
-  "with_stats": 187,
-  "stats_calls": 30,
+  "events_upcoming": 191,
+  "analysed": 191,
+  "with_stats": 172,
+  "stats_calls": 26,
   "stats_errors": 23,
   "settled": 0,
-  "last_odds": "2026-12-10T17:42:46.069Z",
+  "last_odds": "2026-12-10T17:45:46.883Z",
   "skipped": []
  },
  "log": [
