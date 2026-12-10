@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T02:39:16.709418+00:00",
+ "generated": "2026-12-10T04:21:31.531865+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -213,7 +213,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T02:39:16.709418+00:00",
+   "created": "2026-12-10T04:21:31.531865+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -426,14 +426,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8782,
+     "p": 0.8314,
      "p_market": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 88 % · cote sous-estimée (Betclic 83 %)",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 83 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -888,12 +888,12 @@
     }
    ],
    "odds": 43.54,
-   "p": 0.016,
+   "p": 0.0151,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T02:39:16.709418+00:00",
+   "created": "2026-12-10T04:21:31.531865+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1096,7 +1096,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9007,
+     "p": 0.9151,
      "p_market": 0.9468,
      "cond": {
       "k": "diff",
@@ -1105,7 +1105,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 90 %",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 92 %",
      "result": null,
      "score": "",
      "lg": "uefa.europa",
@@ -1515,11 +1515,11 @@
     }
    ],
    "odds": 3.61,
-   "p": 0.123,
+   "p": 0.125,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T02:39:16.709418+00:00",
+   "created": "2026-12-10T04:21:31.531865+00:00",
    "name": "Safe"
   },
   {
@@ -1730,18 +1730,20 @@
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Omonia Nicosie",
      "away": "Celtic Glasgow",
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.53,
-     "p": 0.7014,
-     "p_market": 0.6031,
+     "label": "Omonia Nicosie ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Omonia Nicosie ou Nul",
+     "odds": 1.61,
+     "p": 0.6372,
+     "p_market": 0.5658,
      "cond": {
-      "k": "total",
-      "over": 2.5
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
      },
-     "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0 · proba 70 % · cote sous-estimée (Betclic 60 %)",
+     "kind": "vn",
+     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 64 % · cote sous-estimée (Betclic 57 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2191,13 +2193,13 @@
      }
     }
    ],
-   "odds": 1048.88,
-   "p": 0.0011,
+   "odds": 1103.73,
+   "p": 0.001,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T02:39:16.709418+00:00",
+   "created": "2026-12-10T04:21:31.531865+00:00",
    "name": "Hard"
   },
   {
@@ -23113,14 +23115,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
    "n_markets": 112,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9007,
+    "p": 0.9151,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -23142,7 +23144,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9637,
+     "p": 0.9491,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23158,7 +23160,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9007,
+     "p": 0.9151,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23177,7 +23179,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8782,
+     "p": 0.8314,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23193,7 +23195,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7865,
+     "p": 0.7972,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23204,26 +23206,6 @@
      "cats": [
       "safe",
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / Callum Osmand",
-     "odds": 1.31,
-     "p": 0.7409,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "Callum Osmand"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -23286,13 +23268,33 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-10",
-     "label": "Plus de 2.5 buts"
+     "label": "Omonia Nicosie ou nul (VN)"
     },
     {
      "cat": "safe",
@@ -28629,7 +28631,7 @@
    "home": "Villarreal",
    "away": "Rayo Vallecano",
    "lg": "esp.1",
-   "why": "Villarreal 7e vs Rayo Vallecano 13e · forme 9/15 vs 9/15 · écart moyen en défaite 2.14 · 2 confrontations",
+   "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -28639,7 +28641,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Villarreal",
      "odds": 1.59,
-     "p": 0.4634,
+     "p": 0.5002,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28647,24 +28649,6 @@
       "max": null
      },
      "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Rayo Vallecano",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Rayo Vallecano",
-     "odds": 4.5,
-     "p": 0.3078,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -30715,7 +30699,7 @@
    "home": "Deportivo La Corogne",
    "away": "Athletic Bilbao",
    "lg": "esp.1",
-   "why": "Athletic Bilbao 8e vs Deportivo La Corogne 12e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8",
+   "why": "Athletic Bilbao 6e vs Deportivo La Corogne 12e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -30725,7 +30709,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Athletic Bilbao",
      "odds": 2.17,
-     "p": 0.3624,
+     "p": 0.396,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30743,30 +30727,12 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.27,
-     "p": 0.3367,
+     "p": 0.334,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
       "max": 0
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Deportivo La Corogne",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Deportivo La Corogne",
-     "odds": 3.02,
-     "p": 0.3009,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
      },
      "kind": "small_bet",
      "cats": [
@@ -31199,7 +31165,7 @@
    "home": "Real Sociedad",
    "away": "Getafe",
    "lg": "esp.1",
-   "why": "Real Sociedad 6e vs Getafe 17e · forme 3/15 vs 4/15 · Getafe : 1 défaites de suite · écart moyen en défaite 2.25 · 2 confrontations",
+   "why": "Real Sociedad 7e vs Getafe 17e · forme 3/15 vs 4/15 · Getafe : 1 défaites de suite · écart moyen en défaite 2.25 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -32782,7 +32748,7 @@
   "events_upcoming": 175,
   "analysed": 174,
   "with_stats": 162,
-  "stats_calls": 32,
+  "stats_calls": 172,
   "stats_errors": 29,
   "settled": 0,
   "last_odds": "2026-12-09T14:46:07.746Z",
