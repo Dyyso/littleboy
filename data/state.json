@@ -19186,6 +19186,38 @@
      }
     },
     {
+     "event_id": "bc-1291898687885312",
+     "sport": "football",
+     "competition": "Ligue Conférence",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Lincoln Red Imps FC",
+     "away": "FC Midtjylland",
+     "label": "Lincoln Red Imps FC ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lincoln Red Imps FC ne perd pas ou perd de 1 but exactement",
+     "odds": 2.05,
+     "p": 0.5749,
+     "p_market": 0.4505,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Midtjylland 25e vs Lincoln Red Imps FC 29e · forme 4/15 vs 3/15 · Lincoln Red Imps FC : 1 défaites de suite · écart moyen en défaite 1.67 · proba 57 % · cote sous-estimée (Betclic 45 %)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915798",
+      "swap": false,
+      "day": "20261210"
+     }
+    },
+    {
      "event_id": "bc-1291882032291840",
      "sport": "football",
      "competition": "Ligue Conférence • J5",
@@ -19279,40 +19311,10 @@
       "swap": false,
       "day": "20261210"
      }
-    },
-    {
-     "event_id": "bc-1291894280704000",
-     "sport": "football",
-     "competition": "Ligue Conférence • J5",
-     "start": "2026-12-10T15:30:00.000Z",
-     "home": "Kairat Almaty",
-     "away": "CS Universitatea Craiova",
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.88,
-     "p": 0.5322,
-     "p_market": 0.5057,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "why": "CS Universitatea Craiova 15e vs Kairat Almaty 23e · forme 7/15 vs 5/15 · écart moyen en défaite 4.0 · proba 53 %",
-     "result": null,
-     "score": "",
-     "surprise": false,
-     "lg": "uefa.europa.conf",
-     "espn": {
-      "lg": "uefa.europa.conf",
-      "id": "401915737",
-      "swap": false,
-      "day": "20261210"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T14:10:07.110313+00:00",
+   "created": "2026-12-10T14:13:04.316021+00:00",
    "single": true
   }
  },
@@ -19374,11 +19376,11 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-10T14:10:07.110313+00:00",
+ "last_run": "2026-12-10T14:13:04.316021+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -27819,7 +27821,7 @@
    "away": "Sporting Braga",
    "lg": "uefa.europa.conf",
    "why": "Sporting Braga 10e vs Brann-Bergen 13e · forme 7/15 vs 7/15 · Brann-Bergen : 1 défaites de suite · écart moyen en défaite 3.0",
-   "n_markets": 112,
+   "n_markets": 118,
    "safe": {
     "label": "Sporting Braga ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -28000,23 +28002,23 @@
   "bc-1291896798343168": {
    "id": "bc-1291896798343168",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Copenhague",
    "away": "Lugano",
    "lg": "uefa.europa.conf",
    "why": "Copenhague 12e vs Lugano 6e · forme 2/15 vs 8/15",
-   "n_markets": 112,
+   "n_markets": 119,
    "safe": {
-    "label": "Lugano ne perd pas ou perd de 3 buts ou moins",
+    "label": "Lugano ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
-    "sel": "Lugano ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.02,
-    "p": 0.9454,
+    "sel": "Lugano ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.1,
+    "p": 0.8607,
     "cond": {
      "k": "diff",
      "side": "away",
-     "min": -3,
+     "min": -2,
      "max": null
     },
     "kind": "small_cap",
@@ -28034,7 +28036,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Lugano ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9454,
+     "p": 0.9475,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28052,8 +28054,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9396,
+     "odds": 1.03,
+     "p": 0.9351,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -28068,8 +28070,8 @@
      "label": "Lugano ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Lugano ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.08,
-     "p": 0.8575,
+     "odds": 1.1,
+     "p": 0.8607,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28087,8 +28089,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.8033,
+     "odds": 1.22,
+     "p": 0.7909,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -28103,8 +28105,8 @@
      "label": "Copenhague ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Copenhague ou Nul",
-     "odds": 1.23,
-     "p": 0.7786,
+     "odds": 1.2,
+     "p": 0.7823,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28121,8 +28123,8 @@
      "label": "A. Cornelius ou M. Elyounoussi buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Cornelius / M. Elyounoussi",
-     "odds": 1.27,
-     "p": 0.7291,
+     "odds": 1.26,
+     "p": 0.7349,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -28141,8 +28143,8 @@
      "label": "T. Maseko ou M. Elyounoussi buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "T. Maseko / M. Elyounoussi",
-     "odds": 1.3,
-     "p": 0.7123,
+     "odds": 1.28,
+     "p": 0.7234,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -28161,8 +28163,8 @@
      "label": "V. Dadason ou M. Elyounoussi buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "V. Dadason / M. Elyounoussi",
-     "odds": 1.33,
-     "p": 0.6962,
+     "odds": 1.31,
+     "p": 0.7068,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -28221,16 +28223,89 @@
    "away": "FC Midtjylland",
    "lg": "uefa.europa.conf",
    "why": "FC Midtjylland 25e vs Lincoln Red Imps FC 29e · forme 4/15 vs 3/15 · Lincoln Red Imps FC : 1 défaites de suite · écart moyen en défaite 1.67",
-   "n_markets": 112,
-   "safe": null,
-   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
+   "n_markets": 113,
+   "safe": {
+    "label": "Lincoln Red Imps FC ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Lincoln Red Imps FC ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.15,
+    "p": 0.8736,
+    "cond": {
+     "k": "diff",
+     "side": "home",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Lincoln Red Imps FC ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lincoln Red Imps FC ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.04,
+     "p": 0.9443,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.13,
+     "p": 0.8793,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Lincoln Red Imps FC ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lincoln Red Imps FC ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.15,
+     "p": 0.8736,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.11,
-     "p": 0.8433,
+     "p": 0.8479,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -28245,8 +28320,8 @@
      "label": "M. Uhre ou Etim buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Uhre / Etim",
-     "odds": 1.12,
-     "p": 0.8267,
+     "odds": 1.11,
+     "p": 0.8342,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -28266,8 +28341,8 @@
      "label": "M. Uhre ou M. Rajovic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Uhre / M. Rajovic",
-     "odds": 1.14,
-     "p": 0.8122,
+     "odds": 1.13,
+     "p": 0.8194,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -28284,29 +28359,11 @@
      ]
     },
     {
-     "label": "FC Midtjylland ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou FC Midtjylland",
-     "odds": 1.07,
-     "p": 0.8068,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "M. Uhre ou S. Iheanacho buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Uhre / S. Iheanacho",
-     "odds": 1.15,
-     "p": 0.8052,
+     "odds": 1.14,
+     "p": 0.8122,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -28323,62 +28380,20 @@
      ]
     },
     {
-     "label": "M. Rajovic ou Etim buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Rajovic / Etim",
-     "odds": 1.12,
-     "p": 0.755,
+     "label": "FC Midtjylland ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou FC Midtjylland",
+     "odds": 1.06,
+     "p": 0.8065,
      "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Rajovic",
-       "Etim"
-      ],
-      "min": 1
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
      },
-     "kind": "player",
+     "kind": "vn",
      "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.3,
-     "p": 0.7123,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Tête",
-       "Pénalty"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Rajovic ou S. Iheanacho buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Rajovic / S. Iheanacho",
-     "odds": 1.15,
-     "p": 0.695,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Rajovic",
-       "S. Iheanacho"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
+      "semi",
       "hard"
      ]
     }
