@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:10:11.956336+00:00",
+ "generated": "2026-12-10T17:13:27.217487+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -145,7 +145,7 @@
     {
      "event_id": "bc-1298923775885312",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-11T17:30:00.000Z",
      "home": "Al-Ittihad",
      "away": "Al-Ahli",
@@ -374,7 +374,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:10:11.956336+00:00",
+   "created": "2026-12-10T17:13:27.217487+00:00",
    "name": "Semi-safe"
   },
   {
@@ -470,7 +470,7 @@
     {
      "event_id": "bc-1298923775885312",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-11T17:30:00.000Z",
      "home": "Al-Ittihad",
      "away": "Al-Ahli",
@@ -684,7 +684,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:10:11.956336+00:00",
+   "created": "2026-12-10T17:13:27.217487+00:00",
    "name": "Safe"
   },
   {
@@ -781,7 +781,7 @@
     {
      "event_id": "bc-1298923775885312",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-11T17:30:00.000Z",
      "home": "Al-Ittihad",
      "away": "Al-Ahli",
@@ -1006,7 +1006,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:10:11.956336+00:00",
+   "created": "2026-12-10T17:13:27.217487+00:00",
    "name": "Hard"
   },
   {
@@ -1024,9 +1024,9 @@
      "label": "Al-Fayha ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Al-Fayha",
-     "odds": 1.89,
-     "p": 0.6042,
-     "p_market": 0.4855,
+     "odds": 1.8,
+     "p": 0.6079,
+     "p_market": 0.5052,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -1034,7 +1034,7 @@
       "max": null
      },
      "kind": "small_bet",
-     "why": "Diriyah Club 10e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 60 % · cote sous-estimée (Betclic 49 %) · historique compatible : Al Fayha 8/15, Al Diriyah 10/14",
+     "why": "Diriyah Club 10e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 61 % · cote sous-estimée (Betclic 51 %) · historique compatible : Al Fayha 8/15, Al Diriyah 10/14",
      "result": null,
      "score": "",
      "surprise": true,
@@ -1172,7 +1172,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T17:10:11.956336+00:00",
+   "created": "2026-12-10T17:13:27.217487+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -23467,13 +23467,13 @@
    "away": "Al-Fayha",
    "lg": "ksa.1",
    "why": "Diriyah Club 10e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89",
-   "n_markets": 95,
+   "n_markets": 96,
    "safe": {
     "label": "Al-Fayha ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Fayha ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.09,
-    "p": 0.9245,
+    "odds": 1.07,
+    "p": 0.9269,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -23494,8 +23494,8 @@
      "label": "Al-Fayha ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Fayha ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.09,
-     "p": 0.9245,
+     "odds": 1.07,
+     "p": 0.9269,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23514,7 +23514,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.914,
+     "p": 0.911,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -23529,8 +23529,8 @@
      "label": "Al-Fayha ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Fayha ne perd pas ou perd de 1 but exactement",
-     "odds": 1.31,
-     "p": 0.8122,
+     "odds": 1.26,
+     "p": 0.8157,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23548,7 +23548,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.24,
-     "p": 0.7389,
+     "p": 0.7314,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -23563,8 +23563,8 @@
      "label": "G. Laborde ou D. Núñez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "G. Laborde / D. Núñez",
-     "odds": 1.29,
-     "p": 0.7178,
+     "odds": 1.33,
+     "p": 0.6962,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -23580,22 +23580,20 @@
      ]
     },
     {
-     "label": "G. Laborde ou A. Boulbina buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Laborde / A. Boulbina",
-     "odds": 1.32,
-     "p": 0.7015,
+     "label": "Diriyah Club ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Diriyah Club ou Nul",
+     "odds": 1.23,
+     "p": 0.6923,
      "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Laborde",
-       "A. Boulbina"
-      ],
-      "min": 1
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
      },
-     "kind": "player",
+     "kind": "vn",
      "cats": [
+      "semi",
       "hard"
      ]
     },
@@ -23603,8 +23601,8 @@
      "label": "M. Al-Nemer ou D. Núñez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Al-Nemer / D. Núñez",
-     "odds": 1.32,
-     "p": 0.7015,
+     "odds": 1.35,
+     "p": 0.6859,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -23620,20 +23618,22 @@
      ]
     },
     {
-     "label": "Diriyah Club ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Diriyah Club ou Nul",
-     "odds": 1.22,
-     "p": 0.6946,
+     "label": "G. Laborde ou A. Boulbina buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Laborde / A. Boulbina",
+     "odds": 1.38,
+     "p": 0.671,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Laborde",
+       "A. Boulbina"
+      ],
+      "min": 1
      },
-     "kind": "vn",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -28050,7 +28050,7 @@
    "away": "Al-Fateh",
    "lg": "ksa.1",
    "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations",
-   "n_markets": 94,
+   "n_markets": 95,
    "safe": {
     "label": "Al-Fateh ne perd pas ou perd de 4 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -28256,7 +28256,7 @@
   {
    "id": "bc-1301490638532608",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J15",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-11T14:50:00.000Z",
    "home": "Al Kholood",
    "away": "Al-Hilal",
@@ -28819,7 +28819,7 @@
   {
    "id": "bc-1298923775885312",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J15",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-11T17:30:00.000Z",
    "home": "Al-Ittihad",
    "away": "Al-Ahli",
@@ -30317,7 +30317,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Séville ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.8337,
+     "p": 0.8345,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30350,8 +30350,8 @@
      "label": "Séville ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Séville",
-     "odds": 1.24,
-     "p": 0.787,
+     "odds": 1.23,
+     "p": 0.7885,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30964,8 +30964,8 @@
      "label": "Victoire Alaves",
      "market": "Résultat du match (t. rég)",
      "sel": "Alaves",
-     "odds": 2.53,
-     "p": 0.4051,
+     "odds": 2.52,
+     "p": 0.4045,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30982,8 +30982,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.27,
-     "p": 0.3329,
+     "odds": 3.3,
+     "p": 0.3322,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31222,7 +31222,7 @@
      "label": "Victoire Al Ettifaq",
      "market": "Résultat du match (t. rég)",
      "sel": "Al Ettifaq",
-     "odds": 1.83,
+     "odds": 1.86,
      "p": 0.456,
      "cond": {
       "k": "diff",
@@ -31597,7 +31597,7 @@
      "label": "Victoire Villarreal",
      "market": "Résultat du match (t. rég)",
      "sel": "Villarreal",
-     "odds": 1.59,
+     "odds": 1.61,
      "p": 0.501,
      "cond": {
       "k": "diff",
@@ -31954,7 +31954,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Barcelone",
      "odds": 1.1,
-     "p": 0.8316,
+     "p": 0.8319,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32601,8 +32601,8 @@
      "label": "Victoire Betis",
      "market": "Résultat du match (t. rég)",
      "sel": "Betis",
-     "odds": 1.34,
-     "p": 0.5864,
+     "odds": 1.35,
+     "p": 0.5853,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33821,8 +33821,8 @@
      "label": "Victoire Athletic Bilbao",
      "market": "Résultat du match (t. rég)",
      "sel": "Athletic Bilbao",
-     "odds": 2.12,
-     "p": 0.3976,
+     "odds": 2.08,
+     "p": 0.3986,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33840,7 +33840,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.27,
-     "p": 0.3343,
+     "p": 0.334,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34321,8 +34321,8 @@
      "label": "Victoire Real Sociedad",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Sociedad",
-     "odds": 1.49,
-     "p": 0.5345,
+     "odds": 1.48,
+     "p": 0.5354,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35209,8 +35209,8 @@
      "label": "Victoire Espanyol",
      "market": "Résultat du match (t. rég)",
      "sel": "Espanyol",
-     "odds": 2.42,
-     "p": 0.3812,
+     "odds": 2.43,
+     "p": 0.3802,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35228,7 +35228,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.1,
-     "p": 0.3653,
+     "p": 0.3655,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35649,8 +35649,8 @@
      "label": "Victoire Séville",
      "market": "Résultat du match (t. rég)",
      "sel": "Séville",
-     "odds": 1.46,
-     "p": 0.5299,
+     "odds": 1.44,
+     "p": 0.5311,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -37137,6 +37137,40 @@
    "in": []
   },
   {
+   "id": "bc-1300880057991168",
+   "sport": "football",
+   "competition": "Espagne LaLiga",
+   "start": "2026-12-20T15:15:00.000Z",
+   "home": "Celta Vigo",
+   "away": "Atlético Madrid",
+   "lg": "esp.1",
+   "why": "Atlético Madrid 3e vs Celta Vigo 16e · forme 6/15 vs 1/15 · Celta Vigo : 3 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Atlético Madrid",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Atlético Madrid",
+     "odds": 1.8,
+     "p": 0.5309,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1299816417095680",
    "sport": "football",
    "competition": "Angl. Premier League",
@@ -37220,14 +37254,14 @@
   }
  },
  "diag": {
-  "events_received": 556,
-  "events_upcoming": 209,
-  "analysed": 208,
-  "with_stats": 187,
-  "stats_calls": 30,
+  "events_received": 557,
+  "events_upcoming": 210,
+  "analysed": 209,
+  "with_stats": 188,
+  "stats_calls": 20,
   "stats_errors": 20,
   "settled": 0,
-  "last_odds": "2026-12-10T17:09:44.188Z",
+  "last_odds": "2026-12-10T17:13:10.359Z",
   "skipped": []
  },
  "log": [
