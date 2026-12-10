@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:57:46.177107+00:00",
+ "generated": "2026-12-10T22:12:22.393396+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -562,7 +562,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T20:57:46.177107+00:00",
+   "created": "2026-12-10T22:12:22.393396+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1052,7 +1052,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T20:57:46.177107+00:00",
+   "created": "2026-12-10T22:12:22.393396+00:00",
    "name": "Safe"
   },
   {
@@ -1560,7 +1560,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T20:57:46.177107+00:00",
+   "created": "2026-12-10T22:12:22.393396+00:00",
    "name": "Hard"
   },
   {
@@ -2364,7 +2364,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1291882520940544",
@@ -2387,8 +2388,8 @@
      },
      "kind": "vn",
      "why": "Salzbourg 1e vs Sparta Prague 29e · forme 15/15 vs 4/15 · Sparta Prague : 3 défaites de suite · écart moyen en défaite 1.67 · 1 confrontations · proba 83 % · cote sous-estimée (Betclic 72 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-3",
      "evo": "ajouté",
      "lg": "uefa.europa",
      "espn": {
@@ -2396,8 +2397,7 @@
       "id": "401915488",
       "swap": false,
       "day": "20261210"
-     },
-     "live": "2-1 · HT"
+     }
     }
    ],
    "odds": 39.18,
@@ -3024,7 +3024,8 @@
      "why": "MC Alger 6e vs Setif 10e · forme 4/15 vs 7/15 · proba 92 %",
      "result": null,
      "score": "",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     }
    ],
    "odds": 3.71,
@@ -3670,7 +3671,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Setif ne perd pas ou perd de 3 buts ou moins",
-     "lg": "alg.1"
+     "lg": "alg.1",
+     "warned": true
     },
     {
      "event_id": "bc-1291882520940544",
@@ -3693,8 +3695,8 @@
      },
      "kind": "vn",
      "why": "Salzbourg 1e vs Sparta Prague 29e · forme 15/15 vs 4/15 · Sparta Prague : 3 défaites de suite · écart moyen en défaite 1.67 · 1 confrontations · proba 83 % · cote sous-estimée (Betclic 72 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-3",
      "evo": "repris",
      "lg": "uefa.europa",
      "espn": {
@@ -3702,8 +3704,7 @@
       "id": "401915488",
       "swap": false,
       "day": "20261210"
-     },
-     "live": "2-1 · HT"
+     }
     }
    ],
    "odds": 1120.43,
@@ -39239,9 +39240,9 @@
    "played": 11,
    "won": 2,
    "rate": 18,
-   "legs": 169,
+   "legs": 170,
    "legs_won": 133,
-   "legs_rate": 79,
+   "legs_rate": 78,
    "roi": -77,
    "pending": 1
   },
@@ -39249,7 +39250,7 @@
    "played": 11,
    "won": 0,
    "rate": 0,
-   "legs": 172,
+   "legs": 173,
    "legs_won": 107,
    "legs_rate": 62,
    "roi": -100,
@@ -39277,9 +39278,9 @@
   "events_upcoming": 176,
   "analysed": 176,
   "with_stats": 159,
-  "stats_calls": 40,
-  "stats_errors": 31,
-  "settled": 0,
+  "stats_calls": 183,
+  "stats_errors": 34,
+  "settled": 2,
   "last_odds": "2026-12-10T17:54:50.128Z",
   "skipped": []
  },
@@ -39298,6 +39299,6 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
+  "Résultat introuvable chez ESPN : MC Alger – Setif (Algérie Ligue 1 • J6) · aucun match ESPN ce jour"
  ]
 }
