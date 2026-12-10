@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:13:27.217487+00:00",
+ "generated": "2026-12-10T17:16:26.278339+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -145,7 +145,7 @@
     {
      "event_id": "bc-1298923775885312",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J15",
      "start": "2026-12-11T17:30:00.000Z",
      "home": "Al-Ittihad",
      "away": "Al-Ahli",
@@ -374,7 +374,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:13:27.217487+00:00",
+   "created": "2026-12-10T17:16:26.278339+00:00",
    "name": "Semi-safe"
   },
   {
@@ -470,7 +470,7 @@
     {
      "event_id": "bc-1298923775885312",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J15",
      "start": "2026-12-11T17:30:00.000Z",
      "home": "Al-Ittihad",
      "away": "Al-Ahli",
@@ -684,7 +684,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:13:27.217487+00:00",
+   "created": "2026-12-10T17:16:26.278339+00:00",
    "name": "Safe"
   },
   {
@@ -781,7 +781,7 @@
     {
      "event_id": "bc-1298923775885312",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J15",
      "start": "2026-12-11T17:30:00.000Z",
      "home": "Al-Ittihad",
      "away": "Al-Ahli",
@@ -1006,7 +1006,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:13:27.217487+00:00",
+   "created": "2026-12-10T17:16:26.278339+00:00",
    "name": "Hard"
   },
   {
@@ -1172,7 +1172,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T17:13:27.217487+00:00",
+   "created": "2026-12-10T17:16:26.278339+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -24077,14 +24077,14 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Omonia Nicosie 26e vs Celtic Glasgow 25e · forme 6/15 vs 6/15 · écart moyen en défaite 2.0",
    "n_markets": 113,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9151,
+    "p": 0.9007,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -24106,7 +24106,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9491,
+     "p": 0.9637,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -24122,7 +24122,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9151,
+     "p": 0.9007,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24141,7 +24141,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8314,
+     "p": 0.8782,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -24157,7 +24157,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.7972,
+     "p": 0.7865,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24168,6 +24168,26 @@
      "cats": [
       "safe",
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.35,
+     "p": 0.7252,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -24192,6 +24212,22 @@
      ]
     },
     {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.51,
+     "p": 0.7037,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Shumaira Mheuka ou C. Durán buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Shumaira Mheuka / C. Durán",
@@ -24203,46 +24239,6 @@
       "players": [
        "Shumaira Mheuka",
        "C. Durán"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Kakoullis ou C. Durán buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Kakoullis / C. Durán",
-     "odds": 1.33,
-     "p": 0.6962,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Kakoullis",
-       "C. Durán"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Durán ou B. Nygren buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / B. Nygren",
-     "odds": 1.34,
-     "p": 0.691,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "B. Nygren"
       ],
       "min": 1
      },
@@ -28256,13 +28252,13 @@
   {
    "id": "bc-1301490638532608",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J15",
    "start": "2026-12-11T14:50:00.000Z",
    "home": "Al Kholood",
    "away": "Al-Hilal",
    "lg": "ksa.1",
    "why": "Al-Hilal 1e vs Al Kholood 9e · forme 15/15 vs 7/15 · écart moyen en défaite 2.5 · 2 confrontations",
-   "n_markets": 91,
+   "n_markets": 93,
    "safe": null,
    "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
    "picks": [
@@ -28307,8 +28303,8 @@
      "label": "O. Watkins ou S. Al-Dawsari buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "O. Watkins / S. Al-Dawsari",
-     "odds": 1.12,
-     "p": 0.8459,
+     "odds": 1.13,
+     "p": 0.8404,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -28406,17 +28402,17 @@
      ]
     },
     {
-     "label": "S. Al-Dawsari ou S. Haroun buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Al-Dawsari / S. Haroun",
-     "odds": 1.13,
-     "p": 0.8194,
+     "label": "O. Watkins ou G. Martinelli marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "O. Watkins / G. Martinelli",
+     "odds": 1.25,
+     "p": 0.8147,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
-       "S. Al-Dawsari",
-       "S. Haroun"
+       "O. Watkins",
+       "G. Martinelli"
       ],
       "min": 1
      },
@@ -28819,13 +28815,13 @@
   {
    "id": "bc-1298923775885312",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J15",
    "start": "2026-12-11T17:30:00.000Z",
    "home": "Al-Ittihad",
    "away": "Al-Ahli",
    "lg": "ksa.1",
    "why": "Al-Ittihad 5e vs Al-Ahli 4e · forme 11/15 vs 12/15 · écart moyen en défaite 2.5 · 2 confrontations",
-   "n_markets": 111,
+   "n_markets": 112,
    "safe": {
     "label": "Al-Ahli ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -37261,7 +37257,7 @@
   "stats_calls": 20,
   "stats_errors": 20,
   "settled": 0,
-  "last_odds": "2026-12-10T17:13:10.359Z",
+  "last_odds": "2026-12-10T17:16:11.531Z",
   "skipped": []
  },
  "log": [
