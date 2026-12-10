@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:42:01.577560+00:00",
+ "generated": "2026-12-10T14:45:09.215105+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -120,15 +120,79 @@
       "swap": false,
       "day": "20261211"
      }
+    },
+    {
+     "event_id": "bc-1298993872142336",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-11T19:30:00.000Z",
+     "home": "Almeria",
+     "away": "Albacete Balompie",
+     "label": "Almeria ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Almeria ou Nul",
+     "odds": 1.17,
+     "p": 0.7935,
+     "p_market": 0.7976,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Almeria 2e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations · proba 79 % · historique compatible : Almería 13/15, Albacete 10/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Albacete Balompie ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883094",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
+     "event_id": "bc-1294287351336960",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-11T19:45:00.000Z",
+     "home": "AJ Auxerre",
+     "away": "Toulouse FC",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8193,
+     "p_market": 0.7813,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations · proba 82 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Toulouse FC ne perd pas ou perd de 1 but ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876375",
+      "swap": false,
+      "day": "20261211"
+     }
     }
    ],
-   "odds": 1.27,
-   "p": 0.7554,
+   "odds": 1.82,
+   "p": 0.4911,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T14:42:01.577560+00:00",
+   "created": "2026-12-10T14:45:09.215105+00:00",
    "name": "Semi-safe"
   },
   {
@@ -195,14 +259,76 @@
       "swap": false,
       "day": "20261211"
      }
+    },
+    {
+     "event_id": "bc-1298993872142336",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-11T19:30:00.000Z",
+     "home": "Almeria",
+     "away": "Albacete Balompie",
+     "label": "Albacete Balompie ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Albacete Balompie ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8893,
+     "p_market": 0.8453,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Almeria 2e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations · proba 89 % · cote sous-estimée (Betclic 85 %) · historique compatible : Albacete 14/15, Almería 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883094",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
+     "event_id": "bc-1294287351336960",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-11T19:45:00.000Z",
+     "home": "AJ Auxerre",
+     "away": "Toulouse FC",
+     "label": "Toulouse FC ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Toulouse FC ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.8817,
+     "p_market": 0.9077,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations · proba 88 % · historique compatible : Toulouse 12/15, AJ Auxerre 14/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876375",
+      "swap": false,
+      "day": "20261211"
+     }
     }
    ],
-   "odds": 1.1,
-   "p": 0.8001,
+   "odds": 1.26,
+   "p": 0.6274,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T14:42:01.577560+00:00",
+   "created": "2026-12-10T14:45:09.215105+00:00",
    "name": "Safe"
   },
   {
@@ -276,15 +402,78 @@
       "swap": false,
       "day": "20261211"
      }
+    },
+    {
+     "event_id": "bc-1298993872142336",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-11T19:30:00.000Z",
+     "home": "Almeria",
+     "away": "Albacete Balompie",
+     "label": "Victoire Almeria",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Almeria",
+     "odds": 1.6,
+     "p": 0.6311,
+     "p_market": 0.5568,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "why": "Almeria 2e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 56 %) · historique compatible : Almería 11/15, Albacete 8/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Almeria ou nul (VN)",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883094",
+      "swap": false,
+      "day": "20261211"
+     }
+    },
+    {
+     "event_id": "bc-1294287351336960",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-11T19:45:00.000Z",
+     "home": "AJ Auxerre",
+     "away": "Toulouse FC",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8193,
+     "p_market": 0.7813,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations · proba 82 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876375",
+      "swap": false,
+      "day": "20261211"
+     }
     }
    ],
-   "odds": 1.82,
-   "p": 0.6279,
+   "odds": 3.55,
+   "p": 0.3246,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T14:42:01.577560+00:00",
+   "created": "2026-12-10T14:45:09.215105+00:00",
    "name": "Hard"
   },
   {
@@ -451,7 +640,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T14:42:01.577560+00:00",
+   "created": "2026-12-10T14:45:09.215105+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -28191,36 +28380,206 @@
   {
    "id": "bc-1298993872142336",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J18",
    "start": "2026-12-11T19:30:00.000Z",
    "home": "Almeria",
    "away": "Albacete Balompie",
    "lg": "esp.2",
    "why": "Almeria 2e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 93,
+   "safe": {
+    "label": "Albacete Balompie ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Albacete Balompie ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.09,
+    "p": 0.8893,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Almeria",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Almeria",
-     "odds": 1.6,
-     "p": 0.6318,
+     "label": "Albacete Balompie ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Albacete Balompie ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8893,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Almeria ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Almeria ou Nul",
+     "odds": 1.17,
+     "p": 0.7935,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.7865,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Sanca ou Leo Baptistao buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Sanca / Leo Baptistao",
+     "odds": 1.18,
+     "p": 0.7847,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Sanca",
+       "Leo Baptistao"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Sanca ou M. de la Fuente buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Sanca / M. de la Fuente",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Sanca",
+       "M. de la Fuente"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Arribas ou M. Sanca buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Arribas / M. Sanca",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Arribas",
+       "M. Sanca"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Sanca ou I. Koné buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Sanca / I. Koné",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Sanca",
+       "I. Koné"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Sanca ou J. Morcillo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Sanca / J. Morcillo",
+     "odds": 1.24,
+     "p": 0.7467,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Sanca",
+       "J. Morcillo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-11",
+     "label": "Albacete Balompie ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-11",
+     "label": "Almeria ou nul (VN)"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-11",
+     "label": "Victoire Almeria"
+    }
+   ]
   },
   {
    "id": "bc-1294233965203456",
@@ -28259,54 +28618,202 @@
   {
    "id": "bc-1294287351336960",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-11T19:45:00.000Z",
    "home": "AJ Auxerre",
    "away": "Toulouse FC",
    "lg": "fra.1",
    "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 111,
+   "safe": {
+    "label": "Toulouse FC ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Toulouse FC ne perd pas ou perd de 1 but exactement",
+    "odds": 1.05,
+    "p": 0.8817,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Toulouse FC",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Toulouse FC",
-     "odds": 1.77,
-     "p": 0.4708,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9448,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.55,
-     "p": 0.3014,
+     "label": "Toulouse FC ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Toulouse FC ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.8817,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
+      "side": "away",
+      "min": -1,
+      "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8193,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Toulouse FC ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Toulouse FC",
+     "odds": 1.21,
+     "p": 0.7714,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Hidalgo Massa ou C. Tengstedt buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Hidalgo Massa / C. Tengstedt",
+     "odds": 1.34,
+     "p": 0.691,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Hidalgo Massa",
+       "C. Tengstedt"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Tengstedt ou S. Oppong buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Tengstedt / S. Oppong",
+     "odds": 1.44,
+     "p": 0.6901,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Tengstedt",
+       "S. Oppong"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Russell-Rowe ou C. Tengstedt buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Russell-Rowe / C. Tengstedt",
+     "odds": 1.37,
+     "p": 0.6781,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Russell-Rowe",
+       "C. Tengstedt"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Julian Vignolo ou C. Tengstedt buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Julian Vignolo / C. Tengstedt",
+     "odds": 1.38,
+     "p": 0.671,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Julian Vignolo",
+       "C. Tengstedt"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-11",
+     "label": "Toulouse FC ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-11",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-11",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1295044441034752",
@@ -28950,8 +29457,8 @@
      "label": "Victoire Leganes",
      "market": "Résultat du match (t. rég)",
      "sel": "Leganes",
-     "odds": 1.72,
-     "p": 0.5236,
+     "odds": 1.7,
+     "p": 0.5245,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29497,8 +30004,8 @@
      "label": "Victoire Sabadell",
      "market": "Résultat du match (t. rég)",
      "sel": "Sabadell",
-     "odds": 2.48,
-     "p": 0.3934,
+     "odds": 2.47,
+     "p": 0.3941,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29515,8 +30022,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 2.98,
-     "p": 0.3304,
+     "odds": 3.05,
+     "p": 0.3288,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29629,8 +30136,8 @@
      "label": "Victoire Paris SG",
      "market": "Résultat du match (t. rég)",
      "sel": "Paris SG",
-     "odds": 1.38,
-     "p": 0.4426,
+     "odds": 1.36,
+     "p": 0.4442,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29921,8 +30428,8 @@
      "label": "Victoire Real Oviedo",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Oviedo",
-     "odds": 1.8,
-     "p": 0.4796,
+     "odds": 1.81,
+     "p": 0.4794,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -30142,8 +30649,8 @@
      "label": "Victoire OGC Nice",
      "market": "Résultat du match (t. rég)",
      "sel": "OGC Nice",
-     "odds": 2.25,
-     "p": 0.4447,
+     "odds": 2.22,
+     "p": 0.4456,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -30160,8 +30667,8 @@
      "label": "Victoire RC Lens",
      "market": "Résultat du match (t. rég)",
      "sel": "RC Lens",
-     "odds": 2.7,
-     "p": 0.3631,
+     "odds": 2.75,
+     "p": 0.3625,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30212,7 +30719,7 @@
      "label": "Victoire Angers SCO",
      "market": "Résultat du match (t. rég)",
      "sel": "Angers SCO",
-     "odds": 3.7,
+     "odds": 3.73,
      "p": 0.3651,
      "cond": {
       "k": "diff",
@@ -30280,8 +30787,8 @@
      "label": "Victoire Le Mans",
      "market": "Résultat du match (t. rég)",
      "sel": "Le Mans",
-     "odds": 2.33,
-     "p": 0.4798,
+     "odds": 2.38,
+     "p": 0.4786,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -31049,8 +31556,8 @@
      "label": "Victoire Eibar",
      "market": "Résultat du match (t. rég)",
      "sel": "Eibar",
-     "odds": 1.63,
-     "p": 0.4893,
+     "odds": 1.76,
+     "p": 0.482,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31255,7 +31762,7 @@
      "label": "Victoire Lille",
      "market": "Résultat du match (t. rég)",
      "sel": "Lille",
-     "odds": 2.32,
+     "odds": 2.35,
      "p": 0.3778,
      "cond": {
       "k": "diff",
@@ -31273,7 +31780,7 @@
      "label": "Victoire FC Lorient",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Lorient",
-     "odds": 2.93,
+     "odds": 2.92,
      "p": 0.3154,
      "cond": {
       "k": "diff",
@@ -31291,7 +31798,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.05,
+     "odds": 3.03,
      "p": 0.3068,
      "cond": {
       "k": "diff",
@@ -31583,8 +32090,8 @@
      "label": "Victoire Gérone",
      "market": "Résultat du match (t. rég)",
      "sel": "Gérone",
-     "odds": 2.15,
-     "p": 0.4205,
+     "odds": 2.4,
+     "p": 0.4131,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -31601,8 +32108,8 @@
      "label": "Victoire Grenade",
      "market": "Résultat du match (t. rég)",
      "sel": "Grenade",
-     "odds": 2.75,
-     "p": 0.3768,
+     "odds": 2.57,
+     "p": 0.3805,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31807,8 +32314,8 @@
      "label": "Victoire AS Monaco",
      "market": "Résultat du match (t. rég)",
      "sel": "AS Monaco",
-     "odds": 2.67,
-     "p": 0.4232,
+     "odds": 2.65,
+     "p": 0.4246,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -31825,8 +32332,8 @@
      "label": "Victoire Rennes",
      "market": "Résultat du match (t. rég)",
      "sel": "Rennes",
-     "odds": 2.28,
-     "p": 0.3407,
+     "odds": 2.32,
+     "p": 0.3388,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32065,8 +32572,8 @@
      "label": "Victoire CD Castellon",
      "market": "Résultat du match (t. rég)",
      "sel": "CD Castellon",
-     "odds": 2.07,
-     "p": 0.5336,
+     "odds": 2.3,
+     "p": 0.5254,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32090,7 +32597,7 @@
    "home": "Majorque",
    "away": "Real Burgos CF",
    "lg": "esp.2",
-   "why": "Majorque 8e vs Real Burgos CF 5e · forme 8/15 vs 6/15",
+   "why": "Majorque 7e vs Real Burgos CF 5e · forme 5/15 vs 6/15",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -32099,8 +32606,8 @@
      "label": "Victoire Majorque",
      "market": "Résultat du match (t. rég)",
      "sel": "Majorque",
-     "odds": 1.46,
-     "p": 0.6136,
+     "odds": 1.55,
+     "p": 0.574,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32409,8 +32916,8 @@
      "label": "Victoire Marseille",
      "market": "Résultat du match (t. rég)",
      "sel": "Marseille",
-     "odds": 3.0,
-     "p": 0.4468,
+     "odds": 2.98,
+     "p": 0.4475,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32427,8 +32934,8 @@
      "label": "Victoire Lyon",
      "market": "Résultat du match (t. rég)",
      "sel": "Lyon",
-     "odds": 2.08,
-     "p": 0.4218,
+     "odds": 2.1,
+     "p": 0.4209,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32495,8 +33002,8 @@
      "label": "Victoire Real Valladolid",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Valladolid",
-     "odds": 1.88,
-     "p": 0.3798,
+     "odds": 1.72,
+     "p": 0.3883,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32513,8 +33020,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.18,
-     "p": 0.3577,
+     "odds": 3.4,
+     "p": 0.3539,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32664,8 +33171,8 @@
      "label": "Victoire Club Deportivo Eldense",
      "market": "Résultat du match (t. rég)",
      "sel": "Club Deportivo Eldense",
-     "odds": 2.3,
-     "p": 0.4754,
+     "odds": 2.25,
+     "p": 0.4777,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32682,8 +33189,8 @@
      "label": "Victoire FC Andorra",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Andorra",
-     "odds": 2.72,
-     "p": 0.3452,
+     "odds": 2.73,
+     "p": 0.3444,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34074,13 +34581,13 @@
  },
  "diag": {
   "events_received": 530,
-  "events_upcoming": 185,
-  "analysed": 184,
-  "with_stats": 172,
-  "stats_calls": 9,
+  "events_upcoming": 184,
+  "analysed": 183,
+  "with_stats": 171,
+  "stats_calls": 21,
   "stats_errors": 5,
   "settled": 0,
-  "last_odds": "2026-12-10T14:41:44.314Z",
+  "last_odds": "2026-12-10T14:44:56.456Z",
   "skipped": []
  },
  "log": [
