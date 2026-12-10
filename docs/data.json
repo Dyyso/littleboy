@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:51:30.155250+00:00",
+ "generated": "2026-12-10T17:04:16.885144+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -374,7 +374,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T16:51:30.155250+00:00",
+   "created": "2026-12-10T17:04:16.885144+00:00",
    "name": "Semi-safe"
   },
   {
@@ -684,7 +684,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T16:51:30.155250+00:00",
+   "created": "2026-12-10T17:04:16.885144+00:00",
    "name": "Safe"
   },
   {
@@ -1006,7 +1006,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T16:51:30.155250+00:00",
+   "created": "2026-12-10T17:04:16.885144+00:00",
    "name": "Hard"
   },
   {
@@ -1034,7 +1034,7 @@
       "max": null
      },
      "kind": "small_bet",
-     "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 60 % · cote sous-estimée (Betclic 49 %) · historique compatible : Al Fayha 8/15, Al Diriyah 10/14",
+     "why": "Diriyah Club 10e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 60 % · cote sous-estimée (Betclic 49 %) · historique compatible : Al Fayha 8/15, Al Diriyah 10/14",
      "result": null,
      "score": "",
      "surprise": true,
@@ -1172,7 +1172,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T16:51:30.155250+00:00",
+   "created": "2026-12-10T17:04:16.885144+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1274,7 +1274,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-2 · 60'"
+     "live": "0-2 · 77'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -1950,7 +1950,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-2 · 60'"
+     "live": "0-2 · 77'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -2584,7 +2584,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-2 · 60'"
+     "live": "0-2 · 77'"
     },
     {
      "event_id": "bc-1299642683772928",
@@ -23466,7 +23466,7 @@
    "home": "Diriyah Club",
    "away": "Al-Fayha",
    "lg": "ksa.1",
-   "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89",
+   "why": "Diriyah Club 10e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89",
    "n_markets": 95,
    "safe": {
     "label": "Al-Fayha ne perd pas ou perd de 2 buts ou moins",
@@ -31213,7 +31213,7 @@
    "home": "Al Ettifaq",
    "away": "Al-Hazem",
    "lg": "ksa.1",
-   "why": "Al Ettifaq 8e vs Al-Hazem 13e · forme 4/15 vs 4/15 · écart moyen en défaite 1.29",
+   "why": "Al Ettifaq 8e vs Al-Hazem 14e · forme 4/15 vs 4/15 · écart moyen en défaite 1.29",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -37190,10 +37190,10 @@
   "events_upcoming": 208,
   "analysed": 207,
   "with_stats": 186,
-  "stats_calls": 20,
+  "stats_calls": 79,
   "stats_errors": 20,
   "settled": 0,
-  "last_odds": "2026-12-10T16:51:05.368Z",
+  "last_odds": "2026-12-10T17:04:00.240Z",
   "skipped": []
  },
  "log": [
