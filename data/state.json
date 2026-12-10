@@ -19280,40 +19280,38 @@
      }
     },
     {
-     "event_id": "bc-1291918709395456",
+     "event_id": "bc-1291898687885312",
      "sport": "football",
-     "competition": "Ligue Europa • J6",
+     "competition": "Ligue Conférence • J5",
      "start": "2026-12-10T17:45:00.000Z",
-     "home": "Rennes",
-     "away": "Dinamo Zagreb",
-     "label": "Dinamo Zagreb ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Dinamo Zagreb",
-     "odds": 1.98,
-     "p": 0.5265,
-     "p_market": 0.4623,
+     "home": "Lincoln Red Imps FC",
+     "away": "FC Midtjylland",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.84,
+     "p": 0.5492,
+     "p_market": 0.5258,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
+      "k": "btts",
+      "yes": true
      },
-     "kind": "small_bet",
-     "why": "Rennes 22e vs Dinamo Zagreb 17e · forme 6/15 vs 7/15 · Dinamo Zagreb : 1 défaites de suite · écart moyen en défaite 2.0 · proba 53 % · cote sous-estimée (Betclic 46 %)",
+     "kind": "other",
+     "why": "FC Midtjylland 25e vs Lincoln Red Imps FC 29e · forme 4/15 vs 3/15 · Lincoln Red Imps FC : 1 défaites de suite · écart moyen en défaite 1.67 · proba 55 %",
      "result": null,
      "score": "",
-     "surprise": true,
-     "lg": "uefa.europa",
+     "surprise": false,
+     "lg": "uefa.europa.conf",
      "espn": {
-      "lg": "uefa.europa",
-      "id": "401915497",
+      "lg": "uefa.europa.conf",
+      "id": "401915798",
       "swap": false,
       "day": "20261210"
      }
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T16:48:05.231256+00:00",
+   "created": "2026-12-10T16:51:30.155250+00:00",
    "single": true
   },
   "2026-12-11-safe": {
@@ -19623,7 +19621,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T16:48:05.231256+00:00"
+   "created": "2026-12-10T16:51:30.155250+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -19950,7 +19948,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T16:48:05.231256+00:00"
+   "created": "2026-12-10T16:51:30.155250+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -20271,7 +20269,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T16:48:05.231256+00:00"
+   "created": "2026-12-10T16:51:30.155250+00:00"
   }
  },
  "log": [
@@ -20336,7 +20334,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-10T16:48:05.231256+00:00",
+ "last_run": "2026-12-10T16:51:30.155250+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -29905,19 +29903,19 @@
   "bc-1291895526416384": {
    "id": "bc-1291895526416384",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Brann-Bergen",
    "away": "Sporting Braga",
    "lg": "uefa.europa.conf",
    "why": "Sporting Braga 10e vs Brann-Bergen 13e · forme 7/15 vs 7/15 · Brann-Bergen : 1 défaites de suite · écart moyen en défaite 3.0",
-   "n_markets": 118,
+   "n_markets": 119,
    "safe": {
     "label": "Sporting Braga ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Sporting Braga ne perd pas ou perd de 1 but exactement",
-    "odds": 1.04,
-    "p": 0.8909,
+    "odds": 1.05,
+    "p": 0.892,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -29938,8 +29936,8 @@
      "label": "Sporting Braga ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Sporting Braga ne perd pas ou perd de 1 but exactement",
-     "odds": 1.04,
-     "p": 0.8909,
+     "odds": 1.05,
+     "p": 0.892,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29957,8 +29955,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.13,
-     "p": 0.8361,
+     "odds": 1.14,
+     "p": 0.8327,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -29973,8 +29971,8 @@
      "label": "Sporting Braga ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Sporting Braga",
-     "odds": 1.19,
-     "p": 0.7493,
+     "odds": 1.2,
+     "p": 0.7504,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29998,6 +29996,26 @@
       "stat": "ga",
       "players": [
        "J. Wind",
+       "P. Victor"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Milosevic ou P. Victor buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Milosevic / P. Victor",
+     "odds": 1.28,
+     "p": 0.7312,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Milosevic",
        "P. Victor"
       ],
       "min": 1
@@ -30048,31 +30066,11 @@
      ]
     },
     {
-     "label": "J. Milosevic ou P. Victor buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Milosevic / P. Victor",
-     "odds": 1.3,
-     "p": 0.7228,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Milosevic",
-       "P. Victor"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "J. Wind ou J. Milosevic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Wind / J. Milosevic",
-     "odds": 1.3,
-     "p": 0.7123,
+     "odds": 1.29,
+     "p": 0.7178,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -30092,19 +30090,19 @@
   "bc-1291896798343168": {
    "id": "bc-1291896798343168",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Copenhague",
    "away": "Lugano",
    "lg": "uefa.europa.conf",
    "why": "Copenhague 12e vs Lugano 6e · forme 2/15 vs 8/15",
-   "n_markets": 119,
+   "n_markets": 120,
    "safe": {
     "label": "Lugano ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Lugano ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.02,
-    "p": 0.9424,
+    "odds": 1.03,
+    "p": 0.9403,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -30125,8 +30123,8 @@
      "label": "Lugano ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Lugano ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9424,
+     "odds": 1.03,
+     "p": 0.9403,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30144,8 +30142,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9353,
+     "odds": 1.02,
+     "p": 0.9398,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -30160,8 +30158,8 @@
      "label": "Lugano ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Lugano ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.1,
-     "p": 0.8503,
+     "odds": 1.12,
+     "p": 0.8471,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30176,11 +30174,27 @@
      ]
     },
     {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.8032,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Copenhague ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Copenhague ou Nul",
-     "odds": 1.2,
-     "p": 0.7969,
+     "odds": 1.18,
+     "p": 0.7931,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -30194,27 +30208,11 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.7908,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "A. Cornelius ou M. Elyounoussi buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Cornelius / M. Elyounoussi",
-     "odds": 1.26,
-     "p": 0.7349,
+     "odds": 1.24,
+     "p": 0.7467,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -30233,8 +30231,8 @@
      "label": "T. Maseko ou M. Elyounoussi buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "T. Maseko / M. Elyounoussi",
-     "odds": 1.28,
-     "p": 0.7234,
+     "odds": 1.27,
+     "p": 0.7291,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -30250,16 +30248,16 @@
      ]
     },
     {
-     "label": "V. Dadason ou M. Elyounoussi buteur ou passeur décisif (au moins un)",
+     "label": "Robert Vinicius Rod. ou M. Elyounoussi buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "V. Dadason / M. Elyounoussi",
-     "odds": 1.31,
-     "p": 0.7068,
+     "sel": "Robert Vinicius Rod. / M. Elyounoussi",
+     "odds": 1.28,
+     "p": 0.7234,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "V. Dadason",
+       "Robert Vinicius Rod.",
        "M. Elyounoussi"
       ],
       "min": 1
@@ -30325,7 +30323,7 @@
   "bc-1291898687885312": {
    "id": "bc-1291898687885312",
    "sport": "football",
-   "competition": "Ligue Conférence",
+   "competition": "Ligue Conférence • J5",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "Lincoln Red Imps FC",
    "away": "FC Midtjylland",
@@ -30340,7 +30338,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.11,
-     "p": 0.8464,
+     "p": 0.8494,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -30418,8 +30416,8 @@
      "label": "FC Midtjylland ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou FC Midtjylland",
-     "odds": 1.06,
-     "p": 0.8086,
+     "odds": 1.05,
+     "p": 0.8074,
      "cond": {
       "k": "diff",
       "side": "away",
