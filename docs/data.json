@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:12:22.393396+00:00",
+ "generated": "2026-12-10T23:35:54.298890+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -562,7 +562,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T22:12:22.393396+00:00",
+   "created": "2026-12-10T23:35:54.298890+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1052,7 +1052,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T22:12:22.393396+00:00",
+   "created": "2026-12-10T23:35:54.298890+00:00",
    "name": "Safe"
   },
   {
@@ -1560,7 +1560,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T22:12:22.393396+00:00",
+   "created": "2026-12-10T23:35:54.298890+00:00",
    "name": "Hard"
   },
   {
@@ -20875,40 +20875,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1294080430596096",
-   "sport": "football",
-   "competition": "FIFA Coupe Intercontinentale",
-   "start": "2026-12-09T17:00:00.000Z",
-   "home": "Palmeiras",
-   "away": "Deportivo Toluca",
-   "lg": null,
-   "why": "proba 47 %",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Palmeiras",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Palmeiras",
-     "odds": 1.94,
-     "p": 0.4667,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1290930294386688",
    "sport": "football",
    "competition": "Ligue des Champions • J6",
@@ -39278,9 +39244,9 @@
   "events_upcoming": 176,
   "analysed": 176,
   "with_stats": 159,
-  "stats_calls": 183,
-  "stats_errors": 34,
-  "settled": 2,
+  "stats_calls": 40,
+  "stats_errors": 31,
+  "settled": 0,
   "last_odds": "2026-12-10T17:54:50.128Z",
   "skipped": []
  },
@@ -39299,6 +39265,6 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "Résultat introuvable chez ESPN : MC Alger – Setif (Algérie Ligue 1 • J6) · aucun match ESPN ce jour"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ]
 }
