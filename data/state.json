@@ -19308,7 +19308,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T17:19:45.647203+00:00",
+   "created": "2026-12-10T17:28:08.077732+00:00",
    "single": true
   },
   "2026-12-11-safe": {
@@ -19561,8 +19561,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Toulouse FC ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.8817,
-     "p_market": 0.9077,
+     "p": 0.8811,
+     "p_market": 0.9043,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19614,11 +19614,11 @@
     }
    ],
    "odds": 1.77,
-   "p": 0.3746,
+   "p": 0.3744,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:19:45.647203+00:00"
+   "created": "2026-12-10T17:28:08.077732+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -19885,15 +19885,15 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.8193,
-     "p_market": 0.7813,
+     "odds": 1.2,
+     "p": 0.8264,
+     "p_market": 0.7942,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations · proba 82 %",
+     "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations · proba 83 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -19939,13 +19939,13 @@
      }
     }
    ],
-   "odds": 4.62,
-   "p": 0.1844,
+   "odds": 4.54,
+   "p": 0.186,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:19:45.647203+00:00"
+   "created": "2026-12-10T17:28:08.077732+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -20204,21 +20204,22 @@
      "start": "2026-12-11T19:45:00.000Z",
      "home": "AJ Auxerre",
      "away": "Toulouse FC",
-     "label": "Plus de 1.5 buts",
+     "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.8193,
-     "p_market": 0.7813,
+     "sel": "+ de 2,5",
+     "odds": 1.67,
+     "p": 0.6061,
+     "p_market": 0.554,
      "cond": {
       "k": "total",
-      "over": 1.5
+      "over": 2.5
      },
      "kind": "other",
-     "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations · proba 82 %",
+     "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 55 %)",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
@@ -20260,13 +20261,13 @@
      }
     }
    ],
-   "odds": 19.21,
-   "p": 0.0584,
+   "odds": 26.3,
+   "p": 0.0432,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:19:45.647203+00:00"
+   "created": "2026-12-10T17:28:08.077732+00:00"
   }
  },
  "log": [
@@ -20331,7 +20332,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-10T17:19:45.647203+00:00",
+ "last_run": "2026-12-10T17:28:08.077732+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -22347,13 +22348,13 @@
    "away": "Toulouse FC",
    "lg": "fra.1",
    "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations",
-   "n_markets": 111,
+   "n_markets": 113,
    "safe": {
     "label": "Toulouse FC ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Toulouse FC ne perd pas ou perd de 1 but exactement",
     "odds": 1.05,
-    "p": 0.8817,
+    "p": 0.8811,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -22374,8 +22375,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9448,
+     "odds": 1.02,
+     "p": 0.9475,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -22391,7 +22392,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Toulouse FC ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.8817,
+     "p": 0.8811,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22409,8 +22410,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.8193,
+     "odds": 1.2,
+     "p": 0.8264,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -22425,8 +22426,8 @@
      "label": "Toulouse FC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Toulouse FC",
-     "odds": 1.21,
-     "p": 0.7714,
+     "odds": 1.22,
+     "p": 0.7707,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22483,8 +22484,8 @@
      "label": "J. Russell-Rowe ou C. Tengstedt buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Russell-Rowe / C. Tengstedt",
-     "odds": 1.37,
-     "p": 0.6781,
+     "odds": 1.35,
+     "p": 0.6841,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -22500,16 +22501,16 @@
      ]
     },
     {
-     "label": "Julian Vignolo ou C. Tengstedt buteur ou passeur décisif (au moins un)",
+     "label": "C. Archer ou C. Tengstedt buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Julian Vignolo / C. Tengstedt",
-     "odds": 1.38,
-     "p": 0.671,
+     "sel": "C. Archer / C. Tengstedt",
+     "odds": 1.44,
+     "p": 0.6834,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "Julian Vignolo",
+       "C. Archer",
        "C. Tengstedt"
       ],
       "min": 1
@@ -25951,8 +25952,8 @@
      "label": "Victoire Strasbourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Strasbourg",
-     "odds": 1.8,
-     "p": 0.4928,
+     "odds": 1.81,
+     "p": 0.4919,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -25970,7 +25971,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Angers SCO",
      "odds": 3.73,
-     "p": 0.3651,
+     "p": 0.3654,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -26002,8 +26003,8 @@
      "label": "Victoire Paris SG",
      "market": "Résultat du match (t. rég)",
      "sel": "Paris SG",
-     "odds": 1.36,
-     "p": 0.4442,
+     "odds": 1.37,
+     "p": 0.4451,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32596,8 +32597,8 @@
      "label": "Victoire Gérone",
      "market": "Résultat du match (t. rég)",
      "sel": "Gérone",
-     "odds": 2.4,
-     "p": 0.4131,
+     "odds": 2.35,
+     "p": 0.4146,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32614,8 +32615,8 @@
      "label": "Victoire Grenade",
      "market": "Résultat du match (t. rég)",
      "sel": "Grenade",
-     "odds": 2.57,
-     "p": 0.3805,
+     "odds": 2.65,
+     "p": 0.3785,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32713,8 +32714,8 @@
      "label": "Victoire Real Valladolid",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Valladolid",
-     "odds": 1.72,
-     "p": 0.3883,
+     "odds": 1.7,
+     "p": 0.3891,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32731,8 +32732,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.4,
-     "p": 0.3539,
+     "odds": 3.37,
+     "p": 0.3547,
      "cond": {
       "k": "diff",
       "side": "home",
