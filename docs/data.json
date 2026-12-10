@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:22:02.231223+00:00",
+ "generated": "2026-12-10T14:25:04.868444+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -57,16 +57,16 @@
     {
      "event_id": "bc-1299642683772928",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J15",
      "start": "2026-12-10T17:30:00.000Z",
      "home": "Diriyah Club",
      "away": "Al-Fayha",
      "label": "Al-Fayha ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Al-Fayha",
-     "odds": 1.96,
-     "p": 0.6032,
-     "p_market": 0.4804,
+     "odds": 1.89,
+     "p": 0.6042,
+     "p_market": 0.4855,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -74,7 +74,7 @@
       "max": null
      },
      "kind": "small_bet",
-     "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 60 % · cote sous-estimée (Betclic 48 %) · historique compatible : Al Fayha 8/15, Al Diriyah 10/14",
+     "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89 · proba 60 % · cote sous-estimée (Betclic 49 %) · historique compatible : Al Fayha 8/15, Al Diriyah 10/14",
      "result": null,
      "score": "",
      "surprise": true,
@@ -149,41 +149,6 @@
      }
     },
     {
-     "event_id": "bc-1298848837300288",
-     "sport": "football",
-     "competition": "Arabie Saoudite PL",
-     "start": "2026-12-10T14:45:00.000Z",
-     "home": "Al Faisaly FC",
-     "away": "Al-Khaleej",
-     "label": "T. Bongonda ou M. Barrow marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "T. Bongonda / M. Barrow",
-     "odds": 1.88,
-     "p": 0.5745,
-     "p_market": 0.4925,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "T. Bongonda",
-       "M. Barrow"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "why": "Al-Khaleej 10e vs Al Faisaly FC 15e · forme 7/15 vs 4/15 · Al Faisaly FC : 1 défaites de suite · écart moyen en défaite 2.0 · proba 57 % · cote sous-estimée (Betclic 49 %) · Théo Bongonda : 3 but(s) sur 8 matchs joués (5 derniers : 2) · Musa Barrow : 3 but(s) sur 9 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "ksa.1",
-     "espn": {
-      "lg": "ksa.1",
-      "id": "401900439",
-      "swap": false,
-      "day": "20261210"
-     }
-    },
-    {
      "event_id": "bc-1291949105508353",
      "sport": "football",
      "competition": "Ligue Europa • J6",
@@ -215,10 +180,40 @@
       "swap": false,
       "day": "20261210"
      }
+    },
+    {
+     "event_id": "bc-1291898687885312",
+     "sport": "football",
+     "competition": "Ligue Conférence • J5",
+     "start": "2026-12-10T17:45:00.000Z",
+     "home": "Lincoln Red Imps FC",
+     "away": "FC Midtjylland",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.83,
+     "p": 0.5487,
+     "p_market": 0.5251,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "FC Midtjylland 25e vs Lincoln Red Imps FC 29e · forme 4/15 vs 3/15 · Lincoln Red Imps FC : 1 défaites de suite · écart moyen en défaite 1.67 · proba 55 %",
+     "result": null,
+     "score": "",
+     "surprise": false,
+     "lg": "uefa.europa.conf",
+     "espn": {
+      "lg": "uefa.europa.conf",
+      "id": "401915798",
+      "swap": false,
+      "day": "20261210"
+     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T14:22:02.231223+00:00",
+   "created": "2026-12-10T14:25:04.868444+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -257,7 +252,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-0 · 82'"
+     "live": "0-0 · 90'+1'"
     },
     {
      "event_id": "bc-1298848837300288",
@@ -934,7 +929,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-0 · 82'"
+     "live": "0-0 · 90'+1'"
     },
     {
      "event_id": "bc-1298848837300288",
@@ -1563,7 +1558,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-0 · 82'"
+     "live": "0-0 · 90'+1'"
     },
     {
      "event_id": "bc-1298848837300288",
@@ -22105,13 +22100,13 @@
   {
    "id": "bc-1298848837300288",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J15",
    "start": "2026-12-10T14:45:00.000Z",
    "home": "Al Faisaly FC",
    "away": "Al-Khaleej",
    "lg": "ksa.1",
    "why": "Al-Khaleej 10e vs Al Faisaly FC 15e · forme 7/15 vs 4/15 · Al Faisaly FC : 1 défaites de suite · écart moyen en défaite 2.0",
-   "n_markets": 92,
+   "n_markets": 95,
    "safe": {
     "label": "Al-Khaleej ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -22134,25 +22129,6 @@
    },
    "reason": "Retenu pour le Safe",
    "picks": [
-    {
-     "label": "Al Faisaly FC ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al Faisaly FC ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.952,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
     {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
@@ -22184,22 +22160,6 @@
      "kind": "big_not_lose_by",
      "cats": [
       "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.06,
-     "p": 0.9047,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
       "semi",
       "hard"
      ]
@@ -22240,36 +22200,80 @@
      ]
     },
     {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.18,
-     "p": 0.7967,
+     "label": "A. Mendy ou J. King buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Mendy / J. King",
+     "odds": 1.27,
+     "p": 0.7503,
      "cond": {
-      "k": "total",
-      "under": 4.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Mendy",
+       "J. King"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Al-Khaleej ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Al-Khaleej",
+     "odds": 1.49,
+     "p": 0.7143,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Al Faisaly FC ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al Faisaly FC ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.7544,
+     "label": "A. Mendy ou J. King marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "A. Mendy / J. King",
+     "odds": 1.39,
+     "p": 0.7126,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "A. Mendy",
+       "J. King"
+      ],
+      "min": 1
      },
-     "kind": "small_cap",
+     "kind": "player",
      "cats": [
-      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Mendy ou M. Barrow buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Mendy / M. Barrow",
+     "odds": 1.33,
+     "p": 0.7106,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Mendy",
+       "M. Barrow"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -22289,11 +22293,6 @@
      "cat": "semi",
      "date": "2026-12-10",
      "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-10",
-     "label": "T. Bongonda ou M. Barrow marque (au moins un)"
     }
    ]
   },
@@ -22503,19 +22502,19 @@
   {
    "id": "bc-1299642683772928",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J15",
    "start": "2026-12-10T17:30:00.000Z",
    "home": "Diriyah Club",
    "away": "Al-Fayha",
    "lg": "ksa.1",
    "why": "Diriyah Club 11e vs Al-Fayha 12e · forme 4/15 vs 7/15 · écart moyen en défaite 1.89",
-   "n_markets": 91,
+   "n_markets": 95,
    "safe": {
     "label": "Al-Fayha ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Fayha ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.11,
-    "p": 0.9228,
+    "odds": 1.09,
+    "p": 0.9245,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -22533,30 +22532,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Al-Fayha ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al-Fayha ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9888,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Al-Fayha ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Fayha ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.11,
-     "p": 0.9228,
+     "odds": 1.09,
+     "p": 0.9245,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22574,8 +22554,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9197,
+     "odds": 1.03,
+     "p": 0.914,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -22590,8 +22570,8 @@
      "label": "Al-Fayha ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Fayha ne perd pas ou perd de 1 but exactement",
-     "odds": 1.34,
-     "p": 0.8102,
+     "odds": 1.31,
+     "p": 0.8122,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22608,8 +22588,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.7545,
+     "odds": 1.24,
+     "p": 0.7389,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -22624,8 +22604,8 @@
      "label": "G. Laborde ou D. Núñez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "G. Laborde / D. Núñez",
-     "odds": 1.26,
-     "p": 0.7349,
+     "odds": 1.29,
+     "p": 0.7178,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -22644,8 +22624,8 @@
      "label": "G. Laborde ou A. Boulbina buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "G. Laborde / A. Boulbina",
-     "odds": 1.29,
-     "p": 0.7178,
+     "odds": 1.32,
+     "p": 0.7015,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -22664,8 +22644,8 @@
      "label": "M. Al-Nemer ou D. Núñez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Al-Nemer / D. Núñez",
-     "odds": 1.31,
-     "p": 0.7068,
+     "odds": 1.32,
+     "p": 0.7015,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -22677,6 +22657,24 @@
      },
      "kind": "player",
      "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Diriyah Club ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Diriyah Club ou Nul",
+     "odds": 1.22,
+     "p": 0.6946,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
       "hard"
      ]
     }
@@ -25267,7 +25265,13 @@
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "shot",
+     "date": "2026-12-10",
+     "label": "Les deux équipes marquent"
+    }
+   ]
   },
   {
    "id": "bc-1291945884286976",
@@ -33362,10 +33366,10 @@
   "events_upcoming": 185,
   "analysed": 184,
   "with_stats": 172,
-  "stats_calls": 7,
+  "stats_calls": 8,
   "stats_errors": 5,
   "settled": 0,
-  "last_odds": "2026-12-10T14:21:50.363Z",
+  "last_odds": "2026-12-10T14:24:51.344Z",
   "skipped": []
  },
  "log": [
