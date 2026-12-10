@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T23:38:02.968035+00:00",
- "today": "2026-12-09",
+ "generated": "2026-12-10T00:44:46.398593+00:00",
+ "today": "2026-12-10",
  "coupons": [
   {
    "cat": "long",
@@ -213,7 +213,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-09T23:38:02.968035+00:00",
+   "created": "2026-12-10T00:44:46.398593+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -893,7 +893,7 @@
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T23:38:02.968035+00:00",
+   "created": "2026-12-10T00:44:46.398593+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1519,7 +1519,7 @@
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T23:38:02.968035+00:00",
+   "created": "2026-12-10T00:44:46.398593+00:00",
    "name": "Safe"
   },
   {
@@ -2197,7 +2197,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-09T23:38:02.968035+00:00",
+   "created": "2026-12-10T00:44:46.398593+00:00",
    "name": "Hard"
   },
   {
@@ -19359,92 +19359,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1290932583432192",
-   "sport": "football",
-   "competition": "Ligue des Champions",
-   "start": "2026-12-08T17:45:00.000Z",
-   "home": "Viking FK",
-   "away": "Feyenoord",
-   "lg": "uefa.champions",
-   "why": "Viking FK 27e vs Feyenoord 32e · forme 4/15 vs 3/15 · Feyenoord : 3 défaites de suite · écart moyen en défaite 2.56",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Viking FK",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Viking FK",
-     "odds": 2.5,
-     "p": 0.5242,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Feyenoord",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Feyenoord",
-     "odds": 2.28,
-     "p": 0.3076,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1290932795236352",
-   "sport": "football",
-   "competition": "Ligue des Champions",
-   "start": "2026-12-08T17:45:00.000Z",
-   "home": "Villarreal",
-   "away": "Sabah FK",
-   "lg": "uefa.champions",
-   "why": "Villarreal 24e vs Sabah FK 33e · forme 6/15 vs 3/15 · Sabah FK : 3 défaites de suite · écart moyen en défaite 2.75",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Villarreal",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Villarreal",
-     "odds": 1.15,
-     "p": 0.7425,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1296283702669312",
    "sport": "football",
    "competition": "Angl. Championship",
@@ -28253,7 +28167,7 @@
    "home": "Almeria",
    "away": "Albacete Balompie",
    "lg": "esp.2",
-   "why": "Almeria 1e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations",
+   "why": "Almeria 2e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -29433,7 +29347,7 @@
    "home": "Cadix",
    "away": "Sabadell",
    "lg": "esp.2",
-   "why": "Cadix 20e vs Sabadell 13e · forme 4/15 vs 4/15 · écart moyen en défaite 1.5",
+   "why": "Cadix 21e vs Sabadell 14e · forme 4/15 vs 4/15 · écart moyen en défaite 1.5",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -29857,7 +29771,7 @@
    "home": "Real Oviedo",
    "away": "Real Sociedad B",
    "lg": "esp.2",
-   "why": "Real Oviedo 12e vs Real Sociedad B 18e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78",
+   "why": "Real Oviedo 13e vs Real Sociedad B 19e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -30385,7 +30299,7 @@
    "home": "Las Palmas",
    "away": "Celta Fortuna",
    "lg": "esp.2",
-   "why": "Las Palmas 9e vs Celta Fortuna 19e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88",
+   "why": "Las Palmas 9e vs Celta Fortuna 20e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -30985,7 +30899,7 @@
    "home": "Eibar",
    "away": "Sporting Gijon",
    "lg": "esp.2",
-   "why": "Eibar 7e vs Sporting Gijon 10e · forme 6/15 vs 2/15 · écart moyen en défaite 1.75 · 2 confrontations",
+   "why": "Eibar 8e vs Sporting Gijon 10e · forme 5/15 vs 2/15 · écart moyen en défaite 1.75 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -30995,7 +30909,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Eibar",
      "odds": 1.63,
-     "p": 0.5174,
+     "p": 0.4893,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31537,35 +31451,17 @@
    "home": "Grenade",
    "away": "Gérone",
    "lg": "esp.2",
-   "why": "Gérone 4e vs Grenade 3e · forme 9/15 vs 11/15 · écart moyen en défaite 1.6",
+   "why": "Gérone 4e vs Grenade 3e · forme 9/15 vs 8/15 · Grenade : 1 défaites de suite · écart moyen en défaite 1.6",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Grenade",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Grenade",
-     "odds": 2.75,
-     "p": 0.4078,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Victoire Gérone",
      "market": "Résultat du match (t. rég)",
      "sel": "Gérone",
      "odds": 2.15,
-     "p": 0.39,
+     "p": 0.4205,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -31573,6 +31469,24 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Grenade",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Grenade",
+     "odds": 2.75,
+     "p": 0.3768,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -32019,7 +31933,7 @@
    "home": "Cordoue",
    "away": "CD Castellon",
    "lg": "esp.2",
-   "why": "CD Castellon 2e vs Cordoue 6e · forme 11/15 vs 13/15 · écart moyen en défaite 1.62 · 2 confrontations",
+   "why": "CD Castellon 1e vs Cordoue 6e · forme 13/15 vs 13/15 · écart moyen en défaite 1.62 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -32029,7 +31943,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "CD Castellon",
      "odds": 2.07,
-     "p": 0.5068,
+     "p": 0.5336,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32449,7 +32363,7 @@
    "home": "Real Valladolid",
    "away": "Tenerife",
    "lg": "esp.2",
-   "why": "Real Valladolid 11e vs Tenerife 15e · forme 7/15 vs 6/15 · écart moyen en défaite 2.14",
+   "why": "Real Valladolid 12e vs Tenerife 11e · forme 7/15 vs 8/15 · écart moyen en défaite 2.14",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -32459,7 +32373,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Real Valladolid",
      "odds": 1.88,
-     "p": 0.3874,
+     "p": 0.3798,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32477,7 +32391,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.18,
-     "p": 0.3561,
+     "p": 0.3577,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32618,7 +32532,7 @@
    "home": "Club Deportivo Eldense",
    "away": "FC Andorra",
    "lg": "esp.2",
-   "why": "Club Deportivo Eldense 14e vs FC Andorra 21e · forme 7/15 vs 6/15 · écart moyen en défaite 1.7",
+   "why": "Club Deportivo Eldense 15e vs FC Andorra 18e · forme 7/15 vs 6/15 · écart moyen en défaite 1.7",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -32628,7 +32542,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Club Deportivo Eldense",
      "odds": 2.3,
-     "p": 0.4778,
+     "p": 0.4754,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32646,7 +32560,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "FC Andorra",
      "odds": 2.72,
-     "p": 0.3442,
+     "p": 0.3452,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33534,7 +33448,7 @@
   "events_upcoming": 175,
   "analysed": 174,
   "with_stats": 162,
-  "stats_calls": 98,
+  "stats_calls": 81,
   "stats_errors": 29,
   "settled": 0,
   "last_odds": "2026-12-09T14:46:07.746Z",
