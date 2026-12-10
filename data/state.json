@@ -13930,8 +13930,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "proba 86 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "kor.1",
      "warned": true
     },
@@ -13956,8 +13956,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "proba 86 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "kor.1",
      "warned": true
     },
@@ -14518,8 +14518,8 @@
      },
      "kind": "other",
      "why": "proba 83 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Daejeon Citizen ne perd pas ou perd de 1 but ou moins",
      "lg": "kor.1",
@@ -14544,8 +14544,8 @@
      },
      "kind": "other",
      "why": "proba 78 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Jeonbuk Hyundai Motors ne perd pas ou perd de 1 but ou moins",
      "lg": "kor.1",
@@ -15132,8 +15132,8 @@
      },
      "kind": "other",
      "why": "proba 62 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "kor.1",
@@ -15158,8 +15158,8 @@
      },
      "kind": "other",
      "why": "proba 69 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "kor.1",
@@ -17220,7 +17220,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T04:21:31.531865+00:00"
+   "created": "2026-12-10T06:09:31.756185+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -18467,7 +18467,7 @@
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T04:21:31.531865+00:00"
+   "created": "2026-12-10T06:09:31.756185+00:00"
   },
   "2026-12-10-semi": {
    "cat": "semi",
@@ -19145,7 +19145,7 @@
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T04:21:31.531865+00:00"
+   "created": "2026-12-10T06:09:31.756185+00:00"
   },
   "2026-12-10-shots": {
    "id": "2026-12-10-shots",
@@ -19311,7 +19311,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T04:21:31.531865+00:00",
+   "created": "2026-12-10T06:09:31.756185+00:00",
    "single": true
   }
  },
@@ -19336,12 +19336,6 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
@@ -19375,9 +19369,15 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request"
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-10T04:21:31.531865+00:00",
+ "last_run": "2026-12-10T06:09:31.756185+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",

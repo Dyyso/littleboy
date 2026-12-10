@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T04:21:31.531865+00:00",
+ "generated": "2026-12-10T06:09:31.756185+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -213,7 +213,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T04:21:31.531865+00:00",
+   "created": "2026-12-10T06:09:31.756185+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -893,7 +893,7 @@
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T04:21:31.531865+00:00",
+   "created": "2026-12-10T06:09:31.756185+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1519,7 +1519,7 @@
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T04:21:31.531865+00:00",
+   "created": "2026-12-10T06:09:31.756185+00:00",
    "name": "Safe"
   },
   {
@@ -2199,7 +2199,7 @@
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T04:21:31.531865+00:00",
+   "created": "2026-12-10T06:09:31.756185+00:00",
    "name": "Hard"
   },
   {
@@ -3587,8 +3587,8 @@
      },
      "kind": "other",
      "why": "proba 83 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Daejeon Citizen ne perd pas ou perd de 1 but ou moins",
      "lg": "kor.1",
@@ -3613,8 +3613,8 @@
      },
      "kind": "other",
      "why": "proba 78 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Jeonbuk Hyundai Motors ne perd pas ou perd de 1 but ou moins",
      "lg": "kor.1",
@@ -4204,8 +4204,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "proba 86 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "kor.1",
      "warned": true
     },
@@ -4230,8 +4230,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "proba 86 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "kor.1",
      "warned": true
     },
@@ -4793,8 +4793,8 @@
      },
      "kind": "other",
      "why": "proba 62 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "kor.1",
@@ -4819,8 +4819,8 @@
      },
      "kind": "other",
      "why": "proba 69 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "kor.1",
@@ -32748,8 +32748,8 @@
   "events_upcoming": 175,
   "analysed": 174,
   "with_stats": 162,
-  "stats_calls": 172,
-  "stats_errors": 29,
+  "stats_calls": 26,
+  "stats_errors": 23,
   "settled": 0,
   "last_odds": "2026-12-09T14:46:07.746Z",
   "skipped": []
