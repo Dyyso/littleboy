@@ -17907,7 +17907,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-0 · 26'"
+     "live": "1-0 · 42'"
     },
     {
      "event_id": "bc-1291894280704000",
@@ -18535,7 +18535,7 @@
       "swap": false,
       "day": "20261210"
      },
-     "live": "0-0 · 26'"
+     "live": "1-0 · 42'"
     },
     {
      "event_id": "bc-1291894280704000",
@@ -19311,7 +19311,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T15:11:02.988347+00:00",
+   "created": "2026-12-10T15:26:58.822058+00:00",
    "single": true
   },
   "2026-12-11-safe": {
@@ -19380,6 +19380,31 @@
      }
     },
     {
+     "event_id": "bc-1303886998540288",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-11T18:00:00.000Z",
+     "home": "Kawkab Marrakech",
+     "away": "Mat Maghrib Association Tetouan",
+     "label": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9479,
+     "p_market": 0.9479,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 13/15 vs 4/15 · proba 95 %",
+     "result": null,
+     "score": "",
+     "lg": "mar.1"
+    },
+    {
      "event_id": "bc-1298993872142336",
      "sport": "football",
      "competition": "Espagne LaLiga 2 • J18",
@@ -19442,12 +19467,12 @@
      }
     }
    ],
-   "odds": 1.26,
-   "p": 0.6274,
+   "odds": 1.29,
+   "p": 0.5947,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T15:11:02.988347+00:00"
+   "created": "2026-12-10T15:26:58.822058+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -19522,6 +19547,32 @@
      }
     },
     {
+     "event_id": "bc-1303886998540288",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-11T18:00:00.000Z",
+     "home": "Kawkab Marrakech",
+     "away": "Mat Maghrib Association Tetouan",
+     "label": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9479,
+     "p_market": 0.9479,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 13/15 vs 4/15 · proba 95 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "mar.1"
+    },
+    {
      "event_id": "bc-1298993872142336",
      "sport": "football",
      "competition": "Espagne LaLiga 2 • J18",
@@ -19586,13 +19637,13 @@
      }
     }
    ],
-   "odds": 1.82,
-   "p": 0.4911,
+   "odds": 1.86,
+   "p": 0.4655,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T15:11:02.988347+00:00"
+   "created": "2026-12-10T15:26:58.822058+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -19667,6 +19718,31 @@
      }
     },
     {
+     "event_id": "bc-1303886998540288",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-11T18:00:00.000Z",
+     "home": "Kawkab Marrakech",
+     "away": "Mat Maghrib Association Tetouan",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.46,
+     "p": 0.6685,
+     "p_market": 0.6685,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 13/15 vs 4/15 · proba 67 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou moins",
+     "lg": "mar.1"
+    },
+    {
      "event_id": "bc-1298993872142336",
      "sport": "football",
      "competition": "Espagne LaLiga 2 • J18",
@@ -19730,21 +19806,32 @@
      }
     }
    ],
-   "odds": 3.55,
-   "p": 0.3246,
+   "odds": 5.18,
+   "p": 0.217,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T15:11:02.988347+00:00"
+   "created": "2026-12-10T15:26:58.822058+00:00"
   }
  },
  "log": [
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
@@ -19788,20 +19875,9 @@
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-10T15:11:02.988347+00:00",
+ "last_run": "2026-12-10T15:26:58.822058+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -33759,6 +33835,509 @@
      "cond": {
       "k": "diff",
       "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1303885735002112": {
+   "id": "bc-1303885735002112",
+   "sport": "football",
+   "competition": "Maroc Botola Pro",
+   "start": "2026-12-11T20:00:00.000Z",
+   "home": "Wydad Temara",
+   "away": "FUS Rabat",
+   "lg": "mar.1",
+   "why": "FUS Rabat 11e vs Wydad Temara 15e · forme 8/15 vs 7/15 · Wydad Temara : 1 défaites de suite",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire FUS Rabat",
+     "market": "Résultat du match (t. rég)",
+     "sel": "FUS Rabat",
+     "odds": 2.33,
+     "p": 0.3971,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 2.9,
+     "p": 0.3185,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1303886998540288": {
+   "id": "bc-1303886998540288",
+   "sport": "football",
+   "competition": "Maroc Botola Pro • J10",
+   "start": "2026-12-11T18:00:00.000Z",
+   "home": "Kawkab Marrakech",
+   "away": "Mat Maghrib Association Tetouan",
+   "lg": "mar.1",
+   "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 13/15 vs 4/15",
+   "n_markets": 21,
+   "safe": {
+    "label": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.02,
+    "p": 0.9479,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9479,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.08,
+     "p": 0.887,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Kawkab Marrakech ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Kawkab Marrakech ou Nul",
+     "odds": 1.11,
+     "p": 0.8641,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Mat Maghrib Association Tetouan ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mat Maghrib Association Tetouan ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.1,
+     "p": 0.8527,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "H. Zagmouzi ou M. Dadssi ou S. Essallami marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "H. Zagmouzi / M. Dadssi / S. Essallami",
+     "odds": 1.26,
+     "p": 0.7349,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "H. Zagmouzi",
+       "M. Dadssi",
+       "S. Essallami"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "H. Zagmouzi ou M. Dadssi ou M. Mhaidi marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "H. Zagmouzi / M. Dadssi / M. Mhaidi",
+     "odds": 1.38,
+     "p": 0.671,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "H. Zagmouzi",
+       "M. Dadssi",
+       "M. Mhaidi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "H. Zagmouzi ou S. Essallami ou M. Mhaidi marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "H. Zagmouzi / S. Essallami / M. Mhaidi",
+     "odds": 1.38,
+     "p": 0.671,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "H. Zagmouzi",
+       "S. Essallami",
+       "M. Mhaidi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.46,
+     "p": 0.6685,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1303889560207360": {
+   "id": "bc-1303889560207360",
+   "sport": "football",
+   "competition": "Maroc Botola Pro",
+   "start": "2026-12-12T16:00:00.000Z",
+   "home": "Union Sportif Amal Tiznit",
+   "away": "Renaissance Ezzmamra",
+   "lg": "mar.1",
+   "why": "Renaissance Ezzmamra 16e vs Union Sportif Amal Tiznit 13e · forme 2/15 vs 5/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Renaissance Ezzmamra",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Renaissance Ezzmamra",
+     "odds": 2.3,
+     "p": 0.3961,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 2.95,
+     "p": 0.3075,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1303890038378496": {
+   "id": "bc-1303890038378496",
+   "sport": "football",
+   "competition": "Maroc Botola Pro",
+   "start": "2026-12-12T20:00:00.000Z",
+   "home": "CODM Meknes",
+   "away": "Raja Casablanca",
+   "lg": "mar.1",
+   "why": "Raja Casablanca 6e vs CODM Meknes 2e · forme 7/15 vs 11/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Raja Casablanca",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Raja Casablanca",
+     "odds": 2.33,
+     "p": 0.3898,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 2.8,
+     "p": 0.3242,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1303890043600896": {
+   "id": "bc-1303890043600896",
+   "sport": "football",
+   "competition": "Maroc Botola Pro",
+   "start": "2026-12-12T18:00:00.000Z",
+   "home": "Difaa Hassani El Jadidi",
+   "away": "Hassania Agadir",
+   "lg": "mar.1",
+   "why": "Difaa Hassani El Jadidi 12e vs Hassania Agadir 5e · forme 8/15 vs 5/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Difaa Hassani El Jadidi",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Difaa Hassani El Jadidi",
+     "odds": 2.45,
+     "p": 0.3665,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Hassania Agadir",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Hassania Agadir",
+     "odds": 2.67,
+     "p": 0.3375,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1303890683236352": {
+   "id": "bc-1303890683236352",
+   "sport": "football",
+   "competition": "Maroc Botola Pro",
+   "start": "2026-12-13T20:00:00.000Z",
+   "home": "Union Touarga",
+   "away": "FAR Rabat",
+   "lg": "mar.1",
+   "why": "FAR Rabat 10e vs Union Touarga 9e · forme 7/15 vs 4/15 · Union Touarga : 1 défaites de suite",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire FAR Rabat",
+     "market": "Résultat du match (t. rég)",
+     "sel": "FAR Rabat",
+     "odds": 1.8,
+     "p": 0.5076,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1303892722716672": {
+   "id": "bc-1303892722716672",
+   "sport": "football",
+   "competition": "Maroc Botola Pro",
+   "start": "2026-12-13T18:00:00.000Z",
+   "home": "Wydad Casablanca",
+   "away": "Mas Maghrib A Fes",
+   "lg": "mar.1",
+   "why": "Wydad Casablanca 1e vs Mas Maghrib A Fes 8e · forme 8/15 vs 7/15 · Mas Maghrib A Fes : 1 défaites de suite",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Wydad Casablanca",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Wydad Casablanca",
+     "odds": 2.23,
+     "p": 0.4078,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 2.87,
+     "p": 0.3174,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ]
+  },
+  "bc-1303892872658944": {
+   "id": "bc-1303892872658944",
+   "sport": "football",
+   "competition": "Maroc Botola Pro",
+   "start": "2026-12-13T16:00:00.000Z",
+   "home": "Ittihad Tanger",
+   "away": "RSB Berkane",
+   "lg": "mar.1",
+   "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 9/15 vs 9/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire RSB Berkane",
+     "market": "Résultat du match (t. rég)",
+     "sel": "RSB Berkane",
+     "odds": 1.83,
+     "p": 0.4962,
+     "cond": {
+      "k": "diff",
+      "side": "away",
       "min": 1,
       "max": null
      },
