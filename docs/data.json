@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:53:02.487086+00:00",
+ "generated": "2026-12-10T17:55:04.109754+00:00",
  "today": "2026-12-10",
  "coupons": [
   {
@@ -87,7 +87,7 @@
     {
      "event_id": "bc-1295067489787904",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-11T17:00:00.000Z",
      "home": "Corum Belediyespor",
      "away": "Amed Sportif Faaliyetler",
@@ -562,7 +562,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:53:02.487086+00:00",
+   "created": "2026-12-10T17:55:04.109754+00:00",
    "name": "Semi-safe"
   },
   {
@@ -602,7 +602,7 @@
     {
      "event_id": "bc-1295067489787904",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-11T17:00:00.000Z",
      "home": "Corum Belediyespor",
      "away": "Amed Sportif Faaliyetler",
@@ -1052,7 +1052,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:53:02.487086+00:00",
+   "created": "2026-12-10T17:55:04.109754+00:00",
    "name": "Safe"
   },
   {
@@ -1094,7 +1094,7 @@
     {
      "event_id": "bc-1295067489787904",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-11T17:00:00.000Z",
      "home": "Corum Belediyespor",
      "away": "Amed Sportif Faaliyetler",
@@ -1560,7 +1560,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T17:53:02.487086+00:00",
+   "created": "2026-12-10T17:55:04.109754+00:00",
    "name": "Hard"
   },
   {
@@ -29026,7 +29026,7 @@
   {
    "id": "bc-1295067489787904",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-11T17:00:00.000Z",
    "home": "Corum Belediyespor",
    "away": "Amed Sportif Faaliyetler",
@@ -29107,22 +29107,6 @@
      ]
     },
     {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.05,
-     "p": 0.8134,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Amed Sportif Faaliyetler ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Amed Sportif Faaliyetler ne perd pas ou perd de 1 but exactement",
@@ -29135,24 +29119,6 @@
       "max": null
      },
      "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Corum Belediyespor ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Corum Belediyespor ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.808,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
@@ -29179,17 +29145,55 @@
      ]
     },
     {
-     "label": "S. Ballet ou G. Orban buteur ou passeur décisif (au moins un)",
+     "label": "Amed Sportif Faaliyetler ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Amed Sportif Faaliyetler",
+     "odds": 1.45,
+     "p": 0.7107,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Moukoko ou G. Orban buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Ballet / G. Orban",
-     "odds": 1.53,
-     "p": 0.7332,
+     "sel": "Y. Moukoko / G. Orban",
+     "odds": 1.46,
+     "p": 0.6883,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "S. Ballet",
+       "Y. Moukoko",
        "G. Orban"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Orban ou J. Ramirez marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "G. Orban / J. Ramirez",
+     "odds": 1.56,
+     "p": 0.6874,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "G. Orban",
+       "J. Ramirez"
       ],
       "min": 1
      },
@@ -34063,8 +34067,8 @@
      "label": "Victoire Heerenveen",
      "market": "Résultat du match (t. rég)",
      "sel": "Heerenveen",
-     "odds": 1.64,
-     "p": 0.5391,
+     "odds": 1.66,
+     "p": 0.5399,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -39111,6 +39115,40 @@
    "in": []
   },
   {
+   "id": "bc-1301390877011968",
+   "sport": "football",
+   "competition": "Pays-Bas Eredivisie",
+   "start": "2026-12-20T15:45:00.000Z",
+   "home": "Go Ahead Eagles",
+   "away": "Ajax Amsterdam",
+   "lg": "ned.1",
+   "why": "Ajax Amsterdam 2e vs Go Ahead Eagles 8e · forme 11/15 vs 6/15 · écart moyen en défaite 2.86 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Ajax Amsterdam",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Ajax Amsterdam",
+     "odds": 1.58,
+     "p": 0.5376,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1299816417095680",
    "sport": "football",
    "competition": "Angl. Premier League",
@@ -39280,14 +39318,14 @@
   }
  },
  "diag": {
-  "events_received": 560,
-  "events_upcoming": 193,
-  "analysed": 193,
-  "with_stats": 174,
-  "stats_calls": 26,
+  "events_received": 561,
+  "events_upcoming": 194,
+  "analysed": 194,
+  "with_stats": 175,
+  "stats_calls": 23,
   "stats_errors": 23,
   "settled": 0,
-  "last_odds": "2026-12-10T17:52:48.496Z",
+  "last_odds": "2026-12-10T17:54:50.128Z",
   "skipped": []
  },
  "log": [
