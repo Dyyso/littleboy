@@ -16752,20 +16752,18 @@
      "start": "2026-12-10T17:45:00.000Z",
      "home": "Omonia Nicosie",
      "away": "Celtic Glasgow",
-     "label": "Omonia Nicosie ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Omonia Nicosie ou Nul",
-     "odds": 1.65,
-     "p": 0.6323,
-     "p_market": 0.5569,
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.55,
+     "p": 0.7014,
+     "p_market": 0.6031,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
+      "k": "total",
+      "over": 2.5
      },
-     "kind": "vn",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 63 % · cote sous-estimée (Betclic 56 %)",
+     "kind": "other",
+     "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67 · proba 70 % · cote sous-estimée (Betclic 60 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -17220,13 +17218,13 @@
      }
     }
    ],
-   "odds": 967.54,
-   "p": 0.0011,
+   "odds": 908.9,
+   "p": 0.0012,
    "based_on": "2026-12-10-semi",
    "id": "2026-12-10-hard",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T09:26:26.980985+00:00"
+   "created": "2026-12-10T09:44:16.612532+00:00"
   },
   "2026-12-09-safe": {
    "cat": "safe",
@@ -18050,7 +18048,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9166,
+     "p": 0.9021,
      "p_market": 0.9493,
      "cond": {
       "k": "diff",
@@ -18058,8 +18056,8 @@
       "min": -2,
       "max": null
      },
-     "kind": "small_cap",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 92 %",
+     "kind": "big_not_lose_by",
+     "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67 · proba 90 %",
      "result": null,
      "score": "",
      "lg": "uefa.europa",
@@ -18469,11 +18467,11 @@
     }
    ],
    "odds": 3.68,
-   "p": 0.1238,
+   "p": 0.1218,
    "id": "2026-12-10-safe",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T09:26:26.980985+00:00"
+   "created": "2026-12-10T09:44:16.612532+00:00"
   },
   "2026-12-10-semi": {
    "cat": "semi",
@@ -18683,14 +18681,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8314,
+     "p": 0.8782,
      "p_market": 0.8266,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations · proba 83 %",
+     "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67 · proba 88 % · cote sous-estimée (Betclic 83 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -19150,12 +19148,12 @@
     }
    ],
    "odds": 31.95,
-   "p": 0.0194,
+   "p": 0.0205,
    "based_on": "2026-12-10-safe",
    "id": "2026-12-10-semi",
    "date": "2026-12-10",
    "status": "pending",
-   "created": "2026-12-10T09:26:26.980985+00:00"
+   "created": "2026-12-10T09:44:16.612532+00:00"
   },
   "2026-12-10-shots": {
    "id": "2026-12-10-shots",
@@ -19323,7 +19321,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-10T09:26:26.980985+00:00",
+   "created": "2026-12-10T09:44:16.612532+00:00",
    "single": true
   }
  },
@@ -19350,6 +19348,11 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
@@ -19382,14 +19385,9 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261207 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261205 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261206 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-10T09:26:26.980985+00:00",
+ "last_run": "2026-12-10T09:44:16.612532+00:00",
  "analysed": {
   "bc-1290930294386688": {
    "id": "bc-1290930294386688",
@@ -22411,21 +22409,21 @@
    "home": "Omonia Nicosie",
    "away": "Celtic Glasgow",
    "lg": "uefa.europa",
-   "why": "Omonia Nicosie 26e vs Celtic Glasgow 32e · forme 6/15 vs 3/15 · Celtic Glasgow : 2 défaites de suite · écart moyen en défaite 1.0 · 1 confrontations",
+   "why": "Celtic Glasgow 25e vs Omonia Nicosie 26e · forme 6/15 vs 6/15 · Omonia Nicosie : 3 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 113,
    "safe": {
     "label": "Celtic Glasgow ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9166,
+    "p": 0.9021,
     "cond": {
      "k": "diff",
      "side": "away",
      "min": -2,
      "max": null
     },
-    "kind": "small_cap",
+    "kind": "big_not_lose_by",
     "cats": [
      "safe",
      "semi",
@@ -22440,7 +22438,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9491,
+     "p": 0.9638,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -22456,14 +22454,14 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9166,
+     "p": 0.9021,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -2,
       "max": null
      },
-     "kind": "small_cap",
+     "kind": "big_not_lose_by",
      "cats": [
       "safe",
       "semi",
@@ -22475,7 +22473,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8314,
+     "p": 0.8782,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -22491,17 +22489,37 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celtic Glasgow ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.8001,
+     "p": 0.7894,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": -1,
       "max": null
      },
-     "kind": "small_cap",
+     "kind": "big_not_lose_by",
      "cats": [
       "safe",
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Durán ou Callum Osmand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Durán / Callum Osmand",
+     "odds": 1.35,
+     "p": 0.7252,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Durán",
+       "Callum Osmand"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -22526,6 +22544,22 @@
      ]
     },
     {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.51,
+     "p": 0.703,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Shumaira Mheuka ou C. Durán buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Shumaira Mheuka / C. Durán",
@@ -22537,46 +22571,6 @@
       "players": [
        "Shumaira Mheuka",
        "C. Durán"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Kakoullis ou C. Durán buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Kakoullis / C. Durán",
-     "odds": 1.33,
-     "p": 0.6962,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Kakoullis",
-       "C. Durán"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Durán ou B. Nygren buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Durán / B. Nygren",
-     "odds": 1.34,
-     "p": 0.691,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Durán",
-       "B. Nygren"
       ],
       "min": 1
      },
@@ -22880,7 +22874,7 @@
    "away": "Hoffenheim",
    "lg": "uefa.europa",
    "why": "Anderlecht 11e vs Hoffenheim 15e · forme 9/15 vs 7/15 · écart moyen en défaite 1.8 · 1 confrontations",
-   "n_markets": 113,
+   "n_markets": 119,
    "safe": {
     "label": "Hoffenheim ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -23055,13 +23049,13 @@
   "bc-1291919006142464": {
    "id": "bc-1291919006142464",
    "sport": "football",
-   "competition": "Ligue Europa",
+   "competition": "Ligue Europa • J6",
    "start": "2026-12-10T17:45:00.000Z",
    "home": "NK Celje",
    "away": "Olympiakos",
    "lg": "uefa.europa",
    "why": "Olympiakos 9e vs NK Celje 28e · forme 10/15 vs 5/15 · écart moyen en défaite 2.5",
-   "n_markets": 112,
+   "n_markets": 113,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -23103,7 +23097,7 @@
      "label": "Olympiakos ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Olympiakos",
-     "odds": 1.13,
+     "odds": 1.12,
      "p": 0.8002,
      "cond": {
       "k": "diff",
@@ -23114,26 +23108,6 @@
      "kind": "vn",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Yaremchuk ou Marius M. buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Yaremchuk / Marius M.",
-     "odds": 1.18,
-     "p": 0.7847,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Yaremchuk",
-       "Marius M."
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -23158,16 +23132,16 @@
      ]
     },
     {
-     "label": "K. Fortounis ou Marius M. buteur ou passeur décisif (au moins un)",
+     "label": "R. Yaremchuk ou Marius M. buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "K. Fortounis / Marius M.",
-     "odds": 1.2,
-     "p": 0.7716,
+     "sel": "R. Yaremchuk / Marius M.",
+     "odds": 1.19,
+     "p": 0.7781,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "K. Fortounis",
+       "R. Yaremchuk",
        "Marius M."
       ],
       "min": 1
@@ -23214,6 +23188,22 @@
      },
      "kind": "player",
      "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7569,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
       "hard"
      ]
     }
