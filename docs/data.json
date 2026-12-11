@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:47:02.849764+00:00",
+ "generated": "2026-12-11T12:50:04.921147+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T12:47:02.849764+00:00",
+   "created": "2026-12-11T12:50:04.921147+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -444,7 +444,7 @@
     {
      "event_id": "bc-1299717729308672",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J15",
      "start": "2026-12-12T14:25:00.000Z",
      "home": "Al Ettifaq",
      "away": "Al-Hazem",
@@ -1397,7 +1397,7 @@
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:47:02.849764+00:00",
+   "created": "2026-12-11T12:50:04.921147+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1654,7 +1654,7 @@
     {
      "event_id": "bc-1299717729308672",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J15",
      "start": "2026-12-12T14:25:00.000Z",
      "home": "Al Ettifaq",
      "away": "Al-Hazem",
@@ -2538,7 +2538,7 @@
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:47:02.849764+00:00",
+   "created": "2026-12-11T12:50:04.921147+00:00",
    "name": "Safe"
   },
   {
@@ -2808,7 +2808,7 @@
     {
      "event_id": "bc-1299717729308672",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J15",
      "start": "2026-12-12T14:25:00.000Z",
      "home": "Al Ettifaq",
      "away": "Al-Hazem",
@@ -3803,7 +3803,7 @@
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:47:02.849764+00:00",
+   "created": "2026-12-11T12:50:04.921147+00:00",
    "name": "Hard"
   },
   {
@@ -34263,7 +34263,7 @@
    "away": "Al-Taawoun",
    "lg": "ksa.1",
    "why": "Neom SC 6e vs Al-Taawoun 17e · forme 6/15 vs 4/15 · écart moyen en défaite 1.82",
-   "n_markets": 133,
+   "n_markets": 136,
    "safe": {
     "label": "Al-Taawoun ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -35593,7 +35593,7 @@
   {
    "id": "bc-1299717729308672",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J15",
    "start": "2026-12-12T14:25:00.000Z",
    "home": "Al Ettifaq",
    "away": "Al-Hazem",
@@ -47936,10 +47936,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 51,
+  "stats_calls": 36,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-11T12:46:50.154Z",
+  "last_odds": "2026-12-11T12:49:51.778Z",
   "skipped": []
  },
  "log": [
