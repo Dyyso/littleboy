@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:16:37.998674+00:00",
+ "generated": "2026-12-11T09:20:04.352406+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T09:16:37.998674+00:00",
+   "created": "2026-12-11T09:20:04.352406+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -439,6 +439,39 @@
      "espn": {
       "lg": "ger.1",
       "id": "401884709",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294349040123906",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-12T14:30:00.000Z",
+     "home": "SC Paderborn 07",
+     "away": "Elversberg",
+     "label": "Elversberg ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Elversberg ne perd pas ou perd de 1 but exactement",
+     "odds": 1.19,
+     "p": 0.7946,
+     "p_market": 0.7792,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "SC Paderborn 07 14e vs Elversberg 10e · forme 5/15 vs 6/15 · écart moyen en défaite 2.17 · proba 79 % · historique compatible : SV Elversberg 10/12, SC Paderborn 07 10/12",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Elversberg ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884701",
       "swap": false,
       "day": "20261212"
      }
@@ -1000,13 +1033,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 126.56,
-   "p": 0.0083,
+   "odds": 150.61,
+   "p": 0.0066,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:16:37.998674+00:00",
+   "created": "2026-12-11T09:20:04.352406+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1256,6 +1289,37 @@
      "espn": {
       "lg": "ger.1",
       "id": "401884709",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294349040123906",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-12T14:30:00.000Z",
+     "home": "SC Paderborn 07",
+     "away": "Elversberg",
+     "label": "Elversberg ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Elversberg ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.8739,
+     "p_market": 0.906,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "SC Paderborn 07 14e vs Elversberg 10e · forme 5/15 vs 6/15 · écart moyen en défaite 2.17 · proba 87 % · historique compatible : SV Elversberg 10/12, SC Paderborn 07 11/12",
+     "result": null,
+     "score": "",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884701",
       "swap": false,
       "day": "20261212"
      }
@@ -1770,12 +1834,12 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 8.57,
-   "p": 0.0888,
+   "odds": 9.0,
+   "p": 0.0776,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:16:37.998674+00:00",
+   "created": "2026-12-11T09:20:04.352406+00:00",
    "name": "Safe"
   },
   {
@@ -2044,6 +2108,42 @@
      "espn": {
       "lg": "ger.1",
       "id": "401884709",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294349040123906",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-12T14:30:00.000Z",
+     "home": "SC Paderborn 07",
+     "away": "Elversberg",
+     "label": "S. Marino ou N. Futkeu marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "S. Marino / N. Futkeu",
+     "odds": 1.66,
+     "p": 0.6321,
+     "p_market": 0.5578,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "S. Marino",
+       "N. Futkeu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "SC Paderborn 07 14e vs Elversberg 10e · forme 5/15 vs 6/15 · écart moyen en défaite 2.17 · proba 63 % · cote sous-estimée (Betclic 56 %) · Stefano Marino : 5 but(s) sur 10 matchs joués (5 derniers : 3) · Noel Futkeu : 3 but(s) sur 8 matchs joués (5 derniers : 3)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Elversberg ne perd pas ou perd de 1 but ou moins",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884701",
       "swap": false,
       "day": "20261212"
      }
@@ -2644,13 +2744,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 15795.1,
+   "odds": 26219.86,
    "p": 0.0001,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:16:37.998674+00:00",
+   "created": "2026-12-11T09:20:04.352406+00:00",
    "name": "Hard"
   },
   {
@@ -3184,7 +3284,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:16:37.998674+00:00",
+   "created": "2026-12-11T09:20:04.352406+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3649,7 +3749,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:16:37.998674+00:00",
+   "created": "2026-12-11T09:20:04.352406+00:00",
    "name": "Safe"
   },
   {
@@ -4128,7 +4228,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:16:37.998674+00:00",
+   "created": "2026-12-11T09:20:04.352406+00:00",
    "name": "Hard"
   },
   {
@@ -34238,7 +34338,7 @@
    "away": "Augsbourg",
    "lg": "ger.1",
    "why": "Borussia Dortmund 1e vs Augsbourg 8e · forme 10/15 vs 9/15 · écart moyen en défaite 1.89 · 2 confrontations",
-   "n_markets": 52,
+   "n_markets": 106,
    "safe": {
     "label": "Augsbourg ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -34353,6 +34453,26 @@
      ]
     },
     {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.25,
+     "p": 0.7407,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "F. Silva ou S. Guirassy buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "F. Silva / S. Guirassy",
@@ -34391,26 +34511,6 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "K. Karetsas ou S. Guirassy buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "K. Karetsas / S. Guirassy",
-     "odds": 1.21,
-     "p": 0.7115,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "K. Karetsas",
-       "S. Guirassy"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
@@ -34434,54 +34534,198 @@
   {
    "id": "bc-1294349040123906",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-12T14:30:00.000Z",
    "home": "SC Paderborn 07",
    "away": "Elversberg",
    "lg": "ger.1",
    "why": "SC Paderborn 07 14e vs Elversberg 10e · forme 5/15 vs 6/15 · écart moyen en défaite 2.17",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 52,
+   "safe": {
+    "label": "Elversberg ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Elversberg ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.05,
+    "p": 0.8739,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire SC Paderborn 07",
-     "market": "Résultat du match (t. rég)",
-     "sel": "SC Paderborn 07",
-     "odds": 2.25,
-     "p": 0.4078,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.13,
+     "p": 0.8758,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Elversberg",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Elversberg",
-     "odds": 2.75,
-     "p": 0.3743,
+     "label": "Elversberg ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Elversberg ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.8739,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Elversberg ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Elversberg ne perd pas ou perd de 1 but exactement",
+     "odds": 1.19,
+     "p": 0.7946,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "S. Marino ou G. Vidovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Marino / G. Vidovic",
+     "odds": 1.41,
+     "p": 0.6975,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Marino",
+       "G. Vidovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.44,
+     "p": 0.6915,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Marino ou N. Futkeu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Marino / N. Futkeu",
+     "odds": 1.41,
+     "p": 0.6914,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Marino",
+       "N. Futkeu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.46,
+     "p": 0.6904,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Marino ou R. Philippe buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Marino / R. Philippe",
+     "odds": 1.41,
+     "p": 0.6696,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Marino",
+       "R. Philippe"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Elversberg ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Elversberg ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "S. Marino ou N. Futkeu marque (au moins un)"
+    }
+   ]
   },
   {
    "id": "bc-1294349651447808",
@@ -44425,14 +44669,14 @@
   }
  },
  "diag": {
-  "events_received": 580,
-  "events_upcoming": 192,
-  "analysed": 192,
-  "with_stats": 173,
-  "stats_calls": 40,
-  "stats_errors": 39,
+  "events_received": 581,
+  "events_upcoming": 193,
+  "analysed": 193,
+  "with_stats": 174,
+  "stats_calls": 52,
+  "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-11T09:13:06.483Z",
+  "last_odds": "2026-12-11T09:19:49.033Z",
   "skipped": []
  },
  "log": [
