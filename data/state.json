@@ -19738,7 +19738,8 @@
      "why": "FUS Rabat 11e vs Wydad Temara 15e · forme 8/15 vs 7/15 · Wydad Temara : 1 défaites de suite · proba 91 %",
      "result": null,
      "score": "",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1299020806914048",
@@ -19761,16 +19762,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Arouca 7e vs Académico Viseu 8e · forme 7/15 vs 6/15 · Académico Viseu : 3 défaites de suite · écart moyen en défaite 1.6 · proba 91 % · cote sous-estimée (Betclic 84 %) · historique compatible : Arouca 14/15, Académico de Viseu 12/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885375",
       "swap": false,
       "day": "20261211"
-     },
-     "live": "1-1 · 90'"
+     }
     }
    ],
    "odds": 2.66,
@@ -20222,7 +20222,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1299020806914048",
@@ -20245,8 +20246,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Arouca 7e vs Académico Viseu 8e · forme 7/15 vs 6/15 · Académico Viseu : 3 défaites de suite · écart moyen en défaite 1.6 · proba 91 % · cote sous-estimée (Betclic 84 %) · historique compatible : Arouca 14/15, Académico de Viseu 12/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -20254,8 +20255,7 @@
       "id": "401885375",
       "swap": false,
       "day": "20261211"
-     },
-     "live": "1-1 · 90'"
+     }
     }
    ],
    "odds": 12.03,
@@ -20700,7 +20700,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "FUS Rabat ne perd pas ou perd de 1 but ou moins",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1299020806914048",
@@ -20723,8 +20724,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Arouca 7e vs Académico Viseu 8e · forme 7/15 vs 6/15 · Académico Viseu : 3 défaites de suite · écart moyen en défaite 1.6 · proba 91 % · cote sous-estimée (Betclic 84 %) · historique compatible : Arouca 14/15, Académico de Viseu 12/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -20732,8 +20733,7 @@
       "id": "401885375",
       "swap": false,
       "day": "20261211"
-     },
-     "live": "1-1 · 90'"
+     }
     }
    ],
    "odds": 150.56,
@@ -21907,7 +21907,7 @@
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T22:06:53.577636+00:00"
+   "created": "2026-12-11T23:15:45.465948+00:00"
   },
   "2026-12-12-semi": {
    "cat": "semi",
@@ -23148,7 +23148,7 @@
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T22:06:53.577636+00:00"
+   "created": "2026-12-11T23:15:45.465948+00:00"
   },
   "2026-12-12-shots": {
    "id": "2026-12-12-shots",
@@ -23327,7 +23327,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T22:06:53.577636+00:00",
+   "created": "2026-12-11T23:15:45.465948+00:00",
    "single": true
   },
   "2026-12-12-hard": {
@@ -24617,7 +24617,7 @@
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T22:06:53.577636+00:00"
+   "created": "2026-12-11T23:15:45.465948+00:00"
   }
  },
  "log": [
@@ -24644,8 +24644,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Wydad Temara – FUS Rabat (Maroc Botola Pro • J10) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
@@ -24653,8 +24652,15 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Wydad Temara – FUS Rabat (Maroc Botola Pro • J10) · aucun match ESPN ce jour",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Wydad Temara – FUS Rabat (Maroc Botola Pro • J10) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
@@ -24674,15 +24680,9 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-11T22:06:53.577636+00:00",
+ "last_run": "2026-12-11T23:15:45.465948+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",

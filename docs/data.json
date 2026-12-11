@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T22:06:53.577636+00:00",
+ "generated": "2026-12-11T23:15:45.465948+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T22:06:53.577636+00:00",
+   "created": "2026-12-11T23:15:45.465948+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1422,7 +1422,7 @@
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T22:06:53.577636+00:00",
+   "created": "2026-12-11T23:15:45.465948+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2588,7 +2588,7 @@
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T22:06:53.577636+00:00",
+   "created": "2026-12-11T23:15:45.465948+00:00",
    "name": "Safe"
   },
   {
@@ -3878,7 +3878,7 @@
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T22:06:53.577636+00:00",
+   "created": "2026-12-11T23:15:45.465948+00:00",
    "name": "Hard"
   },
   {
@@ -4370,7 +4370,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1299020806914048",
@@ -4393,8 +4394,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Arouca 7e vs Académico Viseu 8e · forme 7/15 vs 6/15 · Académico Viseu : 3 défaites de suite · écart moyen en défaite 1.6 · proba 91 % · cote sous-estimée (Betclic 84 %) · historique compatible : Arouca 14/15, Académico de Viseu 12/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -4402,8 +4403,7 @@
       "id": "401885375",
       "swap": false,
       "day": "20261211"
-     },
-     "live": "1-1 · 90'"
+     }
     }
    ],
    "odds": 12.03,
@@ -4839,7 +4839,8 @@
      "why": "FUS Rabat 11e vs Wydad Temara 15e · forme 8/15 vs 7/15 · Wydad Temara : 1 défaites de suite · proba 91 %",
      "result": null,
      "score": "",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1299020806914048",
@@ -4862,16 +4863,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Arouca 7e vs Académico Viseu 8e · forme 7/15 vs 6/15 · Académico Viseu : 3 défaites de suite · écart moyen en défaite 1.6 · proba 91 % · cote sous-estimée (Betclic 84 %) · historique compatible : Arouca 14/15, Académico de Viseu 12/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885375",
       "swap": false,
       "day": "20261211"
-     },
-     "live": "1-1 · 90'"
+     }
     }
    ],
    "odds": 2.66,
@@ -5316,7 +5316,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "FUS Rabat ne perd pas ou perd de 1 but ou moins",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1299020806914048",
@@ -5339,8 +5340,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Arouca 7e vs Académico Viseu 8e · forme 7/15 vs 6/15 · Académico Viseu : 3 défaites de suite · écart moyen en défaite 1.6 · proba 91 % · cote sous-estimée (Betclic 84 %) · historique compatible : Arouca 14/15, Académico de Viseu 12/13",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -5348,8 +5349,7 @@
       "id": "401885375",
       "swap": false,
       "day": "20261211"
-     },
-     "live": "1-1 · 90'"
+     }
     }
    ],
    "odds": 150.56,
@@ -47379,8 +47379,8 @@
    "played": 11,
    "won": 5,
    "rate": 45,
-   "legs": 177,
-   "legs_won": 163,
+   "legs": 178,
+   "legs_won": 164,
    "legs_rate": 92,
    "roi": -26,
    "pending": 2
@@ -47389,8 +47389,8 @@
    "played": 12,
    "won": 2,
    "rate": 17,
-   "legs": 182,
-   "legs_won": 144,
+   "legs": 183,
+   "legs_won": 145,
    "legs_rate": 79,
    "roi": -79,
    "pending": 1
@@ -47399,8 +47399,8 @@
    "played": 12,
    "won": 0,
    "rate": 0,
-   "legs": 185,
-   "legs_won": 114,
+   "legs": 186,
+   "legs_won": 115,
    "legs_rate": 62,
    "roi": -100,
    "pending": 1
@@ -47428,8 +47428,8 @@
   "analysed": 177,
   "with_stats": 161,
   "stats_calls": 73,
-  "stats_errors": 55,
-  "settled": 12,
+  "stats_errors": 58,
+  "settled": 3,
   "last_odds": "2026-12-11T12:53:44.346Z",
   "skipped": [
    [
