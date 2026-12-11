@@ -19801,7 +19801,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:18:58.912633+00:00"
+   "created": "2026-12-11T08:20:57.057974+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -20314,7 +20314,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:18:58.912633+00:00"
+   "created": "2026-12-11T08:20:57.057974+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -20817,7 +20817,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:18:58.912633+00:00"
+   "created": "2026-12-11T08:20:57.057974+00:00"
   },
   "2026-12-12-safe": {
    "cat": "safe",
@@ -21189,6 +21189,37 @@
      }
     },
     {
+     "event_id": "bc-1299831929700352",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J15",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Al-Nassr",
+     "away": "Al-Shabab",
+     "label": "Al-Shabab ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Shabab ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.26,
+     "p": 0.8628,
+     "p_market": 0.7511,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Al-Nassr 2e vs Al-Shabab 7e · forme 12/15 vs 13/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 86 % · cote sous-estimée (Betclic 75 %) · historique compatible : Al Shabab 15/15, Al Nassr 12/15",
+     "result": null,
+     "score": "",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900858",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -21220,12 +21251,12 @@
      }
     }
    ],
-   "odds": 2.4,
-   "p": 0.375,
+   "odds": 3.02,
+   "p": 0.3235,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:18:58.912633+00:00"
+   "created": "2026-12-11T08:20:57.057974+00:00"
   },
   "2026-12-12-semi": {
    "cat": "semi",
@@ -21612,6 +21643,38 @@
      }
     },
     {
+     "event_id": "bc-1299831929700352",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J15",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Al-Nassr",
+     "away": "Al-Shabab",
+     "label": "Al-Shabab ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Shabab ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.26,
+     "p": 0.8628,
+     "p_market": 0.7511,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Al-Nassr 2e vs Al-Shabab 7e · forme 12/15 vs 13/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 86 % · cote sous-estimée (Betclic 75 %) · historique compatible : Al Shabab 15/15, Al Nassr 12/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900858",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -21645,13 +21708,13 @@
      }
     }
    ],
-   "odds": 14.72,
-   "p": 0.076,
+   "odds": 18.54,
+   "p": 0.0656,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:18:58.912633+00:00"
+   "created": "2026-12-11T08:20:57.057974+00:00"
   },
   "2026-12-12-shots": {
    "id": "2026-12-12-shots",
@@ -21834,7 +21897,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T08:18:58.912633+00:00",
+   "created": "2026-12-11T08:20:57.057974+00:00",
    "single": true
   },
   "2026-12-12-hard": {
@@ -22000,18 +22063,24 @@
      "start": "2026-12-12T14:25:00.000Z",
      "home": "Al Ettifaq",
      "away": "Al-Hazem",
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.65,
-     "p": 0.6028,
-     "p_market": 0.5725,
+     "label": "A. Medran ou B. Celina ou Moussa Dembélé buteur ou passeur décisif (au moins un)",
+     "market": "Triple chance - Passeur décisif",
+     "sel": "A. Medran / B. Celina / Moussa Dembélé",
+     "odds": 1.77,
+     "p": 0.6169,
+     "p_market": 0.5231,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Medran",
+       "B. Celina",
+       "Moussa Dembélé"
+      ],
+      "min": 1
      },
-     "kind": "other",
-     "why": "Al Ettifaq 8e vs Al-Hazem 14e · forme 4/15 vs 4/15 · écart moyen en défaite 1.29 · proba 60 %",
+     "kind": "player",
+     "why": "Al Ettifaq 8e vs Al-Hazem 14e · forme 4/15 vs 4/15 · écart moyen en défaite 1.29 · proba 62 % · cote sous-estimée (Betclic 52 %) · Álvaro Medrán : 3 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 3) · Bersant Celina : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3) · Moussa Dembélé : 0 but(s)/passe(s) déc. sur 6 matchs joués (5 derniers : 0)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -22214,6 +22283,38 @@
      }
     },
     {
+     "event_id": "bc-1299831929700352",
+     "sport": "football",
+     "competition": "Arabie Saoudite PL • J15",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Al-Nassr",
+     "away": "Al-Shabab",
+     "label": "Al-Shabab ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Shabab ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.26,
+     "p": 0.8628,
+     "p_market": 0.7511,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Al-Nassr 2e vs Al-Shabab 7e · forme 12/15 vs 13/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 86 % · cote sous-estimée (Betclic 75 %) · historique compatible : Al Shabab 15/15, Al Nassr 12/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ksa.1",
+     "espn": {
+      "lg": "ksa.1",
+      "id": "401900858",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -22250,13 +22351,13 @@
      }
     }
    ],
-   "odds": 44.41,
-   "p": 0.032,
+   "odds": 60.03,
+   "p": 0.0282,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:18:58.912633+00:00"
+   "created": "2026-12-11T08:20:57.057974+00:00"
   }
  },
  "log": [
@@ -22321,7 +22422,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-11T08:18:58.912633+00:00",
+ "last_run": "2026-12-11T08:20:57.057974+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -30932,7 +31033,7 @@
    "away": "Al-Hazem",
    "lg": "ksa.1",
    "why": "Al Ettifaq 8e vs Al-Hazem 14e · forme 4/15 vs 4/15 · écart moyen en défaite 1.29",
-   "n_markets": 86,
+   "n_markets": 132,
    "safe": {
     "label": "Al-Hazem ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -31064,17 +31165,18 @@
      ]
     },
     {
-     "label": "Moussa Dembélé ou B. Celina buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Moussa Dembélé / B. Celina",
-     "odds": 1.3,
-     "p": 0.635,
+     "label": "K. Al-Ghannam ou Moussa Dembélé ou A. Pululu marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "K. Al-Ghannam / Moussa Dembélé / A. Pululu",
+     "odds": 1.33,
+     "p": 0.69,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
+       "K. Al-Ghannam",
        "Moussa Dembélé",
-       "B. Celina"
+       "A. Pululu"
       ],
       "min": 1
      },
@@ -31084,18 +31186,23 @@
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.65,
-     "p": 0.6028,
+     "label": "J. Larsson ou Moussa Dembélé ou A. Pululu marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "J. Larsson / Moussa Dembélé / A. Pululu",
+     "odds": 1.33,
+     "p": 0.6642,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "J. Larsson",
+       "Moussa Dembélé",
+       "A. Pululu"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -33371,29 +33478,189 @@
   "bc-1299831929700352": {
    "id": "bc-1299831929700352",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J15",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Al-Nassr",
    "away": "Al-Shabab",
    "lg": "ksa.1",
    "why": "Al-Nassr 2e vs Al-Shabab 7e · forme 12/15 vs 13/15 · écart moyen en défaite 1.6 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 132,
+   "safe": {
+    "label": "Al-Shabab ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Al-Shabab ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.26,
+    "p": 0.8628,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Al-Nassr",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al-Nassr",
-     "odds": 1.41,
-     "p": 0.5368,
+     "label": "Al-Shabab ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Shabab ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.02,
+     "p": 0.9874,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -4,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Al-Shabab ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Shabab ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.08,
+     "p": 0.9457,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Al-Shabab ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Shabab ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.26,
+     "p": 0.8628,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.09,
+     "p": 0.8624,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Ronaldo ou J. Félix ou S. Haqawi marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "C. Ronaldo / J. Félix / S. Haqawi",
+     "odds": 1.12,
+     "p": 0.8267,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "C. Ronaldo",
+       "J. Félix",
+       "S. Haqawi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Ronaldo ou J. Félix buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Ronaldo / J. Félix",
+     "odds": 1.1,
+     "p": 0.8262,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Ronaldo",
+       "J. Félix"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Ronaldo ou A. Al Hamdan buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Ronaldo / A. Al Hamdan",
+     "odds": 1.15,
+     "p": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Ronaldo",
+       "A. Al Hamdan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Ronaldo ou J. Félix ou R. Martínez Tobinson marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "C. Ronaldo / J. Félix / R. Martínez Tobinson",
+     "odds": 1.15,
+     "p": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "C. Ronaldo",
+       "J. Félix",
+       "R. Martínez Tobinson"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
