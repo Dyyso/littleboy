@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:54:12.690909+00:00",
+ "generated": "2026-12-11T08:57:19.364269+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -182,7 +182,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T08:54:12.690909+00:00",
+   "created": "2026-12-11T08:57:19.364269+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -315,6 +315,69 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882771",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294288031875072",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-12T13:00:00.000Z",
+     "home": "Red Star FC",
+     "away": "Grenoble",
+     "label": "Grenoble ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Grenoble ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.12,
+     "p": 0.925,
+     "p_market": 0.8405,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Red Star FC 9e vs Grenoble 18e · forme 3/15 vs 3/15 · Grenoble : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 84 %) · historique compatible : Grenoble 14/15, Red Star FC 93 15/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876666",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294288169226240",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-12T13:00:00.000Z",
+     "home": "Pau FC",
+     "away": "ASSE",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.23,
+     "p": 0.7561,
+     "p_market": 0.7711,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "ASSE 1e vs Pau FC 7e · forme 10/15 vs 6/15 · Pau FC : 3 défaites de suite · écart moyen en défaite 1.78 · proba 76 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "ASSE ne perd pas ou perd de 1 but ou moins",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876667",
       "swap": false,
       "day": "20261212"
      }
@@ -856,13 +919,13 @@
      }
     }
    ],
-   "odds": 68.75,
-   "p": 0.0179,
+   "odds": 94.71,
+   "p": 0.0125,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:54:12.690909+00:00",
+   "created": "2026-12-11T08:57:19.364269+00:00",
    "name": "Semi-safe"
   },
   {
@@ -988,6 +1051,68 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882771",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294288031875072",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-12T13:00:00.000Z",
+     "home": "Red Star FC",
+     "away": "Grenoble",
+     "label": "Grenoble ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Grenoble ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.12,
+     "p": 0.925,
+     "p_market": 0.8405,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Red Star FC 9e vs Grenoble 18e · forme 3/15 vs 3/15 · Grenoble : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 84 %) · historique compatible : Grenoble 14/15, Red Star FC 93 15/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876666",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294288169226240",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-12T13:00:00.000Z",
+     "home": "Pau FC",
+     "away": "ASSE",
+     "label": "ASSE ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "ASSE ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.9049,
+     "p_market": 0.9166,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "ASSE 1e vs Pau FC 7e · forme 10/15 vs 6/15 · Pau FC : 3 défaites de suite · écart moyen en défaite 1.78 · proba 90 % · historique compatible : Saint-Étienne 13/14, Pau 13/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876667",
       "swap": false,
       "day": "20261212"
      }
@@ -1483,12 +1608,12 @@
      }
     }
    ],
-   "odds": 5.33,
-   "p": 0.1616,
+   "odds": 6.21,
+   "p": 0.1352,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:54:12.690909+00:00",
+   "created": "2026-12-11T08:57:19.364269+00:00",
    "name": "Safe"
   },
   {
@@ -1619,6 +1744,69 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882771",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294288031875072",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-12T13:00:00.000Z",
+     "home": "Red Star FC",
+     "away": "Grenoble",
+     "label": "Grenoble ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Grenoble ne perd pas ou perd de 1 but exactement",
+     "odds": 1.4,
+     "p": 0.7314,
+     "p_market": 0.6582,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Red Star FC 9e vs Grenoble 18e · forme 3/15 vs 3/15 · Grenoble : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations · proba 73 % · cote sous-estimée (Betclic 66 %) · historique compatible : Grenoble 9/15, Red Star FC 93 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Grenoble ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876666",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294288169226240",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-12T13:00:00.000Z",
+     "home": "Pau FC",
+     "away": "ASSE",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.23,
+     "p": 0.7561,
+     "p_market": 0.7711,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "ASSE 1e vs Pau FC 7e · forme 10/15 vs 6/15 · Pau FC : 3 défaites de suite · écart moyen en défaite 1.78 · proba 76 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876667",
       "swap": false,
       "day": "20261212"
      }
@@ -2187,13 +2375,13 @@
      }
     }
    ],
-   "odds": 1043.08,
-   "p": 0.002,
+   "odds": 1796.19,
+   "p": 0.0011,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:54:12.690909+00:00",
+   "created": "2026-12-11T08:57:19.364269+00:00",
    "name": "Hard"
   },
   {
@@ -2531,22 +2719,22 @@
     {
      "event_id": "bc-1294288294010882",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J15",
      "start": "2026-12-11T19:00:00.000Z",
      "home": "Laval MFC",
      "away": "Dunkerque",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.7977,
-     "p_market": 0.7977,
+     "odds": 1.24,
+     "p": 0.775,
+     "p_market": 0.775,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "proba 80 %",
+     "why": "Laval MFC 15e vs Dunkerque 6e · forme 7/15 vs 9/15 · proba 78 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2748,13 +2936,13 @@
      }
     }
    ],
-   "odds": 15.24,
-   "p": 0.062,
+   "odds": 15.88,
+   "p": 0.0602,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:54:12.690909+00:00",
+   "created": "2026-12-11T08:57:19.364269+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3030,7 +3218,7 @@
     {
      "event_id": "bc-1294288294010882",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J15",
      "start": "2026-12-11T19:00:00.000Z",
      "home": "Laval MFC",
      "away": "Dunkerque",
@@ -3038,8 +3226,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Dunkerque ne perd pas ou perd de 2 buts ou -",
      "odds": 1.04,
-     "p": 0.912,
-     "p_market": 0.912,
+     "p": 0.9151,
+     "p_market": 0.9151,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -3047,7 +3235,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "proba 91 %",
+     "why": "Laval MFC 15e vs Dunkerque 6e · forme 7/15 vs 9/15 · proba 92 %",
      "result": null,
      "score": "",
      "lg": "fra.2",
@@ -3240,11 +3428,11 @@
     }
    ],
    "odds": 2.69,
-   "p": 0.2234,
+   "p": 0.2241,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:54:12.690909+00:00",
+   "created": "2026-12-11T08:57:19.364269+00:00",
    "name": "Safe"
   },
   {
@@ -3528,22 +3716,22 @@
     {
      "event_id": "bc-1294288294010882",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J15",
      "start": "2026-12-11T19:00:00.000Z",
      "home": "Laval MFC",
      "away": "Dunkerque",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.7977,
-     "p_market": 0.7977,
+     "odds": 1.24,
+     "p": 0.775,
+     "p_market": 0.775,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "proba 80 %",
+     "why": "Laval MFC 15e vs Dunkerque 6e · forme 7/15 vs 9/15 · proba 78 %",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -3742,13 +3930,13 @@
      }
     }
    ],
-   "odds": 244.02,
-   "p": 0.0053,
+   "odds": 254.27,
+   "p": 0.0052,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:54:12.690909+00:00",
+   "created": "2026-12-11T08:57:19.364269+00:00",
    "name": "Hard"
   },
   {
@@ -30213,19 +30401,19 @@
   {
    "id": "bc-1294288294010882",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J15",
    "start": "2026-12-11T19:00:00.000Z",
    "home": "Laval MFC",
    "away": "Dunkerque",
    "lg": "fra.2",
-   "why": "proba 91 %",
-   "n_markets": 87,
+   "why": "Laval MFC 15e vs Dunkerque 6e · forme 7/15 vs 9/15",
+   "n_markets": 88,
    "safe": {
     "label": "Dunkerque ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Dunkerque ne perd pas ou perd de 2 buts ou -",
     "odds": 1.04,
-    "p": 0.912,
+    "p": 0.9151,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -30246,8 +30434,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9369,
+     "odds": 1.03,
+     "p": 0.9285,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -30263,7 +30451,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Dunkerque ne perd pas ou perd de 2 buts ou -",
      "odds": 1.04,
-     "p": 0.912,
+     "p": 0.9151,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30278,27 +30466,11 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.7977,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Dunkerque ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Dunkerque ne perd pas ou perd de 1 but exactement",
-     "odds": 1.18,
-     "p": 0.7826,
+     "odds": 1.19,
+     "p": 0.7852,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30313,11 +30485,27 @@
      ]
     },
     {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.775,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Laval MFC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Laval MFC ou Nul",
      "odds": 1.36,
-     "p": 0.6848,
+     "p": 0.6942,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -30331,16 +30519,16 @@
      ]
     },
     {
-     "label": "M. Houdayer ou A. Kante buteur ou passeur décisif (au moins un)",
+     "label": "E. Clavreul ou A. Kante buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Houdayer / A. Kante",
-     "odds": 1.44,
-     "p": 0.643,
+     "sel": "E. Clavreul / A. Kante",
+     "odds": 1.47,
+     "p": 0.6299,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "M. Houdayer",
+       "E. Clavreul",
        "A. Kante"
       ],
       "min": 1
@@ -30351,37 +30539,37 @@
      ]
     },
     {
-     "label": "M. Houdayer ou T. Dago buteur ou passeur décisif (au moins un)",
+     "label": "E. Clavreul ou M. Houdayer buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Houdayer / T. Dago",
-     "odds": 1.44,
-     "p": 0.643,
+     "sel": "E. Clavreul / M. Houdayer",
+     "odds": 1.47,
+     "p": 0.6299,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "M. Houdayer",
+       "E. Clavreul",
+       "M. Houdayer"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Clavreul ou T. Dago buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Clavreul / T. Dago",
+     "odds": 1.47,
+     "p": 0.6299,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Clavreul",
        "T. Dago"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Dago ou A. Kante buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Dago / A. Kante",
-     "odds": 1.46,
-     "p": 0.6342,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Dago",
-       "A. Kante"
       ],
       "min": 1
      },
@@ -32882,22 +33070,147 @@
   {
    "id": "bc-1294288031875072",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J15",
    "start": "2026-12-12T13:00:00.000Z",
    "home": "Red Star FC",
    "away": "Grenoble",
    "lg": "fra.2",
    "why": "Red Star FC 9e vs Grenoble 18e · forme 3/15 vs 3/15 · Grenoble : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 86,
+   "safe": {
+    "label": "Grenoble ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Grenoble ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.12,
+    "p": 0.925,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Grenoble ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Grenoble ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9575,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9274,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Grenoble ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Grenoble ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.12,
+     "p": 0.925,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.25,
+     "p": 0.7688,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Red Star FC ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Red Star FC ou Nul",
+     "odds": 1.15,
+     "p": 0.7406,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Grenoble ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Grenoble ne perd pas ou perd de 1 but exactement",
+     "odds": 1.4,
+     "p": 0.7314,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire Red Star FC",
      "market": "Résultat du match (t. rég)",
      "sel": "Red Star FC",
      "odds": 1.59,
-     "p": 0.5488,
+     "p": 0.5481,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32909,23 +33222,143 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.81,
+     "p": 0.5184,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Grenoble ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Grenoble ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Grenoble ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1294288169226240",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J15",
    "start": "2026-12-12T13:00:00.000Z",
    "home": "Pau FC",
    "away": "ASSE",
    "lg": "fra.2",
    "why": "ASSE 1e vs Pau FC 7e · forme 10/15 vs 6/15 · Pau FC : 3 défaites de suite · écart moyen en défaite 1.78",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 49,
+   "safe": {
+    "label": "ASSE ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "ASSE ne perd pas ou perd de 1 but exactement",
+    "odds": 1.04,
+    "p": 0.9049,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9219,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "ASSE ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "ASSE ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.9049,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.23,
+     "p": 0.7561,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "ASSE ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou ASSE",
+     "odds": 1.19,
+     "p": 0.7454,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire ASSE",
      "market": "Résultat du match (t. rég)",
@@ -32943,9 +33376,74 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Marten-Chris Paalberg buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
+     "sel": "Marten-Chris Paalberg – 1 fois ou +",
+     "odds": 1.75,
+     "p": 0.5291,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Marten-Chris Paalberg",
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.73,
+     "p": 0.522,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.76,
+     "p": 0.5008,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "ASSE ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1299652487966720",
@@ -42933,10 +43431,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 45,
+  "stats_calls": 34,
   "stats_errors": 30,
   "settled": 0,
-  "last_odds": "2026-12-11T08:53:50.774Z",
+  "last_odds": "2026-12-11T08:57:05.732Z",
   "skipped": []
  },
  "log": [
