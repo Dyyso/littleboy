@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:34:09.582917+00:00",
+ "generated": "2026-12-11T08:35:56.151773+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -183,7 +183,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T08:34:09.582917+00:00",
+   "created": "2026-12-11T08:35:56.151773+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -672,15 +672,47 @@
       "swap": false,
       "day": "20261212"
      }
+    },
+    {
+     "event_id": "bc-1299925491019776",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "Las Palmas",
+     "away": "Celta Fortuna",
+     "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.12,
+     "p": 0.8667,
+     "p_market": 0.8131,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Las Palmas 9e vs Celta Fortuna 20e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88 · proba 87 % · cote sous-estimée (Betclic 81 %) · historique compatible : RC Celta Fortuna 13/15, Las Palmas 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883301",
+      "swap": false,
+      "day": "20261212"
+     }
     }
    ],
-   "odds": 21.0,
-   "p": 0.0518,
+   "odds": 23.53,
+   "p": 0.0449,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:34:09.582917+00:00",
+   "created": "2026-12-11T08:35:56.151773+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1150,14 +1182,45 @@
       "swap": false,
       "day": "20261212"
      }
+    },
+    {
+     "event_id": "bc-1299925491019776",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "Las Palmas",
+     "away": "Celta Fortuna",
+     "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.12,
+     "p": 0.8667,
+     "p_market": 0.8131,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Las Palmas 9e vs Celta Fortuna 20e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88 · proba 87 % · cote sous-estimée (Betclic 81 %) · historique compatible : RC Celta Fortuna 13/15, Las Palmas 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883301",
+      "swap": false,
+      "day": "20261212"
+     }
     }
    ],
-   "odds": 3.2,
-   "p": 0.2914,
+   "odds": 3.59,
+   "p": 0.2526,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:34:09.582917+00:00",
+   "created": "2026-12-11T08:35:56.151773+00:00",
    "name": "Safe"
   },
   {
@@ -1657,15 +1720,48 @@
       "swap": false,
       "day": "20261212"
      }
+    },
+    {
+     "event_id": "bc-1299925491019776",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "Las Palmas",
+     "away": "Celta Fortuna",
+     "label": "Celta Fortuna ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Fortuna ne perd pas ou perd de 1 but exactement",
+     "odds": 1.39,
+     "p": 0.7394,
+     "p_market": 0.6297,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Las Palmas 9e vs Celta Fortuna 20e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88 · proba 74 % · cote sous-estimée (Betclic 63 %) · historique compatible : RC Celta Fortuna 12/15, Las Palmas 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883301",
+      "swap": false,
+      "day": "20261212"
+     }
     }
    ],
-   "odds": 116.85,
-   "p": 0.0145,
+   "odds": 162.42,
+   "p": 0.0107,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:34:09.582917+00:00",
+   "created": "2026-12-11T08:35:56.151773+00:00",
    "name": "Hard"
   },
   {
@@ -2226,7 +2322,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:34:09.582917+00:00",
+   "created": "2026-12-11T08:35:56.151773+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2716,7 +2812,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:34:09.582917+00:00",
+   "created": "2026-12-11T08:35:56.151773+00:00",
    "name": "Safe"
   },
   {
@@ -3220,7 +3316,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:34:09.582917+00:00",
+   "created": "2026-12-11T08:35:56.151773+00:00",
    "name": "Hard"
   },
   {
@@ -35967,36 +36063,204 @@
   {
    "id": "bc-1299925491019776",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J18",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "Las Palmas",
    "away": "Celta Fortuna",
    "lg": "esp.2",
    "why": "Las Palmas 9e vs Celta Fortuna 20e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 87,
+   "safe": {
+    "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.12,
+    "p": 0.8667,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Las Palmas",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Las Palmas",
-     "odds": 1.51,
-     "p": 0.5121,
+     "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.12,
+     "p": 0.8667,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.13,
+     "p": 0.8524,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Celta Fortuna ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Fortuna ne perd pas ou perd de 1 but exactement",
+     "odds": 1.39,
+     "p": 0.7394,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Las Palmas ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Las Palmas ou Nul",
+     "odds": 1.18,
+     "p": 0.7383,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Suarez ou Jesé buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "R. Suarez / Jesé",
+     "odds": 1.27,
+     "p": 0.7291,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Suarez",
+       "Jesé"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Jefte Betancor ou R. Suarez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Jefte Betancor / R. Suarez",
+     "odds": 1.27,
+     "p": 0.7291,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Jefte Betancor",
+       "R. Suarez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Suarez ou T. Miyashiro buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "R. Suarez / T. Miyashiro",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Suarez",
+       "T. Miyashiro"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Suarez ou E. Romero buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "R. Suarez / E. Romero",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Suarez",
+       "E. Romero"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Celta Fortuna ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1303890038378496",
@@ -41462,10 +41726,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 35,
+  "stats_calls": 40,
   "stats_errors": 30,
   "settled": 0,
-  "last_odds": "2026-12-11T08:33:57.457Z",
+  "last_odds": "2026-12-11T08:35:42.954Z",
   "skipped": []
  },
  "log": [
