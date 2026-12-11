@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:40:04.300174+00:00",
+ "generated": "2026-12-11T09:43:19.273343+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T09:40:04.300174+00:00",
+   "created": "2026-12-11T09:43:19.273343+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -215,6 +215,38 @@
      "espn": {
       "lg": "jpn.1",
       "id": "401877495",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1299054904508417",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J15",
+     "start": "2026-12-12T10:30:00.000Z",
+     "home": "BB Erzurumspor",
+     "away": "Kasimpasa",
+     "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kasimpasa ne perd pas ou perd de 1 but exactement",
+     "odds": 1.14,
+     "p": 0.891,
+     "p_market": 0.8193,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Kasimpasa 7e vs BB Erzurumspor 13e · forme 8/15 vs 1/15 · écart moyen en défaite 2.43 · proba 89 % · cote sous-estimée (Betclic 82 %) · historique compatible : Kasimpasa 14/15, Erzurum BB 12/14",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888221",
       "swap": false,
       "day": "20261212"
      }
@@ -1291,13 +1323,13 @@
      }
     }
    ],
-   "odds": 512.94,
-   "p": 0.0022,
+   "odds": 584.75,
+   "p": 0.0019,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:40:04.300174+00:00",
+   "created": "2026-12-11T09:43:19.273343+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1330,6 +1362,37 @@
      "espn": {
       "lg": "jpn.1",
       "id": "401877495",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1299054904508417",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J15",
+     "start": "2026-12-12T10:30:00.000Z",
+     "home": "BB Erzurumspor",
+     "away": "Kasimpasa",
+     "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kasimpasa ne perd pas ou perd de 1 but exactement",
+     "odds": 1.14,
+     "p": 0.891,
+     "p_market": 0.8193,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Kasimpasa 7e vs BB Erzurumspor 13e · forme 8/15 vs 1/15 · écart moyen en défaite 2.43 · proba 89 % · cote sous-estimée (Betclic 82 %) · historique compatible : Kasimpasa 14/15, Erzurum BB 12/14",
+     "result": null,
+     "score": "",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888221",
       "swap": false,
       "day": "20261212"
      }
@@ -2340,12 +2403,12 @@
      }
     }
    ],
-   "odds": 14.78,
-   "p": 0.0406,
+   "odds": 16.85,
+   "p": 0.0362,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:40:04.300174+00:00",
+   "created": "2026-12-11T09:43:19.273343+00:00",
    "name": "Safe"
   },
   {
@@ -2380,6 +2443,39 @@
      "espn": {
       "lg": "jpn.1",
       "id": "401877495",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1299054904508417",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J15",
+     "start": "2026-12-12T10:30:00.000Z",
+     "home": "BB Erzurumspor",
+     "away": "Kasimpasa",
+     "label": "Kasimpasa ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Kasimpasa",
+     "odds": 1.49,
+     "p": 0.7459,
+     "p_market": 0.6147,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Kasimpasa 7e vs BB Erzurumspor 13e · forme 8/15 vs 1/15 · écart moyen en défaite 2.43 · proba 75 % · cote sous-estimée (Betclic 61 %) · historique compatible : Kasimpasa 12/15, Erzurum BB 10/14",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Kasimpasa ne perd pas ou perd de 1 but ou moins",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888221",
       "swap": false,
       "day": "20261212"
      }
@@ -3504,13 +3600,13 @@
      }
     }
    ],
-   "odds": 352121.84,
+   "odds": 524661.54,
    "p": 0.0,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:40:04.300174+00:00",
+   "created": "2026-12-11T09:43:19.273343+00:00",
    "name": "Hard"
   },
   {
@@ -4042,7 +4138,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:40:04.300174+00:00",
+   "created": "2026-12-11T09:43:19.273343+00:00",
    "name": "Semi-safe"
   },
   {
@@ -4507,7 +4603,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:40:04.300174+00:00",
+   "created": "2026-12-11T09:43:19.273343+00:00",
    "name": "Safe"
   },
   {
@@ -4984,7 +5080,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:40:04.300174+00:00",
+   "created": "2026-12-11T09:43:19.273343+00:00",
    "name": "Hard"
   },
   {
@@ -33764,36 +33860,201 @@
   {
    "id": "bc-1299054904508417",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-12T10:30:00.000Z",
    "home": "BB Erzurumspor",
    "away": "Kasimpasa",
    "lg": "tur.1",
    "why": "Kasimpasa 7e vs BB Erzurumspor 13e · forme 8/15 vs 1/15 · écart moyen en défaite 2.43",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 85,
+   "safe": {
+    "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Kasimpasa ne perd pas ou perd de 1 but exactement",
+    "odds": 1.14,
+    "p": 0.891,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Kasimpasa",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kasimpasa",
-     "odds": 2.83,
-     "p": 0.4499,
+     "label": "Kasimpasa ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kasimpasa ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9863,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.9121,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kasimpasa ne perd pas ou perd de 1 but exactement",
+     "odds": 1.14,
+     "p": 0.891,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Kasimpasa ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Kasimpasa",
+     "odds": 1.49,
+     "p": 0.7459,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.3,
+     "p": 0.7312,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Diabate ou A. Benedyczak buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Diabate / A. Benedyczak",
+     "odds": 1.54,
+     "p": 0.6143,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Diabate",
+       "A. Benedyczak"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Tozlu ou A. Benedyczak buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Tozlu / A. Benedyczak",
+     "odds": 1.51,
+     "p": 0.6107,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Tozlu",
+       "A. Benedyczak"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Akhundzade ou A. Benedyczak buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Akhundzade / A. Benedyczak",
+     "odds": 1.57,
+     "p": 0.5898,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Akhundzade",
+       "A. Benedyczak"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Kasimpasa ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1299662257549312",
@@ -34779,49 +35040,159 @@
   {
    "id": "bc-1299055176089600",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-12T13:00:00.000Z",
    "home": "Alanyaspor",
    "away": "Samsunspor",
    "lg": "tur.1",
    "why": "Alanyaspor 15e vs Samsunspor 16e · forme 1/15 vs 6/15 · Samsunspor : 1 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations",
-   "n_markets": 1,
+   "n_markets": 86,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Victoire Alanyaspor",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Alanyaspor",
-     "odds": 2.3,
-     "p": 0.449,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9342,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Samsunspor",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Samsunspor",
-     "odds": 2.88,
-     "p": 0.3509,
+     "label": "Samsunspor ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Samsunspor ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.8609,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.7907,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Samsunspor ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Samsunspor ne perd pas ou perd de 1 but exactement",
+     "odds": 1.16,
+     "p": 0.7742,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "O. Ali ou M. Bayo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "O. Ali / M. Bayo",
+     "odds": 1.42,
+     "p": 0.6521,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "O. Ali",
+       "M. Bayo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Alanyaspor ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Alanyaspor ou Nul",
+     "odds": 1.37,
+     "p": 0.6488,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Kilinc ou O. Ali buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Kilinc / O. Ali",
+     "odds": 1.43,
+     "p": 0.6475,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Kilinc",
+       "O. Ali"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Cedric ou O. Ali buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Cedric / O. Ali",
+     "odds": 1.45,
+     "p": 0.6386,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Cedric",
+       "O. Ali"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -46860,10 +47231,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 53,
+  "stats_calls": 50,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-11T09:39:50.121Z",
+  "last_odds": "2026-12-11T09:42:54.418Z",
   "skipped": []
  },
  "log": [
