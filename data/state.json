@@ -19801,7 +19801,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:40:05.135869+00:00"
+   "created": "2026-12-11T08:43:01.794024+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -20314,7 +20314,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:40:05.135869+00:00"
+   "created": "2026-12-11T08:43:01.794024+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -20817,7 +20817,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:40:05.135869+00:00"
+   "created": "2026-12-11T08:43:01.794024+00:00"
   },
   "2026-12-12-safe": {
    "cat": "safe",
@@ -21313,6 +21313,37 @@
      }
     },
     {
+     "event_id": "bc-1294287414251520",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s®",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "Brest",
+     "away": "Troyes",
+     "label": "Brest ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Brest ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9116,
+     "p_market": 0.9201,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Brest 7e vs Troyes 16e · forme 12/15 vs 6/15 · Troyes : 2 défaites de suite · écart moyen en défaite 2.12 · proba 91 % · historique compatible : Brest 14/15, Troyes 11/13",
+     "result": null,
+     "score": "",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876374",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -21375,12 +21406,12 @@
      }
     }
    ],
-   "odds": 4.71,
-   "p": 0.2008,
+   "odds": 4.85,
+   "p": 0.183,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:40:05.135869+00:00"
+   "created": "2026-12-11T08:43:01.794024+00:00"
   },
   "2026-12-12-semi": {
    "cat": "semi",
@@ -21893,6 +21924,67 @@
      }
     },
     {
+     "event_id": "bc-1294287414251520",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s®",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "Brest",
+     "away": "Troyes",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.824,
+     "p_market": 0.7811,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Brest 7e vs Troyes 16e · forme 12/15 vs 6/15 · Troyes : 2 défaites de suite · écart moyen en défaite 2.12 · proba 82 % · cote sous-estimée (Betclic 78 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Brest ne perd pas ou perd de 1 but ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876374",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294286969659392",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "Angers SCO",
+     "away": "Strasbourg",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.8539,
+     "p_market": 0.8065,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Strasbourg 14e vs Angers SCO 17e · forme 6/15 vs 0/15 · Angers SCO : 5 défaites de suite · écart moyen en défaite 2.15 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 81 %)",
+     "result": null,
+     "score": "",
+     "evo": "ajouté",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876376",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -21958,13 +22050,13 @@
      }
     }
    ],
-   "odds": 34.11,
-   "p": 0.0338,
+   "odds": 49.11,
+   "p": 0.0238,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:40:05.135869+00:00"
+   "created": "2026-12-11T08:43:01.794024+00:00"
   },
   "2026-12-12-shots": {
    "id": "2026-12-12-shots",
@@ -22110,40 +22202,43 @@
      }
     },
     {
-     "event_id": "bc-1294286907797504",
+     "event_id": "bc-1294286969659392",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-12T19:45:00.000Z",
-     "home": "OGC Nice",
-     "away": "RC Lens",
-     "label": "Elye Wahi buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
-     "sel": "Elye Wahi – 1 fois ou +",
-     "odds": 1.9,
-     "p": 0.6138,
-     "p_market": 0.4873,
+     "home": "Angers SCO",
+     "away": "Strasbourg",
+     "label": "A. El Ouazzani ou C. Harder marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "A. El Ouazzani / C. Harder",
+     "odds": 1.8,
+     "p": 0.6261,
+     "p_market": 0.5144,
      "cond": {
-      "k": "player",
-      "stat": "ga",
-      "player": "Elye Wahi",
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "A. El Ouazzani",
+       "C. Harder"
+      ],
       "min": 1
      },
      "kind": "player",
-     "why": "OGC Nice 8e vs RC Lens 11e · forme 9/15 vs 4/15 · RC Lens : 1 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 49 %) · Elye Wahi : 10 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 7)",
+     "why": "Strasbourg 14e vs Angers SCO 17e · forme 6/15 vs 0/15 · Angers SCO : 5 défaites de suite · écart moyen en défaite 2.15 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 51 %) · Amine El Ouazzani : 4 but(s) sur 8 matchs joués (5 derniers : 4) · Conrad Harder : 2 but(s) sur 10 matchs joués (5 derniers : 2)",
      "result": null,
      "score": "",
      "surprise": true,
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
-      "id": "401876371",
+      "id": "401876376",
       "swap": false,
       "day": "20261212"
      }
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T08:40:05.135869+00:00",
+   "created": "2026-12-11T08:43:01.794024+00:00",
    "single": true
   },
   "2026-12-12-hard": {
@@ -22669,6 +22764,78 @@
      }
     },
     {
+     "event_id": "bc-1294287414251520",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s®",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "Brest",
+     "away": "Troyes",
+     "label": "N. Edjouma ou L. Ajorque marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "N. Edjouma / L. Ajorque",
+     "odds": 1.69,
+     "p": 0.6576,
+     "p_market": 0.5479,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "N. Edjouma",
+       "L. Ajorque"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Brest 7e vs Troyes 16e · forme 12/15 vs 6/15 · Troyes : 2 défaites de suite · écart moyen en défaite 2.12 · proba 66 % · cote sous-estimée (Betclic 55 %) · Noah Edjouma : 3 but(s) sur 7 matchs joués (5 derniers : 3) · Ludovic Ajorque : 5 but(s) sur 10 matchs joués (5 derniers : 3)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876374",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294286969659392",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "Angers SCO",
+     "away": "Strasbourg",
+     "label": "A. El Ouazzani ou C. Harder marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "A. El Ouazzani / C. Harder",
+     "odds": 1.8,
+     "p": 0.6261,
+     "p_market": 0.5144,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "A. El Ouazzani",
+       "C. Harder"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Strasbourg 14e vs Angers SCO 17e · forme 6/15 vs 0/15 · Angers SCO : 5 défaites de suite · écart moyen en défaite 2.15 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 51 %) · Amine El Ouazzani : 4 but(s) sur 8 matchs joués (5 derniers : 4) · Conrad Harder : 2 but(s) sur 10 matchs joués (5 derniers : 2)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876376",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -22738,13 +22905,13 @@
      }
     }
    ],
-   "odds": 244.92,
-   "p": 0.0064,
+   "odds": 745.06,
+   "p": 0.0027,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:40:05.135869+00:00"
+   "created": "2026-12-11T08:43:01.794024+00:00"
   }
  },
  "log": [
@@ -22809,7 +22976,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-11T08:40:05.135869+00:00",
+ "last_run": "2026-12-11T08:43:01.794024+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -27450,7 +27617,7 @@
    "away": "RC Lens",
    "lg": "fra.1",
    "why": "OGC Nice 8e vs RC Lens 11e · forme 9/15 vs 4/15 · RC Lens : 1 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 52,
+   "n_markets": 106,
    "safe": {
     "label": "RC Lens ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -27628,49 +27795,163 @@
   "bc-1294286969659392": {
    "id": "bc-1294286969659392",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Angers SCO",
    "away": "Strasbourg",
    "lg": "fra.1",
    "why": "Strasbourg 14e vs Angers SCO 17e · forme 6/15 vs 0/15 · Angers SCO : 5 défaites de suite · écart moyen en défaite 2.15 · 2 confrontations",
-   "n_markets": 1,
+   "n_markets": 105,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Victoire Strasbourg",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Strasbourg",
-     "odds": 1.84,
-     "p": 0.4919,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9563,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Angers SCO",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Angers SCO",
-     "odds": 3.75,
-     "p": 0.3657,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.8539,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "small_bet",
+     "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Strasbourg ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Strasbourg ne perd pas ou perd de 1 but exactement",
+     "odds": 1.06,
+     "p": 0.8114,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Yassine ou C. Harder buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Yassine / C. Harder",
+     "odds": 1.38,
+     "p": 0.7226,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Yassine",
+       "C. Harder"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Ortega ou C. Harder buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Ortega / C. Harder",
+     "odds": 1.35,
+     "p": 0.6859,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Ortega",
+       "C. Harder"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Nanasi ou C. Harder buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Nanasi / C. Harder",
+     "odds": 1.38,
+     "p": 0.676,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Nanasi",
+       "C. Harder"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Godo ou J. Ortega buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Godo / J. Ortega",
+     "odds": 1.39,
+     "p": 0.6661,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Godo",
+       "J. Ortega"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Harder ou O. Kellyman buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Harder / O. Kellyman",
+     "odds": 1.4,
+     "p": 0.6614,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Harder",
+       "O. Kellyman"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -27873,23 +28154,163 @@
    "away": "Troyes",
    "lg": "fra.1",
    "why": "Brest 7e vs Troyes 16e · forme 12/15 vs 6/15 · Troyes : 2 défaites de suite · écart moyen en défaite 2.12",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 23,
+   "safe": {
+    "label": "Brest ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Brest ne perd pas ou perd de 1 but exactement",
+    "odds": 1.03,
+    "p": 0.9116,
+    "cond": {
+     "k": "diff",
+     "side": "home",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Brest",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Brest",
-     "odds": 1.71,
-     "p": 0.5765,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9475,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Brest ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Brest ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9116,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Troyes ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9113,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.04,
+     "p": 0.8948,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Troyes ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Troyes ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.1,
+     "p": 0.8444,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.824,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.14,
+     "p": 0.7848,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Brest ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Brest ou Nul",
+     "odds": 1.18,
+     "p": 0.7621,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
