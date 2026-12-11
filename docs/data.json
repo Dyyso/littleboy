@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:43:58.017011+00:00",
+ "generated": "2026-12-11T12:47:02.849764+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T12:43:58.017011+00:00",
+   "created": "2026-12-11T12:47:02.849764+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -261,9 +261,9 @@
      "label": "Neom SC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Neom SC ou Nul",
-     "odds": 1.18,
-     "p": 0.7902,
-     "p_market": 0.7948,
+     "odds": 1.21,
+     "p": 0.7859,
+     "p_market": 0.7719,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -444,7 +444,7 @@
     {
      "event_id": "bc-1299717729308672",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-12T14:25:00.000Z",
      "home": "Al Ettifaq",
      "away": "Al-Hazem",
@@ -954,7 +954,7 @@
     {
      "event_id": "bc-1299831929700352",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-12T17:30:00.000Z",
      "home": "Al-Nassr",
      "away": "Al-Shabab",
@@ -1391,13 +1391,13 @@
      }
     }
    ],
-   "odds": 1017.77,
+   "odds": 1043.65,
    "p": 0.0012,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:43:58.017011+00:00",
+   "created": "2026-12-11T12:47:02.849764+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1475,9 +1475,9 @@
      "label": "Al-Taawoun ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Taawoun ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.09,
-     "p": 0.8744,
-     "p_market": 0.8654,
+     "odds": 1.08,
+     "p": 0.8772,
+     "p_market": 0.8801,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -1485,7 +1485,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Neom SC 6e vs Al-Taawoun 17e · forme 6/15 vs 4/15 · écart moyen en défaite 1.82 · proba 87 % · historique compatible : Al Taawoun 13/15, Neom SC 13/14",
+     "why": "Neom SC 6e vs Al-Taawoun 17e · forme 6/15 vs 4/15 · écart moyen en défaite 1.82 · proba 88 % · historique compatible : Al Taawoun 13/15, Neom SC 13/14",
      "result": null,
      "score": "",
      "lg": "ksa.1",
@@ -1654,7 +1654,7 @@
     {
      "event_id": "bc-1299717729308672",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-12T14:25:00.000Z",
      "home": "Al Ettifaq",
      "away": "Al-Hazem",
@@ -2138,7 +2138,7 @@
     {
      "event_id": "bc-1299831929700352",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-12T17:30:00.000Z",
      "home": "Al-Nassr",
      "away": "Al-Shabab",
@@ -2533,12 +2533,12 @@
      }
     }
    ],
-   "odds": 19.61,
-   "p": 0.0296,
+   "odds": 19.43,
+   "p": 0.0297,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:43:58.017011+00:00",
+   "created": "2026-12-11T12:47:02.849764+00:00",
    "name": "Safe"
   },
   {
@@ -2620,9 +2620,9 @@
      "label": "Neom SC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Neom SC ou Nul",
-     "odds": 1.18,
-     "p": 0.7902,
-     "p_market": 0.7948,
+     "odds": 1.21,
+     "p": 0.7859,
+     "p_market": 0.7719,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -2808,7 +2808,7 @@
     {
      "event_id": "bc-1299717729308672",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-12T14:25:00.000Z",
      "home": "Al Ettifaq",
      "away": "Al-Hazem",
@@ -3319,7 +3319,7 @@
     {
      "event_id": "bc-1299831929700352",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-12T17:30:00.000Z",
      "home": "Al-Nassr",
      "away": "Al-Shabab",
@@ -3797,13 +3797,13 @@
      }
     }
    ],
-   "odds": 1646114.59,
+   "odds": 1687964.96,
    "p": 0.0,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:43:58.017011+00:00",
+   "created": "2026-12-11T12:47:02.849764+00:00",
    "name": "Hard"
   },
   {
@@ -4371,7 +4371,7 @@
       "swap": false,
       "day": "20261211"
      },
-     "live": "1-1 · HT"
+     "live": "1-1 · 47'"
     },
     {
      "event_id": "bc-1295067489787904",
@@ -30000,7 +30000,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.12,
-     "p": 0.9075,
+     "p": 0.9051,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -30055,17 +30055,17 @@
      ]
     },
     {
-     "label": "O. Watkins ou S. Al-Dawsari buteur ou passeur décisif (au moins un)",
+     "label": "O. Watkins ou C. Summerville buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "O. Watkins / S. Al-Dawsari",
-     "odds": 1.11,
-     "p": 0.8515,
+     "sel": "O. Watkins / C. Summerville",
+     "odds": 1.1,
+     "p": 0.85,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "O. Watkins",
-       "S. Al-Dawsari"
+       "C. Summerville"
       ],
       "min": 1
      },
@@ -30076,17 +30076,17 @@
      ]
     },
     {
-     "label": "O. Watkins ou C. Summerville buteur ou passeur décisif (au moins un)",
+     "label": "O. Watkins ou S. Al-Dawsari buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "O. Watkins / C. Summerville",
-     "odds": 1.11,
-     "p": 0.8454,
+     "sel": "O. Watkins / S. Al-Dawsari",
+     "odds": 1.12,
+     "p": 0.8459,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "O. Watkins",
-       "C. Summerville"
+       "S. Al-Dawsari"
       ],
       "min": 1
      },
@@ -30143,7 +30143,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Al-Hilal",
      "odds": 1.05,
-     "p": 0.829,
+     "p": 0.8287,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30541,8 +30541,8 @@
     "label": "Al-Ahli ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Ahli ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.03,
-    "p": 0.8959,
+    "odds": 1.02,
+    "p": 0.8987,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -30579,8 +30579,8 @@
      "label": "Al-Ahli ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Ahli ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.8959,
+     "odds": 1.02,
+     "p": 0.8987,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30599,7 +30599,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8718,
+     "p": 0.8717,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -30636,8 +30636,8 @@
      "label": "I. Toney ou Y. En-Nesyri buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "I. Toney / Y. En-Nesyri",
-     "odds": 1.21,
-     "p": 0.826,
+     "odds": 1.2,
+     "p": 0.8298,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -30657,8 +30657,8 @@
      "label": "I. Toney ou G. Ilenikhena buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "I. Toney / G. Ilenikhena",
-     "odds": 1.21,
-     "p": 0.8224,
+     "odds": 1.2,
+     "p": 0.8262,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -30678,8 +30678,8 @@
      "label": "Al-Ahli ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Ahli ne perd pas ou perd de 1 but exactement",
-     "odds": 1.12,
-     "p": 0.7877,
+     "odds": 1.1,
+     "p": 0.7935,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30696,8 +30696,8 @@
      "label": "I. Toney ou F. Trincao buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "I. Toney / F. Trincao",
-     "odds": 1.2,
-     "p": 0.7817,
+     "odds": 1.19,
+     "p": 0.7856,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -34263,13 +34263,13 @@
    "away": "Al-Taawoun",
    "lg": "ksa.1",
    "why": "Neom SC 6e vs Al-Taawoun 17e · forme 6/15 vs 4/15 · écart moyen en défaite 1.82",
-   "n_markets": 132,
+   "n_markets": 133,
    "safe": {
     "label": "Al-Taawoun ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Taawoun ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.09,
-    "p": 0.8744,
+    "odds": 1.08,
+    "p": 0.8772,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -34287,30 +34287,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Al-Taawoun ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al-Taawoun ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9553,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9094,
+     "p": 0.9093,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -34325,8 +34306,8 @@
      "label": "Al-Taawoun ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Taawoun ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.09,
-     "p": 0.8744,
+     "odds": 1.08,
+     "p": 0.8772,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34344,8 +34325,8 @@
      "label": "Neom SC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Neom SC ou Nul",
-     "odds": 1.18,
-     "p": 0.7902,
+     "odds": 1.21,
+     "p": 0.7859,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34362,8 +34343,8 @@
      "label": "S. Benrahma ou A. Lacazette buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Benrahma / A. Lacazette",
-     "odds": 1.21,
-     "p": 0.7861,
+     "odds": 1.26,
+     "p": 0.7633,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -34425,12 +34406,30 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.26,
-     "p": 0.7215,
+     "p": 0.7216,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Al-Taawoun ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Taawoun ne perd pas ou perd de 1 but exactement",
+     "odds": 1.29,
+     "p": 0.6997,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
@@ -35594,7 +35593,7 @@
   {
    "id": "bc-1299717729308672",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J15",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-12T14:25:00.000Z",
    "home": "Al Ettifaq",
    "away": "Al-Hazem",
@@ -39280,7 +39279,7 @@
   {
    "id": "bc-1299831929700352",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J15",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Al-Nassr",
    "away": "Al-Shabab",
@@ -47937,10 +47936,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 36,
+  "stats_calls": 51,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-11T12:43:44.319Z",
+  "last_odds": "2026-12-11T12:46:50.154Z",
   "skipped": []
  },
  "log": [
