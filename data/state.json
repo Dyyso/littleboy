@@ -19656,9 +19656,9 @@
      "label": "Albacete Balompie ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Albacete Balompie ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.09,
-     "p": 0.8893,
-     "p_market": 0.8453,
+     "odds": 1.08,
+     "p": 0.8931,
+     "p_market": 0.8658,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19666,7 +19666,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Almeria 2e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations · proba 89 % · cote sous-estimée (Betclic 85 %) · historique compatible : Albacete 14/15, Almería 14/15",
+     "why": "Almeria 2e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations · proba 89 % · historique compatible : Albacete 14/15, Almería 14/15",
      "result": null,
      "score": "",
      "lg": "esp.2",
@@ -19796,12 +19796,12 @@
      }
     }
    ],
-   "odds": 2.73,
-   "p": 0.2227,
+   "odds": 2.71,
+   "p": 0.2237,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:24:02.098778+00:00"
+   "created": "2026-12-11T08:31:08.922418+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -20162,9 +20162,9 @@
      "label": "Almeria ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Almeria ou Nul",
-     "odds": 1.17,
-     "p": 0.7935,
-     "p_market": 0.7976,
+     "odds": 1.24,
+     "p": 0.7882,
+     "p_market": 0.7684,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20308,13 +20308,13 @@
      }
     }
    ],
-   "odds": 14.28,
-   "p": 0.0626,
+   "odds": 15.14,
+   "p": 0.0621,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:24:02.098778+00:00"
+   "created": "2026-12-11T08:31:08.922418+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -20667,9 +20667,9 @@
      "label": "Victoire Almeria",
      "market": "Résultat du match (t. rég)",
      "sel": "Almeria",
-     "odds": 1.6,
-     "p": 0.6311,
-     "p_market": 0.5568,
+     "odds": 1.77,
+     "p": 0.6243,
+     "p_market": 0.5196,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20677,7 +20677,7 @@
       "max": null
      },
      "kind": "big_win",
-     "why": "Almeria 2e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 56 %) · historique compatible : Almería 11/15, Albacete 8/15",
+     "why": "Almeria 2e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations · proba 62 % · cote sous-estimée (Betclic 52 %) · historique compatible : Almería 11/15, Albacete 8/15",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -20811,13 +20811,13 @@
      }
     }
    ],
-   "odds": 263.83,
-   "p": 0.0049,
+   "odds": 291.86,
+   "p": 0.0048,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:24:02.098778+00:00"
+   "created": "2026-12-11T08:31:08.922418+00:00"
   },
   "2026-12-12-safe": {
    "cat": "safe",
@@ -20942,6 +20942,37 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882771",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1299652487966720",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-12T13:00:00.000Z",
+     "home": "Leganes",
+     "away": "Ceuta",
+     "label": "Ceuta ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Ceuta ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.9029,
+     "p_market": 0.8688,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Leganes 16e vs Ceuta 22e · forme 7/15 vs 1/15 · écart moyen en défaite 2.08 · proba 90 % · historique compatible : Ceuta 13/15, Leganés 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883089",
       "swap": false,
       "day": "20261212"
      }
@@ -21226,12 +21257,12 @@
      }
     }
    ],
-   "odds": 2.85,
-   "p": 0.362,
+   "odds": 3.02,
+   "p": 0.3268,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:24:02.098778+00:00"
+   "created": "2026-12-11T08:31:08.922418+00:00"
   },
   "2026-12-12-semi": {
    "cat": "semi",
@@ -21362,6 +21393,37 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882771",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1299652487966720",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-12T13:00:00.000Z",
+     "home": "Leganes",
+     "away": "Ceuta",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.7702,
+     "p_market": 0.7779,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Leganes 16e vs Ceuta 22e · forme 7/15 vs 1/15 · écart moyen en défaite 2.08 · proba 77 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Ceuta ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883089",
       "swap": false,
       "day": "20261212"
      }
@@ -21658,13 +21720,13 @@
      }
     }
    ],
-   "odds": 14.83,
-   "p": 0.0862,
+   "odds": 17.5,
+   "p": 0.0664,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:24:02.098778+00:00"
+   "created": "2026-12-11T08:31:08.922418+00:00"
   },
   "2026-12-12-shots": {
    "id": "2026-12-12-shots",
@@ -21847,7 +21909,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T08:24:02.098778+00:00",
+   "created": "2026-12-11T08:31:08.922418+00:00",
    "single": true
   },
   "2026-12-12-hard": {
@@ -21978,6 +22040,42 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882771",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1299652487966720",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-12T13:00:00.000Z",
+     "home": "Leganes",
+     "away": "Ceuta",
+     "label": "A. Millan ou A. Morata marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "A. Millan / A. Morata",
+     "odds": 1.58,
+     "p": 0.6502,
+     "p_market": 0.586,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "A. Millan",
+       "A. Morata"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Leganes 16e vs Ceuta 22e · forme 7/15 vs 1/15 · écart moyen en défaite 2.08 · proba 65 % · cote sous-estimée (Betclic 59 %) · Álex Millán : 4 but(s) sur 8 matchs joués (5 derniers : 2) · Álvaro Morata : 4 but(s) sur 9 matchs joués (5 derniers : 2)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883089",
       "swap": false,
       "day": "20261212"
      }
@@ -22277,13 +22375,13 @@
      }
     }
    ],
-   "odds": 48.02,
-   "p": 0.0371,
+   "odds": 75.87,
+   "p": 0.0241,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:24:02.098778+00:00"
+   "created": "2026-12-11T08:31:08.922418+00:00"
   }
  },
  "log": [
@@ -22317,7 +22415,6 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
@@ -22346,9 +22443,10 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-11T08:24:02.098778+00:00",
+ "last_run": "2026-12-11T08:31:08.922418+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -34173,13 +34271,13 @@
    "away": "Albacete Balompie",
    "lg": "esp.2",
    "why": "Almeria 2e vs Albacete Balompie 17e · forme 12/15 vs 10/15 · écart moyen en défaite 1.64 · 2 confrontations",
-   "n_markets": 93,
+   "n_markets": 94,
    "safe": {
     "label": "Albacete Balompie ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Albacete Balompie ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.09,
-    "p": 0.8893,
+    "odds": 1.08,
+    "p": 0.8931,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -34200,8 +34298,8 @@
      "label": "Albacete Balompie ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Albacete Balompie ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.09,
-     "p": 0.8893,
+     "odds": 1.08,
+     "p": 0.8931,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34219,8 +34317,8 @@
      "label": "Almeria ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Almeria ou Nul",
-     "odds": 1.17,
-     "p": 0.7935,
+     "odds": 1.24,
+     "p": 0.7882,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34238,7 +34336,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.7865,
+     "p": 0.7867,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -34250,31 +34348,11 @@
      ]
     },
     {
-     "label": "M. Sanca ou Leo Baptistao buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Sanca / Leo Baptistao",
-     "odds": 1.18,
-     "p": 0.7847,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Sanca",
-       "Leo Baptistao"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "M. Sanca ou M. de la Fuente buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Sanca / M. de la Fuente",
-     "odds": 1.2,
-     "p": 0.7716,
+     "odds": 1.22,
+     "p": 0.759,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -34293,8 +34371,8 @@
      "label": "S. Arribas ou M. Sanca buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Arribas / M. Sanca",
-     "odds": 1.2,
-     "p": 0.7716,
+     "odds": 1.22,
+     "p": 0.759,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -34313,8 +34391,8 @@
      "label": "M. Sanca ou I. Koné buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Sanca / I. Koné",
-     "odds": 1.22,
-     "p": 0.759,
+     "odds": 1.23,
+     "p": 0.7528,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -34330,17 +34408,37 @@
      ]
     },
     {
-     "label": "M. Sanca ou J. Morcillo buteur ou passeur décisif (au moins un)",
+     "label": "S. Arribas ou M. de la Fuente buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Sanca / J. Morcillo",
-     "odds": 1.24,
-     "p": 0.7467,
+     "sel": "S. Arribas / M. de la Fuente",
+     "odds": 1.28,
+     "p": 0.7495,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Arribas",
+       "M. de la Fuente"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Sanca ou Leo Baptistao buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Sanca / Leo Baptistao",
+     "odds": 1.26,
+     "p": 0.7349,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "M. Sanca",
-       "J. Morcillo"
+       "Leo Baptistao"
       ],
       "min": 1
      },
@@ -34354,31 +34452,181 @@
   "bc-1299652487966720": {
    "id": "bc-1299652487966720",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J18",
    "start": "2026-12-12T13:00:00.000Z",
    "home": "Leganes",
    "away": "Ceuta",
    "lg": "esp.2",
    "why": "Leganes 16e vs Ceuta 22e · forme 7/15 vs 1/15 · écart moyen en défaite 2.08",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 52,
+   "safe": {
+    "label": "Ceuta ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Ceuta ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.06,
+    "p": 0.9029,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Leganes",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Leganes",
-     "odds": 1.7,
-     "p": 0.5245,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.928,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Ceuta ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Ceuta ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.9029,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.7702,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Sancris ou A. Millan buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Sancris / A. Millan",
+     "odds": 1.31,
+     "p": 0.7462,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Sancris",
+       "A. Millan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Leganes ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Leganes ou Nul",
+     "odds": 1.19,
+     "p": 0.7387,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Morata ou A. Millan buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Morata / A. Millan",
+     "odds": 1.4,
+     "p": 0.7189,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Morata",
+       "A. Millan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "P. Soko ou A. Millan buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. Soko / A. Millan",
+     "odds": 1.35,
+     "p": 0.6859,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. Soko",
+       "A. Millan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "P. Soko ou A. Sancris buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. Soko / A. Sancris",
+     "odds": 1.37,
+     "p": 0.6759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. Soko",
+       "A. Sancris"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -34449,8 +34697,8 @@
      "label": "Victoire Real Oviedo",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Oviedo",
-     "odds": 1.81,
-     "p": 0.4794,
+     "odds": 1.8,
+     "p": 0.4813,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34482,8 +34730,8 @@
      "label": "Victoire Las Palmas",
      "market": "Résultat du match (t. rég)",
      "sel": "Las Palmas",
-     "odds": 1.49,
-     "p": 0.5116,
+     "odds": 1.51,
+     "p": 0.5121,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34548,8 +34796,8 @@
      "label": "Victoire Gérone",
      "market": "Résultat du match (t. rég)",
      "sel": "Gérone",
-     "odds": 2.35,
-     "p": 0.4146,
+     "odds": 2.33,
+     "p": 0.4152,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34566,8 +34814,8 @@
      "label": "Victoire Grenade",
      "market": "Résultat du match (t. rég)",
      "sel": "Grenade",
-     "odds": 2.65,
-     "p": 0.3785,
+     "odds": 2.7,
+     "p": 0.3773,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34632,8 +34880,8 @@
      "label": "Victoire Majorque",
      "market": "Résultat du match (t. rég)",
      "sel": "Majorque",
-     "odds": 1.55,
-     "p": 0.574,
+     "odds": 1.58,
+     "p": 0.564,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34665,7 +34913,7 @@
      "label": "Victoire Real Valladolid",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Valladolid",
-     "odds": 1.7,
+     "odds": 1.71,
      "p": 0.3891,
      "cond": {
       "k": "diff",
@@ -34683,8 +34931,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.37,
-     "p": 0.3547,
+     "odds": 3.33,
+     "p": 0.3551,
      "cond": {
       "k": "diff",
       "side": "home",
