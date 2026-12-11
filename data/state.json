@@ -19359,8 +19359,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Amed Sportif Faaliyetler ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.9116,
-     "p_market": 0.9374,
+     "p": 0.9104,
+     "p_market": 0.9312,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19772,11 +19772,11 @@
     }
    ],
    "odds": 2.66,
-   "p": 0.2483,
+   "p": 0.248,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:38:57.229469+00:00"
+   "created": "2026-12-11T09:40:04.300174+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -19827,7 +19827,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
+     "odds": 1.23,
      "p": 0.8585,
      "p_market": 0.7818,
      "cond": {
@@ -20254,13 +20254,13 @@
      }
     }
    ],
-   "odds": 11.94,
+   "odds": 12.03,
    "p": 0.0851,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:38:57.229469+00:00"
+   "created": "2026-12-11T09:40:04.300174+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -20310,7 +20310,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
+     "odds": 1.23,
      "p": 0.8585,
      "p_market": 0.7818,
      "cond": {
@@ -20730,13 +20730,13 @@
      }
     }
    ],
-   "odds": 149.34,
+   "odds": 150.56,
    "p": 0.0093,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:38:57.229469+00:00"
+   "created": "2026-12-11T09:40:04.300174+00:00"
   },
   "2026-12-12-safe": {
    "cat": "safe",
@@ -21783,7 +21783,7 @@
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:38:57.229469+00:00"
+   "created": "2026-12-11T09:40:04.300174+00:00"
   },
   "2026-12-12-semi": {
    "cat": "semi",
@@ -22899,7 +22899,7 @@
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:38:57.229469+00:00"
+   "created": "2026-12-11T09:40:04.300174+00:00"
   },
   "2026-12-12-shots": {
    "id": "2026-12-12-shots",
@@ -23078,7 +23078,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T09:38:57.229469+00:00",
+   "created": "2026-12-11T09:40:04.300174+00:00",
    "single": true
   },
   "2026-12-12-hard": {
@@ -24243,7 +24243,7 @@
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:38:57.229469+00:00"
+   "created": "2026-12-11T09:40:04.300174+00:00"
   }
  },
  "log": [
@@ -24308,7 +24308,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-11T09:38:57.229469+00:00",
+ "last_run": "2026-12-11T09:40:04.300174+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -27885,7 +27885,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Amed Sportif Faaliyetler ne perd pas ou perd de 2 buts ou -",
     "odds": 1.03,
-    "p": 0.9116,
+    "p": 0.9104,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -27923,7 +27923,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Amed Sportif Faaliyetler ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.9116,
+     "p": 0.9104,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27941,7 +27941,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
+     "odds": 1.23,
      "p": 0.8585,
      "cond": {
       "k": "total",
@@ -27957,8 +27957,8 @@
      "label": "Amed Sportif Faaliyetler ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Amed Sportif Faaliyetler ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.8112,
+     "odds": 1.14,
+     "p": 0.8088,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27975,8 +27975,8 @@
      "label": "G. Orban ou J. Ramirez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "G. Orban / J. Ramirez",
-     "odds": 1.4,
-     "p": 0.7468,
+     "odds": 1.41,
+     "p": 0.7439,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -27995,8 +27995,8 @@
      "label": "Amed Sportif Faaliyetler ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Amed Sportif Faaliyetler",
-     "odds": 1.45,
-     "p": 0.7107,
+     "odds": 1.48,
+     "p": 0.7073,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28010,17 +28010,17 @@
      ]
     },
     {
-     "label": "Y. Moukoko ou G. Orban buteur ou passeur décisif (au moins un)",
+     "label": "G. Orban ou E. Mahmic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Y. Moukoko / G. Orban",
-     "odds": 1.46,
-     "p": 0.6883,
+     "sel": "G. Orban / E. Mahmic",
+     "odds": 1.51,
+     "p": 0.6905,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "Y. Moukoko",
-       "G. Orban"
+       "G. Orban",
+       "E. Mahmic"
       ],
       "min": 1
      },
@@ -33852,8 +33852,8 @@
      "label": "Victoire Goztepe",
      "market": "Résultat du match (t. rég)",
      "sel": "Goztepe",
-     "odds": 1.86,
-     "p": 0.5169,
+     "odds": 1.83,
+     "p": 0.5178,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40596,8 +40596,8 @@
      "label": "Victoire Fenerbahçe",
      "market": "Résultat du match (t. rég)",
      "sel": "Fenerbahçe",
-     "odds": 1.39,
-     "p": 0.4521,
+     "odds": 1.44,
+     "p": 0.4474,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40728,8 +40728,8 @@
      "label": "Victoire Galatasaray",
      "market": "Résultat du match (t. rég)",
      "sel": "Galatasaray",
-     "odds": 1.13,
-     "p": 0.8287,
+     "odds": 1.12,
+     "p": 0.8297,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41259,8 +41259,8 @@
      "label": "Victoire Fenerbahçe",
      "market": "Résultat du match (t. rég)",
      "sel": "Fenerbahçe",
-     "odds": 1.68,
-     "p": 0.3744,
+     "odds": 1.71,
+     "p": 0.3728,
      "cond": {
       "k": "diff",
       "side": "home",
