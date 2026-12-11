@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:37:00.622422+00:00",
+ "generated": "2026-12-11T09:38:57.229469+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T09:37:00.622422+00:00",
+   "created": "2026-12-11T09:38:57.229469+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1297,7 +1297,7 @@
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:37:00.622422+00:00",
+   "created": "2026-12-11T09:38:57.229469+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2345,7 +2345,7 @@
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:37:00.622422+00:00",
+   "created": "2026-12-11T09:38:57.229469+00:00",
    "name": "Safe"
   },
   {
@@ -3510,7 +3510,7 @@
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:37:00.622422+00:00",
+   "created": "2026-12-11T09:38:57.229469+00:00",
    "name": "Hard"
   },
   {
@@ -4042,7 +4042,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:37:00.622422+00:00",
+   "created": "2026-12-11T09:38:57.229469+00:00",
    "name": "Semi-safe"
   },
   {
@@ -4507,7 +4507,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:37:00.622422+00:00",
+   "created": "2026-12-11T09:38:57.229469+00:00",
    "name": "Safe"
   },
   {
@@ -4984,7 +4984,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:37:00.622422+00:00",
+   "created": "2026-12-11T09:38:57.229469+00:00",
    "name": "Hard"
   },
   {
@@ -41213,7 +41213,7 @@
    "away": "Sporting Portugal",
    "lg": "por.1",
    "why": "Sporting Portugal 3e vs Gil Vicente 5e · forme 9/15 vs 7/15 · Gil Vicente : 1 défaites de suite · écart moyen en défaite 1.14 · 2 confrontations",
-   "n_markets": 51,
+   "n_markets": 103,
    "safe": {
     "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -46860,10 +46860,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 44,
+  "stats_calls": 36,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-11T09:36:46.938Z",
+  "last_odds": "2026-12-11T09:38:44.342Z",
   "skipped": []
  },
  "log": [
