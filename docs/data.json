@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:40:59.034219+00:00",
+ "generated": "2026-12-11T12:43:58.017011+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -113,7 +113,7 @@
     {
      "event_id": "bc-1294192624033792",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J16",
      "start": "2026-12-12T20:00:00.000Z",
      "home": "Betis",
      "away": "Racing Santander",
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T12:40:59.034219+00:00",
+   "created": "2026-12-11T12:43:58.017011+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1239,14 +1239,14 @@
     {
      "event_id": "bc-1294192624033792",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J16",
      "start": "2026-12-12T20:00:00.000Z",
      "home": "Betis",
      "away": "Racing Santander",
      "label": "Racing Santander ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.31,
+     "odds": 1.28,
      "p": 0.8095,
      "p_market": 0.739,
      "cond": {
@@ -1391,13 +1391,13 @@
      }
     }
    ],
-   "odds": 1041.63,
+   "odds": 1017.77,
    "p": 0.0012,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:40:59.034219+00:00",
+   "created": "2026-12-11T12:43:58.017011+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2386,14 +2386,14 @@
     {
      "event_id": "bc-1294192624033792",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J16",
      "start": "2026-12-12T20:00:00.000Z",
      "home": "Betis",
      "away": "Racing Santander",
      "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.11,
+     "odds": 1.1,
      "p": 0.9001,
      "p_market": 0.87,
      "cond": {
@@ -2533,12 +2533,12 @@
      }
     }
    ],
-   "odds": 19.78,
+   "odds": 19.61,
    "p": 0.0296,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:40:59.034219+00:00",
+   "created": "2026-12-11T12:43:58.017011+00:00",
    "name": "Safe"
   },
   {
@@ -3642,7 +3642,7 @@
     {
      "event_id": "bc-1294192624033792",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J16",
      "start": "2026-12-12T20:00:00.000Z",
      "home": "Betis",
      "away": "Racing Santander",
@@ -3803,7 +3803,7 @@
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:40:59.034219+00:00",
+   "created": "2026-12-11T12:43:58.017011+00:00",
    "name": "Hard"
   },
   {
@@ -41455,18 +41455,18 @@
   {
    "id": "bc-1294192624033792",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J16",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "Betis",
    "away": "Racing Santander",
    "lg": "esp.1",
    "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57",
-   "n_markets": 171,
+   "n_markets": 172,
    "safe": {
     "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.11,
+    "odds": 1.1,
     "p": 0.9001,
     "cond": {
      "k": "diff",
@@ -41488,7 +41488,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.05,
+     "odds": 1.06,
      "p": 0.9313,
      "cond": {
       "k": "total",
@@ -41504,7 +41504,7 @@
      "label": "Racing Santander ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.03,
+     "odds": 1.02,
      "p": 0.9288,
      "cond": {
       "k": "diff",
@@ -41523,7 +41523,7 @@
      "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.11,
+     "odds": 1.1,
      "p": 0.9001,
      "cond": {
       "k": "diff",
@@ -41542,8 +41542,8 @@
      "label": "Isco ou Cucho Hernandez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Isco / Cucho Hernandez",
-     "odds": 1.12,
-     "p": 0.8317,
+     "odds": 1.11,
+     "p": 0.8362,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -41585,7 +41585,7 @@
      "label": "Racing Santander ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.31,
+     "odds": 1.28,
      "p": 0.8095,
      "cond": {
       "k": "diff",
@@ -41620,8 +41620,8 @@
      "label": "Cucho Hernandez ou Antony buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Cucho Hernandez / Antony",
-     "odds": 1.12,
-     "p": 0.7996,
+     "odds": 1.11,
+     "p": 0.804,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -41633,6 +41633,7 @@
      },
      "kind": "player",
      "cats": [
+      "semi",
       "hard"
      ]
     }
@@ -47936,10 +47937,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 51,
+  "stats_calls": 36,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-11T12:40:46.006Z",
+  "last_odds": "2026-12-11T12:43:44.319Z",
   "skipped": []
  },
  "log": [
