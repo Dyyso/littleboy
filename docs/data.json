@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:50:04.921147+00:00",
+ "generated": "2026-12-11T12:53:21.034995+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,13 +179,38 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T12:50:04.921147+00:00",
+   "created": "2026-12-11T12:53:21.034995+00:00",
    "single": true,
    "name": "Gros coup"
   },
   {
    "cat": "semi",
    "legs": [
+    {
+     "event_id": "bc-1303261510389760",
+     "sport": "football",
+     "competition": "Corée du Sud K-League",
+     "start": "2026-12-12T05:00:00.000Z",
+     "home": "Gwangju FC",
+     "away": "Seoul E-Land FC",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.25,
+     "p": 0.7643,
+     "p_market": 0.7643,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 76 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins",
+     "lg": "kor.1"
+    },
     {
      "event_id": "bc-1300304506146816",
      "sport": "football",
@@ -954,7 +979,7 @@
     {
      "event_id": "bc-1299831929700352",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J15",
      "start": "2026-12-12T17:30:00.000Z",
      "home": "Al-Nassr",
      "away": "Al-Shabab",
@@ -1391,18 +1416,43 @@
      }
     }
    ],
-   "odds": 1043.65,
-   "p": 0.0012,
+   "odds": 1304.56,
+   "p": 0.0009,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:50:04.921147+00:00",
+   "created": "2026-12-11T12:53:21.034995+00:00",
    "name": "Semi-safe"
   },
   {
    "cat": "safe",
    "legs": [
+    {
+     "event_id": "bc-1303261510389760",
+     "sport": "football",
+     "competition": "Corée du Sud K-League",
+     "start": "2026-12-12T05:00:00.000Z",
+     "home": "Gwangju FC",
+     "away": "Seoul E-Land FC",
+     "label": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.07,
+     "p": 0.8863,
+     "p_market": 0.8863,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 89 %",
+     "result": null,
+     "score": "",
+     "lg": "kor.1"
+    },
     {
      "event_id": "bc-1300304506146816",
      "sport": "football",
@@ -2138,7 +2188,7 @@
     {
      "event_id": "bc-1299831929700352",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J15",
      "start": "2026-12-12T17:30:00.000Z",
      "home": "Al-Nassr",
      "away": "Al-Shabab",
@@ -2533,17 +2583,42 @@
      }
     }
    ],
-   "odds": 19.43,
-   "p": 0.0297,
+   "odds": 20.79,
+   "p": 0.0263,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:50:04.921147+00:00",
+   "created": "2026-12-11T12:53:21.034995+00:00",
    "name": "Safe"
   },
   {
    "cat": "hard",
    "legs": [
+    {
+     "event_id": "bc-1303261510389760",
+     "sport": "football",
+     "competition": "Corée du Sud K-League",
+     "start": "2026-12-12T05:00:00.000Z",
+     "home": "Gwangju FC",
+     "away": "Seoul E-Land FC",
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.35,
+     "p": 0.7097,
+     "p_market": 0.7097,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "why": "proba 71 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "kor.1"
+    },
     {
      "event_id": "bc-1300304506146816",
      "sport": "football",
@@ -3319,7 +3394,7 @@
     {
      "event_id": "bc-1299831929700352",
      "sport": "football",
-     "competition": "Arabie Saoudite PL",
+     "competition": "Arabie Saoudite PL • J15",
      "start": "2026-12-12T17:30:00.000Z",
      "home": "Al-Nassr",
      "away": "Al-Shabab",
@@ -3797,13 +3872,13 @@
      }
     }
    ],
-   "odds": 1687964.96,
+   "odds": 2278752.7,
    "p": 0.0,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:50:04.921147+00:00",
+   "created": "2026-12-11T12:53:21.034995+00:00",
    "name": "Hard"
   },
   {
@@ -4371,7 +4446,7 @@
       "swap": false,
       "day": "20261211"
      },
-     "live": "1-1 · 47'"
+     "live": "1-1 · 54'"
     },
     {
      "event_id": "bc-1295067489787904",
@@ -33304,19 +33379,19 @@
   {
    "id": "bc-1303261510389760",
    "sport": "football",
-   "competition": "Corée du Sud K-League • Finale • Match retour",
+   "competition": "Corée du Sud K-League",
    "start": "2026-12-12T05:00:00.000Z",
    "home": "Gwangju FC",
    "away": "Seoul E-Land FC",
    "lg": "kor.1",
    "why": "proba 89 %",
-   "n_markets": 75,
+   "n_markets": 83,
    "safe": {
     "label": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.06,
-    "p": 0.8938,
+    "odds": 1.07,
+    "p": 0.8863,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -33334,11 +33409,27 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.04,
+     "p": 0.9416,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9233,
+     "p": 0.9248,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -33350,11 +33441,30 @@
      ]
     },
     {
+     "label": "Gwangju FC ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Gwangju FC ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.9055,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.06,
-     "p": 0.8938,
+     "odds": 1.07,
+     "p": 0.8863,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33369,11 +33479,48 @@
      ]
     },
     {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.12,
+     "p": 0.8599,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. W. Iredale ou S. Chang-moo ou H. Fridjonsson marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "J. W. Iredale / S. Chang-moo / H. Fridjonsson",
+     "odds": 1.18,
+     "p": 0.7847,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "J. W. Iredale",
+       "S. Chang-moo",
+       "H. Fridjonsson"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.25,
-     "p": 0.7608,
+     "p": 0.7643,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -33388,8 +33535,8 @@
      "label": "Gwangju FC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Gwangju FC ou Nul",
-     "odds": 1.24,
-     "p": 0.7479,
+     "odds": 1.22,
+     "p": 0.7591,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33401,88 +33548,25 @@
       "semi",
       "hard"
      ]
-    },
-    {
-     "label": "Seoul E-Land FC ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Seoul E-Land FC ne perd pas ou perd de 1 but exactement",
-     "odds": 1.24,
-     "p": 0.7448,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. W. Iredale ou S. Chang-moo marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "J. W. Iredale / S. Chang-moo",
-     "odds": 1.46,
-     "p": 0.6342,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "J. W. Iredale",
-       "S. Chang-moo"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Chang-moo ou H. Fridjonsson marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "S. Chang-moo / H. Fridjonsson",
-     "odds": 1.46,
-     "p": 0.6342,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "S. Chang-moo",
-       "H. Fridjonsson"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "J. W. Iredale ou H. Fridjonsson marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "J. W. Iredale / H. Fridjonsson",
-     "odds": 1.46,
-     "p": 0.6342,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "J. W. Iredale",
-       "H. Fridjonsson"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Moins de 3.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1300266408235010",
@@ -39279,7 +39363,7 @@
   {
    "id": "bc-1299831929700352",
    "sport": "football",
-   "competition": "Arabie Saoudite PL",
+   "competition": "Arabie Saoudite PL • J15",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Al-Nassr",
    "away": "Al-Shabab",
@@ -47933,16 +48017,17 @@
  },
  "diag": {
   "events_received": 583,
-  "events_upcoming": 194,
-  "analysed": 194,
+  "events_upcoming": 195,
+  "analysed": 195,
   "with_stats": 175,
-  "stats_calls": 36,
-  "stats_errors": 36,
+  "stats_calls": 55,
+  "stats_errors": 40,
   "settled": 0,
-  "last_odds": "2026-12-11T12:49:51.778Z",
+  "last_odds": "2026-12-11T12:53:06.650Z",
   "skipped": []
  },
  "log": [
+  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
@@ -47956,7 +48041,6 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ]
 }
