@@ -19446,8 +19446,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9479,
-     "p_market": 0.9479,
+     "p": 0.9483,
+     "p_market": 0.9483,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19455,7 +19455,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 13/15 vs 4/15 · proba 95 %",
+     "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 10/15 vs 4/15 · proba 95 %",
      "result": null,
      "score": "",
      "lg": "mar.1"
@@ -19750,8 +19750,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "FUS Rabat ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.8975,
-     "p_market": 0.8975,
+     "p": 0.9079,
+     "p_market": 0.9079,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19759,7 +19759,7 @@
       "max": null
      },
      "kind": "big_not_lose_by",
-     "why": "FUS Rabat 11e vs Wydad Temara 15e · forme 8/15 vs 7/15 · Wydad Temara : 1 défaites de suite · proba 90 %",
+     "why": "FUS Rabat 11e vs Wydad Temara 15e · forme 8/15 vs 7/15 · Wydad Temara : 1 défaites de suite · proba 91 %",
      "result": null,
      "score": "",
      "lg": "mar.1"
@@ -19797,11 +19797,11 @@
     }
    ],
    "odds": 2.69,
-   "p": 0.2241,
+   "p": 0.2268,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:03:23.941814+00:00"
+   "created": "2026-12-11T09:07:00.395679+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -19942,8 +19942,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9479,
-     "p_market": 0.9479,
+     "p": 0.9483,
+     "p_market": 0.9483,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19951,7 +19951,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 13/15 vs 4/15 · proba 95 %",
+     "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 10/15 vs 4/15 · proba 95 %",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -20260,8 +20260,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "FUS Rabat ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.8975,
-     "p_market": 0.8975,
+     "p": 0.9079,
+     "p_market": 0.9079,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20269,7 +20269,7 @@
       "max": null
      },
      "kind": "big_not_lose_by",
-     "why": "FUS Rabat 11e vs Wydad Temara 15e · forme 8/15 vs 7/15 · Wydad Temara : 1 défaites de suite · proba 90 %",
+     "why": "FUS Rabat 11e vs Wydad Temara 15e · forme 8/15 vs 7/15 · Wydad Temara : 1 défaites de suite · proba 91 %",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -20309,12 +20309,12 @@
     }
    ],
    "odds": 15.88,
-   "p": 0.0602,
+   "p": 0.061,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:03:23.941814+00:00"
+   "created": "2026-12-11T09:07:00.395679+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -20449,15 +20449,15 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.46,
-     "p": 0.6685,
-     "p_market": 0.6685,
+     "odds": 1.49,
+     "p": 0.6539,
+     "p_market": 0.6539,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 13/15 vs 4/15 · proba 67 %",
+     "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 10/15 vs 4/15 · proba 65 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -20763,9 +20763,9 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.56,
-     "p": 0.6207,
-     "p_market": 0.6207,
+     "odds": 1.57,
+     "p": 0.6206,
+     "p_market": 0.6206,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -20811,17 +20811,48 @@
      }
     }
    ],
-   "odds": 254.27,
-   "p": 0.0052,
+   "odds": 261.16,
+   "p": 0.0051,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:03:23.941814+00:00"
+   "created": "2026-12-11T09:07:00.395679+00:00"
   },
   "2026-12-12-safe": {
    "cat": "safe",
    "legs": [
+    {
+     "event_id": "bc-1300304506146816",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-12T07:00:00.000Z",
+     "home": "Gamba Osaka",
+     "away": "Tokyo Verdy",
+     "label": "Tokyo Verdy ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tokyo Verdy ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.07,
+     "p": 0.9173,
+     "p_market": 0.8637,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Gamba Osaka 18e vs Tokyo Verdy 17e · forme 5/15 vs 7/15 · écart moyen en défaite 2.22 · 4 confrontations · proba 92 % · cote sous-estimée (Betclic 86 %) · historique compatible : Tokyo Verdy 1969 13/15, Gamba Osaka 15/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877495",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
     {
      "event_id": "bc-1299662257549312",
      "sport": "football",
@@ -21468,16 +21499,49 @@
      }
     }
    ],
-   "odds": 6.6,
-   "p": 0.1336,
+   "odds": 7.06,
+   "p": 0.1226,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:03:23.941814+00:00"
+   "created": "2026-12-11T09:07:00.395679+00:00"
   },
   "2026-12-12-semi": {
    "cat": "semi",
    "legs": [
+    {
+     "event_id": "bc-1300304506146816",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-12T07:00:00.000Z",
+     "home": "Gamba Osaka",
+     "away": "Tokyo Verdy",
+     "label": "Tokyo Verdy ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tokyo Verdy ne perd pas ou perd de 1 but exactement",
+     "odds": 1.29,
+     "p": 0.7744,
+     "p_market": 0.6917,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Gamba Osaka 18e vs Tokyo Verdy 17e · forme 5/15 vs 7/15 · écart moyen en défaite 2.22 · 4 confrontations · proba 77 % · cote sous-estimée (Betclic 69 %) · historique compatible : Tokyo Verdy 1969 9/15, Gamba Osaka 15/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Tokyo Verdy ne perd pas ou perd de 2 buts ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877495",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
     {
      "event_id": "bc-1299662257549312",
      "sport": "football",
@@ -22174,13 +22238,13 @@
      }
     }
    ],
-   "odds": 71.41,
-   "p": 0.0166,
+   "odds": 92.12,
+   "p": 0.0128,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:03:23.941814+00:00"
+   "created": "2026-12-11T09:07:00.395679+00:00"
   },
   "2026-12-12-shots": {
    "id": "2026-12-12-shots",
@@ -22259,6 +22323,38 @@
      }
     },
     {
+     "event_id": "bc-1300304506146816",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-12T07:00:00.000Z",
+     "home": "Gamba Osaka",
+     "away": "Tokyo Verdy",
+     "label": "Tokyo Verdy ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Tokyo Verdy",
+     "odds": 1.85,
+     "p": 0.6261,
+     "p_market": 0.4515,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Gamba Osaka 18e vs Tokyo Verdy 17e · forme 5/15 vs 7/15 · écart moyen en défaite 2.22 · 4 confrontations · proba 63 % · cote sous-estimée (Betclic 45 %) · historique compatible : Tokyo Verdy 1969 8/15, Gamba Osaka 13/15",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877495",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -22324,50 +22420,48 @@
       "swap": false,
       "day": "20261212"
      }
-    },
-    {
-     "event_id": "bc-1294286969659392",
-     "sport": "football",
-     "competition": "Ligue 1 McDonald’s® • J14",
-     "start": "2026-12-12T19:45:00.000Z",
-     "home": "Angers SCO",
-     "away": "Strasbourg",
-     "label": "A. El Ouazzani ou C. Harder marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "A. El Ouazzani / C. Harder",
-     "odds": 1.8,
-     "p": 0.6261,
-     "p_market": 0.5144,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "A. El Ouazzani",
-       "C. Harder"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "why": "Strasbourg 14e vs Angers SCO 17e · forme 6/15 vs 0/15 · Angers SCO : 5 défaites de suite · écart moyen en défaite 2.15 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 51 %) · Amine El Ouazzani : 4 but(s) sur 8 matchs joués (5 derniers : 4) · Conrad Harder : 2 but(s) sur 10 matchs joués (5 derniers : 2)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "fra.1",
-     "espn": {
-      "lg": "fra.1",
-      "id": "401876376",
-      "swap": false,
-      "day": "20261212"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T09:03:23.941814+00:00",
+   "created": "2026-12-11T09:07:00.395679+00:00",
    "single": true
   },
   "2026-12-12-hard": {
    "cat": "hard",
    "legs": [
+    {
+     "event_id": "bc-1300304506146816",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-12T07:00:00.000Z",
+     "home": "Gamba Osaka",
+     "away": "Tokyo Verdy",
+     "label": "Tokyo Verdy ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Tokyo Verdy",
+     "odds": 1.85,
+     "p": 0.6261,
+     "p_market": 0.4515,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Gamba Osaka 18e vs Tokyo Verdy 17e · forme 5/15 vs 7/15 · écart moyen en défaite 2.22 · 4 confrontations · proba 63 % · cote sous-estimée (Betclic 45 %) · historique compatible : Tokyo Verdy 1969 8/15, Gamba Osaka 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Tokyo Verdy ne perd pas ou perd de 1 but ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877495",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
     {
      "event_id": "bc-1299662257549312",
      "sport": "football",
@@ -23091,13 +23185,13 @@
      }
     }
    ],
-   "odds": 1837.17,
-   "p": 0.001,
+   "odds": 3398.77,
+   "p": 0.0007,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:03:23.941814+00:00"
+   "created": "2026-12-11T09:07:00.395679+00:00"
   }
  },
  "log": [
@@ -23162,7 +23256,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-11T09:03:23.941814+00:00",
+ "last_run": "2026-12-11T09:07:00.395679+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -37521,64 +37615,179 @@
   "bc-1300304506146816": {
    "id": "bc-1300304506146816",
    "sport": "football",
-   "competition": "Japon J-League",
+   "competition": "Japon J-League • J19",
    "start": "2026-12-12T07:00:00.000Z",
    "home": "Gamba Osaka",
    "away": "Tokyo Verdy",
    "lg": "jpn.1",
    "why": "Gamba Osaka 18e vs Tokyo Verdy 17e · forme 5/15 vs 7/15 · écart moyen en défaite 2.22 · 4 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 88,
+   "safe": {
+    "label": "Tokyo Verdy ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Tokyo Verdy ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.07,
+    "p": 0.9173,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Gamba Osaka",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Gamba Osaka",
-     "odds": 1.65,
-     "p": 0.3747,
+     "label": "Tokyo Verdy ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tokyo Verdy ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.07,
+     "p": 0.9173,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.8965,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.68,
-     "p": 0.3131,
+     "label": "Tokyo Verdy ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tokyo Verdy ne perd pas ou perd de 1 but exactement",
+     "odds": 1.29,
+     "p": 0.7744,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Usami ou I. Jebali buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Usami / I. Jebali",
+     "odds": 1.28,
+     "p": 0.7308,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Usami",
+       "I. Jebali"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Usami ou A. Uenaka buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Usami / A. Uenaka",
+     "odds": 1.32,
+     "p": 0.7015,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Usami",
+       "A. Uenaka"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.25,
+     "p": 0.6963,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Gamba Osaka ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Gamba Osaka ou Nul",
+     "odds": 1.18,
+     "p": 0.6888,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    },
-    {
-     "label": "Victoire Tokyo Verdy",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Tokyo Verdy",
-     "odds": 4.55,
-     "p": 0.3122,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Yamashita ou I. Jebali buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "R. Yamashita / I. Jebali",
+     "odds": 1.32,
+     "p": 0.6684,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Yamashita",
+       "I. Jebali"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -39736,7 +39945,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "FUS Rabat ne perd pas ou perd de 1 but exactement",
     "odds": 1.05,
-    "p": 0.8975,
+    "p": 0.9079,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -39758,7 +39967,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "FUS Rabat ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.8975,
+     "p": 0.9079,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39777,7 +39986,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.11,
-     "p": 0.8619,
+     "p": 0.862,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -39792,8 +40001,8 @@
      "label": "FUS Rabat ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou FUS Rabat",
-     "odds": 1.3,
-     "p": 0.7177,
+     "odds": 1.27,
+     "p": 0.7371,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39826,8 +40035,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.56,
-     "p": 0.6207,
+     "odds": 1.57,
+     "p": 0.6206,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -39839,11 +40048,27 @@
      ]
     },
     {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.56,
+     "p": 0.584,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Wydad Temara ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Wydad Temara ou Nul",
-     "odds": 1.51,
-     "p": 0.6042,
+     "odds": 1.59,
+     "p": 0.5825,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -39851,22 +40076,6 @@
       "max": null
      },
      "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.56,
-     "p": 0.5802,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -39902,14 +40111,14 @@
    "home": "Kawkab Marrakech",
    "away": "Mat Maghrib Association Tetouan",
    "lg": "mar.1",
-   "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 13/15 vs 4/15",
+   "why": "Kawkab Marrakech 3e vs Mat Maghrib Association Tetouan 14e · forme 10/15 vs 4/15",
    "n_markets": 77,
    "safe": {
     "label": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou -",
     "odds": 1.02,
-    "p": 0.9479,
+    "p": 0.9483,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -39931,7 +40140,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Mat Maghrib Association Tetouan ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9479,
+     "p": 0.9483,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39949,8 +40158,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.08,
-     "p": 0.887,
+     "odds": 1.09,
+     "p": 0.8807,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -39966,7 +40175,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Kawkab Marrakech ou Nul",
      "odds": 1.11,
-     "p": 0.8641,
+     "p": 0.8716,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40065,8 +40274,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.46,
-     "p": 0.6685,
+     "odds": 1.49,
+     "p": 0.6539,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40087,7 +40296,7 @@
    "home": "Union Sportif Amal Tiznit",
    "away": "Renaissance Ezzmamra",
    "lg": "mar.1",
-   "why": "Renaissance Ezzmamra 16e vs Union Sportif Amal Tiznit 13e · forme 2/15 vs 5/15",
+   "why": "Renaissance Ezzmamra 16e vs Union Sportif Amal Tiznit 13e · forme 1/15 vs 5/15",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -40138,7 +40347,7 @@
    "home": "CODM Meknes",
    "away": "Raja Casablanca",
    "lg": "mar.1",
-   "why": "Raja Casablanca 6e vs CODM Meknes 2e · forme 7/15 vs 11/15",
+   "why": "Raja Casablanca 6e vs CODM Meknes 2e · forme 7/15 vs 13/15",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -40147,7 +40356,7 @@
      "label": "Victoire Raja Casablanca",
      "market": "Résultat du match (t. rég)",
      "sel": "Raja Casablanca",
-     "odds": 2.48,
+     "odds": 2.53,
      "p": 0.3683,
      "cond": {
       "k": "diff",
@@ -40165,7 +40374,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 2.78,
+     "odds": 2.83,
      "p": 0.3257,
      "cond": {
       "k": "diff",
@@ -40183,7 +40392,7 @@
      "label": "Victoire CODM Meknes",
      "market": "Résultat du match (t. rég)",
      "sel": "CODM Meknes",
-     "odds": 2.97,
+     "odds": 3.02,
      "p": 0.306,
      "cond": {
       "k": "diff",
@@ -40216,8 +40425,8 @@
      "label": "Victoire Difaa Hassani El Jadidi",
      "market": "Résultat du match (t. rég)",
      "sel": "Difaa Hassani El Jadidi",
-     "odds": 2.45,
-     "p": 0.3665,
+     "odds": 2.55,
+     "p": 0.3567,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40234,8 +40443,8 @@
      "label": "Victoire Hassania Agadir",
      "market": "Résultat du match (t. rég)",
      "sel": "Hassania Agadir",
-     "odds": 2.67,
-     "p": 0.3375,
+     "odds": 2.73,
+     "p": 0.3369,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40247,6 +40456,21 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.0,
+     "p": 0.3064,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
     }
    ]
   },
@@ -40258,7 +40482,7 @@
    "home": "Union Touarga",
    "away": "FAR Rabat",
    "lg": "mar.1",
-   "why": "FAR Rabat 10e vs Union Touarga 9e · forme 7/15 vs 4/15 · Union Touarga : 1 défaites de suite",
+   "why": "FAR Rabat 10e vs Union Touarga 9e · forme 6/15 vs 4/15 · Union Touarga : 1 défaites de suite",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -40291,7 +40515,7 @@
    "home": "Wydad Casablanca",
    "away": "Mas Maghrib A Fes",
    "lg": "mar.1",
-   "why": "Wydad Casablanca 1e vs Mas Maghrib A Fes 8e · forme 8/15 vs 7/15 · Mas Maghrib A Fes : 1 défaites de suite",
+   "why": "Wydad Casablanca 1e vs Mas Maghrib A Fes 8e · forme 10/15 vs 5/15",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -40339,7 +40563,7 @@
    "home": "Ittihad Tanger",
    "away": "RSB Berkane",
    "lg": "mar.1",
-   "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 9/15 vs 9/15",
+   "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 11/15 vs 7/15",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
