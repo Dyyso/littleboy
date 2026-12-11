@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:43:01.794024+00:00",
+ "generated": "2026-12-11T08:46:02.111452+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -182,7 +182,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T08:43:01.794024+00:00",
+   "created": "2026-12-11T08:46:02.111452+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -699,7 +699,7 @@
     {
      "event_id": "bc-1294287414251520",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-12T19:45:00.000Z",
      "home": "Brest",
      "away": "Troyes",
@@ -718,11 +718,44 @@
      "result": null,
      "score": "",
      "evo": "modifié",
-     "prev": "Brest ne perd pas ou perd de 1 but ou moins",
+     "prev": "Troyes ne perd pas ou perd de 3 buts ou moins",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
       "id": "401876374",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294287487655936",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "Havre AC",
+     "away": "Le Mans",
+     "label": "Le Mans ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Le Mans",
+     "odds": 1.4,
+     "p": 0.7551,
+     "p_market": 0.6604,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Le Mans 13e vs Havre AC 18e · forme 8/15 vs 3/15 · écart moyen en défaite 1.85 · proba 76 % · cote sous-estimée (Betclic 66 %) · historique compatible : Le Mans 9/13, Le Havre AC 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Le Mans ne perd pas ou perd de 1 but ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876373",
       "swap": false,
       "day": "20261212"
      }
@@ -823,13 +856,13 @@
      }
     }
    ],
-   "odds": 49.11,
-   "p": 0.0238,
+   "odds": 68.75,
+   "p": 0.0179,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:43:01.794024+00:00",
+   "created": "2026-12-11T08:46:02.111452+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1328,30 +1361,61 @@
     {
      "event_id": "bc-1294287414251520",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-12T19:45:00.000Z",
      "home": "Brest",
      "away": "Troyes",
-     "label": "Brest ne perd pas ou perd de 1 but ou moins",
+     "label": "Troyes ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "sel": "Brest ne perd pas ou perd de 1 but exactement",
-     "odds": 1.03,
-     "p": 0.9116,
-     "p_market": 0.9201,
+     "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9113,
+     "p_market": 0.9478,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": -1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_not_lose_by",
-     "why": "Brest 7e vs Troyes 16e · forme 12/15 vs 6/15 · Troyes : 2 défaites de suite · écart moyen en défaite 2.12 · proba 91 % · historique compatible : Brest 14/15, Troyes 11/13",
+     "kind": "small_cap",
+     "why": "Brest 7e vs Troyes 16e · forme 12/15 vs 6/15 · Troyes : 2 défaites de suite · écart moyen en défaite 2.12 · proba 91 % · historique compatible : Troyes 12/13, Brest 14/15",
      "result": null,
      "score": "",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
       "id": "401876374",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294287487655936",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "Havre AC",
+     "away": "Le Mans",
+     "label": "Le Mans ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Le Mans ne perd pas ou perd de 1 but exactement",
+     "odds": 1.11,
+     "p": 0.883,
+     "p_market": 0.8451,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Le Mans 13e vs Havre AC 18e · forme 8/15 vs 3/15 · écart moyen en défaite 1.85 · proba 88 % · historique compatible : Le Mans 10/13, Le Havre AC 15/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876373",
       "swap": false,
       "day": "20261212"
      }
@@ -1419,12 +1483,12 @@
      }
     }
    ],
-   "odds": 4.85,
-   "p": 0.183,
+   "odds": 5.33,
+   "p": 0.1616,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:43:01.794024+00:00",
+   "created": "2026-12-11T08:46:02.111452+00:00",
    "name": "Safe"
   },
   {
@@ -1952,7 +2016,7 @@
     {
      "event_id": "bc-1294287414251520",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-12T19:45:00.000Z",
      "home": "Brest",
      "away": "Troyes",
@@ -1981,6 +2045,38 @@
      "espn": {
       "lg": "fra.1",
       "id": "401876374",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294287487655936",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "Havre AC",
+     "away": "Le Mans",
+     "label": "Le Mans ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Le Mans",
+     "odds": 1.4,
+     "p": 0.7551,
+     "p_market": 0.6604,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Le Mans 13e vs Havre AC 18e · forme 8/15 vs 3/15 · écart moyen en défaite 1.85 · proba 76 % · cote sous-estimée (Betclic 66 %) · historique compatible : Le Mans 9/13, Le Havre AC 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876373",
       "swap": false,
       "day": "20261212"
      }
@@ -2091,13 +2187,13 @@
      }
     }
    ],
-   "odds": 745.06,
-   "p": 0.0027,
+   "odds": 1043.08,
+   "p": 0.002,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:43:01.794024+00:00",
+   "created": "2026-12-11T08:46:02.111452+00:00",
    "name": "Hard"
   },
   {
@@ -2658,7 +2754,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:43:01.794024+00:00",
+   "created": "2026-12-11T08:46:02.111452+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3148,7 +3244,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:43:01.794024+00:00",
+   "created": "2026-12-11T08:46:02.111452+00:00",
    "name": "Safe"
   },
   {
@@ -3652,7 +3748,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:43:01.794024+00:00",
+   "created": "2026-12-11T08:46:02.111452+00:00",
    "name": "Hard"
   },
   {
@@ -36467,26 +36563,26 @@
   {
    "id": "bc-1294287414251520",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Brest",
    "away": "Troyes",
    "lg": "fra.1",
    "why": "Brest 7e vs Troyes 16e · forme 12/15 vs 6/15 · Troyes : 2 défaites de suite · écart moyen en défaite 2.12",
-   "n_markets": 23,
+   "n_markets": 106,
    "safe": {
-    "label": "Brest ne perd pas ou perd de 1 but ou moins",
+    "label": "Troyes ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
-    "sel": "Brest ne perd pas ou perd de 1 but exactement",
-    "odds": 1.03,
-    "p": 0.9116,
+    "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.02,
+    "p": 0.9113,
     "cond": {
      "k": "diff",
-     "side": "home",
-     "min": -1,
+     "side": "away",
+     "min": -3,
      "max": null
     },
-    "kind": "big_not_lose_by",
+    "kind": "small_cap",
     "cats": [
      "safe",
      "semi",
@@ -36513,25 +36609,6 @@
      ]
     },
     {
-     "label": "Brest ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Brest ne perd pas ou perd de 1 but exactement",
-     "odds": 1.03,
-     "p": 0.9116,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Troyes ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
@@ -36546,22 +36623,6 @@
      "kind": "small_cap",
      "cats": [
       "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.04,
-     "p": 0.8948,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
       "semi",
       "hard"
      ]
@@ -36602,22 +36663,6 @@
      ]
     },
     {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.14,
-     "p": 0.7848,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Brest ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Brest ou Nul",
@@ -36634,13 +36679,73 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "N. Edjouma ou L. Ajorque buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Edjouma / L. Ajorque",
+     "odds": 1.39,
+     "p": 0.7479,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Edjouma",
+       "L. Ajorque"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Doumbia ou L. Ajorque buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Doumbia / L. Ajorque",
+     "odds": 1.35,
+     "p": 0.7401,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Doumbia",
+       "L. Ajorque"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Versini ou L. Ajorque buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Versini / L. Ajorque",
+     "odds": 1.37,
+     "p": 0.7369,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Versini",
+       "L. Ajorque"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
    "in": [
     {
      "cat": "safe",
      "date": "2026-12-12",
-     "label": "Brest ne perd pas ou perd de 1 but ou moins"
+     "label": "Troyes ne perd pas ou perd de 3 buts ou moins"
     },
     {
      "cat": "semi",
@@ -36657,36 +36762,201 @@
   {
    "id": "bc-1294287487655936",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Havre AC",
    "away": "Le Mans",
    "lg": "fra.1",
    "why": "Le Mans 13e vs Havre AC 18e · forme 8/15 vs 3/15 · écart moyen en défaite 1.85",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 105,
+   "safe": {
+    "label": "Le Mans ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Le Mans ne perd pas ou perd de 1 but exactement",
+    "odds": 1.11,
+    "p": 0.883,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Le Mans",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Le Mans",
-     "odds": 2.4,
-     "p": 0.4788,
+     "label": "Le Mans ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Le Mans ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9604,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9375,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Le Mans ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Le Mans ne perd pas ou perd de 1 but exactement",
+     "odds": 1.11,
+     "p": 0.883,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.8001,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Le Mans ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Le Mans",
+     "odds": 1.4,
+     "p": 0.7551,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Mafouta ou J. Maja buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Mafouta / J. Maja",
+     "odds": 1.49,
+     "p": 0.6462,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Mafouta",
+       "J. Maja"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Mafouta ou E. Colas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Mafouta / E. Colas",
+     "odds": 1.51,
+     "p": 0.6387,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Mafouta",
+       "E. Colas"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.5,
+     "p": 0.6173,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Le Mans ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Le Mans ou nul (VN)"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Le Mans ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1295045726593024",
@@ -42663,10 +42933,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 36,
+  "stats_calls": 126,
   "stats_errors": 30,
   "settled": 0,
-  "last_odds": "2026-12-11T08:42:47.673Z",
+  "last_odds": "2026-12-11T08:45:48.523Z",
   "skipped": []
  },
  "log": [
