@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:21:02.977207+00:00",
+ "generated": "2026-12-11T12:31:15.785974+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -148,7 +148,7 @@
     {
      "event_id": "bc-1294255129661440",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-12T15:00:00.000Z",
      "home": "Liverpool",
      "away": "Leeds",
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T12:21:02.977207+00:00",
+   "created": "2026-12-11T12:31:15.785974+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -639,7 +639,7 @@
     {
      "event_id": "bc-1294255129661440",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-12T15:00:00.000Z",
      "home": "Liverpool",
      "away": "Leeds",
@@ -917,14 +917,14 @@
     {
      "event_id": "bc-1294255255490560",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-12T17:30:00.000Z",
      "home": "Manchester City",
      "away": "Chelsea",
      "label": "Chelsea ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Chelsea ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.18,
+     "odds": 1.17,
      "p": 0.8352,
      "p_market": 0.8052,
      "cond": {
@@ -1387,13 +1387,13 @@
      }
     }
    ],
-   "odds": 957.64,
+   "odds": 949.53,
    "p": 0.0014,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:21:02.977207+00:00",
+   "created": "2026-12-11T12:31:15.785974+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1836,7 +1836,7 @@
     {
      "event_id": "bc-1294255129661440",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-12T15:00:00.000Z",
      "home": "Liverpool",
      "away": "Leeds",
@@ -2103,7 +2103,7 @@
     {
      "event_id": "bc-1294255255490560",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-12T17:30:00.000Z",
      "home": "Manchester City",
      "away": "Chelsea",
@@ -2534,7 +2534,7 @@
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:21:02.977207+00:00",
+   "created": "2026-12-11T12:31:15.785974+00:00",
    "name": "Safe"
   },
   {
@@ -3003,7 +3003,7 @@
     {
      "event_id": "bc-1294255129661440",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-12T15:00:00.000Z",
      "home": "Liverpool",
      "away": "Leeds",
@@ -3279,27 +3279,28 @@
     {
      "event_id": "bc-1294255255490560",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-12T17:30:00.000Z",
      "home": "Manchester City",
      "away": "Chelsea",
-     "label": "Chelsea ne perd pas ou perd de 2 buts ou moins",
+     "label": "Chelsea ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
-     "sel": "Chelsea ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.18,
-     "p": 0.8352,
-     "p_market": 0.8052,
+     "sel": "Chelsea ne perd pas ou perd de 1 but exactement",
+     "odds": 1.48,
+     "p": 0.686,
+     "p_market": 0.6267,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": -2,
+      "min": -1,
       "max": null
      },
      "kind": "small_cap",
-     "why": "Manchester City 2e vs Chelsea 7e · forme 6/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 84 % · historique compatible : Chelsea 13/15, Manchester City 13/15",
+     "why": "Manchester City 2e vs Chelsea 7e · forme 6/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 69 % · cote sous-estimée (Betclic 63 %) · historique compatible : Chelsea 12/15, Manchester City 10/15",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "Chelsea ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
@@ -3789,13 +3790,13 @@
      }
     }
    ],
-   "odds": 1186904.71,
+   "odds": 1488660.15,
    "p": 0.0,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:21:02.977207+00:00",
+   "created": "2026-12-11T12:31:15.785974+00:00",
    "name": "Hard"
   },
   {
@@ -4363,7 +4364,7 @@
       "swap": false,
       "day": "20261211"
      },
-     "live": "1-1 · 42'"
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1295067489787904",
@@ -36955,7 +36956,7 @@
   {
    "id": "bc-1294255129661440",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-12T15:00:00.000Z",
    "home": "Liverpool",
    "away": "Leeds",
@@ -37076,8 +37077,8 @@
      "label": "A. Isak ou J. Danns buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Isak / J. Danns",
-     "odds": 1.32,
-     "p": 0.7015,
+     "odds": 1.31,
+     "p": 0.7068,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -39060,7 +39061,7 @@
   {
    "id": "bc-1294255255490560",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Manchester City",
    "away": "Chelsea",
@@ -39112,7 +39113,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.1,
+     "odds": 1.11,
      "p": 0.8888,
      "cond": {
       "k": "total",
@@ -39128,7 +39129,7 @@
      "label": "Chelsea ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Chelsea ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.18,
+     "odds": 1.17,
      "p": 0.8352,
      "cond": {
       "k": "diff",
@@ -39264,7 +39265,7 @@
     {
      "cat": "hard",
      "date": "2026-12-12",
-     "label": "Chelsea ne perd pas ou perd de 2 buts ou moins"
+     "label": "Chelsea ne perd pas ou perd de 1 but ou moins"
     }
    ]
   },
@@ -47930,7 +47931,7 @@
   "stats_calls": 51,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-11T12:10:45.194Z",
+  "last_odds": "2026-12-11T12:30:54.815Z",
   "skipped": []
  },
  "log": [
