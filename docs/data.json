@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:31:08.922418+00:00",
+ "generated": "2026-12-11T08:34:09.582917+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -183,7 +183,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T08:31:08.922418+00:00",
+   "created": "2026-12-11T08:34:09.582917+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -610,6 +610,37 @@
      }
     },
     {
+     "event_id": "bc-1299824947265536",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Real Oviedo",
+     "away": "Real Sociedad B",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7804,
+     "p_market": 0.7642,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Real Oviedo 13e vs Real Sociedad B 19e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78 · proba 78 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Real Sociedad B ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401882288",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -643,13 +674,13 @@
      }
     }
    ],
-   "odds": 17.5,
-   "p": 0.0664,
+   "odds": 21.0,
+   "p": 0.0518,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:31:08.922418+00:00",
+   "created": "2026-12-11T08:34:09.582917+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1059,6 +1090,37 @@
      }
     },
     {
+     "event_id": "bc-1299824947265536",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Real Oviedo",
+     "away": "Real Sociedad B",
+     "label": "Real Sociedad B ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Sociedad B ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.8916,
+     "p_market": 0.8817,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Real Oviedo 13e vs Real Sociedad B 19e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78 · proba 89 % · historique compatible : Real Sociedad II 13/15, Real Oviedo 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401882288",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -1090,12 +1152,12 @@
      }
     }
    ],
-   "odds": 3.02,
-   "p": 0.3268,
+   "odds": 3.2,
+   "p": 0.2914,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:31:08.922418+00:00",
+   "created": "2026-12-11T08:34:09.582917+00:00",
    "name": "Safe"
   },
   {
@@ -1525,6 +1587,42 @@
      }
     },
     {
+     "event_id": "bc-1299824947265536",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J18",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Real Oviedo",
+     "away": "Real Sociedad B",
+     "label": "S. Javier ou Morales marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "S. Javier / Morales",
+     "odds": 1.54,
+     "p": 0.6013,
+     "p_market": 0.6013,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "S. Javier",
+       "Morales"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Real Oviedo 13e vs Real Sociedad B 19e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78 · proba 60 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401882288",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -1561,13 +1659,13 @@
      }
     }
    ],
-   "odds": 75.87,
-   "p": 0.0241,
+   "odds": 116.85,
+   "p": 0.0145,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:31:08.922418+00:00",
+   "created": "2026-12-11T08:34:09.582917+00:00",
    "name": "Hard"
   },
   {
@@ -2128,7 +2226,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:31:08.922418+00:00",
+   "created": "2026-12-11T08:34:09.582917+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2618,7 +2716,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:31:08.922418+00:00",
+   "created": "2026-12-11T08:34:09.582917+00:00",
    "name": "Safe"
   },
   {
@@ -3122,7 +3220,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:31:08.922418+00:00",
+   "created": "2026-12-11T08:34:09.582917+00:00",
    "name": "Hard"
   },
   {
@@ -32330,7 +32428,7 @@
    "away": "Ceuta",
    "lg": "esp.2",
    "why": "Leganes 16e vs Ceuta 22e · forme 7/15 vs 1/15 · écart moyen en défaite 2.08",
-   "n_markets": 52,
+   "n_markets": 87,
    "safe": {
     "label": "Ceuta ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -33851,26 +33949,60 @@
   {
    "id": "bc-1299736925589539",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J18",
    "start": "2026-12-12T15:15:00.000Z",
    "home": "Cadix",
    "away": "Sabadell",
    "lg": "esp.2",
    "why": "Cadix 21e vs Sabadell 14e · forme 4/15 vs 4/15 · écart moyen en défaite 1.5",
-   "n_markets": 1,
+   "n_markets": 86,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Victoire Sabadell",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Sabadell",
-     "odds": 2.47,
-     "p": 0.3941,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.8579,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sabadell ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sabadell ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8395,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sabadell ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Sabadell",
+     "odds": 1.36,
+     "p": 0.7238,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -33880,19 +34012,90 @@
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.05,
-     "p": 0.3288,
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.51,
+     "p": 0.6562,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.34,
+     "p": 0.6183,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Cadix ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Cadix ou Nul",
+     "odds": 1.38,
+     "p": 0.6066,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.68,
+     "p": 0.5774,
+     "cond": {
+      "k": "btts",
+      "yes": false
      },
      "kind": "other",
-     "cats": []
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Obolskiy ou Alvaro Pascual buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Obolskiy / Alvaro Pascual",
+     "odds": 1.65,
+     "p": 0.5612,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Obolskiy",
+       "Alvaro Pascual"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
    "in": []
@@ -34846,36 +35049,200 @@
   {
    "id": "bc-1299824947265536",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J18",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Real Oviedo",
    "away": "Real Sociedad B",
    "lg": "esp.2",
    "why": "Real Oviedo 13e vs Real Sociedad B 19e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 87,
+   "safe": {
+    "label": "Real Sociedad B ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Real Sociedad B ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.06,
+    "p": 0.8916,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Real Oviedo",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Real Oviedo",
-     "odds": 1.8,
-     "p": 0.4813,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9309,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Real Sociedad B ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Sociedad B ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.8916,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7804,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Real Sociedad B ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Real Sociedad B ne perd pas ou perd de 1 but exactement",
+     "odds": 1.24,
+     "p": 0.7276,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Real Oviedo ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Real Oviedo ou Nul",
+     "odds": 1.22,
+     "p": 0.7224,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Chris Ramos ou Morales marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "Chris Ramos / Morales",
+     "odds": 1.42,
+     "p": 0.6521,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Chris Ramos",
+       "Morales"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Morales ou A. Isfan buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Morales / A. Isfan",
+     "odds": 1.33,
+     "p": 0.6302,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Morales",
+       "A. Isfan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Ó. Suárez ou Morales marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "Ó. Suárez / Morales",
+     "odds": 1.51,
+     "p": 0.6132,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Ó. Suárez",
+       "Morales"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Real Sociedad B ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "S. Javier ou Morales marque (au moins un)"
+    }
+   ]
   },
   {
    "id": "bc-1294133699309568",
@@ -41095,10 +41462,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 47,
+  "stats_calls": 35,
   "stats_errors": 30,
   "settled": 0,
-  "last_odds": "2026-12-11T08:30:55.566Z",
+  "last_odds": "2026-12-11T08:33:57.457Z",
   "skipped": []
  },
  "log": [
