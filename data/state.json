@@ -19600,9 +19600,9 @@
      "label": "Schalke 04 ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Schalke 04 ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.04,
-     "p": 0.9132,
-     "p_market": 0.9196,
+     "odds": 1.05,
+     "p": 0.9116,
+     "p_market": 0.912,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -19771,8 +19771,8 @@
      }
     }
    ],
-   "odds": 2.58,
-   "p": 0.249,
+   "odds": 2.61,
+   "p": 0.2486,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
@@ -19847,32 +19847,6 @@
       "swap": false,
       "day": "20261211"
      }
-    },
-    {
-     "event_id": "bc-1302520840335360",
-     "sport": "football",
-     "competition": "Algérie Ligue 1",
-     "start": "2026-12-11T17:00:00.000Z",
-     "home": "USM Alger",
-     "away": "MC Oran",
-     "label": "USM Alger ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "USM Alger ou Nul",
-     "odds": 1.17,
-     "p": 0.8821,
-     "p_market": 0.8821,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "why": "USM Alger 7e vs MC Oran 6e · forme 12/15 vs 5/15 · MC Oran : 1 défaites de suite · proba 88 %",
-     "result": null,
-     "score": "",
-     "evo": "ajouté",
-     "lg": "alg.1"
     },
     {
      "event_id": "bc-1298923775885312",
@@ -20103,9 +20077,9 @@
      "label": "Schalke 04 ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Schalke 04 ne perd pas ou perd de 1 but exactement",
-     "odds": 1.17,
-     "p": 0.8071,
-     "p_market": 0.7954,
+     "odds": 1.19,
+     "p": 0.8044,
+     "p_market": 0.7826,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -20113,7 +20087,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Hamburger SV 11e vs Schalke 04 16e · forme 7/15 vs 1/15 · Schalke 04 : 2 défaites de suite · écart moyen en défaite 2.29 · proba 81 % · historique compatible : Schalke 04 9/12, Hamburg SV 11/12",
+     "why": "Hamburger SV 11e vs Schalke 04 16e · forme 7/15 vs 1/15 · Schalke 04 : 2 défaites de suite · écart moyen en défaite 2.29 · proba 80 % · historique compatible : Schalke 04 9/12, Hamburg SV 11/12",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -20282,8 +20256,8 @@
      }
     }
    ],
-   "odds": 15.88,
-   "p": 0.0667,
+   "odds": 13.8,
+   "p": 0.0754,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
@@ -20357,31 +20331,6 @@
       "swap": false,
       "day": "20261211"
      }
-    },
-    {
-     "event_id": "bc-1302520840335360",
-     "sport": "football",
-     "competition": "Algérie Ligue 1",
-     "start": "2026-12-11T17:00:00.000Z",
-     "home": "USM Alger",
-     "away": "MC Oran",
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.47,
-     "p": 0.6622,
-     "p_market": 0.6622,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "why": "USM Alger 7e vs MC Oran 6e · forme 12/15 vs 5/15 · MC Oran : 1 défaites de suite · proba 66 %",
-     "result": null,
-     "score": "",
-     "evo": "modifié",
-     "prev": "USM Alger ou nul (VN)",
-     "lg": "alg.1"
     },
     {
      "event_id": "bc-1298923775885312",
@@ -20608,9 +20557,9 @@
      "label": "Hamburger SV ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Hamburger SV ou Nul",
-     "odds": 1.37,
-     "p": 0.7201,
-     "p_market": 0.674,
+     "odds": 1.35,
+     "p": 0.7224,
+     "p_market": 0.6848,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -20618,7 +20567,7 @@
       "max": null
      },
      "kind": "vn",
-     "why": "Hamburger SV 11e vs Schalke 04 16e · forme 7/15 vs 1/15 · Schalke 04 : 2 défaites de suite · écart moyen en défaite 2.29 · proba 72 % · cote sous-estimée (Betclic 67 %) · historique compatible : Hamburg SV 6/12, Schalke 04 11/12",
+     "why": "Hamburger SV 11e vs Schalke 04 16e · forme 7/15 vs 1/15 · Schalke 04 : 2 défaites de suite · écart moyen en défaite 2.29 · proba 72 % · historique compatible : Hamburg SV 6/12, Schalke 04 11/12",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -20785,8 +20734,8 @@
      }
     }
    ],
-   "odds": 257.65,
-   "p": 0.0055,
+   "odds": 172.72,
+   "p": 0.0083,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
@@ -21009,6 +20958,37 @@
      "espn": {
       "lg": "ksa.1",
       "id": "401900861",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294347752476672",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-12T14:30:00.000Z",
+     "home": "Borussia Dortmund",
+     "away": "Augsbourg",
+     "label": "Augsbourg ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Augsbourg ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.06,
+     "p": 0.9277,
+     "p_market": 0.9008,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Borussia Dortmund 1e vs Augsbourg 8e · forme 10/15 vs 9/15 · écart moyen en défaite 1.89 · 2 confrontations · proba 93 % · historique compatible : FC Augsburg 14/15, Borussia Dortmund 14/15",
+     "result": null,
+     "score": "",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884709",
       "swap": false,
       "day": "20261212"
      }
@@ -21523,8 +21503,8 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 8.09,
-   "p": 0.0957,
+   "odds": 8.57,
+   "p": 0.0888,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
@@ -21753,6 +21733,39 @@
      "espn": {
       "lg": "ksa.1",
       "id": "401900861",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294347752476672",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-12T14:30:00.000Z",
+     "home": "Borussia Dortmund",
+     "away": "Augsbourg",
+     "label": "Augsbourg ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Augsbourg ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.2,
+     "p": 0.8258,
+     "p_market": 0.7835,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Borussia Dortmund 1e vs Augsbourg 8e · forme 10/15 vs 9/15 · écart moyen en défaite 1.89 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 78 %) · historique compatible : FC Augsburg 13/15, Borussia Dortmund 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Augsbourg ne perd pas ou perd de 3 buts ou moins",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884709",
       "swap": false,
       "day": "20261212"
      }
@@ -22314,8 +22327,8 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 105.47,
-   "p": 0.01,
+   "odds": 126.56,
+   "p": 0.0083,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
@@ -22735,6 +22748,39 @@
      "espn": {
       "lg": "ksa.1",
       "id": "401900861",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294347752476672",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-12T14:30:00.000Z",
+     "home": "Borussia Dortmund",
+     "away": "Augsbourg",
+     "label": "Augsbourg ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Augsbourg ne perd pas ou perd de 1 but exactement",
+     "odds": 1.55,
+     "p": 0.7014,
+     "p_market": 0.6001,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Borussia Dortmund 1e vs Augsbourg 8e · forme 10/15 vs 9/15 · écart moyen en défaite 1.89 · 2 confrontations · proba 70 % · cote sous-estimée (Betclic 60 %) · historique compatible : FC Augsburg 12/15, Borussia Dortmund 10/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Augsbourg ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884709",
       "swap": false,
       "day": "20261212"
      }
@@ -23335,8 +23381,8 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 10190.39,
-   "p": 0.0002,
+   "odds": 15795.1,
+   "p": 0.0001,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
@@ -23372,15 +23418,6 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
@@ -23404,7 +23441,10 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ],
  "last_run": "2026-12-11T09:16:37.998674+00:00",
  "analysed": {
@@ -23952,13 +23992,13 @@
    "away": "Schalke 04",
    "lg": "ger.1",
    "why": "Hamburger SV 11e vs Schalke 04 16e · forme 7/15 vs 1/15 · Schalke 04 : 2 défaites de suite · écart moyen en défaite 2.29",
-   "n_markets": 114,
+   "n_markets": 115,
    "safe": {
     "label": "Schalke 04 ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Schalke 04 ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.04,
-    "p": 0.9132,
+    "odds": 1.05,
+    "p": 0.9116,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -23979,8 +24019,8 @@
      "label": "Schalke 04 ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Schalke 04 ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.04,
-     "p": 0.9132,
+     "odds": 1.05,
+     "p": 0.9116,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -23999,7 +24039,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9078,
+     "p": 0.9097,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -24014,8 +24054,8 @@
      "label": "Schalke 04 ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Schalke 04 ne perd pas ou perd de 1 but exactement",
-     "odds": 1.17,
-     "p": 0.8071,
+     "odds": 1.19,
+     "p": 0.8044,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24032,8 +24072,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.21,
-     "p": 0.7252,
+     "odds": 1.2,
+     "p": 0.7304,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -24048,8 +24088,8 @@
      "label": "Hamburger SV ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Hamburger SV ou Nul",
-     "odds": 1.37,
-     "p": 0.7201,
+     "odds": 1.35,
+     "p": 0.7224,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -24083,34 +24123,36 @@
      ]
     },
     {
+     "label": "T. Moffi ou K. Karaman buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Moffi / K. Karaman",
+     "odds": 1.58,
+     "p": 0.5305,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Moffi",
+       "K. Karaman"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
-     "odds": 2.05,
-     "p": 0.534,
+     "odds": 2.12,
+     "p": 0.5264,
      "cond": {
       "k": "total",
       "under": 2.5
      },
      "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Schalke 04 ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Schalke 04",
-     "odds": 1.54,
-     "p": 0.5147,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -28942,31 +28984,183 @@
   "bc-1294347752476672": {
    "id": "bc-1294347752476672",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-12T14:30:00.000Z",
    "home": "Borussia Dortmund",
    "away": "Augsbourg",
    "lg": "ger.1",
    "why": "Borussia Dortmund 1e vs Augsbourg 8e · forme 10/15 vs 9/15 · écart moyen en défaite 1.89 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 52,
+   "safe": {
+    "label": "Augsbourg ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Augsbourg ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.06,
+    "p": 0.9277,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Borussia Dortmund",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Borussia Dortmund",
-     "odds": 1.49,
-     "p": 0.5932,
+     "label": "Augsbourg ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Augsbourg ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.06,
+     "p": 0.9277,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.09,
+     "p": 0.8702,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Augsbourg ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Augsbourg ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.2,
+     "p": 0.8258,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Borussia Dortmund ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Borussia Dortmund ou Nul",
+     "odds": 1.15,
+     "p": 0.7962,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Guirassy ou F. Nmecha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Guirassy / F. Nmecha",
+     "odds": 1.23,
+     "p": 0.76,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Guirassy",
+       "F. Nmecha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Silva ou S. Guirassy buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Silva / S. Guirassy",
+     "odds": 1.16,
+     "p": 0.7399,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Silva",
+       "S. Guirassy"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Guirassy ou M. Beier buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Guirassy / M. Beier",
+     "odds": 1.17,
+     "p": 0.7268,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Guirassy",
+       "M. Beier"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Karetsas ou S. Guirassy buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Karetsas / S. Guirassy",
+     "odds": 1.21,
+     "p": 0.7115,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Karetsas",
+       "S. Guirassy"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -28990,7 +29184,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "SC Paderborn 07",
      "odds": 2.25,
-     "p": 0.4077,
+     "p": 0.4078,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -29007,8 +29201,8 @@
      "label": "Victoire Elversberg",
      "market": "Résultat du match (t. rég)",
      "sel": "Elversberg",
-     "odds": 2.78,
-     "p": 0.374,
+     "odds": 2.75,
+     "p": 0.3743,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29040,8 +29234,8 @@
      "label": "Victoire RB Leipzig",
      "market": "Résultat du match (t. rég)",
      "sel": "RB Leipzig",
-     "odds": 1.82,
-     "p": 0.4789,
+     "odds": 1.84,
+     "p": 0.478,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29073,8 +29267,8 @@
      "label": "Victoire Eintracht Francfort",
      "market": "Résultat du match (t. rég)",
      "sel": "Eintracht Francfort",
-     "odds": 2.18,
-     "p": 0.5464,
+     "odds": 2.17,
+     "p": 0.5472,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29106,8 +29300,8 @@
      "label": "Victoire Stuttgart",
      "market": "Résultat du match (t. rég)",
      "sel": "Stuttgart",
-     "odds": 1.36,
-     "p": 0.5815,
+     "odds": 1.37,
+     "p": 0.5807,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -30939,7 +31133,7 @@
    "home": "Mayence",
    "away": "Fribourg",
    "lg": "ger.1",
-   "why": "proba 41 %",
+   "why": "proba 40 %",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -30948,8 +31142,8 @@
      "label": "Victoire Mayence",
      "market": "Résultat du match (t. rég)",
      "sel": "Mayence",
-     "odds": 2.22,
-     "p": 0.4109,
+     "odds": 2.25,
+     "p": 0.4017,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -30966,8 +31160,8 @@
      "label": "Victoire Fribourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Fribourg",
-     "odds": 2.82,
-     "p": 0.321,
+     "odds": 2.77,
+     "p": 0.3297,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -31017,8 +31211,8 @@
      "label": "Victoire Werder Brême",
      "market": "Résultat du match (t. rég)",
      "sel": "Werder Brême",
-     "odds": 3.6,
-     "p": 0.3307,
+     "odds": 3.55,
+     "p": 0.3312,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31050,8 +31244,8 @@
      "label": "Victoire Bayern Munich",
      "market": "Résultat du match (t. rég)",
      "sel": "Bayern Munich",
-     "odds": 1.58,
-     "p": 0.6099,
+     "odds": 1.62,
+     "p": 0.6077,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39284,8 +39478,8 @@
      "label": "Victoire Augsbourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Augsbourg",
-     "odds": 1.7,
-     "p": 0.4452,
+     "odds": 1.69,
+     "p": 0.4461,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -39302,8 +39496,8 @@
      "label": "Victoire SC Paderborn 07",
      "market": "Résultat du match (t. rég)",
      "sel": "SC Paderborn 07",
-     "odds": 3.63,
-     "p": 0.3152,
+     "odds": 3.65,
+     "p": 0.3149,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39335,8 +39529,8 @@
      "label": "Victoire Bayern Munich",
      "market": "Résultat du match (t. rég)",
      "sel": "Bayern Munich",
-     "odds": 1.19,
-     "p": 0.5306,
+     "odds": 1.21,
+     "p": 0.5311,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41135,8 +41329,8 @@
      "label": "Victoire Fribourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Fribourg",
-     "odds": 1.95,
-     "p": 0.4988,
+     "odds": 1.94,
+     "p": 0.4995,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41154,7 +41348,7 @@
   "bc-1302520840335360": {
    "id": "bc-1302520840335360",
    "sport": "football",
-   "competition": "Algérie Ligue 1",
+   "competition": "Algérie Ligue 1 • J9",
    "start": "2026-12-11T17:00:00.000Z",
    "home": "USM Alger",
    "away": "MC Oran",
@@ -41165,8 +41359,8 @@
     "label": "MC Oran ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "MC Oran ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.04,
-    "p": 0.8547,
+    "odds": 1.1,
+    "p": 0.843,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -41181,14 +41375,30 @@
     ],
     "ok": false
    },
-   "reason": "Sous le seuil du Safe (85 % < 86 %)",
+   "reason": "Sous le seuil du Safe (84 % < 86 %)",
    "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.06,
+     "p": 0.8893,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "USM Alger ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "USM Alger ou Nul",
-     "odds": 1.17,
-     "p": 0.8821,
+     "odds": 1.11,
+     "p": 0.8728,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41202,27 +41412,11 @@
      ]
     },
     {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.08,
-     "p": 0.8693,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "MC Oran ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "MC Oran ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.04,
-     "p": 0.8547,
+     "odds": 1.1,
+     "p": 0.843,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41237,62 +41431,11 @@
      ]
     },
     {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.47,
-     "p": 0.6622,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "MC Oran ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "MC Oran ne perd pas ou perd de 1 but exactement",
-     "odds": 1.2,
-     "p": 0.6592,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.36,
-     "p": 0.6496,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.49,
-     "p": 0.6286,
+     "odds": 1.39,
+     "p": 0.6729,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -41308,7 +41451,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "USM Alger",
      "odds": 1.5,
-     "p": 0.6161,
+     "p": 0.618,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41316,6 +41459,54 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.48,
+     "p": 0.6174,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.52,
+     "p": 0.6014,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 2.27,
+     "p": 0.3986,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -42851,6 +43042,57 @@
      "sel": "Real Madrid",
      "odds": 1.25,
      "p": 0.5893,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1300880660889600": {
+   "id": "bc-1300880660889600",
+   "sport": "football",
+   "competition": "Allemagne Bundesliga",
+   "start": "2026-12-20T18:30:00.000Z",
+   "home": "Schalke 04",
+   "away": "Borussia M'gladbach",
+   "lg": "ger.1",
+   "why": "Borussia M'gladbach 18e vs Schalke 04 16e · forme 2/15 vs 1/15 · Schalke 04 : 2 défaites de suite · écart moyen en défaite 2.29",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Schalke 04",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Schalke 04",
+     "odds": 2.17,
+     "p": 0.4123,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Borussia M'gladbach",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Borussia M'gladbach",
+     "odds": 2.7,
+     "p": 0.3258,
      "cond": {
       "k": "diff",
       "side": "away",
