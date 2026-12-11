@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T17:05:25.908773+00:00",
+ "generated": "2026-12-11T18:29:13.609546+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T17:05:25.908773+00:00",
+   "created": "2026-12-11T18:29:13.609546+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1422,7 +1422,7 @@
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T17:05:25.908773+00:00",
+   "created": "2026-12-11T18:29:13.609546+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2588,7 +2588,7 @@
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T17:05:25.908773+00:00",
+   "created": "2026-12-11T18:29:13.609546+00:00",
    "name": "Safe"
   },
   {
@@ -3878,7 +3878,7 @@
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T17:05:25.908773+00:00",
+   "created": "2026-12-11T18:29:13.609546+00:00",
    "name": "Hard"
   },
   {
@@ -3997,7 +3997,7 @@
       "swap": false,
       "day": "20261211"
      },
-     "live": "0-0 · 6'"
+     "live": "0-4 · 68'"
     },
     {
      "event_id": "bc-1298923775885312",
@@ -4028,7 +4028,8 @@
       "id": "401900860",
       "swap": false,
       "day": "20261211"
-     }
+     },
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1303886998540288",
@@ -4478,7 +4479,7 @@
       "swap": false,
       "day": "20261211"
      },
-     "live": "0-0 · 6'"
+     "live": "0-4 · 68'"
     },
     {
      "event_id": "bc-1298923775885312",
@@ -4509,7 +4510,8 @@
       "id": "401900860",
       "swap": false,
       "day": "20261211"
-     }
+     },
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1303886998540288",
@@ -4947,7 +4949,7 @@
       "swap": false,
       "day": "20261211"
      },
-     "live": "0-0 · 6'"
+     "live": "0-4 · 68'"
     },
     {
      "event_id": "bc-1298923775885312",
@@ -4977,7 +4979,8 @@
       "id": "401900860",
       "swap": false,
       "day": "20261211"
-     }
+     },
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1303886998540288",
@@ -48019,11 +48022,11 @@
  },
  "diag": {
   "events_received": 583,
-  "events_upcoming": 192,
-  "analysed": 192,
-  "with_stats": 173,
-  "stats_calls": 156,
-  "stats_errors": 39,
+  "events_upcoming": 190,
+  "analysed": 190,
+  "with_stats": 172,
+  "stats_calls": 63,
+  "stats_errors": 47,
   "settled": 0,
   "last_odds": "2026-12-11T12:53:44.346Z",
   "skipped": []
@@ -48037,12 +48040,12 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ]
 }
