@@ -21217,7 +21217,7 @@
      "label": "Rayo Vallecano ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Rayo Vallecano ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.04,
+     "odds": 1.03,
      "p": 0.9413,
      "p_market": 0.9273,
      "cond": {
@@ -21392,8 +21392,8 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Barcelone",
      "odds": 1.02,
-     "p": 0.9674,
-     "p_market": 0.9488,
+     "p": 0.9679,
+     "p_market": 0.9515,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21725,7 +21725,7 @@
     {
      "event_id": "bc-1294192624033792",
      "sport": "football",
-     "competition": "Espagne LaLiga • J16",
+     "competition": "Espagne LaLiga",
      "start": "2026-12-12T20:00:00.000Z",
      "home": "Betis",
      "away": "Racing Santander",
@@ -21733,8 +21733,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
      "odds": 1.11,
-     "p": 0.8977,
-     "p_market": 0.8574,
+     "p": 0.9001,
+     "p_market": 0.87,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -21742,7 +21742,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 90 % · cote sous-estimée (Betclic 86 %) · historique compatible : Racing Santander 13/15, Real Betis 15/15",
+     "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 90 % · historique compatible : Racing Santander 13/15, Real Betis 15/15",
      "result": null,
      "score": "",
      "lg": "esp.1",
@@ -21872,12 +21872,12 @@
      }
     }
    ],
-   "odds": 19.98,
-   "p": 0.0295,
+   "odds": 19.78,
+   "p": 0.0296,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:31:15.785974+00:00"
+   "created": "2026-12-11T12:40:59.034219+00:00"
   },
   "2026-12-12-semi": {
    "cat": "semi",
@@ -21990,7 +21990,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.26,
+     "odds": 1.25,
      "p": 0.7974,
      "p_market": 0.7611,
      "cond": {
@@ -22372,23 +22372,27 @@
      "start": "2026-12-12T15:15:00.000Z",
      "home": "Villarreal",
      "away": "Rayo Vallecano",
-     "label": "Rayo Vallecano ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Rayo Vallecano ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.04,
-     "p": 0.9413,
-     "p_market": 0.9273,
+     "label": "Ayoze ou G. Mikautadze buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Ayoze / G. Mikautadze",
+     "odds": 1.15,
+     "p": 0.812,
+     "p_market": 0.8052,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Ayoze",
+       "G. Mikautadze"
+      ],
+      "min": 1
      },
-     "kind": "small_cap",
-     "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations · proba 94 % · historique compatible : Rayo Vallecano 14/15, Villarreal 15/15",
+     "kind": "player",
+     "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations · proba 81 % · Ayoze Pérez : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2) · contre cet adversaire : 2 en 2 · Georges Mikautadze : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3)",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "Rayo Vallecano ne perd pas ou perd de 3 buts ou moins",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
@@ -22931,7 +22935,7 @@
     {
      "event_id": "bc-1294192624033792",
      "sport": "football",
-     "competition": "Espagne LaLiga • J16",
+     "competition": "Espagne LaLiga",
      "start": "2026-12-12T20:00:00.000Z",
      "home": "Betis",
      "away": "Racing Santander",
@@ -22939,8 +22943,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 2 buts ou -",
      "odds": 1.31,
-     "p": 0.8059,
-     "p_market": 0.7195,
+     "p": 0.8095,
+     "p_market": 0.739,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -22948,7 +22952,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 81 % · cote sous-estimée (Betclic 72 %) · historique compatible : Racing Santander 12/15, Real Betis 14/15",
+     "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 81 % · cote sous-estimée (Betclic 74 %) · historique compatible : Racing Santander 12/15, Real Betis 14/15",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -23083,13 +23087,13 @@
      }
     }
    ],
-   "odds": 949.53,
-   "p": 0.0014,
+   "odds": 1041.63,
+   "p": 0.0012,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:31:15.785974+00:00"
+   "created": "2026-12-11T12:40:59.034219+00:00"
   },
   "2026-12-12-shots": {
    "id": "2026-12-12-shots",
@@ -23202,7 +23206,7 @@
     {
      "event_id": "bc-1294192624033792",
      "sport": "football",
-     "competition": "Espagne LaLiga • J16",
+     "competition": "Espagne LaLiga",
      "start": "2026-12-12T20:00:00.000Z",
      "home": "Betis",
      "away": "Racing Santander",
@@ -23268,7 +23272,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T12:31:15.785974+00:00",
+   "created": "2026-12-11T12:40:59.034219+00:00",
    "single": true
   },
   "2026-12-12-hard": {
@@ -23774,20 +23778,23 @@
      "start": "2026-12-12T15:15:00.000Z",
      "home": "Villarreal",
      "away": "Rayo Vallecano",
-     "label": "Rayo Vallecano ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Rayo Vallecano ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.04,
-     "p": 0.9413,
-     "p_market": 0.9273,
+     "label": "Ayoze ou G. Mikautadze buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Ayoze / G. Mikautadze",
+     "odds": 1.15,
+     "p": 0.812,
+     "p_market": 0.8052,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Ayoze",
+       "G. Mikautadze"
+      ],
+      "min": 1
      },
-     "kind": "small_cap",
-     "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations · proba 94 % · historique compatible : Rayo Vallecano 14/15, Villarreal 15/15",
+     "kind": "player",
+     "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations · proba 81 % · Ayoze Pérez : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2) · contre cet adversaire : 2 en 2 · Georges Mikautadze : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3)",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -24369,7 +24376,7 @@
     {
      "event_id": "bc-1294192624033792",
      "sport": "football",
-     "competition": "Espagne LaLiga • J16",
+     "competition": "Espagne LaLiga",
      "start": "2026-12-12T20:00:00.000Z",
      "home": "Betis",
      "away": "Racing Santander",
@@ -24524,13 +24531,13 @@
      }
     }
    ],
-   "odds": 1488660.15,
+   "odds": 1646114.59,
    "p": 0.0,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:31:15.785974+00:00"
+   "created": "2026-12-11T12:40:59.034219+00:00"
   }
  },
  "log": [
@@ -24595,7 +24602,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-11T12:31:15.785974+00:00",
+ "last_run": "2026-12-11T12:40:59.034219+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -28341,7 +28348,7 @@
   "bc-1294192624033792": {
    "id": "bc-1294192624033792",
    "sport": "football",
-   "competition": "Espagne LaLiga • J16",
+   "competition": "Espagne LaLiga",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "Betis",
    "away": "Racing Santander",
@@ -28353,7 +28360,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
     "odds": 1.11,
-    "p": 0.8977,
+    "p": 0.9001,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -28391,7 +28398,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 4 buts ou -",
      "odds": 1.03,
-     "p": 0.9276,
+     "p": 0.9288,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28410,7 +28417,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
      "odds": 1.11,
-     "p": 0.8977,
+     "p": 0.9001,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28472,7 +28479,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 2 buts ou -",
      "odds": 1.31,
-     "p": 0.8059,
+     "p": 0.8095,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28491,7 +28498,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
      "odds": 1.25,
-     "p": 0.8045,
+     "p": 0.8046,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -28533,13 +28540,13 @@
    "away": "Barcelone",
    "lg": "esp.1",
    "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1",
-   "n_markets": 168,
+   "n_markets": 169,
    "safe": {
     "label": "Barcelone ou nul (VN)",
     "market": "Double chance (t. rég)",
     "sel": "Nul ou Barcelone",
     "odds": 1.02,
-    "p": 0.9674,
+    "p": 0.9679,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -28561,7 +28568,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Barcelone",
      "odds": 1.02,
-     "p": 0.9674,
+     "p": 0.9679,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28580,7 +28587,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.04,
-     "p": 0.9524,
+     "p": 0.9523,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -28595,8 +28602,8 @@
      "label": "G. Jesus ou Raphinha buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "G. Jesus / Raphinha",
-     "odds": 1.03,
-     "p": 0.9099,
+     "odds": 1.02,
+     "p": 0.9152,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -28616,8 +28623,8 @@
      "label": "A. Gordon ou Raphinha buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Gordon / Raphinha",
-     "odds": 1.03,
-     "p": 0.9094,
+     "odds": 1.02,
+     "p": 0.9147,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -28637,13 +28644,55 @@
      "label": "D. Olmo ou Raphinha buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "D. Olmo / Raphinha",
-     "odds": 1.05,
-     "p": 0.9047,
+     "odds": 1.04,
+     "p": 0.9098,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "D. Olmo",
+       "Raphinha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K.Adeyemi ou Raphinha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K.Adeyemi / Raphinha",
+     "odds": 1.03,
+     "p": 0.899,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K.Adeyemi",
+       "Raphinha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Lopez ou Raphinha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Lopez / Raphinha",
+     "odds": 1.03,
+     "p": 0.899,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Lopez",
        "Raphinha"
       ],
       "min": 1
@@ -28667,48 +28716,6 @@
        "A. Gordon",
        "Raphinha",
        "G. Jesus"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "K.Adeyemi ou Raphinha buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "K.Adeyemi / Raphinha",
-     "odds": 1.04,
-     "p": 0.8903,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "K.Adeyemi",
-       "Raphinha"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "F. Lopez ou Raphinha buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "F. Lopez / Raphinha",
-     "odds": 1.04,
-     "p": 0.8903,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "F. Lopez",
-       "Raphinha"
       ],
       "min": 1
      },
@@ -28810,7 +28817,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.26,
+     "odds": 1.25,
      "p": 0.7974,
      "cond": {
       "k": "total",
@@ -28919,7 +28926,7 @@
     "label": "Rayo Vallecano ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Rayo Vallecano ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.04,
+    "odds": 1.03,
     "p": 0.9413,
     "cond": {
      "k": "diff",
@@ -28957,7 +28964,7 @@
      "label": "Rayo Vallecano ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Rayo Vallecano ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.04,
+     "odds": 1.03,
      "p": 0.9413,
      "cond": {
       "k": "diff",
@@ -29011,8 +29018,8 @@
      "label": "Ayoze ou G. Mikautadze buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Ayoze / G. Mikautadze",
-     "odds": 1.18,
-     "p": 0.7998,
+     "odds": 1.15,
+     "p": 0.812,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -29024,6 +29031,7 @@
      },
      "kind": "player",
      "cats": [
+      "semi",
       "hard"
      ]
     },
@@ -29072,8 +29080,8 @@
      "label": "N. Pepe ou G. Mikautadze buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "N. Pepe / G. Mikautadze",
-     "odds": 1.2,
-     "p": 0.7603,
+     "odds": 1.19,
+     "p": 0.7652,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -33375,7 +33383,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Atlético Madrid",
      "odds": 1.29,
-     "p": 0.6243,
+     "p": 0.6235,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33458,8 +33466,8 @@
      "label": "Victoire Real Madrid",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Madrid",
-     "odds": 1.11,
-     "p": 0.6611,
+     "odds": 1.1,
+     "p": 0.6621,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38494,8 +38502,8 @@
      "label": "Victoire Séville",
      "market": "Résultat du match (t. rég)",
      "sel": "Séville",
-     "odds": 1.45,
-     "p": 0.5304,
+     "odds": 1.44,
+     "p": 0.5311,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -46268,7 +46276,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Real Madrid",
      "odds": 1.25,
-     "p": 0.5893,
+     "p": 0.5898,
      "cond": {
       "k": "diff",
       "side": "away",
