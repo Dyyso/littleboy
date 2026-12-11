@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:53:21.034995+00:00",
+ "generated": "2026-12-11T14:05:31.521618+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T12:53:21.034995+00:00",
+   "created": "2026-12-11T14:05:31.521618+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1422,7 +1422,7 @@
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:53:21.034995+00:00",
+   "created": "2026-12-11T14:05:31.521618+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2588,7 +2588,7 @@
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:53:21.034995+00:00",
+   "created": "2026-12-11T14:05:31.521618+00:00",
    "name": "Safe"
   },
   {
@@ -3878,7 +3878,7 @@
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T12:53:21.034995+00:00",
+   "created": "2026-12-11T14:05:31.521618+00:00",
    "name": "Hard"
   },
   {
@@ -3955,8 +3955,8 @@
      },
      "kind": "player",
      "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 78 %) · Julián Quiñones : 5 but(s) sur 9 matchs joués (5 derniers : 2) · contre cet adversaire : 3 en 2 · Tijjani Reijnders : 7 but(s) sur 9 matchs joués (5 derniers : 4)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 6 tirs (1 cadrés) | 0 but(s), 0 passe(s), 5 tirs (2 cadrés)",
      "evo": "modifié",
      "prev": "Al-Fateh ne perd pas ou perd de 4 buts ou moins",
      "lg": "ksa.1",
@@ -4409,7 +4409,7 @@
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-11T10:58:51.683072+00:00",
    "name": "Semi-safe"
   },
@@ -4437,16 +4437,15 @@
      },
      "kind": "small_cap",
      "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 90 % · historique compatible : Al Fateh 15/15, Al Qadsiah 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900857",
       "swap": false,
       "day": "20261211"
-     },
-     "live": "1-1 · 54'"
+     }
     },
     {
      "event_id": "bc-1295067489787904",
@@ -4906,8 +4905,8 @@
      },
      "kind": "player",
      "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 78 %) · Julián Quiñones : 5 but(s) sur 9 matchs joués (5 derniers : 2) · contre cet adversaire : 3 en 2 · Tijjani Reijnders : 7 but(s) sur 9 matchs joués (5 derniers : 4)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 6 tirs (1 cadrés) | 0 but(s), 0 passe(s), 5 tirs (2 cadrés)",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -5352,7 +5351,7 @@
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-11T10:58:51.683072+00:00",
    "name": "Hard"
   },
@@ -47972,31 +47971,31 @@
    "played": 11,
    "won": 5,
    "rate": 45,
-   "legs": 165,
-   "legs_won": 151,
+   "legs": 166,
+   "legs_won": 152,
    "legs_rate": 92,
    "roi": -26,
    "pending": 2
   },
   "semi": {
-   "played": 11,
+   "played": 12,
    "won": 2,
-   "rate": 18,
-   "legs": 170,
+   "rate": 17,
+   "legs": 171,
    "legs_won": 133,
    "legs_rate": 78,
-   "roi": -77,
-   "pending": 2
+   "roi": -79,
+   "pending": 1
   },
   "hard": {
-   "played": 11,
+   "played": 12,
    "won": 0,
    "rate": 0,
-   "legs": 173,
+   "legs": 174,
    "legs_won": 107,
-   "legs_rate": 62,
+   "legs_rate": 61,
    "roi": -100,
-   "pending": 2
+   "pending": 1
   },
   "long": {
    "played": 3,
@@ -48020,10 +48019,10 @@
   "events_upcoming": 195,
   "analysed": 195,
   "with_stats": 175,
-  "stats_calls": 55,
+  "stats_calls": 56,
   "stats_errors": 40,
-  "settled": 0,
-  "last_odds": "2026-12-11T12:53:06.650Z",
+  "settled": 3,
+  "last_odds": "2026-12-11T12:53:44.346Z",
   "skipped": []
  },
  "log": [
