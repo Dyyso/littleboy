@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:57:19.364269+00:00",
+ "generated": "2026-12-11T09:00:20.002435+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -182,7 +182,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T08:57:19.364269+00:00",
+   "created": "2026-12-11T09:00:20.002435+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -729,6 +729,38 @@
      }
     },
     {
+     "event_id": "bc-1294288363212832",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-12T19:00:00.000Z",
+     "home": "FC Metz",
+     "away": "Reims",
+     "label": "Reims ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Reims ne perd pas ou perd de 1 but exactement",
+     "odds": 1.15,
+     "p": 0.8848,
+     "p_market": 0.8115,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Metz 5e vs Reims 4e · forme 10/15 vs 7/15 · écart moyen en défaite 1.0 · proba 88 % · cote sous-estimée (Betclic 81 %) · historique compatible : Stade de Reims 14/14, Metz 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876670",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294286907797504",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -919,13 +951,13 @@
      }
     }
    ],
-   "odds": 94.71,
-   "p": 0.0125,
+   "odds": 108.92,
+   "p": 0.0111,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:57:19.364269+00:00",
+   "created": "2026-12-11T09:00:20.002435+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1453,6 +1485,37 @@
      }
     },
     {
+     "event_id": "bc-1294288363212832",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-12T19:00:00.000Z",
+     "home": "FC Metz",
+     "away": "Reims",
+     "label": "Reims ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Reims ne perd pas ou perd de 1 but exactement",
+     "odds": 1.15,
+     "p": 0.8848,
+     "p_market": 0.8115,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "FC Metz 5e vs Reims 4e · forme 10/15 vs 7/15 · écart moyen en défaite 1.0 · proba 88 % · cote sous-estimée (Betclic 81 %) · historique compatible : Stade de Reims 14/14, Metz 13/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876670",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294286907797504",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -1608,12 +1671,12 @@
      }
     }
    ],
-   "odds": 6.21,
-   "p": 0.1352,
+   "odds": 7.14,
+   "p": 0.1196,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:57:19.364269+00:00",
+   "created": "2026-12-11T09:00:20.002435+00:00",
    "name": "Safe"
   },
   {
@@ -2172,6 +2235,37 @@
      }
     },
     {
+     "event_id": "bc-1294288363212832",
+     "sport": "football",
+     "competition": "Ligue 2 BKT® • J15",
+     "start": "2026-12-12T19:00:00.000Z",
+     "home": "FC Metz",
+     "away": "Reims",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.56,
+     "p": 0.6335,
+     "p_market": 0.6019,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "FC Metz 5e vs Reims 4e · forme 10/15 vs 7/15 · écart moyen en défaite 1.0 · proba 63 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Reims ne perd pas ou perd de 1 but ou moins",
+     "lg": "fra.2",
+     "espn": {
+      "lg": "fra.2",
+      "id": "401876670",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294286907797504",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -2375,13 +2469,13 @@
      }
     }
    ],
-   "odds": 1796.19,
-   "p": 0.0011,
+   "odds": 2802.06,
+   "p": 0.0007,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:57:19.364269+00:00",
+   "created": "2026-12-11T09:00:20.002435+00:00",
    "name": "Hard"
   },
   {
@@ -2942,7 +3036,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:57:19.364269+00:00",
+   "created": "2026-12-11T09:00:20.002435+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3432,7 +3526,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:57:19.364269+00:00",
+   "created": "2026-12-11T09:00:20.002435+00:00",
    "name": "Safe"
   },
   {
@@ -3936,7 +4030,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:57:19.364269+00:00",
+   "created": "2026-12-11T09:00:20.002435+00:00",
    "name": "Hard"
   },
   {
@@ -33267,7 +33361,7 @@
    "away": "ASSE",
    "lg": "fra.2",
    "why": "ASSE 1e vs Pau FC 7e · forme 10/15 vs 6/15 · Pau FC : 3 défaites de suite · écart moyen en défaite 1.78",
-   "n_markets": 49,
+   "n_markets": 86,
    "safe": {
     "label": "ASSE ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -36577,59 +36671,133 @@
   {
    "id": "bc-1294288363212832",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J15",
    "start": "2026-12-12T19:00:00.000Z",
    "home": "FC Metz",
    "away": "Reims",
    "lg": "fra.2",
    "why": "FC Metz 5e vs Reims 4e · forme 10/15 vs 7/15 · écart moyen en défaite 1.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 85,
+   "safe": {
+    "label": "Reims ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Reims ne perd pas ou perd de 1 but exactement",
+    "odds": 1.15,
+    "p": 0.8848,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire FC Metz",
-     "market": "Résultat du match (t. rég)",
-     "sel": "FC Metz",
-     "odds": 2.43,
-     "p": 0.3395,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9472,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.47,
-     "p": 0.337,
+     "label": "Reims ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Reims ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9259,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Reims ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Reims ne perd pas ou perd de 1 but exactement",
+     "odds": 1.15,
+     "p": 0.8848,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.8271,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "FC Metz ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "FC Metz ou Nul",
+     "odds": 1.43,
+     "p": 0.6763,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
      },
-     "kind": "other",
-     "cats": []
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     },
     {
-     "label": "Victoire Reims",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Reims",
-     "odds": 2.63,
-     "p": 0.3235,
+     "label": "Reims ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Reims",
+     "odds": 1.48,
+     "p": 0.6603,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -36637,9 +36805,57 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.56,
+     "p": 0.6335,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.63,
+     "p": 0.6055,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Reims ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Reims ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Les deux équipes marquent"
+    }
+   ]
   },
   {
    "id": "bc-1294234513592324",
@@ -43431,10 +43647,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 34,
+  "stats_calls": 46,
   "stats_errors": 30,
   "settled": 0,
-  "last_odds": "2026-12-11T08:57:05.732Z",
+  "last_odds": "2026-12-11T09:00:04.874Z",
   "skipped": []
  },
  "log": [
