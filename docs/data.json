@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:26:59.031298+00:00",
+ "generated": "2026-12-11T09:30:01.089777+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T09:26:59.031298+00:00",
+   "created": "2026-12-11T09:30:01.089777+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -722,6 +722,37 @@
      "lg": "fra.1"
     },
     {
+     "event_id": "bc-1294234754781184",
+     "sport": "football",
+     "competition": "Italie Serie A • J15",
+     "start": "2026-12-12T17:00:00.000Z",
+     "home": "Lecce",
+     "away": "Sassuolo",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8222,
+     "p_market": 0.7851,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Lecce 15e vs Sassuolo 18e · forme 4/15 vs 1/15 · Sassuolo : 1 défaites de suite · écart moyen en défaite 2.0 · proba 82 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Sassuolo ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874982",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192760348672",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -1130,13 +1161,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 217.8,
-   "p": 0.0049,
+   "odds": 265.72,
+   "p": 0.004,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:26:59.031298+00:00",
+   "created": "2026-12-11T09:30:01.089777+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1658,6 +1689,37 @@
      "lg": "fra.1"
     },
     {
+     "event_id": "bc-1294234754781184",
+     "sport": "football",
+     "competition": "Italie Serie A • J15",
+     "start": "2026-12-12T17:00:00.000Z",
+     "home": "Lecce",
+     "away": "Sassuolo",
+     "label": "Sassuolo ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sassuolo ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.8989,
+     "p_market": 0.9321,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Lecce 15e vs Sassuolo 18e · forme 4/15 vs 1/15 · Sassuolo : 1 défaites de suite · écart moyen en défaite 2.0 · proba 90 % · historique compatible : Sassuolo 12/14, Lecce 14/15",
+     "result": null,
+     "score": "",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874982",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192760348672",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -2024,12 +2086,12 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 10.58,
-   "p": 0.0636,
+   "odds": 10.9,
+   "p": 0.0572,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:26:59.031298+00:00",
+   "created": "2026-12-11T09:30:01.089777+00:00",
    "name": "Safe"
   },
   {
@@ -2583,6 +2645,36 @@
      "lg": "fra.1"
     },
     {
+     "event_id": "bc-1294234754781184",
+     "sport": "football",
+     "competition": "Italie Serie A • J15",
+     "start": "2026-12-12T17:00:00.000Z",
+     "home": "Lecce",
+     "away": "Sassuolo",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8222,
+     "p_market": 0.7851,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Lecce 15e vs Sassuolo 18e · forme 4/15 vs 1/15 · Sassuolo : 1 défaites de suite · écart moyen en défaite 2.0 · proba 82 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874982",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192760348672",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -3028,13 +3120,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 84976.58,
+   "odds": 103671.43,
    "p": 0.0,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:26:59.031298+00:00",
+   "created": "2026-12-11T09:30:01.089777+00:00",
    "name": "Hard"
   },
   {
@@ -3566,7 +3658,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:26:59.031298+00:00",
+   "created": "2026-12-11T09:30:01.089777+00:00",
    "name": "Semi-safe"
   },
   {
@@ -4031,7 +4123,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:26:59.031298+00:00",
+   "created": "2026-12-11T09:30:01.089777+00:00",
    "name": "Safe"
   },
   {
@@ -4508,7 +4600,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:26:59.031298+00:00",
+   "created": "2026-12-11T09:30:01.089777+00:00",
    "name": "Hard"
   },
   {
@@ -34361,7 +34453,7 @@
    "away": "Venezia",
    "lg": "ita.1",
    "why": "Cagliari 12e vs Venezia 17e · forme 3/15 vs 7/15 · écart moyen en défaite 1.92 · 2 confrontations",
-   "n_markets": 51,
+   "n_markets": 105,
    "safe": {
     "label": "Venezia ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -37012,54 +37104,196 @@
   {
    "id": "bc-1294234754781184",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J15",
    "start": "2026-12-12T17:00:00.000Z",
    "home": "Lecce",
    "away": "Sassuolo",
    "lg": "ita.1",
    "why": "Lecce 15e vs Sassuolo 18e · forme 4/15 vs 1/15 · Sassuolo : 1 défaites de suite · écart moyen en défaite 2.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 106,
+   "safe": {
+    "label": "Sassuolo ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Sassuolo ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.8989,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Lecce",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Lecce",
-     "odds": 2.5,
-     "p": 0.4617,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9453,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Sassuolo",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Sassuolo",
-     "odds": 2.62,
-     "p": 0.3603,
+     "label": "Sassuolo ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sassuolo ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.8989,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8222,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sassuolo ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sassuolo ne perd pas ou perd de 1 but exactement",
+     "odds": 1.13,
+     "p": 0.7415,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Berardi ou A.Lauriente buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Berardi / A.Lauriente",
+     "odds": 1.44,
+     "p": 0.643,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Berardi",
+       "A.Lauriente"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Lecce ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Lecce ou Nul",
+     "odds": 1.44,
+     "p": 0.6393,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Esposito ou A.Lauriente buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Esposito / A.Lauriente",
+     "odds": 1.47,
+     "p": 0.6299,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Esposito",
+       "A.Lauriente"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.62,
+     "p": 0.625,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Sassuolo ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1295045664722944",
@@ -45610,10 +45844,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 57,
+  "stats_calls": 40,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-11T09:26:46.494Z",
+  "last_odds": "2026-12-11T09:29:49.122Z",
   "skipped": []
  },
  "log": [
