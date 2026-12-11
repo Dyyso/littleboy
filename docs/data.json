@@ -1,7 +1,305 @@
 {
- "generated": "2026-12-10T23:35:54.298890+00:00",
- "today": "2026-12-10",
+ "generated": "2026-12-11T00:44:19.414053+00:00",
+ "today": "2026-12-11",
  "coupons": [
+  {
+   "id": "2026-12-12-shots",
+   "cat": "shot",
+   "date": "2026-12-12",
+   "legs": [
+    {
+     "event_id": "bc-1294349692329984",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Borussia M'gladbach",
+     "away": "Eintracht Francfort",
+     "label": "Victoire Eintracht Francfort",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Eintracht Francfort",
+     "odds": 2.18,
+     "p": 0.5464,
+     "p_market": 0.4251,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "why": "Eintracht Francfort 7e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations · proba 55 % · cote sous-estimée (Betclic 43 %) · historique compatible : Eintracht Frankfurt 6/15, Borussia Mönchengladbach 11/15",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "ger.1"
+    },
+    {
+     "event_id": "bc-1300266408235010",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-12T05:00:00.000Z",
+     "home": "Shimizu S-Pulse",
+     "away": "Vissel Kobe",
+     "label": "Victoire Vissel Kobe",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Vissel Kobe",
+     "odds": 1.94,
+     "p": 0.5394,
+     "p_market": 0.4728,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "why": "Vissel Kobe 4e vs Shimizu S-Pulse 15e · forme 10/15 vs 5/15 · écart moyen en défaite 2.2 · 2 confrontations · proba 54 % · cote sous-estimée (Betclic 47 %) · historique compatible : Vissel Kobe 9/15, Shimizu S-Pulse 7/15",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877519",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1299754987319346",
+     "sport": "football",
+     "competition": "Liga Betclic",
+     "start": "2026-12-12T15:30:00.000Z",
+     "home": "Estoril Praia",
+     "away": "Santa Clara",
+     "label": "Victoire Santa Clara",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Santa Clara",
+     "odds": 2.38,
+     "p": 0.5109,
+     "p_market": 0.3896,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "why": "Santa Clara 4e vs Estoril Praia 12e · forme 7/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 51 % · cote sous-estimée (Betclic 39 %) · historique compatible : Santa Clara 9/15, Estrela 7/15",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "por.1"
+    }
+   ],
+   "status": "pending",
+   "created": "2026-12-11T00:44:19.414053+00:00",
+   "single": true,
+   "name": "Gros coup"
+  },
+  {
+   "cat": "semi",
+   "legs": [
+    {
+     "event_id": "bc-1303261510389760",
+     "sport": "football",
+     "competition": "Corée du Sud K-League • Finale • Match retour",
+     "start": "2026-12-12T05:00:00.000Z",
+     "home": "Gwangju FC",
+     "away": "Seoul E-Land FC",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.25,
+     "p": 0.7608,
+     "p_market": 0.7608,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 76 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins",
+     "lg": "kor.1"
+    },
+    {
+     "event_id": "bc-1300266408235010",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-12T05:00:00.000Z",
+     "home": "Shimizu S-Pulse",
+     "away": "Vissel Kobe",
+     "label": "Vissel Kobe ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Vissel Kobe",
+     "odds": 1.24,
+     "p": 0.7603,
+     "p_market": 0.7545,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Vissel Kobe 4e vs Shimizu S-Pulse 15e · forme 10/15 vs 5/15 · écart moyen en défaite 2.2 · 2 confrontations · proba 76 % · historique compatible : Vissel Kobe 11/15, Shimizu S-Pulse 11/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Vissel Kobe ne perd pas ou perd de 1 but ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877519",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1300340570882048",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-12T05:00:00.000Z",
+     "home": "Cerezo Osaka",
+     "away": "Machida Zelvia",
+     "label": "Machida Zelvia ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Machida Zelvia",
+     "odds": 1.23,
+     "p": 0.8799,
+     "p_market": 0.761,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Machida Zelvia 3e vs Cerezo Osaka 16e · forme 7/15 vs 5/15 · écart moyen en défaite 2.86 · 2 confrontations · proba 88 % · cote sous-estimée (Betclic 76 %) · historique compatible : Machida Zelvia 14/15, Cerezo Osaka 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Machida Zelvia ne perd pas ou perd de 1 but ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877495",
+      "swap": false,
+      "day": "20261212"
+     }
+    }
+   ],
+   "odds": 1.91,
+   "p": 0.509,
+   "based_on": "2026-12-12-safe",
+   "id": "2026-12-12-semi",
+   "date": "2026-12-12",
+   "status": "pending",
+   "created": "2026-12-11T00:44:19.414053+00:00",
+   "name": "Semi-safe"
+  },
+  {
+   "cat": "safe",
+   "legs": [
+    {
+     "event_id": "bc-1303261510389760",
+     "sport": "football",
+     "competition": "Corée du Sud K-League • Finale • Match retour",
+     "start": "2026-12-12T05:00:00.000Z",
+     "home": "Gwangju FC",
+     "away": "Seoul E-Land FC",
+     "label": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.8938,
+     "p_market": 0.8938,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "proba 89 %",
+     "result": null,
+     "score": "",
+     "lg": "kor.1"
+    },
+    {
+     "event_id": "bc-1300266408235010",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-12T05:00:00.000Z",
+     "home": "Shimizu S-Pulse",
+     "away": "Vissel Kobe",
+     "label": "Vissel Kobe ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Vissel Kobe ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.9565,
+     "p_market": 0.9076,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Vissel Kobe 4e vs Shimizu S-Pulse 15e · forme 10/15 vs 5/15 · écart moyen en défaite 2.2 · 2 confrontations · proba 96 % · cote sous-estimée (Betclic 91 %) · historique compatible : Vissel Kobe 14/15, Shimizu S-Pulse 15/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877519",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1300340570882048",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-12T05:00:00.000Z",
+     "home": "Cerezo Osaka",
+     "away": "Machida Zelvia",
+     "label": "Machida Zelvia ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Machida Zelvia ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.9361,
+     "p_market": 0.9073,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Machida Zelvia 3e vs Cerezo Osaka 16e · forme 7/15 vs 5/15 · écart moyen en défaite 2.86 · 2 confrontations · proba 94 % · historique compatible : Machida Zelvia 14/15, Cerezo Osaka 14/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877495",
+      "swap": false,
+      "day": "20261212"
+     }
+    }
+   ],
+   "odds": 1.15,
+   "p": 0.8003,
+   "id": "2026-12-12-safe",
+   "date": "2026-12-12",
+   "status": "pending",
+   "created": "2026-12-11T00:44:19.414053+00:00",
+   "name": "Safe"
+  },
   {
    "cat": "long",
    "legs": [
@@ -562,7 +860,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T23:35:54.298890+00:00",
+   "created": "2026-12-11T00:44:19.414053+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1052,7 +1350,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T23:35:54.298890+00:00",
+   "created": "2026-12-11T00:44:19.414053+00:00",
    "name": "Safe"
   },
   {
@@ -1560,7 +1858,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-10T23:35:54.298890+00:00",
+   "created": "2026-12-11T00:44:19.414053+00:00",
    "name": "Hard"
   },
   {
@@ -20875,401 +21173,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1290930294386688",
-   "sport": "football",
-   "competition": "Ligue des Champions • J6",
-   "start": "2026-12-09T17:45:00.000Z",
-   "home": "Slovan Bratislava",
-   "away": "Shakhtar Donetsk",
-   "lg": "uefa.champions",
-   "why": "Shakhtar Donetsk 28e vs Slovan Bratislava 36e · forme 4/15 vs 0/15 · Slovan Bratislava : 13 défaites de suite · écart moyen en défaite 2.92",
-   "n_markets": 118,
-   "safe": {
-    "label": "Shakhtar Donetsk ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Shakhtar Donetsk ne perd pas ou perd de 1 but exactement",
-    "odds": 1.03,
-    "p": 0.9111,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.922,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Shakhtar Donetsk ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Shakhtar Donetsk ne perd pas ou perd de 1 but exactement",
-     "odds": 1.03,
-     "p": 0.9111,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Shakhtar Donetsk ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Shakhtar Donetsk",
-     "odds": 1.16,
-     "p": 0.7564,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.7515,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.25,
-     "p": 0.7407,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Tête",
-       "Pénalty"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Isaque ou L. Traore buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Isaque / L. Traore",
-     "odds": 1.35,
-     "p": 0.6339,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Isaque",
-       "L. Traore"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Shakhtar Donetsk",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Shakhtar Donetsk",
-     "odds": 1.64,
-     "p": 0.6268,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Santana ou L. Traore buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Santana / L. Traore",
-     "odds": 1.35,
-     "p": 0.5847,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Santana",
-       "L. Traore"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-09",
-     "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-09",
-     "label": "Shakhtar Donetsk ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-09",
-     "label": "Plus de 1.5 buts"
-    }
-   ]
-  },
-  {
-   "id": "bc-1290932936790016",
-   "sport": "football",
-   "competition": "Ligue des Champions • J6",
-   "start": "2026-12-09T17:45:00.000Z",
-   "home": "Betis",
-   "away": "Côme",
-   "lg": "uefa.champions",
-   "why": "Côme 4e vs Betis 6e · forme 12/15 vs 12/15 · écart moyen en défaite 1.0",
-   "n_markets": 118,
-   "safe": {
-    "label": "Côme ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Côme ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.03,
-    "p": 0.9364,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Côme ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Côme ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9364,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.14,
-     "p": 0.8897,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Côme ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Côme ne perd pas ou perd de 1 but exactement",
-     "odds": 1.15,
-     "p": 0.8428,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.48,
-     "p": 0.7225,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.45,
-     "p": 0.7163,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Parrott ou N. Paz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Parrott / N. Paz",
-     "odds": 1.34,
-     "p": 0.691,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Parrott",
-       "N. Paz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Cucho Hernandez ou N. Paz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Cucho Hernandez / N. Paz",
-     "odds": 1.34,
-     "p": 0.691,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Cucho Hernandez",
-       "N. Paz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Douvikas ou N. Paz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Douvikas / N. Paz",
-     "odds": 1.34,
-     "p": 0.691,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Douvikas",
-       "N. Paz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-09",
-     "label": "Plus de 2.5 buts"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-09",
-     "label": "Côme ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-09",
-     "label": "Côme ne perd pas ou perd de 1 but ou moins"
-    }
-   ]
-  },
-  {
    "id": "bc-1297190739775488",
    "sport": "football",
    "competition": "Angl. Championship",
@@ -32290,7 +32193,18 @@
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1300266408235010",
@@ -32474,7 +32388,23 @@
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Vissel Kobe ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Vissel Kobe ou nul (VN)"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-12",
+     "label": "Victoire Vissel Kobe"
+    }
+   ]
   },
   {
    "id": "bc-1300340570882048",
@@ -32658,7 +32588,18 @@
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Machida Zelvia ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Machida Zelvia ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1300304506146816",
@@ -33558,7 +33499,13 @@
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "shot",
+     "date": "2026-12-12",
+     "label": "Victoire Santa Clara"
+    }
+   ]
   },
   {
    "id": "bc-1299055115259904",
@@ -33850,7 +33797,13 @@
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "shot",
+     "date": "2026-12-12",
+     "label": "Victoire Eintracht Francfort"
+    }
+   ]
   },
   {
    "id": "bc-1294255255490560",
@@ -39200,7 +39153,7 @@
    "legs_won": 151,
    "legs_rate": 92,
    "roi": -26,
-   "pending": 1
+   "pending": 2
   },
   "semi": {
    "played": 11,
@@ -39210,7 +39163,7 @@
    "legs_won": 133,
    "legs_rate": 78,
    "roi": -77,
-   "pending": 1
+   "pending": 2
   },
   "hard": {
    "played": 11,
@@ -39236,7 +39189,7 @@
    "played": 28,
    "won": 10,
    "rate": 36,
-   "pending": 0
+   "pending": 3
   }
  },
  "diag": {
@@ -39244,8 +39197,8 @@
   "events_upcoming": 176,
   "analysed": 176,
   "with_stats": 159,
-  "stats_calls": 40,
-  "stats_errors": 31,
+  "stats_calls": 124,
+  "stats_errors": 34,
   "settled": 0,
   "last_odds": "2026-12-10T17:54:50.128Z",
   "skipped": []
