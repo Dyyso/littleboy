@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:09:59.398179+00:00",
+ "generated": "2026-12-11T09:12:59.197636+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T09:09:59.398179+00:00",
+   "created": "2026-12-11T09:12:59.197636+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -939,15 +939,41 @@
       "swap": false,
       "day": "20261212"
      }
+    },
+    {
+     "event_id": "bc-1303890038378496",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "CODM Meknes",
+     "away": "Raja Casablanca",
+     "label": "Raja Casablanca ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Raja Casablanca ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8803,
+     "p_market": 0.8803,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Raja Casablanca 6e vs CODM Meknes 2e · forme 7/15 vs 13/15 · proba 88 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "mar.1"
     }
    ],
-   "odds": 98.57,
-   "p": 0.0114,
+   "odds": 105.47,
+   "p": 0.01,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:09:59.398179+00:00",
+   "created": "2026-12-11T09:12:59.197636+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1653,14 +1679,39 @@
       "swap": false,
       "day": "20261212"
      }
+    },
+    {
+     "event_id": "bc-1303890038378496",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "CODM Meknes",
+     "away": "Raja Casablanca",
+     "label": "Raja Casablanca ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Raja Casablanca ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8803,
+     "p_market": 0.8803,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Raja Casablanca 6e vs CODM Meknes 2e · forme 7/15 vs 13/15 · proba 88 %",
+     "result": null,
+     "score": "",
+     "lg": "mar.1"
     }
    ],
-   "odds": 7.56,
-   "p": 0.1087,
+   "odds": 8.09,
+   "p": 0.0957,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:09:59.398179+00:00",
+   "created": "2026-12-11T09:12:59.197636+00:00",
    "name": "Safe"
   },
   {
@@ -2213,6 +2264,30 @@
      }
     },
     {
+     "event_id": "bc-1303890043600896",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-12T18:00:00.000Z",
+     "home": "Difaa Hassani El Jadidi",
+     "away": "Hassania Agadir",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.36,
+     "p": 0.702,
+     "p_market": 0.702,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Difaa Hassani El Jadidi 12e vs Hassania Agadir 5e · forme 8/15 vs 5/15 · proba 70 %",
+     "result": null,
+     "score": "",
+     "evo": "ajouté",
+     "lg": "mar.1"
+    },
+    {
      "event_id": "bc-1294288363212832",
      "sport": "football",
      "competition": "Ligue 2 BKT® • J15",
@@ -2445,15 +2520,40 @@
       "swap": false,
       "day": "20261212"
      }
+    },
+    {
+     "event_id": "bc-1303890038378496",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "CODM Meknes",
+     "away": "Raja Casablanca",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.51,
+     "p": 0.6363,
+     "p_market": 0.6363,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Raja Casablanca 6e vs CODM Meknes 2e · forme 7/15 vs 13/15 · proba 64 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Raja Casablanca ne perd pas ou perd de 1 but ou moins",
+     "lg": "mar.1"
     }
    ],
-   "odds": 4962.21,
-   "p": 0.0004,
+   "odds": 10190.39,
+   "p": 0.0002,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:09:59.398179+00:00",
+   "created": "2026-12-11T09:12:59.197636+00:00",
    "name": "Hard"
   },
   {
@@ -3014,7 +3114,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:09:59.398179+00:00",
+   "created": "2026-12-11T09:12:59.197636+00:00",
    "name": "Semi-safe"
   },
   {
@@ -3504,7 +3604,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:09:59.398179+00:00",
+   "created": "2026-12-11T09:12:59.197636+00:00",
    "name": "Safe"
   },
   {
@@ -4008,7 +4108,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:09:59.398179+00:00",
+   "created": "2026-12-11T09:12:59.197636+00:00",
    "name": "Hard"
   },
   {
@@ -36839,44 +36939,114 @@
   {
    "id": "bc-1303890043600896",
    "sport": "football",
-   "competition": "Maroc Botola Pro",
+   "competition": "Maroc Botola Pro • J10",
    "start": "2026-12-12T18:00:00.000Z",
    "home": "Difaa Hassani El Jadidi",
    "away": "Hassania Agadir",
    "lg": "mar.1",
    "why": "Difaa Hassani El Jadidi 12e vs Hassania Agadir 5e · forme 8/15 vs 5/15",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 69,
+   "safe": {
+    "label": "Hassania Agadir ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Hassania Agadir ne perd pas ou perd de 1 but exactement",
+    "odds": 1.1,
+    "p": 0.8405,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": false
+   },
+   "reason": "Sous le seuil du Safe (84 % < 86 %)",
    "picks": [
     {
-     "label": "Victoire Difaa Hassani El Jadidi",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Difaa Hassani El Jadidi",
-     "odds": 2.55,
-     "p": 0.3567,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.06,
+     "p": 0.8988,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Hassania Agadir",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Hassania Agadir",
-     "odds": 2.73,
-     "p": 0.3369,
+     "label": "Hassania Agadir ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hassania Agadir ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.8405,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.36,
+     "p": 0.702,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Difaa Hassani El Jadidi ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Difaa Hassani El Jadidi ou Nul",
+     "odds": 1.44,
+     "p": 0.6584,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Hassania Agadir ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Hassania Agadir",
+     "odds": 1.4,
+     "p": 0.639,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -36886,22 +37056,61 @@
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.0,
-     "p": 0.3064,
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.64,
+     "p": 0.5697,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
+      "k": "total",
+      "under": 2.5
      },
      "kind": "other",
-     "cats": []
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.82,
+     "p": 0.5013,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.89,
+     "p": 0.4987,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1294288363212832",
@@ -38416,45 +38625,131 @@
   {
    "id": "bc-1303890038378496",
    "sport": "football",
-   "competition": "Maroc Botola Pro",
+   "competition": "Maroc Botola Pro • J10",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "CODM Meknes",
    "away": "Raja Casablanca",
    "lg": "mar.1",
    "why": "Raja Casablanca 6e vs CODM Meknes 2e · forme 7/15 vs 13/15",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 69,
+   "safe": {
+    "label": "Raja Casablanca ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Raja Casablanca ne perd pas ou perd de 1 but exactement",
+    "odds": 1.07,
+    "p": 0.8803,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Raja Casablanca",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Raja Casablanca",
-     "odds": 2.53,
-     "p": 0.3683,
+     "label": "Raja Casablanca ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Raja Casablanca ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8803,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.1,
+     "p": 0.8692,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 2.83,
-     "p": 0.3257,
+     "label": "Raja Casablanca ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Raja Casablanca",
+     "odds": 1.34,
+     "p": 0.69,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.44,
+     "p": 0.6442,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.51,
+     "p": 0.6363,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "CODM Meknes ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "CODM Meknes ou Nul",
+     "odds": 1.44,
+     "p": 0.6287,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
      },
      "kind": "small_bet",
      "cats": [
@@ -38463,25 +38758,59 @@
      ]
     },
     {
-     "label": "Victoire CODM Meknes",
-     "market": "Résultat du match (t. rég)",
-     "sel": "CODM Meknes",
-     "odds": 3.02,
-     "p": 0.306,
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.62,
+     "p": 0.5634,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "btts",
+      "yes": false
      },
-     "kind": "small_bet",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "A. Bettaieb ou M. Oyewusi marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "A. Bettaieb / M. Oyewusi",
+     "odds": 1.86,
+     "p": 0.4978,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "A. Bettaieb",
+       "M. Oyewusi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Raja Casablanca ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Raja Casablanca ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1299938835197958",
@@ -43877,10 +44206,10 @@
   "events_upcoming": 192,
   "analysed": 192,
   "with_stats": 173,
-  "stats_calls": 34,
-  "stats_errors": 33,
+  "stats_calls": 39,
+  "stats_errors": 39,
   "settled": 0,
-  "last_odds": "2026-12-11T09:09:45.908Z",
+  "last_odds": "2026-12-11T09:12:44.037Z",
   "skipped": []
  },
  "log": [
