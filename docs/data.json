@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:12:05.825287+00:00",
+ "generated": "2026-12-11T08:15:06.134186+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -7,6 +7,112 @@
    "cat": "shot",
    "date": "2026-12-12",
    "legs": [
+    {
+     "event_id": "bc-1294192760348672",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Malaga",
+     "away": "Barcelone",
+     "label": "G. Jesus ou Raphinha marque (au moins un)",
+     "market": "Double Chance 1er Buteur",
+     "sel": "G. Jesus / Raphinha",
+     "odds": 2.07,
+     "p": 0.6295,
+     "p_market": 0.4473,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "G. Jesus",
+       "Raphinha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1 · proba 63 % · cote sous-estimée (Betclic 45 %) · Gabriel Jesus : 2 but(s) sur 7 matchs joués (5 derniers : 1) · Raphinha : 12 but(s) sur 9 matchs joués (5 derniers : 6)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882771",
+      "swap": true,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294192982650880",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-12T15:15:00.000Z",
+     "home": "Villarreal",
+     "away": "Rayo Vallecano",
+     "label": "G. Moreno ou G. Mikautadze ou Ayoze buteur ou passeur décisif (au moins un)",
+     "market": "Triple chance - Passeur décisif",
+     "sel": "G. Moreno / G. Mikautadze / Ayoze",
+     "odds": 1.81,
+     "p": 0.6366,
+     "p_market": 0.5116,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Moreno",
+       "G. Mikautadze",
+       "Ayoze"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations · proba 64 % · cote sous-estimée (Betclic 51 %) · Gerard Moreno : 0 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 0) · Georges Mikautadze : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3) · Ayoze Pérez : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2) · contre cet adversaire : 2 en 2",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882767",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294192624033792",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "Betis",
+     "away": "Racing Santander",
+     "label": "Isco ou P. Fornals buteur ou passeur décisif (au moins un)",
+     "market": "Double chance - Passeur décisif",
+     "sel": "Isco / P. Fornals",
+     "odds": 1.86,
+     "p": 0.632,
+     "p_market": 0.4978,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Isco",
+       "P. Fornals"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 63 % · cote sous-estimée (Betclic 50 %) · Isco : 5 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3) · Pablo Fornals : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882775",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
     {
      "event_id": "bc-1294255129661440",
      "sport": "football",
@@ -74,105 +180,10 @@
       "swap": false,
       "day": "20261212"
      }
-    },
-    {
-     "event_id": "bc-1294255255490560",
-     "sport": "football",
-     "competition": "Angl. Premier League • J15",
-     "start": "2026-12-12T17:30:00.000Z",
-     "home": "Manchester City",
-     "away": "Chelsea",
-     "label": "Erling Haaland marque (ou son remplaçant)",
-     "market": "Buteur ou son remplaçant (t. rég)",
-     "sel": "Erling Haaland – & son équipe gagne",
-     "odds": 1.86,
-     "p": 0.5814,
-     "p_market": 0.4978,
-     "cond": {
-      "k": "player",
-      "stat": "goals",
-      "player": "Erling Haaland",
-      "min": 1,
-      "sub": true
-     },
-     "kind": "player",
-     "why": "Manchester City 2e vs Chelsea 7e · forme 6/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 58 % · cote sous-estimée (Betclic 50 %) · Erling Haaland : 8 but(s) sur 10 matchs joués (5 derniers : 3) · contre cet adversaire : 2 en 2",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "eng.1",
-     "espn": {
-      "lg": "eng.1",
-      "id": "401878742",
-      "swap": false,
-      "day": "20261212"
-     }
-    },
-    {
-     "event_id": "bc-1294192912388096",
-     "sport": "football",
-     "competition": "Espagne LaLiga • J16",
-     "start": "2026-12-12T13:00:00.000Z",
-     "home": "Levante",
-     "away": "Alaves",
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.84,
-     "p": 0.5611,
-     "p_market": 0.5064,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "why": "Alaves 9e vs Levante 18e · forme 8/15 vs 2/15 · Levante : 2 défaites de suite · écart moyen en défaite 1.86 · proba 56 % · cote sous-estimée (Betclic 51 %)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "esp.1",
-     "espn": {
-      "lg": "esp.1",
-      "id": "401882771",
-      "swap": false,
-      "day": "20261212"
-     }
-    },
-    {
-     "event_id": "bc-1294349692329984",
-     "sport": "football",
-     "competition": "Allemagne Bundesliga",
-     "start": "2026-12-12T17:30:00.000Z",
-     "home": "Borussia M'gladbach",
-     "away": "Eintracht Francfort",
-     "label": "Victoire Eintracht Francfort",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Eintracht Francfort",
-     "odds": 2.18,
-     "p": 0.5464,
-     "p_market": 0.4251,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "why": "Eintracht Francfort 7e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations · proba 55 % · cote sous-estimée (Betclic 43 %) · historique compatible : Eintracht Frankfurt 6/15, Borussia Mönchengladbach 11/15",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "ger.1",
-     "espn": {
-      "lg": "ger.1",
-      "id": "401884705",
-      "swap": false,
-      "day": "20261212"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T08:12:05.825287+00:00",
+   "created": "2026-12-11T08:15:06.134186+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -431,6 +442,37 @@
      }
     },
     {
+     "event_id": "bc-1294192760348672",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Malaga",
+     "away": "Barcelone",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.19,
+     "p": 0.8626,
+     "p_market": 0.7788,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1 · proba 86 % · cote sous-estimée (Betclic 78 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Barcelone ou nul (VN)",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882771",
+      "swap": true,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294255255490560",
      "sport": "football",
      "competition": "Angl. Premier League • J15",
@@ -462,15 +504,48 @@
       "swap": false,
       "day": "20261212"
      }
+    },
+    {
+     "event_id": "bc-1294192624033792",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "Betis",
+     "away": "Racing Santander",
+     "label": "Racing Santander ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Racing Santander ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.31,
+     "p": 0.8059,
+     "p_market": 0.7195,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 81 % · cote sous-estimée (Betclic 72 %) · historique compatible : Racing Santander 12/15, Real Betis 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882775",
+      "swap": false,
+      "day": "20261212"
+     }
     }
    ],
-   "odds": 6.25,
-   "p": 0.1685,
+   "odds": 9.74,
+   "p": 0.1172,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:12:05.825287+00:00",
+   "created": "2026-12-11T08:15:06.134186+00:00",
    "name": "Semi-safe"
   },
   {
@@ -719,6 +794,37 @@
      }
     },
     {
+     "event_id": "bc-1294192760348672",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Malaga",
+     "away": "Barcelone",
+     "label": "Barcelone ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Barcelone",
+     "odds": 1.02,
+     "p": 0.9674,
+     "p_market": 0.9488,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1 · proba 97 % · historique compatible : Barcelona 14/15, Málaga 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882771",
+      "swap": true,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294255255490560",
      "sport": "football",
      "competition": "Angl. Premier League • J15",
@@ -748,14 +854,45 @@
       "swap": false,
       "day": "20261212"
      }
+    },
+    {
+     "event_id": "bc-1294192624033792",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "Betis",
+     "away": "Racing Santander",
+     "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.11,
+     "p": 0.8977,
+     "p_market": 0.8574,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 90 % · cote sous-estimée (Betclic 86 %) · historique compatible : Racing Santander 13/15, Real Betis 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882775",
+      "swap": false,
+      "day": "20261212"
+     }
     }
    ],
-   "odds": 1.8,
-   "p": 0.526,
+   "odds": 2.04,
+   "p": 0.4568,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:12:05.825287+00:00",
+   "created": "2026-12-11T08:15:06.134186+00:00",
    "name": "Safe"
   },
   {
@@ -1010,6 +1147,36 @@
      }
     },
     {
+     "event_id": "bc-1294192760348672",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Malaga",
+     "away": "Barcelone",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.19,
+     "p": 0.8626,
+     "p_market": 0.7788,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1 · proba 86 % · cote sous-estimée (Betclic 78 %)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882771",
+      "swap": true,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294255255490560",
      "sport": "football",
      "competition": "Angl. Premier League • J15",
@@ -1040,15 +1207,51 @@
       "swap": false,
       "day": "20261212"
      }
+    },
+    {
+     "event_id": "bc-1294192624033792",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "Betis",
+     "away": "Racing Santander",
+     "label": "Isco ou P. Fornals buteur ou passeur décisif (au moins un)",
+     "market": "Double chance - Passeur décisif",
+     "sel": "Isco / P. Fornals",
+     "odds": 1.86,
+     "p": 0.632,
+     "p_market": 0.4978,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Isco",
+       "P. Fornals"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 63 % · cote sous-estimée (Betclic 50 %) · Isco : 5 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3) · Pablo Fornals : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Racing Santander ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882775",
+      "swap": false,
+      "day": "20261212"
+     }
     }
    ],
-   "odds": 10.31,
-   "p": 0.1231,
+   "odds": 22.81,
+   "p": 0.0671,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:12:05.825287+00:00",
+   "created": "2026-12-11T08:15:06.134186+00:00",
    "name": "Hard"
   },
   {
@@ -1108,23 +1311,27 @@
      "start": "2026-12-11T11:40:00.000Z",
      "home": "Al-Qadisiyah",
      "away": "Al-Fateh",
-     "label": "Al-Fateh ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al-Fateh ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.08,
-     "p": 0.8926,
-     "p_market": 0.8945,
+     "label": "J. Quiñones ou T. Reijnders marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "J. Quiñones / T. Reijnders",
+     "odds": 1.19,
+     "p": 0.8282,
+     "p_market": 0.7781,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "J. Quiñones",
+       "T. Reijnders"
+      ],
+      "min": 1
      },
-     "kind": "small_cap",
-     "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 89 % · historique compatible : Al Fateh 15/15, Al Qadsiah 13/15",
+     "kind": "player",
+     "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 78 %) · Julián Quiñones : 5 but(s) sur 9 matchs joués (5 derniers : 2) · contre cet adversaire : 3 en 2 · Tijjani Reijnders : 7 but(s) sur 9 matchs joués (5 derniers : 4)",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "Al-Fateh ne perd pas ou perd de 4 buts ou moins",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
@@ -1194,7 +1401,7 @@
     {
      "event_id": "bc-1298923775885312",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-11T17:30:00.000Z",
      "home": "Al-Ittihad",
      "away": "Al-Ahli",
@@ -1605,13 +1812,13 @@
      }
     }
    ],
-   "odds": 13.3,
-   "p": 0.0654,
+   "odds": 14.66,
+   "p": 0.0607,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:12:05.825287+00:00",
+   "created": "2026-12-11T08:15:06.134186+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1627,9 +1834,9 @@
      "label": "Al-Fateh ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Fateh ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.08,
-     "p": 0.8926,
-     "p_market": 0.8945,
+     "odds": 1.06,
+     "p": 0.8951,
+     "p_market": 0.9084,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -1637,7 +1844,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 89 % · historique compatible : Al Fateh 15/15, Al Qadsiah 13/15",
+     "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 90 % · historique compatible : Al Fateh 15/15, Al Qadsiah 13/15",
      "result": null,
      "score": "",
      "lg": "ksa.1",
@@ -1707,7 +1914,7 @@
     {
      "event_id": "bc-1298923775885312",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-11T17:30:00.000Z",
      "home": "Al-Ittihad",
      "away": "Al-Ahli",
@@ -1715,8 +1922,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Ahli ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.8964,
-     "p_market": 0.9431,
+     "p": 0.8953,
+     "p_market": 0.9368,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2096,12 +2303,12 @@
      }
     }
    ],
-   "odds": 2.76,
-   "p": 0.2222,
+   "odds": 2.71,
+   "p": 0.2226,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:12:05.825287+00:00",
+   "created": "2026-12-11T08:15:06.134186+00:00",
    "name": "Safe"
   },
   {
@@ -2114,24 +2321,26 @@
      "start": "2026-12-11T11:40:00.000Z",
      "home": "Al-Qadisiyah",
      "away": "Al-Fateh",
-     "label": "Al-Fateh ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al-Fateh ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.54,
-     "p": 0.7419,
-     "p_market": 0.6185,
+     "label": "J. Quiñones ou T. Reijnders marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "J. Quiñones / T. Reijnders",
+     "odds": 1.19,
+     "p": 0.8282,
+     "p_market": 0.7781,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "J. Quiñones",
+       "T. Reijnders"
+      ],
+      "min": 1
      },
-     "kind": "small_cap",
-     "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 74 % · cote sous-estimée (Betclic 62 %) · historique compatible : Al Fateh 13/15, Al Qadsiah 13/15",
+     "kind": "player",
+     "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations · proba 83 % · cote sous-estimée (Betclic 78 %) · Julián Quiñones : 5 but(s) sur 9 matchs joués (5 derniers : 2) · contre cet adversaire : 3 en 2 · Tijjani Reijnders : 7 but(s) sur 9 matchs joués (5 derniers : 4)",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Al-Fateh ne perd pas ou perd de 4 buts ou moins",
+     "evo": "repris",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
@@ -2198,7 +2407,7 @@
     {
      "event_id": "bc-1298923775885312",
      "sport": "football",
-     "competition": "Arabie Saoudite PL • J15",
+     "competition": "Arabie Saoudite PL",
      "start": "2026-12-11T17:30:00.000Z",
      "home": "Al-Ittihad",
      "away": "Al-Ahli",
@@ -2603,13 +2812,13 @@
      }
     }
    ],
-   "odds": 350.33,
-   "p": 0.0043,
+   "odds": 270.71,
+   "p": 0.0048,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:12:05.825287+00:00",
+   "created": "2026-12-11T08:15:06.134186+00:00",
    "name": "Hard"
   },
   {
@@ -27109,13 +27318,13 @@
    "away": "Al-Fateh",
    "lg": "ksa.1",
    "why": "Al-Qadisiyah 3e vs Al-Fateh 16e · forme 9/15 vs 3/15 · Al-Fateh : 1 défaites de suite · écart moyen en défaite 1.82 · 2 confrontations",
-   "n_markets": 95,
+   "n_markets": 166,
    "safe": {
     "label": "Al-Fateh ne perd pas ou perd de 4 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Fateh ne perd pas ou perd de 4 buts ou -",
-    "odds": 1.08,
-    "p": 0.8926,
+    "odds": 1.06,
+    "p": 0.8951,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -27133,16 +27342,21 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.05,
-     "p": 0.9216,
+     "label": "T. Reijnders ou J. Quiñones buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Reijnders / J. Quiñones",
+     "odds": 1.04,
+     "p": 0.9217,
      "cond": {
-      "k": "total",
-      "over": 1.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Reijnders",
+       "J. Quiñones"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
@@ -27170,22 +27384,58 @@
      ]
     },
     {
-     "label": "T. Reijnders ou J. Quiñones buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Reijnders / J. Quiñones",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
      "odds": 1.05,
-     "p": 0.9166,
+     "p": 0.9201,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Retegui ou J. Quiñones ou M. Sangaré marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "M. Retegui / J. Quiñones / M. Sangaré",
+     "odds": 1.05,
+     "p": 0.8966,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
-       "T. Reijnders",
-       "J. Quiñones"
+       "M. Retegui",
+       "J. Quiñones",
+       "M. Sangaré"
       ],
       "min": 1
      },
      "kind": "player",
      "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Al-Fateh ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Fateh ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.06,
+     "p": 0.8951,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
       "semi",
       "hard"
      ]
@@ -27212,25 +27462,6 @@
      ]
     },
     {
-     "label": "Al-Fateh ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al-Fateh ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.08,
-     "p": 0.8926,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "M. Retegui ou M. Sangaré buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Retegui / M. Sangaré",
@@ -27252,38 +27483,17 @@
      ]
     },
     {
-     "label": "A. Al-Salem ou J. Quiñones buteur ou passeur décisif (au moins un)",
+     "label": "J. Quiñones ou M. Al-Qahtani buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Al-Salem / J. Quiñones",
-     "odds": 1.05,
-     "p": 0.8696,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Al-Salem",
-       "J. Quiñones"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Quiñones ou H. Asiri buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Quiñones / H. Asiri",
-     "odds": 1.07,
-     "p": 0.8654,
+     "sel": "J. Quiñones / M. Al-Qahtani",
+     "odds": 1.06,
+     "p": 0.8735,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "J. Quiñones",
-       "H. Asiri"
+       "M. Al-Qahtani"
       ],
       "min": 1
      },
@@ -27303,19 +27513,19 @@
     {
      "cat": "semi",
      "date": "2026-12-11",
-     "label": "Al-Fateh ne perd pas ou perd de 4 buts ou moins"
+     "label": "J. Quiñones ou T. Reijnders marque (au moins un)"
     },
     {
      "cat": "hard",
      "date": "2026-12-11",
-     "label": "Al-Fateh ne perd pas ou perd de 2 buts ou moins"
+     "label": "J. Quiñones ou T. Reijnders marque (au moins un)"
     }
    ]
   },
   {
    "id": "bc-1301490638532608",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J15",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-11T14:50:00.000Z",
    "home": "Al Kholood",
    "away": "Al-Hilal",
@@ -27330,7 +27540,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.09,
-     "p": 0.9147,
+     "p": 0.9155,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -27405,6 +27615,24 @@
      ]
     },
     {
+     "label": "Al-Hilal ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Al-Hilal",
+     "odds": 1.05,
+     "p": 0.8283,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "S. Haroun ou M. Meïté buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Haroun / M. Meïté",
@@ -27420,24 +27648,6 @@
       "min": 1
      },
      "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Al-Hilal ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Al-Hilal",
-     "odds": 1.05,
-     "p": 0.8247,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
      "cats": [
       "semi",
       "hard"
@@ -27878,7 +28088,7 @@
   {
    "id": "bc-1298923775885312",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J15",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-11T17:30:00.000Z",
    "home": "Al-Ittihad",
    "away": "Al-Ahli",
@@ -27890,7 +28100,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Ahli ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.8964,
+    "p": 0.8953,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -27912,7 +28122,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Ahli ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.8964,
+     "p": 0.8953,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27931,7 +28141,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.12,
-     "p": 0.8814,
+     "p": 0.8801,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -28007,24 +28217,6 @@
      ]
     },
     {
-     "label": "Al-Ahli ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al-Ahli ne perd pas ou perd de 1 but exactement",
-     "odds": 1.11,
-     "p": 0.7892,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "I. Toney ou S. Bergwijn buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "I. Toney / S. Bergwijn",
@@ -28041,6 +28233,24 @@
      },
      "kind": "player",
      "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Al-Ahli ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Al-Ahli ne perd pas ou perd de 1 but exactement",
+     "odds": 1.11,
+     "p": 0.7868,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
       "hard"
      ]
     },
@@ -31372,8 +31582,8 @@
      "label": "Victoire Neom SC",
      "market": "Résultat du match (t. rég)",
      "sel": "Neom SC",
-     "odds": 1.74,
-     "p": 0.571,
+     "odds": 1.71,
+     "p": 0.5728,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31583,11 +31793,6 @@
      "cat": "semi",
      "date": "2026-12-12",
      "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-12",
-     "label": "Plus de 2.5 buts"
     },
     {
      "cat": "hard",
@@ -32660,7 +32865,7 @@
    "away": "Rayo Vallecano",
    "lg": "esp.1",
    "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations",
-   "n_markets": 105,
+   "n_markets": 170,
    "safe": {
     "label": "Rayo Vallecano ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -32774,6 +32979,27 @@
      ]
     },
     {
+     "label": "G. Mikautadze ou Ayoze ou G. Moreno marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "G. Mikautadze / Ayoze / G. Moreno",
+     "odds": 1.18,
+     "p": 0.7799,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "G. Mikautadze",
+       "Ayoze",
+       "G. Moreno"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "I. Akhomach ou G. Mikautadze buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "I. Akhomach / G. Mikautadze",
@@ -32812,26 +33038,6 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "G. Mikautadze ou T. Oluwaseyi buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Mikautadze / T. Oluwaseyi",
-     "odds": 1.21,
-     "p": 0.738,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Mikautadze",
-       "T. Oluwaseyi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
@@ -32844,6 +33050,11 @@
      "cat": "semi",
      "date": "2026-12-12",
      "label": "Rayo Vallecano ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-12",
+     "label": "G. Moreno ou G. Mikautadze ou Ayoze buteur ou passeur décisif (au moins un)"
     },
     {
      "cat": "hard",
@@ -33177,36 +33388,220 @@
   {
    "id": "bc-1294192760348672",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J16",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Malaga",
    "away": "Barcelone",
    "lg": "esp.1",
    "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 168,
+   "safe": {
+    "label": "Barcelone ou nul (VN)",
+    "market": "Double chance (t. rég)",
+    "sel": "Nul ou Barcelone",
+    "odds": 1.02,
+    "p": 0.9674,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": 0,
+     "max": null
+    },
+    "kind": "vn",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Barcelone",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Barcelone",
-     "odds": 1.1,
-     "p": 0.8344,
+     "label": "Barcelone ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Barcelone",
+     "odds": 1.02,
+     "p": 0.9674,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.04,
+     "p": 0.9524,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Jesus ou Raphinha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Jesus / Raphinha",
+     "odds": 1.03,
+     "p": 0.9099,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Jesus",
+       "Raphinha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Gordon ou Raphinha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Gordon / Raphinha",
+     "odds": 1.03,
+     "p": 0.9094,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Gordon",
+       "Raphinha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Olmo ou Raphinha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Olmo / Raphinha",
+     "odds": 1.05,
+     "p": 0.9047,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Olmo",
+       "Raphinha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Gordon ou Raphinha ou G. Jesus marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "A. Gordon / Raphinha / G. Jesus",
+     "odds": 1.06,
+     "p": 0.8974,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "A. Gordon",
+       "Raphinha",
+       "G. Jesus"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K.Adeyemi ou Raphinha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K.Adeyemi / Raphinha",
+     "odds": 1.04,
+     "p": 0.8903,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K.Adeyemi",
+       "Raphinha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Lopez ou Raphinha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Lopez / Raphinha",
+     "odds": 1.04,
+     "p": 0.8903,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Lopez",
+       "Raphinha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Barcelone ou nul (VN)"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-12",
+     "label": "G. Jesus ou Raphinha marque (au moins un)"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Plus de 2.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1294349692329984",
@@ -33240,13 +33635,7 @@
      ]
     }
    ],
-   "in": [
-    {
-     "cat": "shot",
-     "date": "2026-12-12",
-     "label": "Victoire Eintracht Francfort"
-    }
-   ]
+   "in": []
   },
   {
    "id": "bc-1294255255490560",
@@ -33453,11 +33842,6 @@
      "label": "Chelsea ne perd pas ou perd de 2 buts ou moins"
     },
     {
-     "cat": "shot",
-     "date": "2026-12-12",
-     "label": "Erling Haaland marque (ou son remplaçant)"
-    },
-    {
      "cat": "hard",
      "date": "2026-12-12",
      "label": "Chelsea ne perd pas ou perd de 2 buts ou moins"
@@ -33481,8 +33865,8 @@
      "label": "Victoire Al-Nassr",
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Nassr",
-     "odds": 1.39,
-     "p": 0.5367,
+     "odds": 1.41,
+     "p": 0.5368,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33995,36 +34379,210 @@
   {
    "id": "bc-1294192624033792",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J16",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "Betis",
    "away": "Racing Santander",
    "lg": "esp.1",
    "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 171,
+   "safe": {
+    "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.11,
+    "p": 0.8977,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Betis",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Betis",
-     "odds": 1.37,
-     "p": 0.5864,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.05,
+     "p": 0.9313,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Racing Santander ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Racing Santander ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.03,
+     "p": 0.9276,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.11,
+     "p": 0.8977,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Isco ou Cucho Hernandez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Isco / Cucho Hernandez",
+     "odds": 1.12,
+     "p": 0.8317,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Isco",
+       "Cucho Hernandez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Cucho Hernandez ou A. Ezzalzouli ou T. Parrott marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "Cucho Hernandez / A. Ezzalzouli / T. Parrott",
+     "odds": 1.11,
+     "p": 0.8168,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Cucho Hernandez",
+       "A. Ezzalzouli",
+       "T. Parrott"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Racing Santander ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Racing Santander ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.31,
+     "p": 0.8059,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.25,
+     "p": 0.8045,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Cucho Hernandez ou Antony buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Cucho Hernandez / Antony",
+     "odds": 1.12,
+     "p": 0.7996,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Cucho Hernandez",
+       "Antony"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Racing Santander ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-12",
+     "label": "Isco ou P. Fornals buteur ou passeur décisif (au moins un)"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Isco ou P. Fornals buteur ou passeur décisif (au moins un)"
+    }
+   ]
   },
   {
    "id": "bc-1294133508476931",
@@ -39576,10 +40134,10 @@
   "events_upcoming": 195,
   "analysed": 195,
   "with_stats": 175,
-  "stats_calls": 41,
+  "stats_calls": 36,
   "stats_errors": 34,
   "settled": 0,
-  "last_odds": "2026-12-11T08:11:52.541Z",
+  "last_odds": "2026-12-11T08:14:54.083Z",
   "skipped": []
  },
  "log": [
