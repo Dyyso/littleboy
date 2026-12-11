@@ -19776,7 +19776,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00"
+   "created": "2026-12-11T10:16:59.452447+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -20260,7 +20260,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00"
+   "created": "2026-12-11T10:16:59.452447+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -20736,7 +20736,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00"
+   "created": "2026-12-11T10:16:59.452447+00:00"
   },
   "2026-12-12-safe": {
    "cat": "safe",
@@ -21814,7 +21814,7 @@
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00"
+   "created": "2026-12-11T10:16:59.452447+00:00"
   },
   "2026-12-12-semi": {
    "cat": "semi",
@@ -22962,7 +22962,7 @@
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00"
+   "created": "2026-12-11T10:16:59.452447+00:00"
   },
   "2026-12-12-shots": {
    "id": "2026-12-12-shots",
@@ -23141,7 +23141,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00",
+   "created": "2026-12-11T10:16:59.452447+00:00",
    "single": true
   },
   "2026-12-12-hard": {
@@ -24339,7 +24339,7 @@
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00"
+   "created": "2026-12-11T10:16:59.452447+00:00"
   }
  },
  "log": [
@@ -24404,7 +24404,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-11T10:11:04.463223+00:00",
+ "last_run": "2026-12-11T10:16:59.452447+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -32656,7 +32656,7 @@
      "label": "Victoire Zwolle",
      "market": "Résultat du match (t. rég)",
      "sel": "Zwolle",
-     "odds": 2.25,
+     "odds": 2.28,
      "p": 0.405,
      "cond": {
       "k": "diff",
@@ -32674,7 +32674,7 @@
      "label": "Victoire SBV Excelsior",
      "market": "Résultat du match (t. rég)",
      "sel": "SBV Excelsior",
-     "odds": 2.8,
+     "odds": 2.85,
      "p": 0.3523,
      "cond": {
       "k": "diff",
@@ -33784,8 +33784,8 @@
      "label": "Victoire PSV Eindhoven",
      "market": "Résultat du match (t. rég)",
      "sel": "PSV Eindhoven",
-     "odds": 1.1,
-     "p": 0.7178,
+     "odds": 1.09,
+     "p": 0.7189,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33864,8 +33864,8 @@
      "label": "Victoire Ajax Amsterdam",
      "market": "Résultat du match (t. rég)",
      "sel": "Ajax Amsterdam",
-     "odds": 1.33,
-     "p": 0.5901,
+     "odds": 1.32,
+     "p": 0.5913,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -42326,7 +42326,7 @@
      "label": "Victoire Telstar",
      "market": "Résultat du match (t. rég)",
      "sel": "Telstar",
-     "odds": 1.63,
+     "odds": 1.66,
      "p": 0.4778,
      "cond": {
       "k": "diff",
@@ -45747,6 +45747,39 @@
       "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1301390738604062": {
+   "id": "bc-1301390738604062",
+   "sport": "football",
+   "competition": "Pays-Bas Eredivisie",
+   "start": "2026-12-20T19:00:00.000Z",
+   "home": "PSV Eindhoven",
+   "away": "Zwolle",
+   "lg": "ned.1",
+   "why": "PSV Eindhoven 1e vs Zwolle 13e · forme 15/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire PSV Eindhoven",
+     "market": "Résultat du match (t. rég)",
+     "sel": "PSV Eindhoven",
+     "odds": 1.07,
+     "p": 0.6747,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"

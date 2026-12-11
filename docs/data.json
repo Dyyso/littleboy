@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:11:04.463223+00:00",
+ "generated": "2026-12-11T10:16:59.452447+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00",
+   "created": "2026-12-11T10:16:59.452447+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1329,7 +1329,7 @@
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00",
+   "created": "2026-12-11T10:16:59.452447+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2408,7 +2408,7 @@
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00",
+   "created": "2026-12-11T10:16:59.452447+00:00",
    "name": "Safe"
   },
   {
@@ -3606,7 +3606,7 @@
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00",
+   "created": "2026-12-11T10:16:59.452447+00:00",
    "name": "Hard"
   },
   {
@@ -4138,7 +4138,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00",
+   "created": "2026-12-11T10:16:59.452447+00:00",
    "name": "Semi-safe"
   },
   {
@@ -4603,7 +4603,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00",
+   "created": "2026-12-11T10:16:59.452447+00:00",
    "name": "Safe"
   },
   {
@@ -5080,7 +5080,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T10:11:04.463223+00:00",
+   "created": "2026-12-11T10:16:59.452447+00:00",
    "name": "Hard"
   },
   {
@@ -41148,7 +41148,7 @@
      "label": "Victoire Zwolle",
      "market": "Résultat du match (t. rég)",
      "sel": "Zwolle",
-     "odds": 2.25,
+     "odds": 2.28,
      "p": 0.405,
      "cond": {
       "k": "diff",
@@ -41166,7 +41166,7 @@
      "label": "Victoire SBV Excelsior",
      "market": "Résultat du match (t. rég)",
      "sel": "SBV Excelsior",
-     "odds": 2.8,
+     "odds": 2.85,
      "p": 0.3523,
      "cond": {
       "k": "diff",
@@ -42110,8 +42110,8 @@
      "label": "Victoire PSV Eindhoven",
      "market": "Résultat du match (t. rég)",
      "sel": "PSV Eindhoven",
-     "odds": 1.1,
-     "p": 0.7178,
+     "odds": 1.09,
+     "p": 0.7189,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43691,8 +43691,8 @@
      "label": "Victoire Ajax Amsterdam",
      "market": "Résultat du match (t. rég)",
      "sel": "Ajax Amsterdam",
-     "odds": 1.33,
-     "p": 0.5901,
+     "odds": 1.32,
+     "p": 0.5913,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -45075,7 +45075,7 @@
      "label": "Victoire Telstar",
      "market": "Résultat du match (t. rég)",
      "sel": "Telstar",
-     "odds": 1.63,
+     "odds": 1.66,
      "p": 0.4778,
      "cond": {
       "k": "diff",
@@ -47092,6 +47092,40 @@
    "in": []
   },
   {
+   "id": "bc-1301390738604062",
+   "sport": "football",
+   "competition": "Pays-Bas Eredivisie",
+   "start": "2026-12-20T19:00:00.000Z",
+   "home": "PSV Eindhoven",
+   "away": "Zwolle",
+   "lg": "ned.1",
+   "why": "PSV Eindhoven 1e vs Zwolle 13e · forme 15/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire PSV Eindhoven",
+     "market": "Résultat du match (t. rég)",
+     "sel": "PSV Eindhoven",
+     "odds": 1.07,
+     "p": 0.6747,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1300880583327744",
    "sport": "football",
    "competition": "Italie Serie A",
@@ -47227,14 +47261,14 @@
   }
  },
  "diag": {
-  "events_received": 582,
-  "events_upcoming": 194,
-  "analysed": 194,
-  "with_stats": 175,
+  "events_received": 583,
+  "events_upcoming": 195,
+  "analysed": 195,
+  "with_stats": 176,
   "stats_calls": 56,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-11T10:10:44.686Z",
+  "last_odds": "2026-12-11T10:16:29.482Z",
   "skipped": []
  },
  "log": [
