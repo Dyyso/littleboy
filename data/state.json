@@ -21416,6 +21416,38 @@
       "swap": false,
       "day": "20261212"
      }
+    }
+   ],
+   "status": "pending",
+   "created": "2026-12-11T08:09:59.280258+00:00",
+   "single": true
+  },
+  "2026-12-12-hard": {
+   "cat": "hard",
+   "legs": [
+    {
+     "event_id": "bc-1303261510389760",
+     "sport": "football",
+     "competition": "Corée du Sud K-League • Finale • Match retour",
+     "start": "2026-12-12T05:00:00.000Z",
+     "home": "Gwangju FC",
+     "away": "Seoul E-Land FC",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.25,
+     "p": 0.7608,
+     "p_market": 0.7608,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "proba 76 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "kor.1"
     },
     {
      "event_id": "bc-1294253593485320",
@@ -21454,6 +21486,11 @@
      }
     }
    ],
+   "odds": 6.88,
+   "p": 0.1776,
+   "based_on": "2026-12-12-semi",
+   "id": "2026-12-12-hard",
+   "date": "2026-12-12",
    "status": "pending",
    "created": "2026-12-11T08:09:06.753235+00:00",
    "single": true
