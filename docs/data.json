@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:35:56.151773+00:00",
+ "generated": "2026-12-11T08:40:05.135869+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -146,44 +146,40 @@
      }
     },
     {
-     "event_id": "bc-1294253580914688",
+     "event_id": "bc-1294286907797504",
      "sport": "football",
-     "competition": "Angl. Premier League • J15",
-     "start": "2026-12-12T15:00:00.000Z",
-     "home": "Ipswich",
-     "away": "Newcastle",
-     "label": "A. Elanga ou H. Barnes ou J. Enciso buteur ou passeur décisif (au moins un)",
-     "market": "Triple chance - Passeur décisif",
-     "sel": "A. Elanga / H. Barnes / J. Enciso",
-     "odds": 2.03,
-     "p": 0.5816,
-     "p_market": 0.4561,
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "OGC Nice",
+     "away": "RC Lens",
+     "label": "Elye Wahi buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
+     "sel": "Elye Wahi – 1 fois ou +",
+     "odds": 1.9,
+     "p": 0.6138,
+     "p_market": 0.4873,
      "cond": {
-      "k": "players_any",
+      "k": "player",
       "stat": "ga",
-      "players": [
-       "A. Elanga",
-       "H. Barnes",
-       "J. Enciso"
-      ],
+      "player": "Elye Wahi",
       "min": 1
      },
      "kind": "player",
-     "why": "Newcastle 12e vs Ipswich 17e · forme 8/15 vs 1/15 · Ipswich : 2 défaites de suite · écart moyen en défaite 1.92 · 2 confrontations · proba 58 % · cote sous-estimée (Betclic 46 %) · Anthony Elanga : 1 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 1) · Harvey Barnes : 7 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4) · contre cet adversaire : 0 en 2 · Julio Enciso : 3 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 1)",
+     "why": "OGC Nice 8e vs RC Lens 11e · forme 9/15 vs 4/15 · RC Lens : 1 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 49 %) · Elye Wahi : 10 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 7)",
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "eng.1",
+     "lg": "fra.1",
      "espn": {
-      "lg": "eng.1",
-      "id": "401878744",
+      "lg": "fra.1",
+      "id": "401876371",
       "swap": false,
       "day": "20261212"
      }
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T08:35:56.151773+00:00",
+   "created": "2026-12-11T08:40:05.135869+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -514,6 +510,32 @@
      }
     },
     {
+     "event_id": "bc-1294287162601472",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T16:15:00.000Z",
+     "home": "Paris SG",
+     "away": "Paris FC",
+     "label": "Paris FC ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Paris FC ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.25,
+     "p": 0.8912,
+     "p_market": 0.7483,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Paris SG 3e vs Paris FC 3e · forme 10/15 vs 10/15 · écart moyen en défaite 1.0 · proba 89 % · cote sous-estimée (Betclic 75 %) · historique compatible : Paris FC 13/13, Paris FC 11/13",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.1"
+    },
+    {
      "event_id": "bc-1294192760348672",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -641,6 +663,37 @@
      }
     },
     {
+     "event_id": "bc-1294286907797504",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "OGC Nice",
+     "away": "RC Lens",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8436,
+     "p_market": 0.8239,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "OGC Nice 8e vs RC Lens 11e · forme 9/15 vs 4/15 · RC Lens : 1 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 84 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "RC Lens ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876371",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -706,13 +759,13 @@
      }
     }
    ],
-   "odds": 23.53,
-   "p": 0.0449,
+   "odds": 34.11,
+   "p": 0.0338,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:35:56.151773+00:00",
+   "created": "2026-12-11T08:40:05.135869+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1029,6 +1082,31 @@
      }
     },
     {
+     "event_id": "bc-1294287162601472",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T16:15:00.000Z",
+     "home": "Paris SG",
+     "away": "Paris FC",
+     "label": "Paris FC ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Paris FC ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.25,
+     "p": 0.8912,
+     "p_market": 0.7483,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Paris SG 3e vs Paris FC 3e · forme 10/15 vs 10/15 · écart moyen en défaite 1.0 · proba 89 % · cote sous-estimée (Betclic 75 %) · historique compatible : Paris FC 13/13, Paris FC 11/13",
+     "result": null,
+     "score": "",
+     "lg": "fra.1"
+    },
+    {
      "event_id": "bc-1294192760348672",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -1153,6 +1231,37 @@
      }
     },
     {
+     "event_id": "bc-1294286907797504",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "OGC Nice",
+     "away": "RC Lens",
+     "label": "RC Lens ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "RC Lens ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.892,
+     "p_market": 0.9113,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "OGC Nice 8e vs RC Lens 11e · forme 9/15 vs 4/15 · RC Lens : 1 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 89 % · historique compatible : Lens 15/15, Nice 12/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876371",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -1215,12 +1324,12 @@
      }
     }
    ],
-   "odds": 3.59,
-   "p": 0.2526,
+   "odds": 4.71,
+   "p": 0.2008,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:35:56.151773+00:00",
+   "created": "2026-12-11T08:40:05.135869+00:00",
    "name": "Safe"
   },
   {
@@ -1556,6 +1665,36 @@
      }
     },
     {
+     "event_id": "bc-1294287162601472",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T16:15:00.000Z",
+     "home": "Paris SG",
+     "away": "Paris FC",
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.3,
+     "p": 0.7123,
+     "p_market": 0.7123,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Paris SG 3e vs Paris FC 3e · forme 10/15 vs 10/15 · écart moyen en défaite 1.0 · proba 71 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Paris FC ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.1"
+    },
+    {
      "event_id": "bc-1294192760348672",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -1686,6 +1825,36 @@
      }
     },
     {
+     "event_id": "bc-1294286907797504",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s® • J14",
+     "start": "2026-12-12T19:45:00.000Z",
+     "home": "OGC Nice",
+     "away": "RC Lens",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8436,
+     "p_market": 0.8239,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "OGC Nice 8e vs RC Lens 11e · forme 9/15 vs 4/15 · RC Lens : 1 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations · proba 84 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876371",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294192624033792",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -1755,13 +1924,13 @@
      }
     }
    ],
-   "odds": 162.42,
-   "p": 0.0107,
+   "odds": 244.92,
+   "p": 0.0064,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:35:56.151773+00:00",
+   "created": "2026-12-11T08:40:05.135869+00:00",
    "name": "Hard"
   },
   {
@@ -2236,15 +2405,15 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.8264,
-     "p_market": 0.7942,
+     "odds": 1.21,
+     "p": 0.8229,
+     "p_market": 0.7879,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations · proba 83 %",
+     "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations · proba 82 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -2316,13 +2485,13 @@
      }
     }
    ],
-   "odds": 15.14,
-   "p": 0.0621,
+   "odds": 15.27,
+   "p": 0.0619,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:35:56.151773+00:00",
+   "created": "2026-12-11T08:40:05.135869+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2730,8 +2899,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Toulouse FC ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.8811,
-     "p_market": 0.9043,
+     "p": 0.8814,
+     "p_market": 0.906,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2812,7 +2981,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:35:56.151773+00:00",
+   "created": "2026-12-11T08:40:05.135869+00:00",
    "name": "Safe"
   },
   {
@@ -3231,15 +3400,15 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.67,
-     "p": 0.6061,
-     "p_market": 0.554,
+     "odds": 1.7,
+     "p": 0.601,
+     "p_market": 0.5447,
      "cond": {
       "k": "total",
       "over": 2.5
      },
      "kind": "other",
-     "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 55 %)",
+     "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations · proba 60 % · cote sous-estimée (Betclic 54 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -3310,13 +3479,13 @@
      }
     }
    ],
-   "odds": 291.86,
+   "odds": 297.1,
    "p": 0.0048,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:35:56.151773+00:00",
+   "created": "2026-12-11T08:40:05.135869+00:00",
    "name": "Hard"
   },
   {
@@ -30585,13 +30754,13 @@
    "away": "Toulouse FC",
    "lg": "fra.1",
    "why": "Toulouse FC 12e vs AJ Auxerre 15e · forme 7/15 vs 2/15 · écart moyen en défaite 2.18 · 2 confrontations",
-   "n_markets": 113,
+   "n_markets": 114,
    "safe": {
     "label": "Toulouse FC ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Toulouse FC ne perd pas ou perd de 1 but exactement",
     "odds": 1.05,
-    "p": 0.8811,
+    "p": 0.8814,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -30612,8 +30781,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9475,
+     "odds": 1.03,
+     "p": 0.9462,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -30629,7 +30798,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Toulouse FC ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.8811,
+     "p": 0.8814,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30647,8 +30816,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.8264,
+     "odds": 1.21,
+     "p": 0.8229,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -30663,8 +30832,8 @@
      "label": "Toulouse FC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Toulouse FC",
-     "odds": 1.22,
-     "p": 0.7707,
+     "odds": 1.23,
+     "p": 0.771,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30698,17 +30867,17 @@
      ]
     },
     {
-     "label": "C. Tengstedt ou S. Oppong buteur ou passeur décisif (au moins un)",
+     "label": "C. Archer ou C. Tengstedt buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Tengstedt / S. Oppong",
+     "sel": "C. Archer / C. Tengstedt",
      "odds": 1.44,
-     "p": 0.6901,
+     "p": 0.6834,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "C. Tengstedt",
-       "S. Oppong"
+       "C. Archer",
+       "C. Tengstedt"
       ],
       "min": 1
      },
@@ -30721,8 +30890,8 @@
      "label": "J. Russell-Rowe ou C. Tengstedt buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Russell-Rowe / C. Tengstedt",
-     "odds": 1.35,
-     "p": 0.6841,
+     "odds": 1.37,
+     "p": 0.6781,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -30738,16 +30907,16 @@
      ]
     },
     {
-     "label": "C. Archer ou C. Tengstedt buteur ou passeur décisif (au moins un)",
+     "label": "Julian Vignolo ou C. Tengstedt buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Archer / C. Tengstedt",
-     "odds": 1.44,
-     "p": 0.6834,
+     "sel": "Julian Vignolo / C. Tengstedt",
+     "odds": 1.38,
+     "p": 0.671,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "C. Archer",
+       "Julian Vignolo",
        "C. Tengstedt"
       ],
       "min": 1
@@ -33369,11 +33538,6 @@
      "label": "Plus de 1.5 buts"
     },
     {
-     "cat": "shot",
-     "date": "2026-12-12",
-     "label": "A. Elanga ou H. Barnes ou J. Enciso buteur ou passeur décisif (au moins un)"
-    },
-    {
      "cat": "hard",
      "date": "2026-12-12",
      "label": "Plus de 1.5 buts"
@@ -34334,36 +34498,207 @@
   {
    "id": "bc-1294287162601472",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-12T16:15:00.000Z",
    "home": "Paris SG",
    "away": "Paris FC",
    "lg": "fra.1",
    "why": "Paris SG 3e vs Paris FC 3e · forme 10/15 vs 10/15 · écart moyen en défaite 1.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 106,
+   "safe": {
+    "label": "Paris FC ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Paris FC ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.25,
+    "p": 0.8912,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Paris SG",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Paris SG",
-     "odds": 1.37,
-     "p": 0.4451,
+     "label": "Paris FC ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Paris FC ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.02,
+     "p": 0.9898,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -4,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Paris FC ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Paris FC ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.08,
+     "p": 0.9493,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Paris FC ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Paris FC ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.25,
+     "p": 0.8912,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "O. Dembélé ou F. Torres buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "O. Dembélé / F. Torres",
+     "odds": 1.14,
+     "p": 0.8122,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "O. Dembélé",
+       "F. Torres"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Godts ou O. Dembélé buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Godts / O. Dembélé",
+     "odds": 1.16,
+     "p": 0.7982,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Godts",
+       "O. Dembélé"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Akliouche ou O. Dembélé buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Akliouche / O. Dembélé",
+     "odds": 1.19,
+     "p": 0.7781,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Akliouche",
+       "O. Dembélé"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Q. Ndjantou ou O. Dembélé buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Q. Ndjantou / O. Dembélé",
+     "odds": 1.21,
+     "p": 0.7652,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Q. Ndjantou",
+       "O. Dembélé"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.12,
+     "p": 0.7552,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Paris FC ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Paris FC ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Tête ou Pénalty marque (au moins un)"
+    }
+   ]
   },
   {
    "id": "bc-1294234754781184",
@@ -35582,54 +35917,208 @@
   {
    "id": "bc-1294286907797504",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "OGC Nice",
    "away": "RC Lens",
    "lg": "fra.1",
    "why": "OGC Nice 8e vs RC Lens 11e · forme 9/15 vs 4/15 · RC Lens : 1 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 52,
+   "safe": {
+    "label": "RC Lens ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "RC Lens ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.05,
+    "p": 0.892,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire OGC Nice",
-     "market": "Résultat du match (t. rég)",
-     "sel": "OGC Nice",
-     "odds": 2.22,
-     "p": 0.4456,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9532,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire RC Lens",
-     "market": "Résultat du match (t. rég)",
-     "sel": "RC Lens",
-     "odds": 2.75,
-     "p": 0.3625,
+     "label": "RC Lens ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "RC Lens ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.892,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8436,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "RC Lens ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "RC Lens ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.8219,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Wahi ou M. Amoura buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Wahi / M. Amoura",
+     "odds": 1.37,
+     "p": 0.775,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Wahi",
+       "M. Amoura"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Wahi ou F. Thauvin buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Wahi / F. Thauvin",
+     "odds": 1.33,
+     "p": 0.768,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Wahi",
+       "F. Thauvin"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Wahi ou G. Hein buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Wahi / G. Hein",
+     "odds": 1.39,
+     "p": 0.7507,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Wahi",
+       "G. Hein"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Wahi ou A. Sima buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Wahi / A. Sima",
+     "odds": 1.37,
+     "p": 0.7372,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Wahi",
+       "A. Sima"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "RC Lens ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-12",
+     "label": "Elye Wahi buteur ou passeur décisif"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1294286969659392",
@@ -35648,7 +36137,7 @@
      "label": "Victoire Strasbourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Strasbourg",
-     "odds": 1.81,
+     "odds": 1.84,
      "p": 0.4919,
      "cond": {
       "k": "diff",
@@ -35666,8 +36155,8 @@
      "label": "Victoire Angers SCO",
      "market": "Résultat du match (t. rég)",
      "sel": "Angers SCO",
-     "odds": 3.73,
-     "p": 0.3654,
+     "odds": 3.75,
+     "p": 0.3657,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35700,8 +36189,8 @@
      "label": "Victoire Brest",
      "market": "Résultat du match (t. rég)",
      "sel": "Brest",
-     "odds": 1.69,
-     "p": 0.5756,
+     "odds": 1.71,
+     "p": 0.5765,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35734,8 +36223,8 @@
      "label": "Victoire Le Mans",
      "market": "Résultat du match (t. rég)",
      "sel": "Le Mans",
-     "odds": 2.38,
-     "p": 0.4786,
+     "odds": 2.4,
+     "p": 0.4788,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37139,7 +37628,7 @@
      "label": "Victoire FC Lorient",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Lorient",
-     "odds": 2.92,
+     "odds": 2.9,
      "p": 0.3154,
      "cond": {
       "k": "diff",
@@ -37157,7 +37646,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.03,
+     "odds": 3.05,
      "p": 0.3068,
      "cond": {
       "k": "diff",
@@ -37707,8 +38196,8 @@
      "label": "Victoire AS Monaco",
      "market": "Résultat du match (t. rég)",
      "sel": "AS Monaco",
-     "odds": 2.65,
-     "p": 0.4246,
+     "odds": 2.75,
+     "p": 0.4217,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37725,8 +38214,8 @@
      "label": "Victoire Rennes",
      "market": "Résultat du match (t. rég)",
      "sel": "Rennes",
-     "odds": 2.32,
-     "p": 0.3388,
+     "odds": 2.23,
+     "p": 0.3423,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41726,10 +42215,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 40,
+  "stats_calls": 48,
   "stats_errors": 30,
   "settled": 0,
-  "last_odds": "2026-12-11T08:35:42.954Z",
+  "last_odds": "2026-12-11T08:39:46.227Z",
   "skipped": []
  },
  "log": [
