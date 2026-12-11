@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:38:57.691795+00:00",
+ "generated": "2026-12-11T10:42:03.287755+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T10:38:57.691795+00:00",
+   "created": "2026-12-11T10:42:03.287755+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -697,6 +697,39 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882767",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294133440303104",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-12T15:30:00.000Z",
+     "home": "Utrecht",
+     "away": "Fortuna Sittard",
+     "label": "Fortuna Sittard ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fortuna Sittard ne perd pas ou perd de 1 but exactement",
+     "odds": 1.41,
+     "p": 0.8504,
+     "p_market": 0.6568,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Utrecht 14e vs Fortuna Sittard 7e · forme 3/15 vs 6/15 · écart moyen en défaite 2.5 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 66 %) · historique compatible : Fortuna Sittard 13/15, FC Utrecht 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Fortuna Sittard ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875516",
       "swap": false,
       "day": "20261212"
      }
@@ -1233,6 +1266,37 @@
      }
     },
     {
+     "event_id": "bc-1294133508476931",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "Zwolle",
+     "away": "SBV Excelsior",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.8452,
+     "p_market": 0.8008,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Zwolle 13e vs SBV Excelsior 10e · forme 9/15 vs 6/15 · écart moyen en défaite 3.0 · proba 85 % · cote sous-estimée (Betclic 80 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "SBV Excelsior ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875515",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1299925491019776",
      "sport": "football",
      "competition": "Espagne LaLiga 2 • J18",
@@ -1323,13 +1387,13 @@
      }
     }
    ],
-   "odds": 584.75,
-   "p": 0.0019,
+   "odds": 972.91,
+   "p": 0.0014,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T10:38:57.691795+00:00",
+   "created": "2026-12-11T10:42:03.287755+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1832,6 +1896,37 @@
      }
     },
     {
+     "event_id": "bc-1294133440303104",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-12T15:30:00.000Z",
+     "home": "Utrecht",
+     "away": "Fortuna Sittard",
+     "label": "Fortuna Sittard ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fortuna Sittard ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.14,
+     "p": 0.938,
+     "p_market": 0.8307,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Utrecht 14e vs Fortuna Sittard 7e · forme 3/15 vs 6/15 · écart moyen en défaite 2.5 · 2 confrontations · proba 94 % · cote sous-estimée (Betclic 83 %) · historique compatible : Fortuna Sittard 14/15, FC Utrecht 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875516",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1299754987319346",
      "sport": "football",
      "competition": "Liga Betclic • J14",
@@ -2316,6 +2411,37 @@
      }
     },
     {
+     "event_id": "bc-1294133508476931",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "Zwolle",
+     "away": "SBV Excelsior",
+     "label": "SBV Excelsior ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "SBV Excelsior ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.8689,
+     "p_market": 0.9168,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Zwolle 13e vs SBV Excelsior 10e · forme 9/15 vs 6/15 · écart moyen en défaite 3.0 · proba 87 % · historique compatible : Excelsior 11/14, PEC Zwolle 14/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875515",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1299925491019776",
      "sport": "football",
      "competition": "Espagne LaLiga 2 • J18",
@@ -2403,12 +2529,12 @@
      }
     }
    ],
-   "odds": 16.85,
-   "p": 0.0362,
+   "odds": 19.98,
+   "p": 0.0295,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T10:38:57.691795+00:00",
+   "created": "2026-12-11T10:42:03.287755+00:00",
    "name": "Safe"
   },
   {
@@ -2935,6 +3061,38 @@
      "espn": {
       "lg": "esp.1",
       "id": "401882767",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1294133440303104",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-12T15:30:00.000Z",
+     "home": "Utrecht",
+     "away": "Fortuna Sittard",
+     "label": "Fortuna Sittard ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fortuna Sittard ne perd pas ou perd de 1 but exactement",
+     "odds": 1.41,
+     "p": 0.8504,
+     "p_market": 0.6568,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Utrecht 14e vs Fortuna Sittard 7e · forme 3/15 vs 6/15 · écart moyen en défaite 2.5 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 66 %) · historique compatible : Fortuna Sittard 13/15, FC Utrecht 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875516",
       "swap": false,
       "day": "20261212"
      }
@@ -3510,6 +3668,37 @@
      }
     },
     {
+     "event_id": "bc-1294133508476931",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-12T20:00:00.000Z",
+     "home": "Zwolle",
+     "away": "SBV Excelsior",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.63,
+     "p": 0.6393,
+     "p_market": 0.5632,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Zwolle 13e vs SBV Excelsior 10e · forme 9/15 vs 6/15 · écart moyen en défaite 3.0 · proba 64 % · cote sous-estimée (Betclic 56 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875515",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1299925491019776",
      "sport": "football",
      "competition": "Espagne LaLiga 2 • J18",
@@ -3600,13 +3789,13 @@
      }
     }
    ],
-   "odds": 524661.54,
+   "odds": 1205829.62,
    "p": 0.0,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T10:38:57.691795+00:00",
+   "created": "2026-12-11T10:42:03.287755+00:00",
    "name": "Hard"
   },
   {
@@ -4138,7 +4327,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T10:38:57.691795+00:00",
+   "created": "2026-12-11T10:42:03.287755+00:00",
    "name": "Semi-safe"
   },
   {
@@ -4603,7 +4792,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T10:38:57.691795+00:00",
+   "created": "2026-12-11T10:42:03.287755+00:00",
    "name": "Safe"
   },
   {
@@ -5080,7 +5269,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T10:38:57.691795+00:00",
+   "created": "2026-12-11T10:42:03.287755+00:00",
    "name": "Hard"
   },
   {
@@ -37381,17 +37570,198 @@
   {
    "id": "bc-1294133440303104",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-12T15:30:00.000Z",
    "home": "Utrecht",
    "away": "Fortuna Sittard",
    "lg": "ned.1",
    "why": "Utrecht 14e vs Fortuna Sittard 7e · forme 3/15 vs 6/15 · écart moyen en défaite 2.5 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [],
-   "in": []
+   "n_markets": 85,
+   "safe": {
+    "label": "Fortuna Sittard ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Fortuna Sittard ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.14,
+    "p": 0.938,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9682,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Fortuna Sittard ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fortuna Sittard ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9617,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Fortuna Sittard ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fortuna Sittard ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.14,
+     "p": 0.938,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.14,
+     "p": 0.8913,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Fortuna Sittard ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fortuna Sittard ne perd pas ou perd de 1 but exactement",
+     "odds": 1.41,
+     "p": 0.8504,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Alarcon ou A. Stepanov buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Alarcon / A. Stepanov",
+     "odds": 1.34,
+     "p": 0.7363,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Alarcon",
+       "A. Stepanov"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.51,
+     "p": 0.731,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Cathline ou A. Stepanov buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Cathline / A. Stepanov",
+     "odds": 1.33,
+     "p": 0.7185,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Cathline",
+       "A. Stepanov"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    }
+   ],
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Fortuna Sittard ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Fortuna Sittard ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Fortuna Sittard ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1299754987319346",
@@ -39308,29 +39678,178 @@
   {
    "id": "bc-1294133699309568",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-12T17:45:00.000Z",
    "home": "Heerenveen",
    "away": "Go Ahead Eagles",
    "lg": "ned.1",
    "why": "Heerenveen 4e vs Go Ahead Eagles 8e · forme 15/15 vs 6/15 · écart moyen en défaite 2.86 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 86,
+   "safe": {
+    "label": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.04,
+    "p": 0.8402,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": false
+   },
+   "reason": "Sous le seuil du Safe (84 % < 86 %)",
    "picks": [
     {
-     "label": "Victoire Heerenveen",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Heerenveen",
-     "odds": 1.66,
-     "p": 0.5399,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.09,
+     "p": 0.9211,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.8402,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Trenskow ou D. Vente buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Trenskow / D. Vente",
+     "odds": 1.21,
+     "p": 0.811,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Trenskow",
+       "D. Vente"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.35,
+     "p": 0.7917,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Heerenveen ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Heerenveen ou Nul",
+     "odds": 1.2,
+     "p": 0.7709,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Trenskow ou L. Machine buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Trenskow / L. Machine",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Trenskow",
+       "L. Machine"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Trenskow ou M. Rivera buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Trenskow / M. Rivera",
+     "odds": 1.25,
+     "p": 0.7589,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Trenskow",
+       "M. Rivera"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Go Ahead Eagles ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Go Ahead Eagles ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.15,
+     "p": 0.7519,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
@@ -41134,54 +41653,196 @@
   {
    "id": "bc-1294133508476931",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "Zwolle",
    "away": "SBV Excelsior",
    "lg": "ned.1",
    "why": "Zwolle 13e vs SBV Excelsior 10e · forme 9/15 vs 6/15 · écart moyen en défaite 3.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "SBV Excelsior ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "SBV Excelsior ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.04,
+    "p": 0.8689,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Zwolle",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Zwolle",
-     "odds": 2.28,
-     "p": 0.405,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9531,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire SBV Excelsior",
-     "market": "Résultat du match (t. rég)",
-     "sel": "SBV Excelsior",
-     "odds": 2.85,
-     "p": 0.3523,
+     "label": "SBV Excelsior ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "SBV Excelsior ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.8689,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.8452,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "SBV Excelsior ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "SBV Excelsior ne perd pas ou perd de 1 but exactement",
+     "odds": 1.17,
+     "p": 0.7763,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Hooijdonk ou K. Kostons buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Hooijdonk / K. Kostons",
+     "odds": 1.38,
+     "p": 0.6742,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Hooijdonk",
+       "K. Kostons"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Hooijdonk ou E. Sorensen buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Hooijdonk / E. Sorensen",
+     "odds": 1.38,
+     "p": 0.6742,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Hooijdonk",
+       "E. Sorensen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.55,
+     "p": 0.6522,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Zwolle ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Zwolle ou Nul",
+     "odds": 1.38,
+     "p": 0.647,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "SBV Excelsior ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Plus de 2.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1299925491019776",
@@ -47265,10 +47926,10 @@
   "events_upcoming": 195,
   "analysed": 195,
   "with_stats": 176,
-  "stats_calls": 71,
+  "stats_calls": 58,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-11T10:38:44.458Z",
+  "last_odds": "2026-12-11T10:41:51.239Z",
   "skipped": []
  },
  "log": [
