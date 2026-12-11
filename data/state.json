@@ -19776,7 +19776,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:23:21.285336+00:00"
+   "created": "2026-12-11T09:25:24.113919+00:00"
   },
   "2026-12-11-semi": {
    "cat": "semi",
@@ -20262,7 +20262,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:23:21.285336+00:00"
+   "created": "2026-12-11T09:25:24.113919+00:00"
   },
   "2026-12-11-hard": {
    "cat": "hard",
@@ -20740,7 +20740,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:23:21.285336+00:00"
+   "created": "2026-12-11T09:25:24.113919+00:00"
   },
   "2026-12-12-safe": {
    "cat": "safe",
@@ -21261,6 +21261,37 @@
      }
     },
     {
+     "event_id": "bc-1294349692329984",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Borussia M'gladbach",
+     "away": "Eintracht Francfort",
+     "label": "Eintracht Francfort ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eintracht Francfort ne perd pas ou perd de 1 but exactement",
+     "odds": 1.13,
+     "p": 0.908,
+     "p_market": 0.8327,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Eintracht Francfort 7e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations · proba 91 % · cote sous-estimée (Betclic 83 %) · historique compatible : Eintracht Frankfurt 13/15, Borussia Mönchengladbach 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884705",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294255255490560",
      "sport": "football",
      "competition": "Angl. Premier League • J15",
@@ -21565,12 +21596,12 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 9.18,
-   "p": 0.0733,
+   "odds": 10.37,
+   "p": 0.0666,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:23:21.285336+00:00"
+   "created": "2026-12-11T09:25:24.113919+00:00"
   },
   "2026-12-12-semi": {
    "cat": "semi",
@@ -22110,6 +22141,39 @@
      }
     },
     {
+     "event_id": "bc-1294349692329984",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Borussia M'gladbach",
+     "away": "Eintracht Francfort",
+     "label": "Eintracht Francfort ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Eintracht Francfort",
+     "odds": 1.39,
+     "p": 0.8162,
+     "p_market": 0.6666,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Eintracht Francfort 7e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations · proba 82 % · cote sous-estimée (Betclic 67 %) · historique compatible : Eintracht Frankfurt 12/15, Borussia Mönchengladbach 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Eintracht Francfort ne perd pas ou perd de 1 but ou moins",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884705",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294255255490560",
      "sport": "football",
      "competition": "Angl. Premier League • J15",
@@ -22454,13 +22518,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 153.62,
-   "p": 0.0062,
+   "odds": 213.53,
+   "p": 0.0051,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:23:21.285336+00:00"
+   "created": "2026-12-11T09:25:24.113919+00:00"
   },
   "2026-12-12-shots": {
    "id": "2026-12-12-shots",
@@ -22639,7 +22703,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T09:23:21.285336+00:00",
+   "created": "2026-12-11T09:25:24.113919+00:00",
    "single": true
   },
   "2026-12-12-hard": {
@@ -23192,6 +23256,38 @@
      }
     },
     {
+     "event_id": "bc-1294349692329984",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-12T17:30:00.000Z",
+     "home": "Borussia M'gladbach",
+     "away": "Eintracht Francfort",
+     "label": "Eintracht Francfort ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Eintracht Francfort",
+     "odds": 1.39,
+     "p": 0.8162,
+     "p_market": 0.6666,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Eintracht Francfort 7e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations · proba 82 % · cote sous-estimée (Betclic 67 %) · historique compatible : Eintracht Frankfurt 12/15, Borussia Mönchengladbach 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884705",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1294255255490560",
      "sport": "football",
      "competition": "Angl. Premier League • J15",
@@ -23575,13 +23671,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 35134.62,
+   "odds": 48837.12,
    "p": 0.0001,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:23:21.285336+00:00"
+   "created": "2026-12-11T09:25:24.113919+00:00"
   }
  },
  "log": [
@@ -23646,7 +23742,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-11T09:23:21.285336+00:00",
+ "last_run": "2026-12-11T09:25:24.113919+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -29711,31 +29807,181 @@
   "bc-1294349692329984": {
    "id": "bc-1294349692329984",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Borussia M'gladbach",
    "away": "Eintracht Francfort",
    "lg": "ger.1",
    "why": "Eintracht Francfort 7e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 106,
+   "safe": {
+    "label": "Eintracht Francfort ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Eintracht Francfort ne perd pas ou perd de 1 but exactement",
+    "odds": 1.13,
+    "p": 0.908,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Eintracht Francfort",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Eintracht Francfort",
-     "odds": 2.17,
-     "p": 0.5472,
+     "label": "Eintracht Francfort ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eintracht Francfort ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9362,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.09,
+     "p": 0.9135,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Eintracht Francfort ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eintracht Francfort ne perd pas ou perd de 1 but exactement",
+     "odds": 1.13,
+     "p": 0.908,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Eintracht Francfort ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Eintracht Francfort",
+     "odds": 1.39,
+     "p": 0.8162,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Burkardt ou Y. Ebnoutalib buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Burkardt / Y. Ebnoutalib",
+     "odds": 1.23,
+     "p": 0.8033,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Burkardt",
+       "Y. Ebnoutalib"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.35,
+     "p": 0.7689,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Burkardt ou I. Danfa buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Burkardt / I. Danfa",
+     "odds": 1.23,
+     "p": 0.7528,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Burkardt",
+       "I. Danfa"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Burkardt ou C. Uzun buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Burkardt / C. Uzun",
+     "odds": 1.31,
+     "p": 0.7497,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Burkardt",
+       "C. Uzun"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -29750,7 +29996,7 @@
    "away": "Union Berlin",
    "lg": "ger.1",
    "why": "Stuttgart 12e vs Union Berlin 17e · forme 8/15 vs 1/15 · Union Berlin : 4 défaites de suite · écart moyen en défaite 3.0 · 2 confrontations",
-   "n_markets": 52,
+   "n_markets": 106,
    "safe": {
     "label": "Union Berlin ne perd pas ou perd de 4 buts ou moins",
     "market": "Écart de buts (t. rég)",
