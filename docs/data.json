@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:33:21.152794+00:00",
+ "generated": "2026-12-11T09:37:00.622422+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T09:33:21.152794+00:00",
+   "created": "2026-12-11T09:37:00.622422+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -670,6 +670,39 @@
      }
     },
     {
+     "event_id": "bc-1299754987319346",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-12T15:30:00.000Z",
+     "home": "Estoril Praia",
+     "away": "Santa Clara",
+     "label": "Santa Clara ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Santa Clara",
+     "odds": 1.37,
+     "p": 0.8011,
+     "p_market": 0.6751,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Santa Clara 4e vs Estoril Praia 12e · forme 7/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 68 %) · historique compatible : Santa Clara 13/15, Estrela 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Santa Clara ne perd pas ou perd de 1 but ou moins",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885373",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1303889560207360",
      "sport": "football",
      "competition": "Maroc Botola Pro • J10",
@@ -908,6 +941,39 @@
      "espn": {
       "lg": "esp.2",
       "id": "401882288",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1299843757666304",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-12T18:00:00.000Z",
+     "home": "Maritimo",
+     "away": "Rio Ave FC",
+     "label": "Rio Ave FC ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Rio Ave FC ne perd pas ou perd de 1 but exactement",
+     "odds": 1.2,
+     "p": 0.8234,
+     "p_market": 0.7728,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Maritimo 17e vs Rio Ave FC 16e · forme 0/15 vs 2/15 · écart moyen en défaite 2.3 · proba 82 % · cote sous-estimée (Betclic 77 %) · historique compatible : Rio Ave 11/15, Maritimo 12/12",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Rio Ave FC ne perd pas ou perd de 2 buts ou moins",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885371",
       "swap": false,
       "day": "20261212"
      }
@@ -1191,15 +1257,47 @@
      "score": "",
      "evo": "repris",
      "lg": "mar.1"
+    },
+    {
+     "event_id": "bc-1299938835197958",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-12T20:30:00.000Z",
+     "home": "Gil Vicente",
+     "away": "Sporting Portugal",
+     "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sporting Portugal ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9015,
+     "p_market": 0.9262,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Sporting Portugal 3e vs Gil Vicente 5e · forme 9/15 vs 7/15 · Gil Vicente : 1 défaites de suite · écart moyen en défaite 1.14 · 2 confrontations · proba 90 % · historique compatible : Sporting CP 14/15, Gil Vicente 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885372",
+      "swap": false,
+      "day": "20261212"
+     }
     }
    ],
-   "odds": 302.92,
-   "p": 0.0036,
+   "odds": 512.94,
+   "p": 0.0022,
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:33:21.152794+00:00",
+   "created": "2026-12-11T09:37:00.622422+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1671,6 +1769,37 @@
      }
     },
     {
+     "event_id": "bc-1299754987319346",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-12T15:30:00.000Z",
+     "home": "Estoril Praia",
+     "away": "Santa Clara",
+     "label": "Santa Clara ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Santa Clara ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.9642,
+     "p_market": 0.8586,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Santa Clara 4e vs Estoril Praia 12e · forme 7/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 96 % · cote sous-estimée (Betclic 86 %) · historique compatible : Santa Clara 15/15, Estrela 15/15",
+     "result": null,
+     "score": "",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885373",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1303889560207360",
      "sport": "football",
      "competition": "Maroc Botola Pro • J10",
@@ -1902,6 +2031,37 @@
      "espn": {
       "lg": "esp.2",
       "id": "401882288",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1299843757666304",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-12T18:00:00.000Z",
+     "home": "Maritimo",
+     "away": "Rio Ave FC",
+     "label": "Rio Ave FC ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Rio Ave FC ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.8962,
+     "p_market": 0.911,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Maritimo 17e vs Rio Ave FC 16e · forme 0/15 vs 2/15 · écart moyen en défaite 2.3 · proba 90 % · historique compatible : Rio Ave 12/15, Maritimo 12/12",
+     "result": null,
+     "score": "",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885371",
       "swap": false,
       "day": "20261212"
      }
@@ -2147,14 +2307,45 @@
      "result": null,
      "score": "",
      "lg": "mar.1"
+    },
+    {
+     "event_id": "bc-1299938835197958",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-12T20:30:00.000Z",
+     "home": "Gil Vicente",
+     "away": "Sporting Portugal",
+     "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sporting Portugal ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9015,
+     "p_market": 0.9262,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Sporting Portugal 3e vs Gil Vicente 5e · forme 9/15 vs 7/15 · Gil Vicente : 1 défaites de suite · écart moyen en défaite 1.14 · 2 confrontations · proba 90 % · historique compatible : Sporting CP 14/15, Gil Vicente 13/15",
+     "result": null,
+     "score": "",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885372",
+      "swap": false,
+      "day": "20261212"
+     }
     }
    ],
-   "odds": 12.42,
-   "p": 0.0522,
+   "odds": 14.78,
+   "p": 0.0406,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:33:21.152794+00:00",
+   "created": "2026-12-11T09:37:00.622422+00:00",
    "name": "Safe"
   },
   {
@@ -2653,6 +2844,38 @@
      }
     },
     {
+     "event_id": "bc-1299754987319346",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-12T15:30:00.000Z",
+     "home": "Estoril Praia",
+     "away": "Santa Clara",
+     "label": "Santa Clara ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Santa Clara",
+     "odds": 1.37,
+     "p": 0.8011,
+     "p_market": 0.6751,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Santa Clara 4e vs Estoril Praia 12e · forme 7/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 68 %) · historique compatible : Santa Clara 13/15, Estrela 12/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885373",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
      "event_id": "bc-1303889560207360",
      "sport": "football",
      "competition": "Maroc Botola Pro • J10",
@@ -2895,6 +3118,39 @@
      "espn": {
       "lg": "esp.2",
       "id": "401882288",
+      "swap": false,
+      "day": "20261212"
+     }
+    },
+    {
+     "event_id": "bc-1299843757666304",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-12T18:00:00.000Z",
+     "home": "Maritimo",
+     "away": "Rio Ave FC",
+     "label": "Rio Ave FC ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Rio Ave FC",
+     "odds": 1.66,
+     "p": 0.6028,
+     "p_market": 0.5508,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Maritimo 17e vs Rio Ave FC 16e · forme 0/15 vs 2/15 · écart moyen en défaite 2.3 · proba 60 % · cote sous-estimée (Betclic 55 %) · historique compatible : Rio Ave 7/15, Maritimo 10/12",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Rio Ave FC ne perd pas ou perd de 1 but ou moins",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885371",
       "swap": false,
       "day": "20261212"
      }
@@ -3214,15 +3470,47 @@
      "evo": "modifié",
      "prev": "Raja Casablanca ne perd pas ou perd de 1 but ou moins",
      "lg": "mar.1"
+    },
+    {
+     "event_id": "bc-1299938835197958",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-12T20:30:00.000Z",
+     "home": "Gil Vicente",
+     "away": "Sporting Portugal",
+     "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sporting Portugal ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9015,
+     "p_market": 0.9262,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Sporting Portugal 3e vs Gil Vicente 5e · forme 9/15 vs 7/15 · Gil Vicente : 1 défaites de suite · écart moyen en défaite 1.14 · 2 confrontations · proba 90 % · historique compatible : Sporting CP 14/15, Gil Vicente 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885372",
+      "swap": false,
+      "day": "20261212"
+     }
     }
    ],
-   "odds": 150323.57,
+   "odds": 352121.84,
    "p": 0.0,
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T09:33:21.152794+00:00",
+   "created": "2026-12-11T09:37:00.622422+00:00",
    "name": "Hard"
   },
   {
@@ -3754,7 +4042,7 @@
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:33:21.152794+00:00",
+   "created": "2026-12-11T09:37:00.622422+00:00",
    "name": "Semi-safe"
   },
   {
@@ -4219,7 +4507,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:33:21.152794+00:00",
+   "created": "2026-12-11T09:37:00.622422+00:00",
    "name": "Safe"
   },
   {
@@ -4696,7 +4984,7 @@
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T09:33:21.152794+00:00",
+   "created": "2026-12-11T09:37:00.622422+00:00",
    "name": "Hard"
   },
   {
@@ -36737,36 +37025,202 @@
   {
    "id": "bc-1299754987319346",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-12T15:30:00.000Z",
    "home": "Estoril Praia",
    "away": "Santa Clara",
    "lg": "por.1",
    "why": "Santa Clara 4e vs Estoril Praia 12e · forme 7/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 103,
+   "safe": {
+    "label": "Santa Clara ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Santa Clara ne perd pas ou perd de 1 but exactement",
+    "odds": 1.1,
+    "p": 0.9642,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Santa Clara",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Santa Clara",
-     "odds": 2.38,
-     "p": 0.5109,
+     "label": "Santa Clara ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Santa Clara ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.9642,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.9178,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Santa Clara ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Santa Clara",
+     "odds": 1.37,
+     "p": 0.8011,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.3,
+     "p": 0.7465,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Begraoui ou G. Paciencia buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Begraoui / G. Paciencia",
+     "odds": 1.51,
+     "p": 0.6132,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Begraoui",
+       "G. Paciencia"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Begraoui ou L. Jacó buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Begraoui / L. Jacó",
+     "odds": 1.55,
+     "p": 0.5974,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Begraoui",
+       "L. Jacó"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Begraoui ou Vinícius buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Begraoui / Vinícius",
+     "odds": 1.63,
+     "p": 0.5681,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Begraoui",
+       "Vinícius"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Begraoui ou G. Paciencia marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "Y. Begraoui / G. Paciencia",
+     "odds": 1.72,
+     "p": 0.5383,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Y. Begraoui",
+       "G. Paciencia"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Santa Clara ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Santa Clara ou nul (VN)"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Santa Clara ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1299055115259904",
@@ -38517,44 +38971,173 @@
   {
    "id": "bc-1299843757666304",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-12T18:00:00.000Z",
    "home": "Maritimo",
    "away": "Rio Ave FC",
    "lg": "por.1",
    "why": "Maritimo 17e vs Rio Ave FC 16e · forme 0/15 vs 2/15 · écart moyen en défaite 2.3",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 102,
+   "safe": {
+    "label": "Rio Ave FC ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Rio Ave FC ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.05,
+    "p": 0.8962,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Maritimo",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Maritimo",
-     "odds": 2.05,
-     "p": 0.3972,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.9218,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Rio Ave FC",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Rio Ave FC",
-     "odds": 3.42,
-     "p": 0.3385,
+     "label": "Rio Ave FC ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Rio Ave FC ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.8962,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Rio Ave FC ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Rio Ave FC ne perd pas ou perd de 1 but exactement",
+     "odds": 1.2,
+     "p": 0.8234,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.29,
+     "p": 0.7579,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Maritimo ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Maritimo ou Nul",
+     "odds": 1.28,
+     "p": 0.6615,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Bouzaidi ou M. Boakye buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Bouzaidi / M. Boakye",
+     "odds": 1.52,
+     "p": 0.6092,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Bouzaidi",
+       "M. Boakye"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Bouzaidi ou M.Bassouamina buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Bouzaidi / M.Bassouamina",
+     "odds": 1.53,
+     "p": 0.6052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Bouzaidi",
+       "M.Bassouamina"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Rio Ave FC ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Rio Ave FC",
+     "odds": 1.66,
+     "p": 0.6028,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -38564,7 +39147,23 @@
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Rio Ave FC ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Rio Ave FC ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Rio Ave FC ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1303890043600896",
@@ -40608,36 +41207,194 @@
   {
    "id": "bc-1299938835197958",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-12T20:30:00.000Z",
    "home": "Gil Vicente",
    "away": "Sporting Portugal",
    "lg": "por.1",
    "why": "Sporting Portugal 3e vs Gil Vicente 5e · forme 9/15 vs 7/15 · Gil Vicente : 1 défaites de suite · écart moyen en défaite 1.14 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Sporting Portugal ne perd pas ou perd de 1 but exactement",
+    "odds": 1.03,
+    "p": 0.9015,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Sporting Portugal",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Sporting Portugal",
-     "odds": 1.65,
-     "p": 0.4468,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9046,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sporting Portugal ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9015,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Rodrigo Rodrigues buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
+     "sel": "Rodrigo Rodrigues – 1 fois ou +",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Rodrigo Rodrigues",
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Rodrigo Rodrigues buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "sel": "Rodrigo Rodrigues – 1 fois ou +",
+     "odds": 1.25,
+     "p": 0.7407,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Rodrigo Rodrigues",
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Sporting Portugal ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Sporting Portugal",
+     "odds": 1.17,
+     "p": 0.7387,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Luis Suárez ou R. Nel buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Luis Suárez / R. Nel",
+     "odds": 1.26,
+     "p": 0.7349,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Luis Suárez",
+       "R. Nel"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.7189,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Rodrigo Rodrigues marque (ou son remplaçant)",
+     "market": "Buteur ou son remplaçant (t. rég)",
+     "sel": "Rodrigo Rodrigues",
+     "odds": 1.3,
+     "p": 0.7123,
+     "cond": {
+      "k": "player",
+      "stat": "goals",
+      "player": "Rodrigo Rodrigues",
+      "min": 1,
+      "sub": true
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-12",
+     "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-12",
+     "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-12",
+     "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1300304556486656",
@@ -46103,10 +46860,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 56,
+  "stats_calls": 44,
   "stats_errors": 36,
   "settled": 0,
-  "last_odds": "2026-12-11T09:33:06.529Z",
+  "last_odds": "2026-12-11T09:36:46.938Z",
   "skipped": []
  },
  "log": [
