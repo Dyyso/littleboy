@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:51:02.825381+00:00",
+ "generated": "2026-12-11T08:54:12.690909+00:00",
  "today": "2026-12-11",
  "coupons": [
   {
@@ -182,7 +182,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-11T08:51:02.825381+00:00",
+   "created": "2026-12-11T08:54:12.690909+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -862,7 +862,7 @@
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:51:02.825381+00:00",
+   "created": "2026-12-11T08:54:12.690909+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1488,7 +1488,7 @@
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:51:02.825381+00:00",
+   "created": "2026-12-11T08:54:12.690909+00:00",
    "name": "Safe"
   },
   {
@@ -2193,7 +2193,7 @@
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
    "status": "pending",
-   "created": "2026-12-11T08:51:02.825381+00:00",
+   "created": "2026-12-11T08:54:12.690909+00:00",
    "name": "Hard"
   },
   {
@@ -2498,14 +2498,14 @@
     {
      "event_id": "bc-1294288241582080",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J15",
      "start": "2026-12-11T19:00:00.000Z",
      "home": "EA Guingamp",
      "away": "Dijon FCO",
      "label": "Dijon FCO ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Dijon FCO ne perd pas ou perd de 1 but exactement",
-     "odds": 1.2,
+     "odds": 1.19,
      "p": 0.8349,
      "p_market": 0.7826,
      "cond": {
@@ -2748,13 +2748,13 @@
      }
     }
    ],
-   "odds": 15.37,
+   "odds": 15.24,
    "p": 0.062,
    "based_on": "2026-12-11-safe",
    "id": "2026-12-11-semi",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:51:02.825381+00:00",
+   "created": "2026-12-11T08:54:12.690909+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2999,7 +2999,7 @@
     {
      "event_id": "bc-1294288241582080",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J15",
      "start": "2026-12-11T19:00:00.000Z",
      "home": "EA Guingamp",
      "away": "Dijon FCO",
@@ -3244,7 +3244,7 @@
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:51:02.825381+00:00",
+   "created": "2026-12-11T08:54:12.690909+00:00",
    "name": "Safe"
   },
   {
@@ -3497,14 +3497,14 @@
     {
      "event_id": "bc-1294288241582080",
      "sport": "football",
-     "competition": "Ligue 2 BKT®",
+     "competition": "Ligue 2 BKT® • J15",
      "start": "2026-12-11T19:00:00.000Z",
      "home": "EA Guingamp",
      "away": "Dijon FCO",
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.58,
+     "odds": 1.59,
      "p": 0.6185,
      "p_market": 0.5952,
      "cond": {
@@ -3742,13 +3742,13 @@
      }
     }
    ],
-   "odds": 242.48,
+   "odds": 244.02,
    "p": 0.0053,
    "based_on": "2026-12-11-semi",
    "id": "2026-12-11-hard",
    "date": "2026-12-11",
    "status": "pending",
-   "created": "2026-12-11T08:51:02.825381+00:00",
+   "created": "2026-12-11T08:54:12.690909+00:00",
    "name": "Hard"
   },
   {
@@ -30020,13 +30020,13 @@
   {
    "id": "bc-1294288241582080",
    "sport": "football",
-   "competition": "Ligue 2 BKT®",
+   "competition": "Ligue 2 BKT® • J15",
    "start": "2026-12-11T19:00:00.000Z",
    "home": "EA Guingamp",
    "away": "Dijon FCO",
    "lg": "fra.2",
    "why": "EA Guingamp 11e vs Dijon FCO 10e · forme 9/15 vs 7/15 · écart moyen en défaite 1.2",
-   "n_markets": 87,
+   "n_markets": 88,
    "safe": {
     "label": "Dijon FCO ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -30072,7 +30072,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
+     "odds": 1.03,
      "p": 0.9436,
      "cond": {
       "k": "total",
@@ -30088,7 +30088,7 @@
      "label": "Dijon FCO ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Dijon FCO ne perd pas ou perd de 1 but exactement",
-     "odds": 1.2,
+     "odds": 1.19,
      "p": 0.8349,
      "cond": {
       "k": "diff",
@@ -30107,7 +30107,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.19,
+     "odds": 1.2,
      "p": 0.8166,
      "cond": {
       "k": "total",
@@ -30123,7 +30123,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.58,
+     "odds": 1.59,
      "p": 0.6185,
      "cond": {
       "k": "btts",
@@ -30139,7 +30139,7 @@
      "label": "EA Guingamp ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "EA Guingamp ou Nul",
-     "odds": 1.33,
+     "odds": 1.35,
      "p": 0.6162,
      "cond": {
       "k": "diff",
@@ -30154,29 +30154,11 @@
      ]
     },
     {
-     "label": "Dijon FCO ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Dijon FCO",
-     "odds": 1.6,
-     "p": 0.6077,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "J. Tavares ou S. Kielt buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Tavares / S. Kielt",
-     "odds": 1.46,
-     "p": 0.607,
+     "odds": 1.43,
+     "p": 0.615,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -30188,6 +30170,24 @@
      },
      "kind": "player",
      "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Dijon FCO ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Dijon FCO",
+     "odds": 1.58,
+     "p": 0.6077,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
       "hard"
      ]
     }
@@ -42933,10 +42933,10 @@
   "events_upcoming": 194,
   "analysed": 194,
   "with_stats": 175,
-  "stats_calls": 30,
+  "stats_calls": 45,
   "stats_errors": 30,
   "settled": 0,
-  "last_odds": "2026-12-11T08:50:49.480Z",
+  "last_odds": "2026-12-11T08:53:50.774Z",
   "skipped": []
  },
  "log": [
