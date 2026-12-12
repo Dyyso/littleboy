@@ -20865,7 +20865,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 17'"
+     "live": "0-0 · 24'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -22039,7 +22039,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 17'"
+     "live": "0-0 · 24'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -23464,7 +23464,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 17'"
+     "live": "0-0 · 24'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -24855,7 +24855,7 @@
     {
      "event_id": "bc-1299855928487936",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T10:30:00.000Z",
      "home": "Kocaelispor",
      "away": "Genclerbirligi",
@@ -24863,8 +24863,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
      "odds": 1.09,
-     "p": 0.8766,
-     "p_market": 0.8704,
+     "p": 0.8763,
+     "p_market": 0.8688,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24982,7 +24982,7 @@
     {
      "event_id": "bc-1295067542220800",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Goztepe",
      "away": "Konyaspor",
@@ -26071,7 +26071,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:00:18.733462+00:00"
+   "created": "2026-12-12T13:03:24.317737+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -26249,7 +26249,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T13:00:18.733462+00:00",
+   "created": "2026-12-12T13:03:24.317737+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26444,7 +26444,7 @@
     {
      "event_id": "bc-1299855928487936",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T10:30:00.000Z",
      "home": "Kocaelispor",
      "away": "Genclerbirligi",
@@ -26452,8 +26452,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
      "odds": 1.09,
-     "p": 0.8766,
-     "p_market": 0.8704,
+     "p": 0.8763,
+     "p_market": 0.8688,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26537,7 +26537,7 @@
     {
      "event_id": "bc-1295067542220800",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Goztepe",
      "away": "Konyaspor",
@@ -27514,7 +27514,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:00:18.733462+00:00"
+   "created": "2026-12-12T13:03:24.317737+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -27745,7 +27745,7 @@
     {
      "event_id": "bc-1299855928487936",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T10:30:00.000Z",
      "home": "Kocaelispor",
      "away": "Genclerbirligi",
@@ -27753,8 +27753,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
      "odds": 1.09,
-     "p": 0.8766,
-     "p_market": 0.8704,
+     "p": 0.8763,
+     "p_market": 0.8688,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27871,7 +27871,7 @@
     {
      "event_id": "bc-1295067542220800",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Goztepe",
      "away": "Konyaspor",
@@ -28916,7 +28916,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:00:18.733462+00:00"
+   "created": "2026-12-12T13:03:24.317737+00:00"
   }
  },
  "log": [
@@ -28981,7 +28981,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T13:00:18.733462+00:00",
+ "last_run": "2026-12-12T13:03:24.317737+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -40356,13 +40356,13 @@
   "bc-1295067542220800": {
    "id": "bc-1295067542220800",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-13T13:00:00.000Z",
    "home": "Goztepe",
    "away": "Konyaspor",
    "lg": "tur.1",
    "why": "Goztepe 10e vs Konyaspor 14e · forme 7/15 vs 6/15 · écart moyen en défaite 1.45 · 2 confrontations",
-   "n_markets": 85,
+   "n_markets": 86,
    "safe": {
     "label": "Konyaspor ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -47007,19 +47007,19 @@
   "bc-1299855928487936": {
    "id": "bc-1299855928487936",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-13T10:30:00.000Z",
    "home": "Kocaelispor",
    "away": "Genclerbirligi",
    "lg": "tur.1",
    "why": "Kocaelispor 8e vs Genclerbirligi 12e · forme 9/15 vs 7/15 · écart moyen en défaite 2.57",
-   "n_markets": 86,
+   "n_markets": 87,
    "safe": {
     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
     "odds": 1.09,
-    "p": 0.8766,
+    "p": 0.8763,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -47041,7 +47041,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Genclerbirligi ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9334,
+     "p": 0.9332,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -47060,7 +47060,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9158,
+     "p": 0.9173,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -47076,7 +47076,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
      "odds": 1.09,
-     "p": 0.8766,
+     "p": 0.8763,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -47095,7 +47095,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Kocaelispor ou Nul",
      "odds": 1.19,
-     "p": 0.7543,
+     "p": 0.7539,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47112,8 +47112,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.26,
-     "p": 0.7386,
+     "odds": 1.25,
+     "p": 0.7425,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -47125,29 +47125,11 @@
      ]
     },
     {
-     "label": "Genclerbirligi ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Genclerbirligi ne perd pas ou perd de 1 but exactement",
-     "odds": 1.32,
-     "p": 0.6967,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "F. Aye ou B. Petkovic buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "F. Aye / B. Petkovic",
-     "odds": 1.33,
-     "p": 0.6962,
+     "odds": 1.32,
+     "p": 0.7015,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -47159,6 +47141,24 @@
      },
      "kind": "player",
      "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Genclerbirligi ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Genclerbirligi ne perd pas ou perd de 1 but exactement",
+     "odds": 1.32,
+     "p": 0.6964,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
       "hard"
      ]
     },
