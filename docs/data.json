@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:56:16.533502+00:00",
+ "generated": "2026-12-12T10:04:43.971322+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:56:16.533502+00:00",
+   "created": "2026-12-12T10:04:43.971322+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1331,7 +1331,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:56:16.533502+00:00",
+   "created": "2026-12-12T10:04:43.971322+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2354,7 +2354,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:56:16.533502+00:00",
+   "created": "2026-12-12T10:04:43.971322+00:00",
    "name": "Safe"
   },
   {
@@ -3544,7 +3544,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:56:16.533502+00:00",
+   "created": "2026-12-12T10:04:43.971322+00:00",
    "name": "Hard"
   },
   {
@@ -33527,8 +33527,8 @@
     "label": "Ceuta ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Ceuta ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.07,
-    "p": 0.902,
+    "odds": 1.09,
+    "p": 0.9004,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -33549,8 +33549,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.928,
+     "odds": 1.03,
+     "p": 0.9267,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -33565,8 +33565,8 @@
      "label": "Ceuta ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Ceuta ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.07,
-     "p": 0.902,
+     "odds": 1.09,
+     "p": 0.9004,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33584,8 +33584,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.7702,
+     "odds": 1.21,
+     "p": 0.7663,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -33597,31 +33597,11 @@
      ]
     },
     {
-     "label": "A. Sancris ou A. Millan buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Sancris / A. Millan",
-     "odds": 1.31,
-     "p": 0.7462,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Sancris",
-       "A. Millan"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "Leganes ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Leganes ou Nul",
-     "odds": 1.2,
-     "p": 0.7401,
+     "odds": 1.19,
+     "p": 0.7432,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33638,13 +33618,33 @@
      "label": "A. Morata ou A. Millan buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Morata / A. Millan",
-     "odds": 1.4,
-     "p": 0.7189,
+     "odds": 1.36,
+     "p": 0.7306,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "A. Morata",
+       "A. Millan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Sancris ou A. Millan buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Sancris / A. Millan",
+     "odds": 1.37,
+     "p": 0.7276,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Sancris",
        "A. Millan"
       ],
       "min": 1
@@ -33675,17 +33675,17 @@
      ]
     },
     {
-     "label": "P. Soko ou A. Sancris buteur ou passeur décisif (au moins un)",
+     "label": "S. El Haddadi ou A. Millan buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "P. Soko / A. Sancris",
-     "odds": 1.37,
-     "p": 0.6759,
+     "sel": "S. El Haddadi / A. Millan",
+     "odds": 1.35,
+     "p": 0.6859,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "P. Soko",
-       "A. Sancris"
+       "S. El Haddadi",
+       "A. Millan"
       ],
       "min": 1
      },
@@ -35897,70 +35897,16 @@
    "away": "Sabadell",
    "lg": "esp.2",
    "why": "Cadix 21e vs Sabadell 14e · forme 4/15 vs 4/15 · écart moyen en défaite 1.5",
-   "n_markets": 86,
-   "safe": {
-    "label": "Sabadell ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Sabadell ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9386,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
+   "n_markets": 87,
+   "safe": null,
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
-    {
-     "label": "Sabadell ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sabadell ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9386,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.04,
-     "p": 0.9344,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
     {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.05,
-     "p": 0.8589,
+     "odds": 1.06,
+     "p": 0.85,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -35972,27 +35918,11 @@
      ]
     },
     {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.18,
-     "p": 0.8366,
-     "cond": {
-      "k": "total",
-      "under": 3.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Sabadell ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Sabadell ne perd pas ou perd de 1 but exactement",
-     "odds": 1.1,
-     "p": 0.8352,
+     "odds": 1.09,
+     "p": 0.8392,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36009,8 +35939,8 @@
      "label": "Sabadell ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Sabadell",
-     "odds": 1.44,
-     "p": 0.7174,
+     "odds": 1.41,
+     "p": 0.7221,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36027,8 +35957,8 @@
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
-     "odds": 1.55,
-     "p": 0.6533,
+     "odds": 1.48,
+     "p": 0.6767,
      "cond": {
       "k": "total",
       "under": 2.5
@@ -36040,11 +35970,29 @@
      ]
     },
     {
+     "label": "Cadix ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Cadix ou Nul",
+     "odds": 1.39,
+     "p": 0.6103,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.33,
-     "p": 0.6207,
+     "odds": 1.41,
+     "p": 0.6005,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -36052,6 +36000,42 @@
      "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.68,
+     "p": 0.594,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Obolskiy ou Alvaro Pascual buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Obolskiy / Alvaro Pascual",
+     "odds": 1.68,
+     "p": 0.5511,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Obolskiy",
+       "Alvaro Pascual"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -38133,7 +38117,7 @@
   {
    "id": "bc-1299824947265536",
    "sport": "football",
-   "competition": "Espagne LaLiga 2 • J18",
+   "competition": "Espagne LaLiga 2",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Real Oviedo",
    "away": "Real Sociedad B",
@@ -38145,7 +38129,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Real Sociedad B ne perd pas ou perd de 2 buts ou -",
     "odds": 1.06,
-    "p": 0.8916,
+    "p": 0.8959,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -38167,7 +38151,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9309,
+     "p": 0.9315,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -38183,7 +38167,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Real Sociedad B ne perd pas ou perd de 2 buts ou -",
      "odds": 1.06,
-     "p": 0.8916,
+     "p": 0.8959,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38202,7 +38186,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.2,
-     "p": 0.7804,
+     "p": 0.7825,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -38218,7 +38202,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Real Sociedad B ne perd pas ou perd de 1 but exactement",
      "odds": 1.24,
-     "p": 0.7276,
+     "p": 0.7351,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38236,7 +38220,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Real Oviedo ou Nul",
      "odds": 1.22,
-     "p": 0.7224,
+     "p": 0.714,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40527,7 +40511,7 @@
   {
    "id": "bc-1299925491019776",
    "sport": "football",
-   "competition": "Espagne LaLiga 2 • J18",
+   "competition": "Espagne LaLiga 2",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "Las Palmas",
    "away": "Celta Fortuna",
@@ -40539,7 +40523,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
     "odds": 1.12,
-    "p": 0.8684,
+    "p": 0.869,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -40561,7 +40545,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
      "odds": 1.12,
-     "p": 0.8684,
+     "p": 0.869,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40580,7 +40564,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.15,
-     "p": 0.8463,
+     "p": 0.8447,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40596,7 +40580,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celta Fortuna ne perd pas ou perd de 1 but exactement",
      "odds": 1.39,
-     "p": 0.7413,
+     "p": 0.7422,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40614,7 +40598,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Las Palmas ou Nul",
      "odds": 1.18,
-     "p": 0.7377,
+     "p": 0.7373,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -45431,8 +45415,8 @@
      "label": "Victoire Gérone",
      "market": "Résultat du match (t. rég)",
      "sel": "Gérone",
-     "odds": 2.33,
-     "p": 0.4152,
+     "odds": 2.38,
+     "p": 0.4145,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45449,8 +45433,8 @@
      "label": "Victoire Grenade",
      "market": "Résultat du match (t. rég)",
      "sel": "Grenade",
-     "odds": 2.7,
-     "p": 0.3773,
+     "odds": 2.8,
+     "p": 0.3764,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47253,8 +47237,8 @@
      "label": "Victoire CD Castellon",
      "market": "Résultat du match (t. rég)",
      "sel": "CD Castellon",
-     "odds": 2.3,
-     "p": 0.5254,
+     "odds": 2.32,
+     "p": 0.5267,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -47287,7 +47271,7 @@
      "label": "Victoire Majorque",
      "market": "Résultat du match (t. rég)",
      "sel": "Majorque",
-     "odds": 1.61,
+     "odds": 1.64,
      "p": 0.5537,
      "cond": {
       "k": "diff",
@@ -48793,8 +48777,8 @@
      "label": "Victoire Real Valladolid",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Valladolid",
-     "odds": 1.71,
-     "p": 0.3891,
+     "odds": 1.69,
+     "p": 0.39,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -48811,7 +48795,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.33,
+     "odds": 3.35,
      "p": 0.3551,
      "cond": {
       "k": "diff",
@@ -49323,8 +49307,8 @@
      "label": "Victoire Club Deportivo Eldense",
      "market": "Résultat du match (t. rég)",
      "sel": "Club Deportivo Eldense",
-     "odds": 2.27,
-     "p": 0.4766,
+     "odds": 2.22,
+     "p": 0.478,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49341,8 +49325,8 @@
      "label": "Victoire FC Andorra",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Andorra",
-     "odds": 2.73,
-     "p": 0.3448,
+     "odds": 2.85,
+     "p": 0.3426,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -52911,10 +52895,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 79,
+  "stats_calls": 80,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T09:56:00.863Z",
+  "last_odds": "2026-12-12T10:04:26.666Z",
   "skipped": [
    [
     "Matchs Amicaux",
