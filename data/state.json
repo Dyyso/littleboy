@@ -20896,7 +20896,8 @@
       "id": "401882771",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-0 · 6'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -20928,7 +20929,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -20960,7 +20961,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -20991,7 +20992,8 @@
       "id": "401883089",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 6'"
     },
     {
      "event_id": "bc-1294233875025920",
@@ -22070,7 +22072,8 @@
       "id": "401882771",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-0 · 6'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -22103,7 +22106,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -22135,7 +22138,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -22166,7 +22169,8 @@
       "id": "401883089",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 6'"
     },
     {
      "event_id": "bc-1294233875025920",
@@ -23497,7 +23501,8 @@
       "id": "401882771",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-0 · 6'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -23531,7 +23536,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -23562,7 +23567,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -25050,7 +25055,7 @@
     {
      "event_id": "bc-1299857812750336",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Caykur Rizespor",
      "away": "Istanbul Basaksehir",
@@ -25507,7 +25512,7 @@
     {
      "event_id": "bc-1299858409418756",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T16:00:00.000Z",
      "home": "Fenerbahçe",
      "away": "Trabzonspor",
@@ -26071,7 +26076,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:03:24.317737+00:00"
+   "created": "2026-12-12T13:06:43.141388+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -26117,7 +26122,7 @@
     {
      "event_id": "bc-1299858409418756",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T16:00:00.000Z",
      "home": "Fenerbahçe",
      "away": "Trabzonspor",
@@ -26249,7 +26254,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T13:03:24.317737+00:00",
+   "created": "2026-12-12T13:06:43.141388+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26599,7 +26604,7 @@
     {
      "event_id": "bc-1299857812750336",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Caykur Rizespor",
      "away": "Istanbul Basaksehir",
@@ -27002,7 +27007,7 @@
     {
      "event_id": "bc-1299858409418756",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T16:00:00.000Z",
      "home": "Fenerbahçe",
      "away": "Trabzonspor",
@@ -27514,7 +27519,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:03:24.317737+00:00"
+   "created": "2026-12-12T13:06:43.141388+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -27936,7 +27941,7 @@
     {
      "event_id": "bc-1299857812750336",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Caykur Rizespor",
      "away": "Istanbul Basaksehir",
@@ -28351,7 +28356,7 @@
     {
      "event_id": "bc-1299858409418756",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T16:00:00.000Z",
      "home": "Fenerbahçe",
      "away": "Trabzonspor",
@@ -28916,7 +28921,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:03:24.317737+00:00"
+   "created": "2026-12-12T13:06:43.141388+00:00"
   }
  },
  "log": [
@@ -28981,7 +28986,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T13:03:24.317737+00:00",
+ "last_run": "2026-12-12T13:06:43.141388+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -47187,13 +47192,13 @@
   "bc-1299857812750336": {
    "id": "bc-1299857812750336",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-13T13:00:00.000Z",
    "home": "Caykur Rizespor",
    "away": "Istanbul Basaksehir",
    "lg": "tur.1",
    "why": "Istanbul Basaksehir 6e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · Caykur Rizespor : 1 défaites de suite · écart moyen en défaite 1.38 · 2 confrontations",
-   "n_markets": 85,
+   "n_markets": 87,
    "safe": {
     "label": "Istanbul Basaksehir ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -47366,7 +47371,7 @@
   "bc-1299858409418756": {
    "id": "bc-1299858409418756",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-13T16:00:00.000Z",
    "home": "Fenerbahçe",
    "away": "Trabzonspor",

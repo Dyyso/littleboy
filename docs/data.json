@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:03:24.317737+00:00",
+ "generated": "2026-12-12T13:06:43.141388+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -46,7 +46,7 @@
     {
      "event_id": "bc-1299858409418756",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T16:00:00.000Z",
      "home": "Fenerbahçe",
      "away": "Trabzonspor",
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T13:03:24.317737+00:00",
+   "created": "2026-12-12T13:06:43.141388+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -602,7 +602,7 @@
     {
      "event_id": "bc-1299857812750336",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Caykur Rizespor",
      "away": "Istanbul Basaksehir",
@@ -1017,7 +1017,7 @@
     {
      "event_id": "bc-1299858409418756",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T16:00:00.000Z",
      "home": "Fenerbahçe",
      "away": "Trabzonspor",
@@ -1582,7 +1582,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:03:24.317737+00:00",
+   "created": "2026-12-12T13:06:43.141388+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1932,7 +1932,7 @@
     {
      "event_id": "bc-1299857812750336",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Caykur Rizespor",
      "away": "Istanbul Basaksehir",
@@ -2335,7 +2335,7 @@
     {
      "event_id": "bc-1299858409418756",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T16:00:00.000Z",
      "home": "Fenerbahçe",
      "away": "Trabzonspor",
@@ -2847,7 +2847,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:03:24.317737+00:00",
+   "created": "2026-12-12T13:06:43.141388+00:00",
    "name": "Safe"
   },
   {
@@ -3269,7 +3269,7 @@
     {
      "event_id": "bc-1299857812750336",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Caykur Rizespor",
      "away": "Istanbul Basaksehir",
@@ -3726,7 +3726,7 @@
     {
      "event_id": "bc-1299858409418756",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T16:00:00.000Z",
      "home": "Fenerbahçe",
      "away": "Trabzonspor",
@@ -4290,7 +4290,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:03:24.317737+00:00",
+   "created": "2026-12-12T13:06:43.141388+00:00",
    "name": "Hard"
   },
   {
@@ -4631,7 +4631,8 @@
       "id": "401882771",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-0 · 6'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -4664,7 +4665,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -4696,7 +4697,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -4727,7 +4728,8 @@
       "id": "401883089",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 6'"
     },
     {
      "event_id": "bc-1294233875025920",
@@ -5872,7 +5874,8 @@
       "id": "401882771",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-0 · 6'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -5904,7 +5907,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -5936,7 +5939,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -5967,7 +5970,8 @@
       "id": "401883089",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 6'"
     },
     {
      "event_id": "bc-1294233875025920",
@@ -7049,7 +7053,8 @@
       "id": "401882771",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-0 · 6'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -7083,7 +7088,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -7114,7 +7119,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 1'"
+     "live": "0-0 · 7'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -44441,13 +44446,13 @@
   {
    "id": "bc-1299857812750336",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-13T13:00:00.000Z",
    "home": "Caykur Rizespor",
    "away": "Istanbul Basaksehir",
    "lg": "tur.1",
    "why": "Istanbul Basaksehir 6e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · Caykur Rizespor : 1 défaites de suite · écart moyen en défaite 1.38 · 2 confrontations",
-   "n_markets": 85,
+   "n_markets": 87,
    "safe": {
     "label": "Istanbul Basaksehir ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -47214,7 +47219,7 @@
   {
    "id": "bc-1299858409418756",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-13T16:00:00.000Z",
    "home": "Fenerbahçe",
    "away": "Trabzonspor",
@@ -54877,10 +54882,10 @@
   "events_upcoming": 176,
   "analysed": 176,
   "with_stats": 161,
-  "stats_calls": 85,
+  "stats_calls": 75,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-12T13:03:07.825Z",
+  "last_odds": "2026-12-12T13:06:25.045Z",
   "skipped": [
    [
     "Matchs Amicaux",
