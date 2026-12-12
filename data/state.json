@@ -25515,7 +25515,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:28:02.819849+00:00"
+   "created": "2026-12-12T09:37:35.089759+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -25685,7 +25685,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:28:02.819849+00:00",
+   "created": "2026-12-12T09:37:35.089759+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26460,7 +26460,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:28:02.819849+00:00"
+   "created": "2026-12-12T09:37:35.089759+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -27324,7 +27324,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:28:02.819849+00:00"
+   "created": "2026-12-12T09:37:35.089759+00:00"
   }
  },
  "log": [
@@ -27389,7 +27389,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T09:28:02.819849+00:00",
+ "last_run": "2026-12-12T09:37:35.089759+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -32284,13 +32284,13 @@
    "away": "Newcastle",
    "lg": "eng.1",
    "why": "Newcastle 12e vs Ipswich 17e · forme 8/15 vs 1/15 · Ipswich : 2 défaites de suite · écart moyen en défaite 1.92 · 2 confrontations",
-   "n_markets": 188,
+   "n_markets": 242,
    "safe": {
     "label": "Newcastle ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Newcastle ne perd pas ou perd de 1 but exactement",
-    "odds": 1.07,
-    "p": 0.9223,
+    "odds": 1.08,
+    "p": 0.9211,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -32312,7 +32312,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9444,
+     "p": 0.9473,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -32327,8 +32327,8 @@
      "label": "Newcastle ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Newcastle ne perd pas ou perd de 1 but exactement",
-     "odds": 1.07,
-     "p": 0.9223,
+     "odds": 1.08,
+     "p": 0.9211,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32346,8 +32346,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.8173,
+     "odds": 1.17,
+     "p": 0.8255,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -32362,8 +32362,8 @@
      "label": "Newcastle ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Newcastle",
-     "odds": 1.27,
-     "p": 0.7202,
+     "odds": 1.28,
+     "p": 0.7188,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32380,8 +32380,8 @@
      "label": "H. Barnes ou W. Osula buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "H. Barnes / W. Osula",
-     "odds": 1.38,
-     "p": 0.6938,
+     "odds": 1.35,
+     "p": 0.7028,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -32400,8 +32400,8 @@
      "label": "W. Osula ou Y. Wissa ou H. Barnes marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "W. Osula / Y. Wissa / H. Barnes",
-     "odds": 1.34,
-     "p": 0.6596,
+     "odds": 1.29,
+     "p": 0.6757,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -32418,17 +32418,17 @@
      ]
     },
     {
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.42,
-     "p": 0.6521,
+     "label": "H. Barnes ou Y. Wissa buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "H. Barnes / Y. Wissa",
+     "odds": 1.36,
+     "p": 0.6583,
      "cond": {
       "k": "players_any",
-      "stat": "goals",
+      "stat": "ga",
       "players": [
-       "Tête",
-       "Pénalty"
+       "H. Barnes",
+       "Y. Wissa"
       ],
       "min": 1
      },
@@ -32438,17 +32438,18 @@
      ]
     },
     {
-     "label": "H. Barnes ou Y. Wissa buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "H. Barnes / Y. Wissa",
-     "odds": 1.39,
-     "p": 0.6495,
+     "label": "Z. Flemming ou Y. Wissa ou H. Barnes marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "Z. Flemming / Y. Wissa / H. Barnes",
+     "odds": 1.33,
+     "p": 0.6573,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
-       "H. Barnes",
-       "Y. Wissa"
+       "Z. Flemming",
+       "Y. Wissa",
+       "H. Barnes"
       ],
       "min": 1
      },
@@ -32468,13 +32469,13 @@
    "away": "Brentford",
    "lg": "eng.1",
    "why": "Brentford 6e vs Fulham 16e · forme 8/15 vs 4/15 · écart moyen en défaite 1.22 · 2 confrontations",
-   "n_markets": 188,
+   "n_markets": 241,
    "safe": {
     "label": "Brentford ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Brentford ne perd pas ou perd de 1 but exactement",
-    "odds": 1.1,
-    "p": 0.9398,
+    "odds": 1.09,
+    "p": 0.9424,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -32492,30 +32493,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Brentford ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Brentford ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9878,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Brentford ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Brentford ne perd pas ou perd de 1 but exactement",
-     "odds": 1.1,
-     "p": 0.9398,
+     "odds": 1.09,
+     "p": 0.9424,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32533,8 +32515,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9205,
+     "odds": 1.03,
+     "p": 0.9179,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -32549,8 +32531,8 @@
      "label": "Brentford ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Brentford",
-     "odds": 1.35,
-     "p": 0.8202,
+     "odds": 1.32,
+     "p": 0.8239,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32567,8 +32549,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.7552,
+     "odds": 1.23,
+     "p": 0.7481,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -32583,8 +32565,8 @@
      "label": "I. Thiago ou R. Muniz buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "I. Thiago / R. Muniz",
-     "odds": 1.36,
-     "p": 0.7022,
+     "odds": 1.37,
+     "p": 0.6992,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -32603,8 +32585,8 @@
      "label": "I. Thiago ou R. Muniz ou K. Schade marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "I. Thiago / R. Muniz / K. Schade",
-     "odds": 1.32,
-     "p": 0.6737,
+     "odds": 1.33,
+     "p": 0.6706,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -32639,6 +32621,27 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "I. Thiago ou R. Muniz ou Go. García marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "I. Thiago / R. Muniz / Go. García",
+     "odds": 1.31,
+     "p": 0.6623,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "I. Thiago",
+       "R. Muniz",
+       "Go. García"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ]
   },
@@ -32651,13 +32654,13 @@
    "away": "Leeds",
    "lg": "eng.1",
    "why": "Liverpool 3e vs Leeds 5e · forme 10/15 vs 12/15 · écart moyen en défaite 1.67",
-   "n_markets": 190,
+   "n_markets": 243,
    "safe": {
     "label": "Leeds ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Leeds ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.09,
-    "p": 0.9459,
+    "odds": 1.08,
+    "p": 0.9492,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -32675,30 +32678,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Leeds ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Leeds ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9665,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Leeds ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Leeds ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.09,
-     "p": 0.9459,
+     "odds": 1.08,
+     "p": 0.9492,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32717,7 +32701,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9051,
+     "p": 0.9062,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -32732,8 +32716,8 @@
      "label": "Leeds ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Leeds ne perd pas ou perd de 1 but exactement",
-     "odds": 1.31,
-     "p": 0.7869,
+     "odds": 1.27,
+     "p": 0.7924,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32751,7 +32735,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.2,
-     "p": 0.7211,
+     "p": 0.7246,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -32766,8 +32750,8 @@
      "label": "A. Isak ou J. Danns buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Isak / J. Danns",
-     "odds": 1.31,
-     "p": 0.7068,
+     "odds": 1.32,
+     "p": 0.7015,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -32786,8 +32770,8 @@
      "label": "Liverpool ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Liverpool ou Nul",
-     "odds": 1.21,
-     "p": 0.7013,
+     "odds": 1.26,
+     "p": 0.6951,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32804,8 +32788,8 @@
      "label": "D. Calvert-Lewin ou F. Wirtz ou A. Isak marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "D. Calvert-Lewin / F. Wirtz / A. Isak",
-     "odds": 1.35,
-     "p": 0.6744,
+     "odds": 1.32,
+     "p": 0.6838,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -32820,13 +32804,34 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "D. Calvert-Lewin ou A. Isak ou C. Gakpo marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "D. Calvert-Lewin / A. Isak / C. Gakpo",
+     "odds": 1.29,
+     "p": 0.6692,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "D. Calvert-Lewin",
+       "A. Isak",
+       "C. Gakpo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ]
   },
   "bc-1294255255490560": {
    "id": "bc-1294255255490560",
    "sport": "football",
-   "competition": "Angl. Premier League • J15",
+   "competition": "Angl. Premier League",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Manchester City",
    "away": "Chelsea",
@@ -35867,8 +35872,8 @@
      "label": "Victoire Manchester United",
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester United",
-     "odds": 2.05,
-     "p": 0.4247,
+     "odds": 2.1,
+     "p": 0.4239,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35885,8 +35890,8 @@
      "label": "Victoire Crystal Palace",
      "market": "Résultat du match (t. rég)",
      "sel": "Crystal Palace",
-     "odds": 2.98,
-     "p": 0.3204,
+     "odds": 3.0,
+     "p": 0.3213,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35918,8 +35923,8 @@
      "label": "Victoire Aston Villa",
      "market": "Résultat du match (t. rég)",
      "sel": "Aston Villa",
-     "odds": 1.88,
-     "p": 0.4548,
+     "odds": 1.94,
+     "p": 0.454,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35936,8 +35941,8 @@
      "label": "Victoire Coventry",
      "market": "Résultat du match (t. rég)",
      "sel": "Coventry",
-     "odds": 3.5,
-     "p": 0.3017,
+     "odds": 3.48,
+     "p": 0.3026,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35969,7 +35974,7 @@
      "label": "Victoire Brighton",
      "market": "Résultat du match (t. rég)",
      "sel": "Brighton",
-     "odds": 1.63,
+     "odds": 1.67,
      "p": 0.479,
      "cond": {
       "k": "diff",
@@ -36002,7 +36007,7 @@
      "label": "Victoire Arsenal",
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
-     "odds": 1.53,
+     "odds": 1.56,
      "p": 0.4828,
      "cond": {
       "k": "diff",
@@ -36035,8 +36040,8 @@
      "label": "Victoire Nottingham Forest",
      "market": "Résultat du match (t. rég)",
      "sel": "Nottingham Forest",
-     "odds": 2.07,
-     "p": 0.3889,
+     "odds": 2.08,
+     "p": 0.39,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36053,8 +36058,8 @@
      "label": "Victoire Sunderland",
      "market": "Résultat du match (t. rég)",
      "sel": "Sunderland",
-     "odds": 3.55,
-     "p": 0.3185,
+     "odds": 3.65,
+     "p": 0.3178,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38580,8 +38585,8 @@
      "label": "Victoire Brentford",
      "market": "Résultat du match (t. rég)",
      "sel": "Brentford",
-     "odds": 1.74,
-     "p": 0.4425,
+     "odds": 1.76,
+     "p": 0.4433,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38598,7 +38603,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.75,
+     "odds": 3.83,
      "p": 0.3396,
      "cond": {
       "k": "diff",
@@ -38628,8 +38633,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.58,
-     "p": 0.3496,
+     "odds": 3.5,
+     "p": 0.3504,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38646,8 +38651,8 @@
      "label": "Victoire Hull",
      "market": "Résultat du match (t. rég)",
      "sel": "Hull",
-     "odds": 4.35,
-     "p": 0.3313,
+     "odds": 4.25,
+     "p": 0.3324,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38664,8 +38669,8 @@
      "label": "Victoire Tottenham",
      "market": "Résultat du match (t. rég)",
      "sel": "Tottenham",
-     "odds": 1.7,
-     "p": 0.3191,
+     "odds": 1.73,
+     "p": 0.3173,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45033,8 +45038,8 @@
      "label": "Victoire Bournemouth",
      "market": "Résultat du match (t. rég)",
      "sel": "Bournemouth",
-     "odds": 1.38,
-     "p": 0.5903,
+     "odds": 1.4,
+     "p": 0.5908,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -45117,8 +45122,8 @@
      "label": "Victoire Manchester City",
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester City",
-     "odds": 1.14,
-     "p": 0.4835,
+     "odds": 1.16,
+     "p": 0.4842,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -45150,7 +45155,7 @@
      "label": "Victoire Liverpool",
      "market": "Résultat du match (t. rég)",
      "sel": "Liverpool",
-     "odds": 1.69,
+     "odds": 1.72,
      "p": 0.4492,
      "cond": {
       "k": "diff",
@@ -45168,8 +45173,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.68,
-     "p": 0.3097,
+     "odds": 3.78,
+     "p": 0.3094,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -45198,8 +45203,8 @@
      "label": "Victoire Leeds",
      "market": "Résultat du match (t. rég)",
      "sel": "Leeds",
-     "odds": 1.82,
-     "p": 0.4569,
+     "odds": 1.8,
+     "p": 0.4597,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -45216,8 +45221,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.33,
-     "p": 0.364,
+     "odds": 3.42,
+     "p": 0.3633,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47668,7 +47673,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
      "odds": 1.41,
-     "p": 0.6097,
+     "p": 0.6102,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -48319,7 +48324,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "AS Monaco",
      "odds": 1.02,
-     "p": 0.8927,
+     "p": 0.8909,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -48351,8 +48356,8 @@
      "label": "Victoire Atalanta",
      "market": "Résultat du match (t. rég)",
      "sel": "Atalanta",
-     "odds": 1.18,
-     "p": 0.6384,
+     "odds": 1.16,
+     "p": 0.6451,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -48384,8 +48389,8 @@
      "label": "Victoire Ajax Amsterdam",
      "market": "Résultat du match (t. rég)",
      "sel": "Ajax Amsterdam",
-     "odds": 1.59,
-     "p": 0.6689,
+     "odds": 1.63,
+     "p": 0.6613,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -48711,6 +48716,141 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1299815746007040": {
+   "id": "bc-1299815746007040",
+   "sport": "football",
+   "competition": "Angl. Premier League",
+   "start": "2026-12-21T20:00:00.000Z",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "lg": "eng.1",
+   "why": "Chelsea 7e vs Aston Villa 11e · forme 6/15 vs 7/15 · écart moyen en défaite 1.8 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Chelsea",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Chelsea",
+     "odds": 1.84,
+     "p": 0.4417,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Aston Villa",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Aston Villa",
+     "odds": 3.35,
+     "p": 0.3063,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1305287609815153": {
+   "id": "bc-1305287609815153",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-17T20:00:00.000Z",
+   "home": "Twente",
+   "away": "Kairat Almaty",
+   "lg": "uefa.europa.conf",
+   "why": "Twente 12e vs Kairat Almaty 24e · forme 9/15 vs 5/15 · Kairat Almaty : 1 défaites de suite · écart moyen en défaite 3.5",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Twente",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Twente",
+     "odds": 1.18,
+     "p": 0.7709,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1305288912146432": {
+   "id": "bc-1305288912146432",
+   "sport": "football",
+   "competition": "Ligue Conférence",
+   "start": "2026-12-17T20:00:00.000Z",
+   "home": "Borac Banja Luka",
+   "away": "Riga FC",
+   "lg": "uefa.europa.conf",
+   "why": "Borac Banja Luka 30e vs Riga FC 33e · forme 3/15 vs 3/15 · Riga FC : 2 défaites de suite · écart moyen en défaite 3.5",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Borac Banja Luka",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Borac Banja Luka",
+     "odds": 1.92,
+     "p": 0.389,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Riga FC",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Riga FC",
+     "odds": 3.35,
+     "p": 0.3511,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
