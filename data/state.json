@@ -20834,7 +20834,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 60'"
+     "live": "0-1 · 67'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -22004,7 +22004,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 60'"
+     "live": "0-1 · 67'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -23428,7 +23428,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 60'"
+     "live": "0-1 · 67'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -24914,7 +24914,7 @@
     {
      "event_id": "bc-1294258440015872",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J15",
      "start": "2026-12-13T11:30:00.000Z",
      "home": "Lazio",
      "away": "Roma",
@@ -25141,7 +25141,7 @@
     {
      "event_id": "bc-1294235179442176",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Inter Milan",
      "away": "Torino",
@@ -26066,7 +26066,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:52:40.573869+00:00"
+   "created": "2026-12-12T11:56:24.712655+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -26180,7 +26180,7 @@
     {
      "event_id": "bc-1294235179442176",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Inter Milan",
      "away": "Torino",
@@ -26244,7 +26244,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:52:40.573869+00:00",
+   "created": "2026-12-12T11:56:24.712655+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26687,7 +26687,7 @@
     {
      "event_id": "bc-1294235179442176",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Inter Milan",
      "away": "Torino",
@@ -27509,7 +27509,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:52:40.573869+00:00"
+   "created": "2026-12-12T11:56:24.712655+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -27803,7 +27803,7 @@
     {
      "event_id": "bc-1294258440015872",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J15",
      "start": "2026-12-13T11:30:00.000Z",
      "home": "Lazio",
      "away": "Roma",
@@ -28026,7 +28026,7 @@
     {
      "event_id": "bc-1294235179442176",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Inter Milan",
      "away": "Torino",
@@ -28911,7 +28911,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:52:40.573869+00:00"
+   "created": "2026-12-12T11:56:24.712655+00:00"
   }
  },
  "log": [
@@ -28976,7 +28976,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T11:52:40.573869+00:00",
+ "last_run": "2026-12-12T11:56:24.712655+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -35706,7 +35706,7 @@
   "bc-1294235179442176": {
    "id": "bc-1294235179442176",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J15",
    "start": "2026-12-13T14:00:00.000Z",
    "home": "Inter Milan",
    "away": "Torino",
@@ -36073,7 +36073,7 @@
   "bc-1294237224161284": {
    "id": "bc-1294237224161284",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J15",
    "start": "2026-12-13T17:00:00.000Z",
    "home": "Parme",
    "away": "Fiorentina",
@@ -36137,8 +36137,8 @@
      "label": "M. Pellegrino ou P. Goncalves buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Pellegrino / P. Goncalves",
-     "odds": 1.27,
-     "p": 0.7291,
+     "odds": 1.26,
+     "p": 0.7349,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -36157,8 +36157,8 @@
      "label": "F. Mastantuono ou M. Pellegrino buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "F. Mastantuono / M. Pellegrino",
-     "odds": 1.29,
-     "p": 0.7178,
+     "odds": 1.28,
+     "p": 0.7234,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -36236,13 +36236,13 @@
   "bc-1294258440015872": {
    "id": "bc-1294258440015872",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J15",
    "start": "2026-12-13T11:30:00.000Z",
    "home": "Lazio",
    "away": "Roma",
    "lg": "ita.1",
    "why": "Roma 2e vs Lazio 1e · forme 12/15 vs 11/15 · écart moyen en défaite 1.0 · 2 confrontations",
-   "n_markets": 106,
+   "n_markets": 107,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
