@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:17:30.894998+00:00",
+ "generated": "2026-12-12T10:20:32.555063+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T10:17:30.894998+00:00",
+   "created": "2026-12-12T10:20:32.555063+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1493,7 +1493,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:17:30.894998+00:00",
+   "created": "2026-12-12T10:20:32.555063+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2671,7 +2671,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:17:30.894998+00:00",
+   "created": "2026-12-12T10:20:32.555063+00:00",
    "name": "Safe"
   },
   {
@@ -4024,7 +4024,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:17:30.894998+00:00",
+   "created": "2026-12-12T10:20:32.555063+00:00",
    "name": "Hard"
   },
   {
@@ -39765,7 +39765,7 @@
   {
    "id": "bc-1294286907797504",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "OGC Nice",
    "away": "RC Lens",
@@ -39811,25 +39811,6 @@
      ]
     },
     {
-     "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "OGC Nice ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.8948,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "RC Lens ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "RC Lens ne perd pas ou perd de 2 buts ou -",
@@ -39852,7 +39833,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.16,
+     "odds": 1.17,
      "p": 0.8421,
      "cond": {
       "k": "total",
@@ -39879,24 +39860,6 @@
      "kind": "small_cap",
      "cats": [
       "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "OGC Nice ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "OGC Nice ne perd pas ou perd de 1 but exactement",
-     "odds": 1.12,
-     "p": 0.8218,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
       "semi",
       "hard"
      ]
@@ -39940,6 +39903,48 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "E. Wahi ou M. Amoura ou A. Sima marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "E. Wahi / M. Amoura / A. Sima",
+     "odds": 1.32,
+     "p": 0.7602,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "E. Wahi",
+       "M. Amoura",
+       "A. Sima"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Thauvin ou E. Wahi ou A. Sima marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "F. Thauvin / E. Wahi / A. Sima",
+     "odds": 1.31,
+     "p": 0.7582,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "F. Thauvin",
+       "E. Wahi",
+       "A. Sima"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
    "in": [
@@ -39963,13 +39968,13 @@
   {
    "id": "bc-1294286969659392",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Angers SCO",
    "away": "Strasbourg",
    "lg": "fra.1",
    "why": "Strasbourg 14e vs Angers SCO 17e · forme 6/15 vs 0/15 · Angers SCO : 5 défaites de suite · écart moyen en défaite 2.15 · 2 confrontations",
-   "n_markets": 118,
+   "n_markets": 119,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -39993,7 +39998,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.19,
+     "odds": 1.2,
      "p": 0.8522,
      "cond": {
       "k": "total",
@@ -40047,8 +40052,8 @@
      "label": "C. Harder ou O. Kellyman buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "C. Harder / O. Kellyman",
-     "odds": 1.34,
-     "p": 0.691,
+     "odds": 1.35,
+     "p": 0.6859,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -40067,8 +40072,8 @@
      "label": "J. Ortega ou C. Harder buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Ortega / C. Harder",
-     "odds": 1.34,
-     "p": 0.691,
+     "odds": 1.35,
+     "p": 0.6859,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -40087,8 +40092,8 @@
      "label": "S. Nanasi ou C. Harder buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Nanasi / C. Harder",
-     "odds": 1.39,
-     "p": 0.6731,
+     "odds": 1.38,
+     "p": 0.676,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -54162,10 +54167,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 81,
+  "stats_calls": 69,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T10:17:08.144Z",
+  "last_odds": "2026-12-12T10:20:16.599Z",
   "skipped": [
    [
     "Matchs Amicaux",
