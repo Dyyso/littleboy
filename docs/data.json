@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:21:20.909678+00:00",
+ "generated": "2026-12-12T09:24:59.296513+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -170,7 +170,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:21:20.909678+00:00",
+   "created": "2026-12-12T09:24:59.296513+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -529,6 +529,68 @@
      }
     },
     {
+     "event_id": "bc-1294133318668288",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T13:30:00.000Z",
+     "home": "Groningen",
+     "away": "Feyenoord",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.39,
+     "p": 0.7856,
+     "p_market": 0.6603,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Feyenoord 6e vs Groningen 11e · forme 2/15 vs 2/15 · écart moyen en défaite 2.12 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 66 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Feyenoord ne perd pas ou perd de 1 but ou moins",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875518",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294133623812096",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T13:30:00.000Z",
+     "home": "Willem II",
+     "away": "ADO La Haye",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.17,
+     "p": 0.8701,
+     "p_market": 0.8156,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "ADO La Haye 17e vs Willem II 18e · forme 3/15 vs 5/15 · écart moyen en défaite 2.54 · proba 87 % · cote sous-estimée (Betclic 82 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "ADO La Haye ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875512",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294235179442176",
      "sport": "football",
      "competition": "Italie Serie A • J15",
@@ -652,6 +714,39 @@
      "espn": {
       "lg": "por.1",
       "id": "401885374",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294133250510848",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T15:45:00.000Z",
+     "home": "AZ",
+     "away": "NEC Nimègue",
+     "label": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "NEC Nimègue ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.16,
+     "p": 0.8104,
+     "p_market": 0.813,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "AZ 5e vs NEC Nimègue 12e · forme 7/15 vs 6/15 · écart moyen en défaite 1.71 · 2 confrontations · proba 81 % · historique compatible : NEC Nijmegen 13/15, AZ Alkmaar 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "NEC Nimègue ne perd pas ou perd de 3 buts ou moins",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875519",
       "swap": false,
       "day": "20261213"
      }
@@ -904,13 +999,13 @@
      }
     }
    ],
-   "odds": 52.18,
-   "p": 0.0194,
+   "odds": 98.44,
+   "p": 0.0108,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:21:20.909678+00:00",
+   "created": "2026-12-12T09:24:59.296513+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1196,6 +1291,68 @@
      }
     },
     {
+     "event_id": "bc-1294133318668288",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T13:30:00.000Z",
+     "home": "Groningen",
+     "away": "Feyenoord",
+     "label": "Feyenoord ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Feyenoord ne perd pas ou perd de 1 but exactement",
+     "odds": 1.09,
+     "p": 0.865,
+     "p_market": 0.8633,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Feyenoord 6e vs Groningen 11e · forme 2/15 vs 2/15 · écart moyen en défaite 2.12 · 2 confrontations · proba 86 % · historique compatible : Feyenoord Rotterdam 14/15, FC Groningen 12/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875518",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294133623812096",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T13:30:00.000Z",
+     "home": "Willem II",
+     "away": "ADO La Haye",
+     "label": "ADO La Haye ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "ADO La Haye ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9328,
+     "p_market": 0.9351,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "ADO La Haye 17e vs Willem II 18e · forme 3/15 vs 5/15 · écart moyen en défaite 2.54 · proba 93 % · historique compatible : ADO Den Haag 12/14, Willem II 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875512",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294235179442176",
      "sport": "football",
      "competition": "Italie Serie A • J15",
@@ -1315,6 +1472,37 @@
      "espn": {
       "lg": "por.1",
       "id": "401885374",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294133250510848",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T15:45:00.000Z",
+     "home": "AZ",
+     "away": "NEC Nimègue",
+     "label": "NEC Nimègue ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "NEC Nimègue ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.9393,
+     "p_market": 0.9186,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "AZ 5e vs NEC Nimègue 12e · forme 7/15 vs 6/15 · écart moyen en défaite 1.71 · 2 confrontations · proba 94 % · historique compatible : NEC Nijmegen 15/15, AZ Alkmaar 14/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875519",
       "swap": false,
       "day": "20261213"
      }
@@ -1556,12 +1744,12 @@
      }
     }
    ],
-   "odds": 4.29,
-   "p": 0.167,
+   "odds": 5.01,
+   "p": 0.1265,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:21:20.909678+00:00",
+   "created": "2026-12-12T09:24:59.296513+00:00",
    "name": "Safe"
   },
   {
@@ -1923,6 +2111,67 @@
      }
     },
     {
+     "event_id": "bc-1294133318668288",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T13:30:00.000Z",
+     "home": "Groningen",
+     "away": "Feyenoord",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.39,
+     "p": 0.7856,
+     "p_market": 0.6603,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Feyenoord 6e vs Groningen 11e · forme 2/15 vs 2/15 · écart moyen en défaite 2.12 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 66 %)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875518",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294133623812096",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T13:30:00.000Z",
+     "home": "Willem II",
+     "away": "ADO La Haye",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.58,
+     "p": 0.6871,
+     "p_market": 0.5857,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "ADO La Haye 17e vs Willem II 18e · forme 3/15 vs 5/15 · écart moyen en défaite 2.54 · proba 69 % · cote sous-estimée (Betclic 59 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875512",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294235179442176",
      "sport": "football",
      "competition": "Italie Serie A • J15",
@@ -2075,6 +2324,37 @@
      "espn": {
       "lg": "por.1",
       "id": "401885370",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294133250510848",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T15:45:00.000Z",
+     "home": "AZ",
+     "away": "NEC Nimègue",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.39,
+     "p": 0.7288,
+     "p_market": 0.6679,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "AZ 5e vs NEC Nimègue 12e · forme 7/15 vs 6/15 · écart moyen en défaite 1.71 · 2 confrontations · proba 73 % · cote sous-estimée (Betclic 67 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875519",
       "swap": false,
       "day": "20261213"
      }
@@ -2325,13 +2605,13 @@
      }
     }
    ],
-   "odds": 4806.03,
-   "p": 0.0005,
+   "odds": 14671.46,
+   "p": 0.0002,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:21:20.909678+00:00",
+   "created": "2026-12-12T09:24:59.296513+00:00",
    "name": "Hard"
   },
   {
@@ -42215,88 +42495,389 @@
   {
    "id": "bc-1294133318668288",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-13T13:30:00.000Z",
    "home": "Groningen",
    "away": "Feyenoord",
    "lg": "ned.1",
    "why": "Feyenoord 6e vs Groningen 11e · forme 2/15 vs 2/15 · écart moyen en défaite 2.12 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 86,
+   "safe": {
+    "label": "Feyenoord ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Feyenoord ne perd pas ou perd de 1 but exactement",
+    "odds": 1.09,
+    "p": 0.865,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Feyenoord",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Feyenoord",
-     "odds": 1.96,
-     "p": 0.4639,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.1,
+     "p": 0.9165,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1294133623812096",
-   "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
-   "start": "2026-12-13T13:30:00.000Z",
-   "home": "Willem II",
-   "away": "ADO La Haye",
-   "lg": "ned.1",
-   "why": "ADO La Haye 17e vs Willem II 18e · forme 3/15 vs 5/15 · écart moyen en défaite 2.54",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire ADO La Haye",
-     "market": "Résultat du match (t. rég)",
-     "sel": "ADO La Haye",
-     "odds": 2.4,
-     "p": 0.4241,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Willem II",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Willem II",
-     "odds": 2.65,
-     "p": 0.3366,
+     "label": "Feyenoord ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Feyenoord ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.914,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Feyenoord ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Feyenoord ne perd pas ou perd de 1 but exactement",
+     "odds": 1.09,
+     "p": 0.865,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.39,
+     "p": 0.7856,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.4,
+     "p": 0.7674,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. H. Moussa ou N. Ferri buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. H. Moussa / N. Ferri",
+     "odds": 1.33,
+     "p": 0.7545,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. H. Moussa",
+       "N. Ferri"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Feyenoord ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Feyenoord",
+     "odds": 1.3,
+     "p": 0.753,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Steijn ou N. Ferri buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Steijn / N. Ferri",
+     "odds": 1.38,
+     "p": 0.729,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Steijn",
+       "N. Ferri"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "Feyenoord ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "Plus de 2.5 buts"
+    }
+   ]
+  },
+  {
+   "id": "bc-1294133623812096",
+   "sport": "football",
+   "competition": "Pays-Bas Eredivisie • J16",
+   "start": "2026-12-13T13:30:00.000Z",
+   "home": "Willem II",
+   "away": "ADO La Haye",
+   "lg": "ned.1",
+   "why": "ADO La Haye 17e vs Willem II 18e · forme 3/15 vs 5/15 · écart moyen en défaite 2.54",
+   "n_markets": 85,
+   "safe": {
+    "label": "ADO La Haye ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "ADO La Haye ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.9328,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.961,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "ADO La Haye ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "ADO La Haye ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9328,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.17,
+     "p": 0.8701,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "ADO La Haye ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "ADO La Haye ne perd pas ou perd de 1 but exactement",
+     "odds": 1.13,
+     "p": 0.8318,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Eduardo ou D. Haen buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Eduardo / D. Haen",
+     "odds": 1.42,
+     "p": 0.7087,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Eduardo",
+       "D. Haen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.52,
+     "p": 0.6918,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.58,
+     "p": 0.6871,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Haen ou N. Thomas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Haen / N. Thomas",
+     "odds": 1.47,
+     "p": 0.6818,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Haen",
+       "N. Thomas"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    }
+   ],
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "ADO La Haye ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1294235179442176",
@@ -43520,36 +44101,200 @@
   {
    "id": "bc-1294133250510848",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-13T15:45:00.000Z",
    "home": "AZ",
    "away": "NEC Nimègue",
    "lg": "ned.1",
    "why": "AZ 5e vs NEC Nimègue 12e · forme 7/15 vs 6/15 · écart moyen en défaite 1.71 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "NEC Nimègue ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "NEC Nimègue ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.04,
+    "p": 0.9393,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire AZ",
-     "market": "Résultat du match (t. rég)",
-     "sel": "AZ",
-     "odds": 1.61,
-     "p": 0.5174,
+     "label": "NEC Nimègue ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "NEC Nimègue ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.9393,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.1,
+     "p": 0.8953,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "NEC Nimègue ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.16,
+     "p": 0.8104,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Meerdink ou Ro-Zangelo Daal buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Meerdink / Ro-Zangelo Daal",
+     "odds": 1.24,
+     "p": 0.7816,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Meerdink",
+       "Ro-Zangelo Daal"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "AZ ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "AZ ou Nul",
+     "odds": 1.18,
+     "p": 0.7602,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Meerdink ou J. Bergraaf buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Meerdink / J. Bergraaf",
+     "odds": 1.23,
+     "p": 0.7528,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Meerdink",
+       "J. Bergraaf"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.39,
+     "p": 0.7288,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Meerdink ou A. Oufkir buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Meerdink / A. Oufkir",
+     "odds": 1.26,
+     "p": 0.7046,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Meerdink",
+       "A. Oufkir"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "NEC Nimègue ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1299858409418756",
@@ -49295,10 +50040,10 @@
   "events_upcoming": 174,
   "analysed": 174,
   "with_stats": 159,
-  "stats_calls": 74,
+  "stats_calls": 82,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T09:21:07.359Z",
+  "last_odds": "2026-12-12T09:24:47.093Z",
   "skipped": [
    [
     "Matchs Amicaux",
