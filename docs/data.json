@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:59:27.686271+00:00",
+ "generated": "2026-12-12T20:03:01.398965+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T19:59:27.686271+00:00",
+   "created": "2026-12-12T20:03:01.398965+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1389,7 +1389,7 @@
     {
      "event_id": "bc-1294286842785793",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T19:45:00.000Z",
      "home": "Lyon",
      "away": "Marseille",
@@ -1549,7 +1549,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T19:59:27.686271+00:00",
+   "created": "2026-12-12T20:03:01.398965+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2631,7 +2631,7 @@
     {
      "event_id": "bc-1294286842785793",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T19:45:00.000Z",
      "home": "Lyon",
      "away": "Marseille",
@@ -2783,7 +2783,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T19:59:27.686271+00:00",
+   "created": "2026-12-12T20:03:01.398965+00:00",
    "name": "Safe"
   },
   {
@@ -4022,16 +4022,16 @@
     {
      "event_id": "bc-1294286842785793",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T19:45:00.000Z",
      "home": "Lyon",
      "away": "Marseille",
      "label": "C. Tolisso ou A. Gouiri buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "C. Tolisso / A. Gouiri",
-     "odds": 1.45,
-     "p": 0.6793,
-     "p_market": 0.6386,
+     "odds": 1.46,
+     "p": 0.6766,
+     "p_market": 0.6342,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -4042,7 +4042,7 @@
       "min": 1
      },
      "kind": "player",
-     "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 68 % · cote sous-estimée (Betclic 64 %) · Corentin Tolisso : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3) · contre cet adversaire : 1 en 2 · Amine Gouiri : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6)",
+     "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 68 % · cote sous-estimée (Betclic 63 %) · Corentin Tolisso : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3) · contre cet adversaire : 1 en 2 · Amine Gouiri : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -4178,13 +4178,13 @@
      }
     }
    ],
-   "odds": 2562791.38,
+   "odds": 2580465.81,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T19:59:27.686271+00:00",
+   "created": "2026-12-12T20:03:01.398965+00:00",
    "name": "Hard"
   },
   {
@@ -5517,7 +5517,8 @@
       "id": "401875515",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1299925491019776",
@@ -5549,7 +5550,8 @@
       "id": "401883301",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1303890038378496",
@@ -6695,7 +6697,8 @@
       "id": "401875515",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1299925491019776",
@@ -6726,7 +6729,8 @@
       "id": "401883301",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1303890038378496",
@@ -7988,7 +7992,8 @@
       "id": "401875515",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1299925491019776",
@@ -8021,7 +8026,8 @@
       "id": "401883301",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1303890038378496",
@@ -49868,13 +49874,13 @@
   {
    "id": "bc-1294286842785793",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-13T19:45:00.000Z",
    "home": "Lyon",
    "away": "Marseille",
    "lg": "fra.1",
    "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 106,
+   "n_markets": 119,
    "safe": {
     "label": "Marseille ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -49970,14 +49976,34 @@
      "label": "C. Tolisso ou A. Gouiri buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "C. Tolisso / A. Gouiri",
-     "odds": 1.45,
-     "p": 0.6793,
+     "odds": 1.46,
+     "p": 0.6766,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "C. Tolisso",
        "A. Gouiri"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.38,
+     "p": 0.671,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
       ],
       "min": 1
      },
@@ -50018,26 +50044,6 @@
       "players": [
        "A. Gouiri",
        "Remi Himbert"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.42,
-     "p": 0.6521,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Tête",
-       "Pénalty"
       ],
       "min": 1
      },
@@ -54889,13 +54895,13 @@
  },
  "diag": {
   "events_received": 533,
-  "events_upcoming": 148,
-  "analysed": 148,
-  "with_stats": 137,
-  "stats_calls": 96,
-  "stats_errors": 82,
+  "events_upcoming": 144,
+  "analysed": 144,
+  "with_stats": 134,
+  "stats_calls": 93,
+  "stats_errors": 90,
   "settled": 0,
-  "last_odds": "2026-12-12T19:59:11.869Z",
+  "last_odds": "2026-12-12T20:02:46.190Z",
   "skipped": [
    [
     "Matchs Amicaux",
@@ -54904,7 +54910,6 @@
   ]
  },
  "log": [
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
@@ -54918,6 +54923,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
  ]
 }
