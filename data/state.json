@@ -20897,7 +20897,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "2-0 · 30'"
+     "live": "2-0 · 36'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -20929,7 +20929,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 31'"
+     "live": "0-0 · 38'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -20961,7 +20961,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 31'"
+     "live": "0-1 · 38'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -20993,7 +20993,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 29'"
+     "live": "0-1 · 36'"
     },
     {
      "event_id": "bc-1294233875025920",
@@ -22073,7 +22073,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "2-0 · 30'"
+     "live": "2-0 · 36'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -22106,7 +22106,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 31'"
+     "live": "0-0 · 38'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -22138,7 +22138,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 31'"
+     "live": "0-1 · 38'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -22170,7 +22170,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 29'"
+     "live": "0-1 · 36'"
     },
     {
      "event_id": "bc-1294233875025920",
@@ -23502,7 +23502,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "2-0 · 30'"
+     "live": "2-0 · 36'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -23536,7 +23536,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 31'"
+     "live": "0-0 · 38'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -23567,7 +23567,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 31'"
+     "live": "0-1 · 38'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -25243,14 +25243,14 @@
     {
      "event_id": "bc-1294256198148097",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Arsenal",
      "away": "Bournemouth",
      "label": "Bournemouth ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Bournemouth ne perd pas ou perd de 1 but exactement",
-     "odds": 1.44,
+     "odds": 1.43,
      "p": 0.7951,
      "p_market": 0.6446,
      "cond": {
@@ -25279,22 +25279,21 @@
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Sunderland",
      "away": "Nottingham Forest",
-     "label": "Moins de 2.5 buts",
+     "label": "Moins de 3.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.56,
-     "p": 0.6605,
-     "p_market": 0.596,
+     "sel": "- de 3,5",
+     "odds": 1.2,
+     "p": 0.8431,
+     "p_market": 0.7993,
      "cond": {
       "k": "total",
-      "under": 2.5
+      "under": 3.5
      },
      "kind": "other",
-     "why": "Nottingham Forest 15e vs Sunderland 18e · forme 8/15 vs 7/15 · écart moyen en défaite 1.75 · proba 66 % · cote sous-estimée (Betclic 60 %)",
+     "why": "Nottingham Forest 15e vs Sunderland 18e · forme 8/15 vs 7/15 · écart moyen en défaite 1.75 · proba 84 % · cote sous-estimée (Betclic 80 %)",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Nottingham Forest ne perd pas ou perd de 1 but ou moins",
+     "evo": "repris",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
@@ -26061,13 +26060,13 @@
      }
     }
    ],
-   "odds": 2975302.28,
+   "odds": 2272800.35,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:34:04.566892+00:00"
+   "created": "2026-12-12T13:37:03.619242+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -26246,7 +26245,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T13:34:04.566892+00:00",
+   "created": "2026-12-12T13:37:03.619242+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26782,7 +26781,7 @@
     {
      "event_id": "bc-1294256198148097",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Arsenal",
      "away": "Bournemouth",
@@ -27511,7 +27510,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:34:04.566892+00:00"
+   "created": "2026-12-12T13:37:03.619242+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -28123,14 +28122,14 @@
     {
      "event_id": "bc-1294256198148097",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Arsenal",
      "away": "Bournemouth",
      "label": "Bournemouth ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Bournemouth ne perd pas ou perd de 1 but exactement",
-     "odds": 1.44,
+     "odds": 1.43,
      "p": 0.7951,
      "p_market": 0.6446,
      "cond": {
@@ -28160,23 +28159,22 @@
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Sunderland",
      "away": "Nottingham Forest",
-     "label": "Nottingham Forest ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Nottingham Forest ne perd pas ou perd de 1 but exactement",
-     "odds": 1.05,
-     "p": 0.8999,
-     "p_market": 0.9048,
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.2,
+     "p": 0.8431,
+     "p_market": 0.7993,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
+      "k": "total",
+      "under": 3.5
      },
-     "kind": "big_not_lose_by",
-     "why": "Nottingham Forest 15e vs Sunderland 18e · forme 8/15 vs 7/15 · écart moyen en défaite 1.75 · proba 90 % · historique compatible : Nottingham Forest 12/15, Sunderland 14/14",
+     "kind": "other",
+     "why": "Nottingham Forest 15e vs Sunderland 18e · forme 8/15 vs 7/15 · écart moyen en défaite 1.75 · proba 84 % · cote sous-estimée (Betclic 80 %)",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "Nottingham Forest ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
@@ -28907,13 +28905,13 @@
      }
     }
    ],
-   "odds": 1666.81,
+   "odds": 1891.69,
    "p": 0.0004,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:34:04.566892+00:00"
+   "created": "2026-12-12T13:37:03.619242+00:00"
   }
  },
  "log": [
@@ -28978,7 +28976,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T13:34:04.566892+00:00",
+ "last_run": "2026-12-12T13:37:03.619242+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -38733,7 +38731,7 @@
   "bc-1294256198148097": {
    "id": "bc-1294256198148097",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-13T14:00:00.000Z",
    "home": "Arsenal",
    "away": "Bournemouth",
@@ -38820,7 +38818,7 @@
      "label": "Bournemouth ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Bournemouth ne perd pas ou perd de 1 but exactement",
-     "odds": 1.44,
+     "odds": 1.43,
      "p": 0.7951,
      "cond": {
       "k": "diff",
@@ -38944,6 +38942,41 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Sunderland ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sunderland ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9792,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.06,
+     "p": 0.9386,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Nottingham Forest ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Nottingham Forest ne perd pas ou perd de 1 but exactement",
@@ -38973,6 +39006,40 @@
       "over": 0.5
      },
      "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.2,
+     "p": 0.8431,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sunderland ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sunderland ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.779,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
@@ -39009,83 +39076,6 @@
      "kind": "other",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Gibbs-White ou B. Brobbey buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Gibbs-White / B. Brobbey",
-     "odds": 1.62,
-     "p": 0.6244,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Gibbs-White",
-       "B. Brobbey"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.41,
-     "p": 0.6158,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Gibbs-White ou Igor Jesus d.C. ou L. Delap marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "M. Gibbs-White / Igor Jesus d.C. / L. Delap",
-     "odds": 1.47,
-     "p": 0.6124,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "M. Gibbs-White",
-       "Igor Jesus d.C.",
-       "L. Delap"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Delap ou M. Gibbs-White buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Delap / M. Gibbs-White",
-     "odds": 1.57,
-     "p": 0.6112,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "L. Delap",
-       "M. Gibbs-White"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
