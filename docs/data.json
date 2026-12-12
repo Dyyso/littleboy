@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:06:43.141388+00:00",
+ "generated": "2026-12-12T13:10:05.451111+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T13:06:43.141388+00:00",
+   "created": "2026-12-12T13:10:05.451111+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1582,7 +1582,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:06:43.141388+00:00",
+   "created": "2026-12-12T13:10:05.451111+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2847,7 +2847,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:06:43.141388+00:00",
+   "created": "2026-12-12T13:10:05.451111+00:00",
    "name": "Safe"
   },
   {
@@ -4290,7 +4290,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:06:43.141388+00:00",
+   "created": "2026-12-12T13:10:05.451111+00:00",
    "name": "Hard"
   },
   {
@@ -4600,7 +4600,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 24'"
+     "live": "0-0 · 31'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -5843,7 +5843,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 24'"
+     "live": "0-0 · 31'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -7020,7 +7020,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 24'"
+     "live": "0-0 · 31'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -39105,7 +39105,7 @@
   {
    "id": "bc-1294133699309568",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-12T17:45:00.000Z",
    "home": "Heerenveen",
    "away": "Go Ahead Eagles",
@@ -39173,8 +39173,8 @@
      "label": "J. Trenskow ou D. Vente buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Trenskow / D. Vente",
-     "odds": 1.21,
-     "p": 0.811,
+     "odds": 1.22,
+     "p": 0.8073,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -39225,31 +39225,11 @@
      ]
     },
     {
-     "label": "L. Oyen ou J. Trenskow buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Oyen / J. Trenskow",
-     "odds": 1.24,
-     "p": 0.7728,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "L. Oyen",
-       "J. Trenskow"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "J. Trenskow ou M. Rivera buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Trenskow / M. Rivera",
-     "odds": 1.23,
-     "p": 0.7661,
+     "odds": 1.24,
+     "p": 0.7625,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -39268,8 +39248,8 @@
      "label": "J. Trenskow ou L. Machine buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Trenskow / L. Machine",
-     "odds": 1.21,
-     "p": 0.7652,
+     "odds": 1.22,
+     "p": 0.759,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -39281,6 +39261,24 @@
      },
      "kind": "player",
      "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Go Ahead Eagles ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Go Ahead Eagles ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.17,
+     "p": 0.7493,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
       "hard"
      ]
     }
@@ -54882,10 +54880,10 @@
   "events_upcoming": 176,
   "analysed": 176,
   "with_stats": 161,
-  "stats_calls": 75,
+  "stats_calls": 85,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-12T13:06:25.045Z",
+  "last_odds": "2026-12-12T13:09:50.060Z",
   "skipped": [
    [
     "Matchs Amicaux",
