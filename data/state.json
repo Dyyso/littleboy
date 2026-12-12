@@ -24719,6 +24719,38 @@
      }
     },
     {
+     "event_id": "bc-1300321543409779",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T06:00:00.000Z",
+     "home": "Nagoya Grampus",
+     "away": "Mito Hollyhock",
+     "label": "Mito Hollyhock ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mito Hollyhock ne perd pas ou perd de 1 but exactement",
+     "odds": 1.33,
+     "p": 0.7975,
+     "p_market": 0.6704,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Nagoya Grampus 12e vs Mito Hollyhock 14e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 80 % · cote sous-estimée (Betclic 67 %) · historique compatible : Mito Hollyhock 11/15, Nagoya Grampus 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877518",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1300340689358848",
      "sport": "football",
      "competition": "Japon J-League",
@@ -24812,13 +24844,13 @@
      }
     }
    ],
-   "odds": 5.78,
-   "p": 0.2078,
+   "odds": 7.69,
+   "p": 0.1657,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:00:00.123831+00:00"
+   "created": "2026-12-12T08:03:21.974693+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -24890,6 +24922,36 @@
      }
     },
     {
+     "event_id": "bc-1300321543409779",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T06:00:00.000Z",
+     "home": "Nagoya Grampus",
+     "away": "Mito Hollyhock",
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.84,
+     "p": 0.5485,
+     "p_market": 0.4839,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "why": "Nagoya Grampus 12e vs Mito Hollyhock 14e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 55 % · cote sous-estimée (Betclic 48 %)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877518",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1300729505513472",
      "sport": "football",
      "competition": "Espagne LaLiga 2",
@@ -24923,7 +24985,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T08:00:00.123831+00:00",
+   "created": "2026-12-12T08:03:21.974693+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -24992,6 +25054,37 @@
      }
     },
     {
+     "event_id": "bc-1300321543409779",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T06:00:00.000Z",
+     "home": "Nagoya Grampus",
+     "away": "Mito Hollyhock",
+     "label": "Mito Hollyhock ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mito Hollyhock ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.9167,
+     "p_market": 0.848,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Nagoya Grampus 12e vs Mito Hollyhock 14e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 92 % · cote sous-estimée (Betclic 85 %) · historique compatible : Mito Hollyhock 13/15, Nagoya Grampus 15/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877518",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294286707519488",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -25054,12 +25147,12 @@
      }
     }
    ],
-   "odds": 1.25,
-   "p": 0.6981,
+   "odds": 1.36,
+   "p": 0.6399,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:00:00.123831+00:00"
+   "created": "2026-12-12T08:03:21.974693+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -25159,6 +25252,39 @@
      }
     },
     {
+     "event_id": "bc-1300321543409779",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T06:00:00.000Z",
+     "home": "Nagoya Grampus",
+     "away": "Mito Hollyhock",
+     "label": "Mito Hollyhock ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mito Hollyhock ne perd pas ou perd de 1 but exactement",
+     "odds": 1.33,
+     "p": 0.7975,
+     "p_market": 0.6704,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Nagoya Grampus 12e vs Mito Hollyhock 14e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 80 % · cote sous-estimée (Betclic 67 %) · historique compatible : Mito Hollyhock 11/15, Nagoya Grampus 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Mito Hollyhock ne perd pas ou perd de 2 buts ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877518",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294286707519488",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -25222,13 +25348,13 @@
      }
     }
    ],
-   "odds": 2.11,
-   "p": 0.4616,
+   "odds": 2.81,
+   "p": 0.3681,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:00:00.123831+00:00"
+   "created": "2026-12-12T08:03:21.974693+00:00"
   }
  },
  "log": [
@@ -25269,17 +25395,11 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "Résultat introuvable chez ESPN : Gwangju FC – Seoul E-Land FC (Corée du Sud K-League) · aucun match ESPN ce jour",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "Résultat introuvable chez ESPN : Gwangju FC – Seoul E-Land FC (Corée du Sud K-League) · aucun match ESPN ce jour",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "Résultat introuvable chez ESPN : Gwangju FC – Seoul E-Land FC (Corée du Sud K-League) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
@@ -25291,9 +25411,15 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T08:00:00.123831+00:00",
+ "last_run": "2026-12-12T08:03:21.974693+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -37495,29 +37621,178 @@
   "bc-1300321543409779": {
    "id": "bc-1300321543409779",
    "sport": "football",
-   "competition": "Japon J-League",
+   "competition": "Japon J-League • J19",
    "start": "2026-12-13T06:00:00.000Z",
    "home": "Nagoya Grampus",
    "away": "Mito Hollyhock",
    "lg": "jpn.1",
    "why": "Nagoya Grampus 12e vs Mito Hollyhock 14e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 99,
+   "safe": {
+    "label": "Mito Hollyhock ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Mito Hollyhock ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.09,
+    "p": 0.9167,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Nagoya Grampus",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nagoya Grampus",
-     "odds": 1.61,
-     "p": 0.459,
+     "label": "Mito Hollyhock ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mito Hollyhock ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9641,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Mito Hollyhock ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mito Hollyhock ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.9167,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9042,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Mito Hollyhock ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mito Hollyhock ne perd pas ou perd de 1 but exactement",
+     "odds": 1.33,
+     "p": 0.7975,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Nagai ou M. Vinicius buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Nagai / M. Vinicius",
+     "odds": 1.27,
+     "p": 0.7291,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Nagai",
+       "M. Vinicius"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Vinicius ou Y. Yamagishi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Vinicius / Y. Yamagishi",
+     "odds": 1.28,
+     "p": 0.7234,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Vinicius",
+       "Y. Yamagishi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Sugiura ou M. Vinicius buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Sugiura / M. Vinicius",
+     "odds": 1.28,
+     "p": 0.7234,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Sugiura",
+       "M. Vinicius"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7151,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
