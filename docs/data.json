@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:20:32.555063+00:00",
+ "generated": "2026-12-12T10:24:03.892567+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T10:20:32.555063+00:00",
+   "created": "2026-12-12T10:24:03.892567+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -698,7 +698,7 @@
     {
      "event_id": "bc-1294286707519488",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "FC Lorient",
      "away": "Lille",
@@ -1493,7 +1493,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:20:32.555063+00:00",
+   "created": "2026-12-12T10:24:03.892567+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1936,7 +1936,7 @@
     {
      "event_id": "bc-1294286707519488",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "FC Lorient",
      "away": "Lille",
@@ -2671,7 +2671,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:20:32.555063+00:00",
+   "created": "2026-12-12T10:24:03.892567+00:00",
    "name": "Safe"
   },
   {
@@ -3193,7 +3193,7 @@
     {
      "event_id": "bc-1294286707519488",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "FC Lorient",
      "away": "Lille",
@@ -4024,7 +4024,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:20:32.555063+00:00",
+   "created": "2026-12-12T10:24:03.892567+00:00",
    "name": "Hard"
   },
   {
@@ -40145,7 +40145,7 @@
   {
    "id": "bc-1294287414251520",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Brest",
    "away": "Troyes",
@@ -40157,7 +40157,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
     "odds": 1.02,
-    "p": 0.9108,
+    "p": 0.9106,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -40178,8 +40178,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9495,
+     "odds": 1.03,
+     "p": 0.9508,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -40195,7 +40195,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9108,
+     "p": 0.9106,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40213,8 +40213,8 @@
      "label": "Troyes ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Troyes ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.1,
-     "p": 0.8434,
+     "odds": 1.11,
+     "p": 0.8431,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40232,8 +40232,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.8294,
+     "odds": 1.21,
+     "p": 0.8328,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40249,7 +40249,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Brest ou Nul",
      "odds": 1.19,
-     "p": 0.7623,
+     "p": 0.7619,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40344,7 +40344,7 @@
   {
    "id": "bc-1294287487655936",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Havre AC",
    "away": "Le Mans",
@@ -40431,7 +40431,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.26,
+     "odds": 1.27,
      "p": 0.7923,
      "cond": {
       "k": "total",
@@ -40447,7 +40447,7 @@
      "label": "Le Mans ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Le Mans",
-     "odds": 1.44,
+     "odds": 1.45,
      "p": 0.7504,
      "cond": {
       "k": "diff",
@@ -40465,8 +40465,8 @@
      "label": "L. Mafouta ou J. Maja buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "L. Mafouta / J. Maja",
-     "odds": 1.51,
-     "p": 0.6413,
+     "odds": 1.52,
+     "p": 0.6389,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -40502,17 +40502,17 @@
      ]
     },
     {
-     "label": "J. Maja ou E. Colas buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Maja / E. Colas",
-     "odds": 1.59,
-     "p": 0.6223,
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.5,
+     "p": 0.6173,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
-       "J. Maja",
-       "E. Colas"
+       "Tête",
+       "Pénalty"
       ],
       "min": 1
      },
@@ -44823,7 +44823,7 @@
   {
    "id": "bc-1294286707519488",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-13T14:00:00.000Z",
    "home": "FC Lorient",
    "away": "Lille",
@@ -44956,26 +44956,6 @@
      ]
     },
     {
-     "label": "A. Ueda ou A. Tosin buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Ueda / A. Tosin",
-     "odds": 1.62,
-     "p": 0.5716,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Ueda",
-       "A. Tosin"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
@@ -44988,6 +44968,26 @@
      "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Ueda ou A. Tosin buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Ueda / A. Tosin",
+     "odds": 1.64,
+     "p": 0.5646,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Ueda",
+       "A. Tosin"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -54167,10 +54167,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 69,
+  "stats_calls": 81,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T10:20:16.599Z",
+  "last_odds": "2026-12-12T10:23:47.152Z",
   "skipped": [
    [
     "Matchs Amicaux",
