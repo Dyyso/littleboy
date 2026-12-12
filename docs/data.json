@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T14:10:37.766977+00:00",
+ "generated": "2026-12-12T15:13:48.803219+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T14:10:37.766977+00:00",
+   "created": "2026-12-12T15:13:48.803219+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1583,7 +1583,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T14:10:37.766977+00:00",
+   "created": "2026-12-12T15:13:48.803219+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2848,7 +2848,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T14:10:37.766977+00:00",
+   "created": "2026-12-12T15:13:48.803219+00:00",
    "name": "Safe"
   },
   {
@@ -4282,7 +4282,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T14:10:37.766977+00:00",
+   "created": "2026-12-12T15:13:48.803219+00:00",
    "name": "Hard"
   },
   {
@@ -4458,7 +4458,8 @@
       "id": "401878743",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 14'"
     }
    ],
    "status": "pending",
@@ -4581,8 +4582,8 @@
      },
      "kind": "vn",
      "why": "Neom SC 6e vs Al-Taawoun 17e · forme 6/15 vs 4/15 · écart moyen en défaite 1.82 · proba 79 % · historique compatible : Neom SC 8/14, Al Taawoun 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Al-Taawoun ne perd pas ou perd de 2 buts ou moins",
      "lg": "ksa.1",
@@ -4591,8 +4592,7 @@
       "id": "401900855",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-0 · 74'"
+     }
     },
     {
      "event_id": "bc-1294192912388096",
@@ -4613,8 +4613,8 @@
      },
      "kind": "other",
      "why": "Alaves 9e vs Levante 18e · forme 8/15 vs 2/15 · Levante : 2 défaites de suite · écart moyen en défaite 1.86 · proba 80 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "evo": "modifié",
      "prev": "Alaves ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.1",
@@ -4623,8 +4623,7 @@
       "id": "401882771",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "2-0 · 51'"
+     }
     },
     {
      "event_id": "bc-1294288031875072",
@@ -4647,8 +4646,8 @@
      },
      "kind": "small_cap",
      "why": "Red Star FC 10e vs Grenoble 18e · forme 3/15 vs 3/15 · Grenoble : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 84 %) · historique compatible : Grenoble 14/15, Red Star FC 93 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "repris",
      "lg": "fra.2",
      "espn": {
@@ -4656,8 +4655,7 @@
       "id": "401876666",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-0 · 47'"
+     }
     },
     {
      "event_id": "bc-1294288169226240",
@@ -4678,8 +4676,8 @@
      },
      "kind": "other",
      "why": "ASSE 1e vs Pau FC 9e · forme 10/15 vs 6/15 · Pau FC : 3 défaites de suite · écart moyen en défaite 1.78 · proba 76 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "evo": "modifié",
      "prev": "ASSE ne perd pas ou perd de 1 but ou moins",
      "lg": "fra.2",
@@ -4688,8 +4686,7 @@
       "id": "401876667",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "2-2 · 50'"
+     }
     },
     {
      "event_id": "bc-1299652487966720",
@@ -4710,8 +4707,8 @@
      },
      "kind": "other",
      "why": "Leganes 16e vs Ceuta 22e · forme 7/15 vs 1/15 · écart moyen en défaite 2.08 · proba 77 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "evo": "modifié",
      "prev": "Ceuta ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -4720,8 +4717,7 @@
       "id": "401883089",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "2-1 · 50'"
+     }
     },
     {
      "event_id": "bc-1294233875025920",
@@ -4754,7 +4750,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 11'"
+     "live": "0-0 · 58'"
     },
     {
      "event_id": "bc-1299717729308672",
@@ -4787,7 +4783,8 @@
       "id": "401900861",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 45'+4'"
     },
     {
      "event_id": "bc-1294347752476672",
@@ -4820,7 +4817,8 @@
       "id": "401884709",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "4-0 · 44'"
     },
     {
      "event_id": "bc-1294349040123906",
@@ -4853,7 +4851,8 @@
       "id": "401884701",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-1 · 45'"
     },
     {
      "event_id": "bc-1294349720653824",
@@ -4885,7 +4884,8 @@
       "id": "401884708",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-0 · 44'"
     },
     {
      "event_id": "bc-1294253580914688",
@@ -4916,7 +4916,8 @@
       "id": "401878744",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-3 · 14'"
     },
     {
      "event_id": "bc-1294253593485320",
@@ -4949,7 +4950,8 @@
       "id": "401879206",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-2 · 14'"
     },
     {
      "event_id": "bc-1294255129661440",
@@ -4982,7 +4984,8 @@
       "id": "401878743",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1294192982650880",
@@ -5827,16 +5830,15 @@
      },
      "kind": "small_cap",
      "why": "Neom SC 6e vs Al-Taawoun 17e · forme 6/15 vs 4/15 · écart moyen en défaite 1.82 · proba 88 % · historique compatible : Al Taawoun 13/15, Neom SC 13/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900855",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-0 · 74'"
+     }
     },
     {
      "event_id": "bc-1294192912388096",
@@ -5859,16 +5861,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Alaves 9e vs Levante 18e · forme 8/15 vs 2/15 · Levante : 2 défaites de suite · écart moyen en défaite 1.86 · proba 88 % · cote sous-estimée (Betclic 83 %) · historique compatible : Alavés 14/15, Levante 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882771",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "2-0 · 51'"
+     }
     },
     {
      "event_id": "bc-1294288031875072",
@@ -5891,16 +5892,15 @@
      },
      "kind": "small_cap",
      "why": "Red Star FC 10e vs Grenoble 18e · forme 3/15 vs 3/15 · Grenoble : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations · proba 92 % · cote sous-estimée (Betclic 84 %) · historique compatible : Grenoble 14/15, Red Star FC 93 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "fra.2",
      "espn": {
       "lg": "fra.2",
       "id": "401876666",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-0 · 47'"
+     }
     },
     {
      "event_id": "bc-1294288169226240",
@@ -5923,16 +5923,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "ASSE 1e vs Pau FC 9e · forme 10/15 vs 6/15 · Pau FC : 3 défaites de suite · écart moyen en défaite 1.78 · proba 90 % · historique compatible : Saint-Étienne 13/14, Pau 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "lg": "fra.2",
      "espn": {
       "lg": "fra.2",
       "id": "401876667",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "2-2 · 50'"
+     }
     },
     {
      "event_id": "bc-1299652487966720",
@@ -5955,16 +5954,15 @@
      },
      "kind": "small_cap",
      "why": "Leganes 16e vs Ceuta 22e · forme 7/15 vs 1/15 · écart moyen en défaite 2.08 · proba 90 % · historique compatible : Ceuta 13/15, Leganés 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883089",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "2-1 · 50'"
+     }
     },
     {
      "event_id": "bc-1294233875025920",
@@ -5996,7 +5994,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 11'"
+     "live": "0-0 · 58'"
     },
     {
      "event_id": "bc-1299717729308672",
@@ -6027,7 +6025,8 @@
       "id": "401900861",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 45'+4'"
     },
     {
      "event_id": "bc-1294347752476672",
@@ -6058,7 +6057,8 @@
       "id": "401884709",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "4-0 · 44'"
     },
     {
      "event_id": "bc-1294349040123906",
@@ -6089,7 +6089,8 @@
       "id": "401884701",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-1 · 45'"
     },
     {
      "event_id": "bc-1294349720653824",
@@ -6120,7 +6121,8 @@
       "id": "401884708",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-0 · 44'"
     },
     {
      "event_id": "bc-1294253580914688",
@@ -6151,7 +6153,8 @@
       "id": "401878744",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-3 · 14'"
     },
     {
      "event_id": "bc-1294253593485320",
@@ -6182,7 +6185,8 @@
       "id": "401879206",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-2 · 14'"
     },
     {
      "event_id": "bc-1294255129661440",
@@ -6213,7 +6217,8 @@
       "id": "401878743",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1294192982650880",
@@ -7004,8 +7009,8 @@
      },
      "kind": "vn",
      "why": "Neom SC 6e vs Al-Taawoun 17e · forme 6/15 vs 4/15 · écart moyen en défaite 1.82 · proba 79 % · historique compatible : Neom SC 8/14, Al Taawoun 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -7013,8 +7018,7 @@
       "id": "401900855",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-0 · 74'"
+     }
     },
     {
      "event_id": "bc-1294192912388096",
@@ -7037,8 +7041,8 @@
      },
      "kind": "vn",
      "why": "Alaves 9e vs Levante 18e · forme 8/15 vs 2/15 · Levante : 2 défaites de suite · écart moyen en défaite 1.86 · proba 74 % · cote sous-estimée (Betclic 64 %) · historique compatible : Alavés 10/15, Levante 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "esp.1",
@@ -7047,8 +7051,7 @@
       "id": "401882771",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "2-0 · 51'"
+     }
     },
     {
      "event_id": "bc-1294288031875072",
@@ -7071,8 +7074,8 @@
      },
      "kind": "small_cap",
      "why": "Red Star FC 10e vs Grenoble 18e · forme 3/15 vs 3/15 · Grenoble : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations · proba 73 % · cote sous-estimée (Betclic 66 %) · historique compatible : Grenoble 9/15, Red Star FC 93 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Grenoble ne perd pas ou perd de 2 buts ou moins",
      "lg": "fra.2",
@@ -7081,8 +7084,7 @@
       "id": "401876666",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-0 · 47'"
+     }
     },
     {
      "event_id": "bc-1294288169226240",
@@ -7103,8 +7105,8 @@
      },
      "kind": "other",
      "why": "ASSE 1e vs Pau FC 9e · forme 10/15 vs 6/15 · Pau FC : 3 défaites de suite · écart moyen en défaite 1.78 · proba 76 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "evo": "repris",
      "lg": "fra.2",
      "espn": {
@@ -7112,8 +7114,7 @@
       "id": "401876667",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "2-2 · 50'"
+     }
     },
     {
      "event_id": "bc-1299652487966720",
@@ -7139,8 +7140,8 @@
      },
      "kind": "player",
      "why": "Leganes 16e vs Ceuta 22e · forme 7/15 vs 1/15 · écart moyen en défaite 2.08 · proba 65 % · cote sous-estimée (Betclic 59 %) · Álex Millán : 4 but(s) sur 8 matchs joués (5 derniers : 2) · Álvaro Morata : 4 but(s) sur 9 matchs joués (5 derniers : 2)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 1 passe(s), 2 tirs (1 cadrés) | 0 but(s), 0 passe(s), 2 tirs (1 cadrés)",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "esp.2",
@@ -7181,7 +7182,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 11'"
+     "live": "0-0 · 58'"
     },
     {
      "event_id": "bc-1299717729308672",
@@ -7251,7 +7252,8 @@
       "id": "401884709",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "4-0 · 44'"
     },
     {
      "event_id": "bc-1294349040123906",
@@ -7318,7 +7320,8 @@
       "id": "401884708",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-0 · 44'"
     },
     {
      "event_id": "bc-1294253580914688",
@@ -7348,7 +7351,8 @@
       "id": "401878744",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-3 · 14'"
     },
     {
      "event_id": "bc-1294253593485320",
@@ -7380,7 +7384,8 @@
       "id": "401879206",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-2 · 14'"
     },
     {
      "event_id": "bc-1294255129661440",
@@ -7413,7 +7418,8 @@
       "id": "401878743",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1294192982650880",
@@ -8180,7 +8186,7 @@
    "based_on": "2026-12-12-semi",
    "id": "2026-12-12-hard",
    "date": "2026-12-12",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-12T04:59:36.177089+00:00",
    "name": "Hard"
   },
@@ -54833,8 +54839,8 @@
    "played": 11,
    "won": 5,
    "rate": 45,
-   "legs": 180,
-   "legs_won": 166,
+   "legs": 185,
+   "legs_won": 171,
    "legs_rate": 92,
    "roi": -26,
    "pending": 3
@@ -54843,21 +54849,21 @@
    "played": 12,
    "won": 2,
    "rate": 17,
-   "legs": 185,
-   "legs_won": 147,
-   "legs_rate": 79,
+   "legs": 190,
+   "legs_won": 152,
+   "legs_rate": 80,
    "roi": -79,
    "pending": 2
   },
   "hard": {
-   "played": 12,
+   "played": 13,
    "won": 0,
    "rate": 0,
-   "legs": 188,
-   "legs_won": 117,
-   "legs_rate": 62,
+   "legs": 193,
+   "legs_won": 121,
+   "legs_rate": 63,
    "roi": -100,
-   "pending": 2
+   "pending": 1
   },
   "long": {
    "played": 3,
@@ -54878,12 +54884,12 @@
  },
  "diag": {
   "events_received": 542,
-  "events_upcoming": 175,
-  "analysed": 175,
-  "with_stats": 160,
-  "stats_calls": 89,
+  "events_upcoming": 166,
+  "analysed": 166,
+  "with_stats": 152,
+  "stats_calls": 92,
   "stats_errors": 72,
-  "settled": 0,
+  "settled": 15,
   "last_odds": "2026-12-12T13:44:46.460Z",
   "skipped": [
    [
