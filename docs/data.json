@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:03:37.800662+00:00",
+ "generated": "2026-12-12T09:05:25.740017+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -168,7 +168,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:03:37.800662+00:00",
+   "created": "2026-12-12T09:05:25.740017+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -746,7 +746,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:03:37.800662+00:00",
+   "created": "2026-12-12T09:05:25.740017+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1242,7 +1242,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:03:37.800662+00:00",
+   "created": "2026-12-12T09:05:25.740017+00:00",
    "name": "Safe"
   },
   {
@@ -1842,7 +1842,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:03:37.800662+00:00",
+   "created": "2026-12-12T09:05:25.740017+00:00",
    "name": "Hard"
   },
   {
@@ -30822,13 +30822,13 @@
    "away": "Kasimpasa",
    "lg": "tur.1",
    "why": "Kasimpasa 7e vs BB Erzurumspor 13e · forme 8/15 vs 1/15 · écart moyen en défaite 2.43",
-   "n_markets": 85,
+   "n_markets": 88,
    "safe": {
     "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Kasimpasa ne perd pas ou perd de 1 but exactement",
-    "odds": 1.14,
-    "p": 0.891,
+    "odds": 1.15,
+    "p": 0.8899,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -30850,7 +30850,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Kasimpasa ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.9863,
+     "p": 0.9856,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30869,7 +30869,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.04,
-     "p": 0.9121,
+     "p": 0.9171,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -30884,8 +30884,8 @@
      "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Kasimpasa ne perd pas ou perd de 1 but exactement",
-     "odds": 1.14,
-     "p": 0.891,
+     "odds": 1.15,
+     "p": 0.8899,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30903,8 +30903,8 @@
      "label": "Kasimpasa ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Kasimpasa",
-     "odds": 1.49,
-     "p": 0.7459,
+     "odds": 1.5,
+     "p": 0.7453,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30921,8 +30921,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.3,
-     "p": 0.7312,
+     "odds": 1.26,
+     "p": 0.7437,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -30934,11 +30934,31 @@
      ]
     },
     {
+     "label": "A. Benedyczak ou H. Hajradinovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Benedyczak / H. Hajradinovic",
+     "odds": 1.54,
+     "p": 0.6725,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Benedyczak",
+       "H. Hajradinovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "I. Diabate ou A. Benedyczak buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "I. Diabate / A. Benedyczak",
-     "odds": 1.54,
-     "p": 0.6143,
+     "odds": 1.49,
+     "p": 0.6264,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -30957,33 +30977,13 @@
      "label": "E. Tozlu ou A. Benedyczak buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "E. Tozlu / A. Benedyczak",
-     "odds": 1.51,
-     "p": 0.6107,
+     "odds": 1.48,
+     "p": 0.6181,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "E. Tozlu",
-       "A. Benedyczak"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "N. Akhundzade ou A. Benedyczak buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Akhundzade / A. Benedyczak",
-     "odds": 1.57,
-     "p": 0.5898,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Akhundzade",
        "A. Benedyczak"
       ],
       "min": 1
@@ -32014,7 +32014,7 @@
   {
    "id": "bc-1299055176089600",
    "sport": "football",
-   "competition": "Turquie Super Lig • J15",
+   "competition": "Turquie Super Lig",
    "start": "2026-12-12T13:00:00.000Z",
    "home": "Alanyaspor",
    "away": "Samsunspor",
@@ -32029,7 +32029,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9342,
+     "p": 0.9349,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -32045,7 +32045,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Samsunspor ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.8609,
+     "p": 0.8634,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32063,7 +32063,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.24,
-     "p": 0.7907,
+     "p": 0.7927,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -32079,7 +32079,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Samsunspor ne perd pas ou perd de 1 but exactement",
      "odds": 1.16,
-     "p": 0.7742,
+     "p": 0.7794,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32113,24 +32113,6 @@
      ]
     },
     {
-     "label": "Alanyaspor ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Alanyaspor ou Nul",
-     "odds": 1.37,
-     "p": 0.6488,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "E. Kilinc ou O. Ali buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "E. Kilinc / O. Ali",
@@ -32147,6 +32129,24 @@
      },
      "kind": "player",
      "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Alanyaspor ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Alanyaspor ou Nul",
+     "odds": 1.37,
+     "p": 0.6413,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
       "hard"
      ]
     },
@@ -34759,8 +34759,8 @@
      "label": "Victoire Galatasaray",
      "market": "Résultat du match (t. rég)",
      "sel": "Galatasaray",
-     "odds": 1.12,
-     "p": 0.8297,
+     "odds": 1.14,
+     "p": 0.8322,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40489,7 +40489,7 @@
      "label": "Victoire Kocaelispor",
      "market": "Résultat du match (t. rég)",
      "sel": "Kocaelispor",
-     "odds": 1.71,
+     "odds": 1.74,
      "p": 0.529,
      "cond": {
       "k": "diff",
@@ -40820,8 +40820,8 @@
      "label": "Victoire Goztepe",
      "market": "Résultat du match (t. rég)",
      "sel": "Goztepe",
-     "odds": 1.83,
-     "p": 0.5178,
+     "odds": 1.89,
+     "p": 0.5169,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40888,7 +40888,7 @@
      "label": "Victoire Istanbul Basaksehir",
      "market": "Résultat du match (t. rég)",
      "sel": "Istanbul Basaksehir",
-     "odds": 2.85,
+     "odds": 2.9,
      "p": 0.4218,
      "cond": {
       "k": "diff",
@@ -40906,7 +40906,7 @@
      "label": "Victoire Caykur Rizespor",
      "market": "Résultat du match (t. rég)",
      "sel": "Caykur Rizespor",
-     "odds": 2.1,
+     "odds": 2.15,
      "p": 0.3903,
      "cond": {
       "k": "diff",
@@ -42279,7 +42279,7 @@
      "label": "Victoire Fenerbahçe",
      "market": "Résultat du match (t. rég)",
      "sel": "Fenerbahçe",
-     "odds": 1.71,
+     "odds": 1.74,
      "p": 0.3728,
      "cond": {
       "k": "diff",
@@ -45532,8 +45532,8 @@
      "label": "Victoire Fenerbahçe",
      "market": "Résultat du match (t. rég)",
      "sel": "Fenerbahçe",
-     "odds": 1.44,
-     "p": 0.4474,
+     "odds": 1.48,
+     "p": 0.4447,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45566,8 +45566,8 @@
      "label": "Victoire Amed Sportif Faaliyetler",
      "market": "Résultat du match (t. rég)",
      "sel": "Amed Sportif Faaliyetler",
-     "odds": 2.07,
-     "p": 0.4861,
+     "odds": 2.0,
+     "p": 0.4886,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -45751,8 +45751,8 @@
      "label": "Victoire Konyaspor",
      "market": "Résultat du match (t. rég)",
      "sel": "Konyaspor",
-     "odds": 1.48,
-     "p": 0.5808,
+     "odds": 1.43,
+     "p": 0.5868,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -45868,7 +45868,7 @@
      "label": "Victoire Istanbul Basaksehir",
      "market": "Résultat du match (t. rég)",
      "sel": "Istanbul Basaksehir",
-     "odds": 1.64,
+     "odds": 1.67,
      "p": 0.5489,
      "cond": {
       "k": "diff",
@@ -46344,8 +46344,8 @@
      "label": "Victoire Galatasaray",
      "market": "Résultat du match (t. rég)",
      "sel": "Galatasaray",
-     "odds": 1.15,
-     "p": 0.6961,
+     "odds": 1.18,
+     "p": 0.6952,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47836,10 +47836,10 @@
   "events_upcoming": 174,
   "analysed": 174,
   "with_stats": 159,
-  "stats_calls": 71,
+  "stats_calls": 72,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T09:03:24.507Z",
+  "last_odds": "2026-12-12T09:05:07.059Z",
   "skipped": [
    [
     "Matchs Amicaux",
