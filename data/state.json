@@ -21871,7 +21871,8 @@
      "why": "Raja Casablanca 6e vs CODM Meknes 2e · forme 7/15 vs 13/15 · proba 88 %",
      "result": null,
      "score": "",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1299938835197958",
@@ -23113,7 +23114,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1299938835197958",
@@ -24586,7 +24588,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Raja Casablanca ne perd pas ou perd de 1 but ou moins",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1299938835197958",
@@ -26027,7 +26030,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T22:47:11.179820+00:00"
+   "created": "2026-12-12T23:47:01.756476+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -26206,7 +26209,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T22:47:11.179820+00:00",
+   "created": "2026-12-12T23:47:01.756476+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -27440,7 +27443,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T22:47:11.179820+00:00"
+   "created": "2026-12-12T23:47:01.756476+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -28808,7 +28811,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T22:47:11.179820+00:00"
+   "created": "2026-12-12T23:47:01.756476+00:00"
   }
  },
  "log": [
@@ -28851,6 +28854,8 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : CODM Meknes – Raja Casablanca (Maroc Botola Pro • J10) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
@@ -28860,6 +28865,8 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : CODM Meknes – Raja Casablanca (Maroc Botola Pro • J10) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
@@ -28867,13 +28874,9 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T22:47:11.179820+00:00",
+ "last_run": "2026-12-12T23:47:01.756476+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -30508,187 +30511,6 @@
       "players": [
        "E. Clavreul",
        "T. Dago"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1295067489787904": {
-   "id": "bc-1295067489787904",
-   "sport": "football",
-   "competition": "Turquie Super Lig • J15",
-   "start": "2026-12-11T17:00:00.000Z",
-   "home": "Corum Belediyespor",
-   "away": "Amed Sportif Faaliyetler",
-   "lg": "tur.1",
-   "why": "Amed Sportif Faaliyetler 4e vs Corum Belediyespor 11e · forme 7/15 vs 3/15 · Corum Belediyespor : 4 défaites de suite · écart moyen en défaite 2.38",
-   "n_markets": 92,
-   "safe": {
-    "label": "Amed Sportif Faaliyetler ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Amed Sportif Faaliyetler ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.03,
-    "p": 0.9104,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9562,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Amed Sportif Faaliyetler ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Amed Sportif Faaliyetler ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9104,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.23,
-     "p": 0.8585,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Amed Sportif Faaliyetler ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Amed Sportif Faaliyetler ne perd pas ou perd de 1 but exactement",
-     "odds": 1.14,
-     "p": 0.8088,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Orban ou J. Ramirez buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Orban / J. Ramirez",
-     "odds": 1.41,
-     "p": 0.7439,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Orban",
-       "J. Ramirez"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Amed Sportif Faaliyetler ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Amed Sportif Faaliyetler",
-     "odds": 1.48,
-     "p": 0.7073,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Orban ou E. Mahmic buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Orban / E. Mahmic",
-     "odds": 1.51,
-     "p": 0.6905,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Orban",
-       "E. Mahmic"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Orban ou J. Ramirez marque (au moins un)",
-     "market": "Double chance buteur (remplaçants inclus - t. rég)",
-     "sel": "G. Orban / J. Ramirez",
-     "odds": 1.56,
-     "p": 0.6874,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "G. Orban",
-       "J. Ramirez"
       ],
       "min": 1
      },
@@ -40743,193 +40565,6 @@
     }
    ]
   },
-  "bc-1298923775885312": {
-   "id": "bc-1298923775885312",
-   "sport": "football",
-   "competition": "Arabie Saoudite PL • J15",
-   "start": "2026-12-11T17:30:00.000Z",
-   "home": "Al-Ittihad",
-   "away": "Al-Ahli",
-   "lg": "ksa.1",
-   "why": "Al-Ittihad 5e vs Al-Ahli 4e · forme 11/15 vs 12/15 · écart moyen en défaite 2.5 · 2 confrontations",
-   "n_markets": 165,
-   "safe": {
-    "label": "Al-Ahli ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Al-Ahli ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.8987,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9621,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Al-Ahli ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al-Ahli ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.8987,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.8717,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Ilenikhena ou Y. En-Nesyri ou I. Toney marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "G. Ilenikhena / Y. En-Nesyri / I. Toney",
-     "odds": 1.19,
-     "p": 0.8423,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "G. Ilenikhena",
-       "Y. En-Nesyri",
-       "I. Toney"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "I. Toney ou Y. En-Nesyri buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Toney / Y. En-Nesyri",
-     "odds": 1.2,
-     "p": 0.8298,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "I. Toney",
-       "Y. En-Nesyri"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "I. Toney ou G. Ilenikhena buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Toney / G. Ilenikhena",
-     "odds": 1.2,
-     "p": 0.8262,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "I. Toney",
-       "G. Ilenikhena"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Al-Ahli ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al-Ahli ne perd pas ou perd de 1 but exactement",
-     "odds": 1.1,
-     "p": 0.7935,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "I. Toney ou F. Trincao buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Toney / F. Trincao",
-     "odds": 1.19,
-     "p": 0.7856,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "I. Toney",
-       "F. Trincao"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1299662257549312": {
    "id": "bc-1299662257549312",
    "sport": "football",
@@ -50350,175 +49985,6 @@
       "max": null
      },
      "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1302520840335360": {
-   "id": "bc-1302520840335360",
-   "sport": "football",
-   "competition": "Algérie Ligue 1 • J9",
-   "start": "2026-12-11T17:00:00.000Z",
-   "home": "USM Alger",
-   "away": "MC Oran",
-   "lg": "alg.1",
-   "why": "USM Alger 7e vs MC Oran 6e · forme 12/15 vs 5/15 · MC Oran : 1 défaites de suite",
-   "n_markets": 75,
-   "safe": {
-    "label": "MC Oran ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "MC Oran ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.1,
-    "p": 0.843,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": false
-   },
-   "reason": "Sous le seuil du Safe (84 % < 86 %)",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.06,
-     "p": 0.8893,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "USM Alger ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "USM Alger ou Nul",
-     "odds": 1.11,
-     "p": 0.8728,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "MC Oran ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "MC Oran ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.1,
-     "p": 0.843,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.39,
-     "p": 0.6729,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire USM Alger",
-     "market": "Résultat du match (t. rég)",
-     "sel": "USM Alger",
-     "odds": 1.5,
-     "p": 0.618,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.48,
-     "p": 0.6174,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.52,
-     "p": 0.6014,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 2.27,
-     "p": 0.3986,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
      "cats": [
       "semi",
       "hard"
