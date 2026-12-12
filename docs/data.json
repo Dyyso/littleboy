@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:04:43.971322+00:00",
+ "generated": "2026-12-12T10:07:52.763419+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T10:04:43.971322+00:00",
+   "created": "2026-12-12T10:07:52.763419+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -236,7 +236,7 @@
       "over": 1.5
      },
      "kind": "other",
-     "why": "Kyoto 11e vs JEF United Chiba 13e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 81 % · cote sous-estimée (Betclic 76 %)",
+     "why": "Kyoto 11e vs JEF United Chiba 15e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 81 % · cote sous-estimée (Betclic 76 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -299,7 +299,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Nagoya Grampus 12e vs Mito Hollyhock 14e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 80 % · cote sous-estimée (Betclic 67 %) · historique compatible : Mito Hollyhock 11/15, Nagoya Grampus 14/15",
+     "why": "Nagoya Grampus 12e vs Mito Hollyhock 16e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 80 % · cote sous-estimée (Betclic 67 %) · historique compatible : Mito Hollyhock 11/15, Nagoya Grampus 14/15",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -1331,7 +1331,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:04:43.971322+00:00",
+   "created": "2026-12-12T10:07:52.763419+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1388,7 +1388,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Kyoto 11e vs JEF United Chiba 13e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 93 % · historique compatible : JEF United Ichihara-Chiba 15/15, Kyoto Sanga 14/15",
+     "why": "Kyoto 11e vs JEF United Chiba 15e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 93 % · historique compatible : JEF United Ichihara-Chiba 15/15, Kyoto Sanga 14/15",
      "result": null,
      "score": "",
      "lg": "jpn.1",
@@ -1419,7 +1419,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Nagoya Grampus 12e vs Mito Hollyhock 14e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 92 % · cote sous-estimée (Betclic 85 %) · historique compatible : Mito Hollyhock 13/15, Nagoya Grampus 15/15",
+     "why": "Nagoya Grampus 12e vs Mito Hollyhock 16e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 92 % · cote sous-estimée (Betclic 85 %) · historique compatible : Mito Hollyhock 13/15, Nagoya Grampus 15/15",
      "result": null,
      "score": "",
      "lg": "jpn.1",
@@ -2354,7 +2354,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:04:43.971322+00:00",
+   "created": "2026-12-12T10:07:52.763419+00:00",
    "name": "Safe"
   },
   {
@@ -2410,7 +2410,7 @@
       "over": 1.5
      },
      "kind": "other",
-     "why": "Kyoto 11e vs JEF United Chiba 13e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 81 % · cote sous-estimée (Betclic 76 %)",
+     "why": "Kyoto 11e vs JEF United Chiba 15e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 81 % · cote sous-estimée (Betclic 76 %)",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -2473,7 +2473,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Nagoya Grampus 12e vs Mito Hollyhock 14e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 80 % · cote sous-estimée (Betclic 67 %) · historique compatible : Mito Hollyhock 11/15, Nagoya Grampus 14/15",
+     "why": "Nagoya Grampus 12e vs Mito Hollyhock 16e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 80 % · cote sous-estimée (Betclic 67 %) · historique compatible : Mito Hollyhock 11/15, Nagoya Grampus 14/15",
      "result": null,
      "score": "",
      "evo": "repris",
@@ -3544,7 +3544,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:04:43.971322+00:00",
+   "created": "2026-12-12T10:07:52.763419+00:00",
    "name": "Hard"
   },
   {
@@ -38117,18 +38117,18 @@
   {
    "id": "bc-1299824947265536",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J18",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Real Oviedo",
    "away": "Real Sociedad B",
    "lg": "esp.2",
    "why": "Real Oviedo 13e vs Real Sociedad B 19e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78",
-   "n_markets": 87,
+   "n_markets": 88,
    "safe": {
     "label": "Real Sociedad B ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Real Sociedad B ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.06,
+    "odds": 1.04,
     "p": 0.8959,
     "cond": {
      "k": "diff",
@@ -38166,7 +38166,7 @@
      "label": "Real Sociedad B ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Real Sociedad B ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.06,
+     "odds": 1.04,
      "p": 0.8959,
      "cond": {
       "k": "diff",
@@ -38185,7 +38185,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.2,
+     "odds": 1.22,
      "p": 0.7825,
      "cond": {
       "k": "total",
@@ -38201,7 +38201,7 @@
      "label": "Real Sociedad B ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Real Sociedad B ne perd pas ou perd de 1 but exactement",
-     "odds": 1.24,
+     "odds": 1.19,
      "p": 0.7351,
      "cond": {
       "k": "diff",
@@ -38219,7 +38219,7 @@
      "label": "Real Oviedo ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Real Oviedo ou Nul",
-     "odds": 1.22,
+     "odds": 1.3,
      "p": 0.714,
      "cond": {
       "k": "diff",
@@ -38234,31 +38234,11 @@
      ]
     },
     {
-     "label": "Chris Ramos ou Morales marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "Chris Ramos / Morales",
-     "odds": 1.42,
-     "p": 0.6521,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Chris Ramos",
-       "Morales"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "Morales ou A. Isfan buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Morales / A. Isfan",
-     "odds": 1.33,
-     "p": 0.6302,
+     "odds": 1.41,
+     "p": 0.6006,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -38274,16 +38254,36 @@
      ]
     },
     {
-     "label": "Ó. Suárez ou Morales marque (au moins un)",
+     "label": "C. Fernandez ou A. Isfan buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Fernandez / A. Isfan",
+     "odds": 1.43,
+     "p": 0.5937,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Fernandez",
+       "A. Isfan"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Chris Ramos ou Morales marque (au moins un)",
      "market": "Double chance buteur (t. rég)",
-     "sel": "Ó. Suárez / Morales",
-     "odds": 1.51,
-     "p": 0.6132,
+     "sel": "Chris Ramos / Morales",
+     "odds": 1.56,
+     "p": 0.5935,
      "cond": {
       "k": "players_any",
       "stat": "goals",
       "players": [
-       "Ó. Suárez",
+       "Chris Ramos",
        "Morales"
       ],
       "min": 1
@@ -40511,19 +40511,19 @@
   {
    "id": "bc-1299925491019776",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J18",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "Las Palmas",
    "away": "Celta Fortuna",
    "lg": "esp.2",
    "why": "Las Palmas 9e vs Celta Fortuna 20e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88",
-   "n_markets": 87,
+   "n_markets": 88,
    "safe": {
     "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.12,
-    "p": 0.869,
+    "odds": 1.11,
+    "p": 0.8702,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -40541,11 +40541,46 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9493,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Celta Fortuna ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Celta Fortuna ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9284,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.12,
-     "p": 0.869,
+     "odds": 1.11,
+     "p": 0.8702,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40563,8 +40598,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.8447,
+     "odds": 1.2,
+     "p": 0.8312,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40579,8 +40614,8 @@
      "label": "Celta Fortuna ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Celta Fortuna ne perd pas ou perd de 1 but exactement",
-     "odds": 1.39,
-     "p": 0.7422,
+     "odds": 1.38,
+     "p": 0.743,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40598,7 +40633,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Las Palmas ou Nul",
      "odds": 1.18,
-     "p": 0.7373,
+     "p": 0.7387,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40608,26 +40643,6 @@
      "kind": "vn",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Suarez ou Jesé buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Suarez / Jesé",
-     "odds": 1.27,
-     "p": 0.7291,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Suarez",
-       "Jesé"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -40652,37 +40667,17 @@
      ]
     },
     {
-     "label": "R. Suarez ou T. Miyashiro buteur ou passeur décisif (au moins un)",
+     "label": "R. Suarez ou Jesé buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Suarez / T. Miyashiro",
-     "odds": 1.31,
-     "p": 0.7068,
+     "sel": "R. Suarez / Jesé",
+     "odds": 1.3,
+     "p": 0.7123,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "R. Suarez",
-       "T. Miyashiro"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Suarez ou E. Romero buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Suarez / E. Romero",
-     "odds": 1.31,
-     "p": 0.7068,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Suarez",
-       "E. Romero"
+       "Jesé"
       ],
       "min": 1
      },
@@ -41481,7 +41476,7 @@
    "home": "Kyoto",
    "away": "JEF United Chiba",
    "lg": "jpn.1",
-   "why": "Kyoto 11e vs JEF United Chiba 13e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8",
+   "why": "Kyoto 11e vs JEF United Chiba 15e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8",
    "n_markets": 98,
    "safe": {
     "label": "JEF United Chiba ne perd pas ou perd de 2 buts ou moins",
@@ -41733,7 +41728,7 @@
    "home": "Nagoya Grampus",
    "away": "Mito Hollyhock",
    "lg": "jpn.1",
-   "why": "Nagoya Grampus 12e vs Mito Hollyhock 14e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82",
+   "why": "Nagoya Grampus 12e vs Mito Hollyhock 16e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82",
    "n_markets": 99,
    "safe": {
     "label": "Mito Hollyhock ne perd pas ou perd de 2 buts ou moins",
@@ -52895,10 +52890,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 80,
+  "stats_calls": 163,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T10:04:26.666Z",
+  "last_odds": "2026-12-12T10:07:36.820Z",
   "skipped": [
    [
     "Matchs Amicaux",
