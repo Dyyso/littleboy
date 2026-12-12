@@ -24938,6 +24938,69 @@
      }
     },
     {
+     "event_id": "bc-1300659637878784",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-13T15:30:00.000Z",
+     "home": "Casa Pia Atletico",
+     "away": "Nacional Madère",
+     "label": "Nacional Madère ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Nacional Madère",
+     "odds": 1.58,
+     "p": 0.6119,
+     "p_market": 0.5783,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Casa Pia Atletico 15e vs Nacional Madère 13e · forme 6/15 vs 9/15 · Nacional Madère : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations · proba 61 % · historique compatible : C.D. Nacional 6/15, Casa Pia 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Nacional Madère ne perd pas ou perd de 1 but ou moins",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885374",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1300660981100544",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-13T15:30:00.000Z",
+     "home": "Moreirense",
+     "away": "Famalicao",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.37,
+     "p": 0.7571,
+     "p_market": 0.6975,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Famalicao 10e vs Moreirense 11e · forme 9/15 vs 6/15 · Moreirense : 3 défaites de suite · écart moyen en défaite 2.1 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 70 %)",
+     "result": null,
+     "score": "",
+     "evo": "ajouté",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885370",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294286765187072",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -25084,13 +25147,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 124.92,
-   "p": 0.0115,
+   "odds": 270.4,
+   "p": 0.0053,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:55:40.793675+00:00"
+   "created": "2026-12-12T08:59:21.403264+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -25258,7 +25321,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T08:55:40.793675+00:00",
+   "created": "2026-12-12T08:59:21.403264+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -25513,6 +25576,37 @@
      }
     },
     {
+     "event_id": "bc-1300659637878784",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-13T15:30:00.000Z",
+     "home": "Casa Pia Atletico",
+     "away": "Nacional Madère",
+     "label": "Nacional Madère ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Nacional Madère ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9146,
+     "p_market": 0.9259,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Casa Pia Atletico 15e vs Nacional Madère 13e · forme 6/15 vs 9/15 · Nacional Madère : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations · proba 91 % · historique compatible : C.D. Nacional 12/15, Casa Pia 15/15",
+     "result": null,
+     "score": "",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885374",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294286765187072",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -25656,12 +25750,12 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 2.43,
-   "p": 0.3523,
+   "odds": 2.5,
+   "p": 0.3222,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:55:40.793675+00:00"
+   "created": "2026-12-12T08:59:21.403264+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -25984,6 +26078,39 @@
      }
     },
     {
+     "event_id": "bc-1300659637878784",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-13T15:30:00.000Z",
+     "home": "Casa Pia Atletico",
+     "away": "Nacional Madère",
+     "label": "Nacional Madère ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Nacional Madère ne perd pas ou perd de 1 but exactement",
+     "odds": 1.17,
+     "p": 0.812,
+     "p_market": 0.7978,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Casa Pia Atletico 15e vs Nacional Madère 13e · forme 6/15 vs 9/15 · Nacional Madère : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations · proba 81 % · historique compatible : C.D. Nacional 10/15, Casa Pia 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Nacional Madère ne perd pas ou perd de 2 buts ou moins",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885374",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294286765187072",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -26133,13 +26260,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 11.07,
-   "p": 0.0885,
+   "odds": 12.96,
+   "p": 0.0718,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:55:40.793675+00:00"
+   "created": "2026-12-12T08:59:21.403264+00:00"
   }
  },
  "log": [
@@ -26204,7 +26331,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T08:55:40.793675+00:00",
+ "last_run": "2026-12-12T08:59:21.403264+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -41097,19 +41224,19 @@
   "bc-1299938835197958": {
    "id": "bc-1299938835197958",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-12T20:30:00.000Z",
    "home": "Gil Vicente",
    "away": "Sporting Portugal",
    "lg": "por.1",
    "why": "Sporting Portugal 3e vs Gil Vicente 6e · forme 9/15 vs 7/15 · Gil Vicente : 1 défaites de suite · écart moyen en défaite 1.14 · 2 confrontations",
-   "n_markets": 103,
+   "n_markets": 104,
    "safe": {
     "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Sporting Portugal ne perd pas ou perd de 1 but exactement",
-    "odds": 1.03,
-    "p": 0.8999,
+    "odds": 1.04,
+    "p": 0.9011,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -41127,27 +41254,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9039,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Sporting Portugal ne perd pas ou perd de 1 but exactement",
-     "odds": 1.03,
-     "p": 0.8999,
+     "odds": 1.04,
+     "p": 0.9011,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41162,25 +41273,24 @@
      ]
     },
     {
-     "label": "Rodrigo Rodrigues buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
-     "sel": "Rodrigo Rodrigues – 1 fois ou +",
-     "odds": 1.22,
-     "p": 0.759,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.8981,
      "cond": {
-      "k": "player",
-      "stat": "ga",
-      "player": "Rodrigo Rodrigues",
-      "min": 1
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "player",
+     "kind": "other",
      "cats": [
+      "semi",
       "hard"
      ]
     },
     {
      "label": "Rodrigo Rodrigues buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
      "sel": "Rodrigo Rodrigues – 1 fois ou +",
      "odds": 1.25,
      "p": 0.7407,
@@ -41199,8 +41309,8 @@
      "label": "Sporting Portugal ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Sporting Portugal",
-     "odds": 1.17,
-     "p": 0.7355,
+     "odds": 1.19,
+     "p": 0.737,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41217,8 +41327,8 @@
      "label": "Luis Suárez ou R. Nel buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Luis Suárez / R. Nel",
-     "odds": 1.26,
-     "p": 0.7349,
+     "odds": 1.3,
+     "p": 0.7123,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -41234,11 +41344,28 @@
      ]
     },
     {
+     "label": "Rodrigo Rodrigues buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "sel": "Rodrigo Rodrigues – 1 fois ou +",
+     "odds": 1.3,
+     "p": 0.7123,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Rodrigo Rodrigues",
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.7172,
+     "odds": 1.28,
+     "p": 0.702,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -41253,8 +41380,8 @@
      "label": "Rodrigo Rodrigues marque (ou son remplaçant)",
      "market": "Buteur ou son remplaçant (t. rég)",
      "sel": "Rodrigo Rodrigues",
-     "odds": 1.3,
-     "p": 0.7123,
+     "odds": 1.35,
+     "p": 0.6859,
      "cond": {
       "k": "player",
       "stat": "goals",
@@ -41272,49 +41399,173 @@
   "bc-1300659637878784": {
    "id": "bc-1300659637878784",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-13T15:30:00.000Z",
    "home": "Casa Pia Atletico",
    "away": "Nacional Madère",
    "lg": "por.1",
    "why": "Casa Pia Atletico 15e vs Nacional Madère 13e · forme 6/15 vs 9/15 · Nacional Madère : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 102,
+   "safe": {
+    "label": "Nacional Madère ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Nacional Madère ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.9146,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Casa Pia Atletico",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Casa Pia Atletico",
-     "odds": 2.18,
-     "p": 0.3883,
+     "label": "Nacional Madère ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Nacional Madère ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9146,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.8991,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Nacional Madère",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nacional Madère",
-     "odds": 3.2,
-     "p": 0.3808,
+     "label": "Nacional Madère ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Nacional Madère ne perd pas ou perd de 1 but exactement",
+     "odds": 1.17,
+     "p": 0.812,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.35,
+     "p": 0.7023,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Casa Pia Atletico ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Casa Pia Atletico ou Nul",
+     "odds": 1.31,
+     "p": 0.6195,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Nacional Madère ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Nacional Madère",
+     "odds": 1.58,
+     "p": 0.6119,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.66,
+     "p": 0.5691,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Jatta ou H. Araujo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Jatta / H. Araujo",
+     "odds": 1.55,
+     "p": 0.5554,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Jatta",
+       "H. Araujo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -41323,44 +41574,154 @@
   "bc-1300660981100544": {
    "id": "bc-1300660981100544",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-13T15:30:00.000Z",
    "home": "Moreirense",
    "away": "Famalicao",
    "lg": "por.1",
    "why": "Famalicao 10e vs Moreirense 11e · forme 9/15 vs 6/15 · Moreirense : 3 défaites de suite · écart moyen en défaite 2.1 · 2 confrontations",
-   "n_markets": 1,
+   "n_markets": 50,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Victoire Famalicao",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Famalicao",
-     "odds": 2.25,
-     "p": 0.4163,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.06,
+     "p": 0.9203,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Moreirense",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Moreirense",
-     "odds": 3.23,
-     "p": 0.3362,
+     "label": "Famalicao ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Famalicao ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8284,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.37,
+     "p": 0.7571,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Famalicao ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Famalicao",
+     "odds": 1.3,
+     "p": 0.6631,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Koutsias ou O. Aranda buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Koutsias / O. Aranda",
+     "odds": 1.65,
+     "p": 0.6062,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Koutsias",
+       "O. Aranda"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Koutsias ou M. V. 'Sorriso' buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Koutsias / M. V. 'Sorriso'",
+     "odds": 1.62,
+     "p": 0.6055,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Koutsias",
+       "M. V. 'Sorriso'"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Koutsias ou U. Abubakar buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Koutsias / U. Abubakar",
+     "odds": 1.55,
+     "p": 0.5935,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Koutsias",
+       "U. Abubakar"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Moreirense ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Moreirense ou Nul",
+     "odds": 1.55,
+     "p": 0.5834,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
