@@ -24994,13 +24994,45 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:40:07.472592+00:00"
+   "created": "2026-12-12T08:41:35.126065+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
    "cat": "shot",
    "date": "2026-12-13",
    "legs": [
+    {
+     "event_id": "bc-1294350285819904",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-13T18:30:00.000Z",
+     "home": "Werder Brême",
+     "away": "Bayer Leverkusen",
+     "label": "Werder Brême ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Werder Brême ou Nul",
+     "odds": 1.88,
+     "p": 0.601,
+     "p_market": 0.4837,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Bayer Leverkusen 3e vs Werder Brême 6e · forme 12/15 vs 7/15 · Werder Brême : 1 défaites de suite · écart moyen en défaite 1.67 · 2 confrontations · proba 60 % · cote sous-estimée (Betclic 48 %) · historique compatible : Werder Bremen 12/15, Bayer Leverkusen 7/15",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884702",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
     {
      "event_id": "bc-1294286765187072",
      "sport": "football",
@@ -25126,42 +25158,10 @@
       "swap": false,
       "day": "20261213"
      }
-    },
-    {
-     "event_id": "bc-1294350294216704",
-     "sport": "football",
-     "competition": "Allemagne Bundesliga • J13",
-     "start": "2026-12-13T16:30:00.000Z",
-     "home": "Hoffenheim",
-     "away": "Bayern Munich",
-     "label": "Luis Díaz buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
-     "sel": "Luis Díaz – 1 fois ou +",
-     "odds": 1.9,
-     "p": 0.5374,
-     "p_market": 0.4873,
-     "cond": {
-      "k": "player",
-      "stat": "ga",
-      "player": "Luis Díaz",
-      "min": 1
-     },
-     "kind": "player",
-     "why": "Bayern Munich 2e vs Hoffenheim 15e · forme 9/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 54 % · cote sous-estimée (Betclic 49 %) · Luis Díaz : 4 but(s)/passe(s) déc. sur 6 matchs joués (5 derniers : 4)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "ger.1",
-     "espn": {
-      "lg": "ger.1",
-      "id": "401884707",
-      "swap": false,
-      "day": "20261213"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T08:40:07.472592+00:00",
+   "created": "2026-12-12T08:41:35.126065+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -25502,7 +25502,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:40:07.472592+00:00"
+   "created": "2026-12-12T08:41:35.126065+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -25886,7 +25886,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:40:07.472592+00:00"
+   "created": "2026-12-12T08:41:35.126065+00:00"
   }
  },
  "log": [
@@ -25951,7 +25951,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T08:40:07.472592+00:00",
+ "last_run": "2026-12-12T08:41:35.126065+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -33153,49 +33153,159 @@
   "bc-1294350285819904": {
    "id": "bc-1294350285819904",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-13T18:30:00.000Z",
    "home": "Werder Brême",
    "away": "Bayer Leverkusen",
    "lg": "ger.1",
    "why": "Bayer Leverkusen 3e vs Werder Brême 6e · forme 12/15 vs 7/15 · Werder Brême : 1 défaites de suite · écart moyen en défaite 1.67 · 2 confrontations",
-   "n_markets": 1,
+   "n_markets": 105,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Victoire Bayer Leverkusen",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Bayer Leverkusen",
-     "odds": 1.79,
-     "p": 0.399,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.08,
+     "p": 0.9184,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Werder Brême",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Werder Brême",
-     "odds": 3.6,
-     "p": 0.3317,
+     "label": "Bayer Leverkusen ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bayer Leverkusen ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.7844,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.34,
+     "p": 0.7805,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.38,
+     "p": 0.7612,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Fullkrug ou A. Moreira buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Fullkrug / A. Moreira",
+     "odds": 1.32,
+     "p": 0.7487,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Fullkrug",
+       "A. Moreira"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Fullkrug ou Christian Kofane buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Fullkrug / Christian Kofane",
+     "odds": 1.24,
+     "p": 0.7465,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Fullkrug",
+       "Christian Kofane"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.28,
+     "p": 0.7234,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Mo. Diaby ou N. Fullkrug buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Mo. Diaby / N. Fullkrug",
+     "odds": 1.3,
+     "p": 0.7081,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Mo. Diaby",
+       "N. Fullkrug"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
