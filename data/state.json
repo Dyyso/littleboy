@@ -25384,6 +25384,40 @@
      "lg": "mar.1"
     },
     {
+     "event_id": "bc-1294133547257856",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T19:00:00.000Z",
+     "home": "Ajax Amsterdam",
+     "away": "Cambuur Leeuwarden",
+     "label": "Tolu Arokodare marque",
+     "market": "Buteur (t. rég)",
+     "sel": "Tolu Arokodare",
+     "odds": 1.73,
+     "p": 0.6083,
+     "p_market": 0.5352,
+     "cond": {
+      "k": "player",
+      "stat": "goals",
+      "player": "Tolu Arokodare",
+      "min": 1,
+      "sub": false
+     },
+     "kind": "player",
+     "why": "Ajax Amsterdam 2e vs Cambuur Leeuwarden 9e · forme 11/15 vs 7/15 · Cambuur Leeuwarden : 1 défaites de suite · écart moyen en défaite 2.67 · proba 61 % · cote sous-estimée (Betclic 54 %) · Tolu Arokodare : 7 but(s) sur 9 matchs joués (5 derniers : 4)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 2.5 buts",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875520",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294236532113408",
      "sport": "football",
      "competition": "Italie Serie A • J15",
@@ -25475,13 +25509,13 @@
      }
     }
    ],
-   "odds": 14671.46,
-   "p": 0.0002,
+   "odds": 25381.62,
+   "p": 0.0001,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:24:59.296513+00:00"
+   "created": "2026-12-12T09:28:02.819849+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -25651,7 +25685,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:24:59.296513+00:00",
+   "created": "2026-12-12T09:28:02.819849+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26303,6 +26337,37 @@
      "lg": "mar.1"
     },
     {
+     "event_id": "bc-1294133547257856",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T19:00:00.000Z",
+     "home": "Ajax Amsterdam",
+     "away": "Cambuur Leeuwarden",
+     "label": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.03,
+     "p": 0.9416,
+     "p_market": 0.9333,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Ajax Amsterdam 2e vs Cambuur Leeuwarden 9e · forme 11/15 vs 7/15 · Cambuur Leeuwarden : 1 défaites de suite · écart moyen en défaite 2.67 · proba 94 % · historique compatible : SC Cambuur 15/15, Ajax Amsterdam 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875520",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294236532113408",
      "sport": "football",
      "competition": "Italie Serie A • J15",
@@ -26390,12 +26455,12 @@
      }
     }
    ],
-   "odds": 5.01,
-   "p": 0.1265,
+   "odds": 5.16,
+   "p": 0.1192,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:24:59.296513+00:00"
+   "created": "2026-12-12T09:28:02.819849+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -27131,6 +27196,37 @@
      "lg": "mar.1"
     },
     {
+     "event_id": "bc-1294133547257856",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T19:00:00.000Z",
+     "home": "Ajax Amsterdam",
+     "away": "Cambuur Leeuwarden",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.26,
+     "p": 0.8338,
+     "p_market": 0.7375,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Ajax Amsterdam 2e vs Cambuur Leeuwarden 9e · forme 11/15 vs 7/15 · Cambuur Leeuwarden : 1 défaites de suite · écart moyen en défaite 2.67 · proba 83 % · cote sous-estimée (Betclic 74 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou moins",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875520",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294236532113408",
      "sport": "football",
      "competition": "Italie Serie A • J15",
@@ -27222,13 +27318,13 @@
      }
     }
    ],
-   "odds": 98.44,
-   "p": 0.0108,
+   "odds": 124.03,
+   "p": 0.009,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:24:59.296513+00:00"
+   "created": "2026-12-12T09:28:02.819849+00:00"
   }
  },
  "log": [
@@ -27293,7 +27389,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T09:24:59.296513+00:00",
+ "last_run": "2026-12-12T09:28:02.819849+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -36150,7 +36246,7 @@
    "away": "NEC Nimègue",
    "lg": "ned.1",
    "why": "AZ 5e vs NEC Nimègue 12e · forme 7/15 vs 6/15 · écart moyen en défaite 1.71 · 2 confrontations",
-   "n_markets": 51,
+   "n_markets": 86,
    "safe": {
     "label": "NEC Nimègue ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -36869,29 +36965,183 @@
   "bc-1294133547257856": {
    "id": "bc-1294133547257856",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-13T19:00:00.000Z",
    "home": "Ajax Amsterdam",
    "away": "Cambuur Leeuwarden",
    "lg": "ned.1",
    "why": "Ajax Amsterdam 2e vs Cambuur Leeuwarden 9e · forme 11/15 vs 7/15 · Cambuur Leeuwarden : 1 défaites de suite · écart moyen en défaite 2.67",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou -",
+    "odds": 1.03,
+    "p": 0.9416,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -4,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Ajax Amsterdam",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Ajax Amsterdam",
-     "odds": 1.34,
-     "p": 0.5919,
+     "label": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.03,
+     "p": 0.9416,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.06,
+     "p": 0.9403,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Monserrate ou D. Pugno buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Monserrate / D. Pugno",
+     "odds": 1.1,
+     "p": 0.8418,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Monserrate",
+       "D. Pugno"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Leonardo ou D. Pugno buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Leonardo / D. Pugno",
+     "odds": 1.11,
+     "p": 0.8342,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Leonardo",
+       "D. Pugno"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Ajax Amsterdam ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Ajax Amsterdam ou Nul",
+     "odds": 1.1,
+     "p": 0.8338,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.26,
+     "p": 0.8338,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Leonardo ou J. Monserrate buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Leonardo / J. Monserrate",
+     "odds": 1.12,
+     "p": 0.8267,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Leonardo",
+       "J. Monserrate"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Pugno ou V. Tsygankov buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Pugno / V. Tsygankov",
+     "odds": 1.12,
+     "p": 0.8267,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Pugno",
+       "V. Tsygankov"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
