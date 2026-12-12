@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:08:10.139242+00:00",
+ "generated": "2026-12-12T11:11:03.392403+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:08:10.139242+00:00",
+   "created": "2026-12-12T11:11:03.392403+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -346,7 +346,7 @@
     {
      "event_id": "bc-1300321608429568",
      "sport": "football",
-     "competition": "Japon J-League",
+     "competition": "Japon J-League • J19",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Urawa Red Diamonds",
      "away": "Kawasaki Frontale",
@@ -1555,7 +1555,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:08:10.139242+00:00",
+   "created": "2026-12-12T11:11:03.392403+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1688,7 +1688,7 @@
     {
      "event_id": "bc-1300321608429568",
      "sport": "football",
-     "competition": "Japon J-League",
+     "competition": "Japon J-League • J19",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Urawa Red Diamonds",
      "away": "Kawasaki Frontale",
@@ -2795,7 +2795,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:08:10.139242+00:00",
+   "created": "2026-12-12T11:11:03.392403+00:00",
    "name": "Safe"
   },
   {
@@ -2959,7 +2959,7 @@
     {
      "event_id": "bc-1300321608429568",
      "sport": "football",
-     "competition": "Japon J-League",
+     "competition": "Japon J-League • J19",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Urawa Red Diamonds",
      "away": "Kawasaki Frontale",
@@ -4214,7 +4214,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:08:10.139242+00:00",
+   "created": "2026-12-12T11:11:03.392403+00:00",
    "name": "Hard"
   },
   {
@@ -42707,13 +42707,13 @@
   {
    "id": "bc-1300321608429568",
    "sport": "football",
-   "competition": "Japon J-League",
+   "competition": "Japon J-League • J19",
    "start": "2026-12-13T06:00:00.000Z",
    "home": "Urawa Red Diamonds",
    "away": "Kawasaki Frontale",
    "lg": "jpn.1",
    "why": "Kawasaki Frontale 7e vs Urawa Red Diamonds 10e · forme 6/15 vs 3/15 · écart moyen en défaite 2.0 · 4 confrontations",
-   "n_markets": 99,
+   "n_markets": 100,
    "safe": {
     "label": "Kawasaki Frontale ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -54615,10 +54615,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 82,
+  "stats_calls": 69,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T11:07:46.829Z",
+  "last_odds": "2026-12-12T11:10:49.293Z",
   "skipped": [
    [
     "Matchs Amicaux",
