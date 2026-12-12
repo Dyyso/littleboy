@@ -25845,31 +25845,31 @@
     {
      "event_id": "bc-1294286842785793",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T19:45:00.000Z",
      "home": "Lyon",
      "away": "Marseille",
-     "label": "A. Harit ou A. Gouiri buteur ou passeur décisif (au moins un)",
+     "label": "C. Tolisso ou A. Gouiri buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Harit / A. Gouiri",
-     "odds": 1.64,
-     "p": 0.6053,
-     "p_market": 0.5646,
+     "sel": "C. Tolisso / A. Gouiri",
+     "odds": 1.45,
+     "p": 0.6793,
+     "p_market": 0.6386,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "A. Harit",
+       "C. Tolisso",
        "A. Gouiri"
       ],
       "min": 1
      },
      "kind": "player",
-     "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 56 %) · Amine Harit : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2) · Amine Gouiri : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6)",
+     "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 68 % · cote sous-estimée (Betclic 64 %) · Corentin Tolisso : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3) · contre cet adversaire : 1 en 2 · Amine Gouiri : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6)",
      "result": null,
      "score": "",
      "evo": "modifié",
-     "prev": "Moins de 4.5 buts",
+     "prev": "Plus de 1.5 buts",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
@@ -26002,13 +26002,13 @@
      }
     }
    ],
-   "odds": 3738335.36,
+   "odds": 3305235.53,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:27:02.924003+00:00"
+   "created": "2026-12-12T10:30:06.802126+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -26186,7 +26186,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T10:27:02.924003+00:00",
+   "created": "2026-12-12T10:30:06.802126+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -27243,7 +27243,7 @@
     {
      "event_id": "bc-1294286842785793",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T19:45:00.000Z",
      "home": "Lyon",
      "away": "Marseille",
@@ -27395,7 +27395,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:27:02.924003+00:00"
+   "created": "2026-12-12T10:30:06.802126+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -28579,22 +28579,22 @@
     {
      "event_id": "bc-1294286842785793",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T19:45:00.000Z",
      "home": "Lyon",
      "away": "Marseille",
-     "label": "Moins de 4.5 buts",
+     "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.17,
-     "p": 0.8205,
-     "p_market": 0.8252,
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.805,
+     "p_market": 0.8008,
      "cond": {
       "k": "total",
-      "under": 4.5
+      "over": 1.5
      },
      "kind": "other",
-     "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 82 %",
+     "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 80 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -28733,13 +28733,13 @@
      }
     }
    ],
-   "odds": 1147.85,
+   "odds": 1167.48,
    "p": 0.0007,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:27:02.924003+00:00"
+   "created": "2026-12-12T10:30:06.802126+00:00"
   }
  },
  "log": [
@@ -28804,7 +28804,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T10:27:02.924003+00:00",
+ "last_run": "2026-12-12T10:30:06.802126+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -37818,13 +37818,13 @@
   "bc-1294286842785793": {
    "id": "bc-1294286842785793",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-13T19:45:00.000Z",
    "home": "Lyon",
    "away": "Marseille",
    "lg": "fra.1",
    "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 23,
+   "n_markets": 106,
    "safe": {
     "label": "Marseille ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -37883,38 +37883,6 @@
      ]
     },
     {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.06,
-     "p": 0.9192,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.17,
-     "p": 0.8205,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
@@ -37949,24 +37917,6 @@
      ]
     },
     {
-     "label": "Lyon ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Lyon ne perd pas ou perd de 1 but exactement",
-     "odds": 1.09,
-     "p": 0.7016,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "C. Tolisso ou A. Gouiri buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "C. Tolisso / A. Gouiri",
@@ -37978,6 +37928,66 @@
       "players": [
        "C. Tolisso",
        "A. Gouiri"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Nakamura ou A. Gouiri buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Nakamura / A. Gouiri",
+     "odds": 1.42,
+     "p": 0.6619,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Nakamura",
+       "A. Gouiri"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Gouiri ou Remi Himbert buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Gouiri / Remi Himbert",
+     "odds": 1.42,
+     "p": 0.6521,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Gouiri",
+       "Remi Himbert"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.42,
+     "p": 0.6521,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
       ],
       "min": 1
      },
