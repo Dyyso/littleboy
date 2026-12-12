@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:26:16.841571+00:00",
+ "generated": "2026-12-12T19:43:47.004840+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T18:26:16.841571+00:00",
+   "created": "2026-12-12T19:43:47.004840+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1583,7 +1583,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T18:26:16.841571+00:00",
+   "created": "2026-12-12T19:43:47.004840+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2848,7 +2848,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T18:26:16.841571+00:00",
+   "created": "2026-12-12T19:43:47.004840+00:00",
    "name": "Safe"
   },
   {
@@ -4282,7 +4282,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T18:26:16.841571+00:00",
+   "created": "2026-12-12T19:43:47.004840+00:00",
    "name": "Hard"
   },
   {
@@ -5104,7 +5104,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294287162601472",
@@ -5130,7 +5131,8 @@
      "result": null,
      "score": "",
      "evo": "repris",
-     "lg": "fra.1"
+     "lg": "fra.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294234754781184",
@@ -5151,8 +5153,8 @@
      },
      "kind": "other",
      "why": "Lecce 15e vs Sassuolo 18e · forme 4/15 vs 1/15 · Sassuolo : 1 défaites de suite · écart moyen en défaite 2.0 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Sassuolo ne perd pas ou perd de 2 buts ou moins",
      "lg": "ita.1",
@@ -5161,8 +5163,7 @@
       "id": "401874982",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · 67'"
+     }
     },
     {
      "event_id": "bc-1294192760348672",
@@ -5216,8 +5217,8 @@
      },
      "kind": "vn",
      "why": "Eintracht Francfort 7e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations · proba 82 % · cote sous-estimée (Betclic 67 %) · historique compatible : Eintracht Frankfurt 12/15, Borussia Mönchengladbach 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Eintracht Francfort ne perd pas ou perd de 1 but ou moins",
      "lg": "ger.1",
@@ -5226,8 +5227,7 @@
       "id": "401884705",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1294255255490560",
@@ -5250,8 +5250,8 @@
      },
      "kind": "small_cap",
      "why": "Manchester City 2e vs Chelsea 7e · forme 6/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 84 % · historique compatible : Chelsea 13/15, Manchester City 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "evo": "modifié",
      "prev": "Chelsea ne perd pas ou perd de 3 buts ou moins",
      "lg": "eng.1",
@@ -5260,8 +5260,7 @@
       "id": "401878742",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · HT"
+     }
     },
     {
      "event_id": "bc-1299831929700352",
@@ -5314,8 +5313,8 @@
      },
      "kind": "other",
      "why": "Real Oviedo 13e vs Real Sociedad B 19e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78 · proba 78 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Real Sociedad B ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -5324,8 +5323,7 @@
       "id": "401882288",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-0 · HT"
+     }
     },
     {
      "event_id": "bc-1299843757666304",
@@ -5359,7 +5357,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 28'"
+     "live": "1-1 · 85'"
     },
     {
      "event_id": "bc-1294288363212832",
@@ -5391,7 +5389,8 @@
       "id": "401876670",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-1 · 44'"
     },
     {
      "event_id": "bc-1294234513592324",
@@ -6324,7 +6323,8 @@
      "why": "Renaissance Ezzmamra 16e vs Union Sportif Amal Tiznit 13e · forme 1/15 vs 5/15 · proba 89 %",
      "result": null,
      "score": "",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294287162601472",
@@ -6349,7 +6349,8 @@
      "why": "Paris SG 3e vs Paris FC 3e · forme 10/15 vs 10/15 · écart moyen en défaite 1.0 · proba 89 % · cote sous-estimée (Betclic 75 %) · historique compatible : Paris FC 13/13, Paris FC 11/13",
      "result": null,
      "score": "",
-     "lg": "fra.1"
+     "lg": "fra.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294234754781184",
@@ -6372,16 +6373,15 @@
      },
      "kind": "small_cap",
      "why": "Lecce 15e vs Sassuolo 18e · forme 4/15 vs 1/15 · Sassuolo : 1 défaites de suite · écart moyen en défaite 2.0 · proba 90 % · historique compatible : Sassuolo 12/14, Lecce 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "ita.1",
      "espn": {
       "lg": "ita.1",
       "id": "401874982",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · 67'"
+     }
     },
     {
      "event_id": "bc-1294192760348672",
@@ -6435,16 +6435,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Eintracht Francfort 7e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations · proba 91 % · cote sous-estimée (Betclic 83 %) · historique compatible : Eintracht Frankfurt 13/15, Borussia Mönchengladbach 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "ger.1",
      "espn": {
       "lg": "ger.1",
       "id": "401884705",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1294255255490560",
@@ -6467,16 +6466,15 @@
      },
      "kind": "small_cap",
      "why": "Manchester City 2e vs Chelsea 7e · forme 6/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 96 % · cote sous-estimée (Betclic 91 %) · historique compatible : Chelsea 15/15, Manchester City 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401878742",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · HT"
+     }
     },
     {
      "event_id": "bc-1299831929700352",
@@ -6530,16 +6528,15 @@
      },
      "kind": "small_cap",
      "why": "Real Oviedo 13e vs Real Sociedad B 19e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78 · proba 89 % · historique compatible : Real Sociedad II 13/15, Real Oviedo 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401882288",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-0 · HT"
+     }
     },
     {
      "event_id": "bc-1299843757666304",
@@ -6571,7 +6568,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 28'"
+     "live": "1-1 · 85'"
     },
     {
      "event_id": "bc-1294288363212832",
@@ -6602,7 +6599,8 @@
       "id": "401876670",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-1 · 44'"
     },
     {
      "event_id": "bc-1294234513592324",
@@ -7530,7 +7528,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Renaissance Ezzmamra ne perd pas ou perd de 1 but ou moins",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294287162601472",
@@ -7560,7 +7559,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Paris FC ne perd pas ou perd de 2 buts ou moins",
-     "lg": "fra.1"
+     "lg": "fra.1",
+     "warned": true
     },
     {
      "event_id": "bc-1294234754781184",
@@ -7581,8 +7581,8 @@
      },
      "kind": "other",
      "why": "Lecce 15e vs Sassuolo 18e · forme 4/15 vs 1/15 · Sassuolo : 1 défaites de suite · écart moyen en défaite 2.0 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "repris",
      "lg": "ita.1",
      "espn": {
@@ -7590,8 +7590,7 @@
       "id": "401874982",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · 67'"
+     }
     },
     {
      "event_id": "bc-1294192760348672",
@@ -7644,8 +7643,8 @@
      },
      "kind": "vn",
      "why": "Eintracht Francfort 7e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations · proba 82 % · cote sous-estimée (Betclic 67 %) · historique compatible : Eintracht Frankfurt 12/15, Borussia Mönchengladbach 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "repris",
      "lg": "ger.1",
      "espn": {
@@ -7653,8 +7652,7 @@
       "id": "401884705",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1294255255490560",
@@ -7677,8 +7675,8 @@
      },
      "kind": "small_cap",
      "why": "Manchester City 2e vs Chelsea 7e · forme 6/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations · proba 69 % · cote sous-estimée (Betclic 63 %) · historique compatible : Chelsea 12/15, Manchester City 10/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "evo": "modifié",
      "prev": "Chelsea ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
@@ -7687,8 +7685,7 @@
       "id": "401878742",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · HT"
+     }
     },
     {
      "event_id": "bc-1299831929700352",
@@ -7746,8 +7743,8 @@
      },
      "kind": "player",
      "why": "Real Oviedo 13e vs Real Sociedad B 19e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78 · proba 60 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "joueur absent (remboursé)",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "esp.2",
@@ -7790,7 +7787,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 28'"
+     "live": "1-1 · 85'"
     },
     {
      "event_id": "bc-1303890043600896",
@@ -7845,7 +7842,8 @@
       "id": "401876670",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-1 · 44'"
     },
     {
      "event_id": "bc-1294234513592324",
@@ -54770,9 +54768,9 @@
    "played": 12,
    "won": 5,
    "rate": 42,
-   "legs": 198,
-   "legs_won": 183,
-   "legs_rate": 92,
+   "legs": 202,
+   "legs_won": 187,
+   "legs_rate": 93,
    "roi": -32,
    "pending": 2
   },
@@ -54780,8 +54778,8 @@
    "played": 13,
    "won": 2,
    "rate": 15,
-   "legs": 203,
-   "legs_won": 163,
+   "legs": 207,
+   "legs_won": 166,
    "legs_rate": 80,
    "roi": -81,
    "pending": 1
@@ -54790,8 +54788,8 @@
    "played": 13,
    "won": 0,
    "rate": 0,
-   "legs": 206,
-   "legs_won": 131,
+   "legs": 209,
+   "legs_won": 133,
    "legs_rate": 64,
    "roi": -100,
    "pending": 1
@@ -54815,13 +54813,13 @@
  },
  "diag": {
   "events_received": 545,
-  "events_upcoming": 152,
-  "analysed": 152,
-  "with_stats": 141,
-  "stats_calls": 190,
-  "stats_errors": 82,
-  "settled": 3,
-  "last_odds": "2026-12-12T17:51:39.551Z",
+  "events_upcoming": 151,
+  "analysed": 151,
+  "with_stats": 140,
+  "stats_calls": 106,
+  "stats_errors": 85,
+  "settled": 11,
+  "last_odds": "2026-12-12T19:43:27.933Z",
   "skipped": [
    [
     "Matchs Amicaux",
