@@ -24846,6 +24846,39 @@
      }
     },
     {
+     "event_id": "bc-1294133309239296",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T11:15:00.000Z",
+     "home": "PSV Eindhoven",
+     "away": "Telstar",
+     "label": "Telstar ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Telstar ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.4,
+     "p": 0.7327,
+     "p_market": 0.6975,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62 · proba 73 % · historique compatible : Telstar 14/15, PSV Eindhoven 11/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 2.5 buts",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875514",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294258440015872",
      "sport": "football",
      "competition": "Italie Serie A • J15",
@@ -25350,13 +25383,13 @@
      }
     }
    ],
-   "odds": 3432.88,
-   "p": 0.0006,
+   "odds": 4806.03,
+   "p": 0.0005,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:18:10.644278+00:00"
+   "created": "2026-12-12T09:21:20.909678+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -25526,7 +25559,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:18:10.644278+00:00",
+   "created": "2026-12-12T09:21:20.909678+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -25714,6 +25747,37 @@
      "espn": {
       "lg": "tur.1",
       "id": "401888222",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294133309239296",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T11:15:00.000Z",
+     "home": "PSV Eindhoven",
+     "away": "Telstar",
+     "label": "Telstar ne perd pas ou perd de 5 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Telstar ne perd pas ou perd de 5 buts ou -",
+     "odds": 1.05,
+     "p": 0.9098,
+     "p_market": 0.9209,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -5,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62 · proba 91 % · historique compatible : Telstar 15/15, PSV Eindhoven 14/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875514",
       "swap": false,
       "day": "20261213"
      }
@@ -26141,12 +26205,12 @@
      }
     }
    ],
-   "odds": 4.09,
-   "p": 0.1835,
+   "odds": 4.29,
+   "p": 0.167,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:18:10.644278+00:00"
+   "created": "2026-12-12T09:21:20.909678+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -26371,6 +26435,37 @@
      "espn": {
       "lg": "tur.1",
       "id": "401888222",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294133309239296",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J16",
+     "start": "2026-12-13T11:15:00.000Z",
+     "home": "PSV Eindhoven",
+     "away": "Telstar",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.16,
+     "p": 0.8728,
+     "p_market": 0.7974,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62 · proba 87 % · cote sous-estimée (Betclic 80 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Telstar ne perd pas ou perd de 5 buts ou moins",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875514",
       "swap": false,
       "day": "20261213"
      }
@@ -26847,13 +26942,13 @@
      }
     }
    ],
-   "odds": 44.98,
-   "p": 0.0223,
+   "odds": 52.18,
+   "p": 0.0194,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:18:10.644278+00:00"
+   "created": "2026-12-12T09:21:20.909678+00:00"
   }
  },
  "log": [
@@ -26918,7 +27013,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T09:18:10.644278+00:00",
+ "last_run": "2026-12-12T09:21:20.909678+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -33243,19 +33338,19 @@
   "bc-1294133508476931": {
    "id": "bc-1294133508476931",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "Zwolle",
    "away": "SBV Excelsior",
    "lg": "ned.1",
    "why": "Zwolle 13e vs SBV Excelsior 10e · forme 9/15 vs 6/15 · écart moyen en défaite 3.0",
-   "n_markets": 86,
+   "n_markets": 87,
    "safe": {
     "label": "SBV Excelsior ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "SBV Excelsior ne perd pas ou perd de 2 buts ou -",
     "odds": 1.04,
-    "p": 0.8695,
+    "p": 0.87,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -33276,8 +33371,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9531,
+     "odds": 1.03,
+     "p": 0.9505,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -33293,7 +33388,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "SBV Excelsior ne perd pas ou perd de 2 buts ou -",
      "odds": 1.04,
-     "p": 0.8695,
+     "p": 0.87,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33311,8 +33406,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.8452,
+     "odds": 1.22,
+     "p": 0.8383,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -33327,8 +33422,8 @@
      "label": "SBV Excelsior ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "SBV Excelsior ne perd pas ou perd de 1 but exactement",
-     "odds": 1.17,
-     "p": 0.7775,
+     "odds": 1.16,
+     "p": 0.7782,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33345,8 +33440,8 @@
      "label": "S. Hooijdonk ou K. Kostons buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Hooijdonk / K. Kostons",
-     "odds": 1.38,
-     "p": 0.6742,
+     "odds": 1.42,
+     "p": 0.66,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -33365,8 +33460,8 @@
      "label": "S. Hooijdonk ou E. Sorensen buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Hooijdonk / E. Sorensen",
-     "odds": 1.38,
-     "p": 0.6742,
+     "odds": 1.46,
+     "p": 0.6466,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -33382,27 +33477,11 @@
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.55,
-     "p": 0.6526,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Zwolle ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Zwolle ou Nul",
-     "odds": 1.38,
-     "p": 0.6453,
+     "odds": 1.39,
+     "p": 0.6458,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33410,6 +33489,22 @@
       "max": null
      },
      "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.61,
+     "p": 0.6448,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -35802,29 +35897,183 @@
   "bc-1294133309239296": {
    "id": "bc-1294133309239296",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-13T11:15:00.000Z",
    "home": "PSV Eindhoven",
    "away": "Telstar",
    "lg": "ned.1",
    "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 84,
+   "safe": {
+    "label": "Telstar ne perd pas ou perd de 5 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Telstar ne perd pas ou perd de 5 buts ou -",
+    "odds": 1.05,
+    "p": 0.9098,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -5,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire PSV Eindhoven",
-     "market": "Résultat du match (t. rég)",
-     "sel": "PSV Eindhoven",
-     "odds": 1.1,
-     "p": 0.7207,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.03,
+     "p": 0.9572,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Telstar ne perd pas ou perd de 5 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Telstar ne perd pas ou perd de 5 buts ou -",
+     "odds": 1.05,
+     "p": 0.9098,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -5,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "PSV Eindhoven ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "PSV Eindhoven ou Nul",
+     "odds": 1.02,
+     "p": 0.8993,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Pepi ou M. Bro Hansen buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "R. Pepi / M. Bro Hansen",
+     "odds": 1.05,
+     "p": 0.8818,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Pepi",
+       "M. Bro Hansen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Lammers ou M. Bro Hansen buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Lammers / M. Bro Hansen",
+     "odds": 1.06,
+     "p": 0.8735,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Lammers",
+       "M. Bro Hansen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.16,
+     "p": 0.8728,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Til ou M. Bro Hansen buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Til / M. Bro Hansen",
+     "odds": 1.07,
+     "p": 0.8654,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Til",
+       "M. Bro Hansen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Lammers ou R. Pepi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Lammers / R. Pepi",
+     "odds": 1.07,
+     "p": 0.8654,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Lammers",
+       "R. Pepi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
