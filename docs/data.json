@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:24:03.892567+00:00",
+ "generated": "2026-12-12T10:27:02.924003+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T10:24:03.892567+00:00",
+   "created": "2026-12-12T10:27:02.924003+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1019,7 +1019,7 @@
     {
      "event_id": "bc-1294286765187072",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T16:15:00.000Z",
      "home": "Rennes",
      "away": "AS Monaco",
@@ -1362,6 +1362,37 @@
      }
     },
     {
+     "event_id": "bc-1294286842785793",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s®",
+     "start": "2026-12-13T19:45:00.000Z",
+     "home": "Lyon",
+     "away": "Marseille",
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.17,
+     "p": 0.8205,
+     "p_market": 0.8252,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 82 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Marseille ne perd pas ou perd de 2 buts ou moins",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876368",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294192708976640",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -1487,13 +1518,13 @@
      }
     }
    ],
-   "odds": 981.07,
-   "p": 0.0008,
+   "odds": 1147.85,
+   "p": 0.0007,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:24:03.892567+00:00",
+   "created": "2026-12-12T10:27:02.924003+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2246,7 +2277,7 @@
     {
      "event_id": "bc-1294286765187072",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T16:15:00.000Z",
      "home": "Rennes",
      "away": "AS Monaco",
@@ -2548,6 +2579,37 @@
      }
     },
     {
+     "event_id": "bc-1294286842785793",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s®",
+     "start": "2026-12-13T19:45:00.000Z",
+     "home": "Lyon",
+     "away": "Marseille",
+     "label": "Marseille ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Marseille ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9508,
+     "p_market": 0.9055,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 91 %) · historique compatible : Marseille 15/15, Lyon 14/15",
+     "result": null,
+     "score": "",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876368",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294192708976640",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -2666,12 +2728,12 @@
      }
     }
    ],
-   "odds": 11.36,
-   "p": 0.0305,
+   "odds": 11.93,
+   "p": 0.029,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:24:03.892567+00:00",
+   "created": "2026-12-12T10:27:02.924003+00:00",
    "name": "Safe"
   },
   {
@@ -3553,7 +3615,7 @@
     {
      "event_id": "bc-1294286765187072",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s®",
+     "competition": "Ligue 1 McDonald’s® • J14",
      "start": "2026-12-13T16:15:00.000Z",
      "home": "Rennes",
      "away": "AS Monaco",
@@ -3895,6 +3957,42 @@
      }
     },
     {
+     "event_id": "bc-1294286842785793",
+     "sport": "football",
+     "competition": "Ligue 1 McDonald’s®",
+     "start": "2026-12-13T19:45:00.000Z",
+     "home": "Lyon",
+     "away": "Marseille",
+     "label": "A. Harit ou A. Gouiri buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Harit / A. Gouiri",
+     "odds": 1.64,
+     "p": 0.6053,
+     "p_market": 0.5646,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Harit",
+       "A. Gouiri"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 56 %) · Amine Harit : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2) · Amine Gouiri : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Moins de 4.5 buts",
+     "lg": "fra.1",
+     "espn": {
+      "lg": "fra.1",
+      "id": "401876368",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294192708976640",
      "sport": "football",
      "competition": "Espagne LaLiga • J16",
@@ -4018,13 +4116,13 @@
      }
     }
    ],
-   "odds": 2279472.78,
+   "odds": 3738335.36,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:24:03.892567+00:00",
+   "created": "2026-12-12T10:27:02.924003+00:00",
    "name": "Hard"
   },
   {
@@ -47044,7 +47142,7 @@
   {
    "id": "bc-1294286765187072",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-13T16:15:00.000Z",
    "home": "Rennes",
    "away": "AS Monaco",
@@ -47183,26 +47281,6 @@
      ]
     },
     {
-     "label": "B. Dia ou E. Lepaul buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "B. Dia / E. Lepaul",
-     "odds": 1.28,
-     "p": 0.7234,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "B. Dia",
-       "E. Lepaul"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "E. Lepaul ou M. Abline marque (au moins un)",
      "market": "Double chance buteur (remplaçants inclus - t. rég)",
      "sel": "E. Lepaul / M. Abline",
@@ -47214,6 +47292,26 @@
       "players": [
        "E. Lepaul",
        "M. Abline"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Dia ou E. Lepaul buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Dia / E. Lepaul",
+     "odds": 1.29,
+     "p": 0.7178,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Dia",
+       "E. Lepaul"
       ],
       "min": 1
      },
@@ -49632,48 +49730,186 @@
    "away": "Marseille",
    "lg": "fra.1",
    "why": "Lyon 4e vs Marseille 2e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 23,
+   "safe": {
+    "label": "Marseille ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Marseille ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.05,
+    "p": 0.9508,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Marseille",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Marseille",
-     "odds": 3.05,
-     "p": 0.4468,
+     "label": "Marseille ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Marseille ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.05,
+     "p": 0.9508,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9396,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Lyon",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Lyon",
-     "odds": 2.13,
-     "p": 0.4218,
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.06,
+     "p": 0.9192,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "under": 5.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.17,
+     "p": 0.8205,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.805,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Marseille ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Marseille ne perd pas ou perd de 1 but exactement",
+     "odds": 1.2,
+     "p": 0.7992,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Lyon ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Lyon ne perd pas ou perd de 1 but exactement",
+     "odds": 1.09,
+     "p": 0.7016,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Tolisso ou A. Gouiri buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Tolisso / A. Gouiri",
+     "odds": 1.45,
+     "p": 0.6793,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Tolisso",
+       "A. Gouiri"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "A. Harit ou A. Gouiri buteur ou passeur décisif (au moins un)"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "Marseille ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "Moins de 4.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1294192708976640",
@@ -54167,10 +54403,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 81,
+  "stats_calls": 71,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T10:23:47.152Z",
+  "last_odds": "2026-12-12T10:26:47.160Z",
   "skipped": [
    [
     "Matchs Amicaux",
