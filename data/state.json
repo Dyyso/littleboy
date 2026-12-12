@@ -20897,7 +20897,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "1-0 · 6'"
+     "live": "1-0 · 13'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -20929,7 +20929,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 7'"
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -20961,7 +20961,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 7'"
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -20993,7 +20993,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 6'"
+     "live": "0-0 · 12'"
     },
     {
      "event_id": "bc-1294233875025920",
@@ -22073,7 +22073,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "1-0 · 6'"
+     "live": "1-0 · 13'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -22106,7 +22106,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 7'"
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -22138,7 +22138,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 7'"
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -22170,7 +22170,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 6'"
+     "live": "0-0 · 12'"
     },
     {
      "event_id": "bc-1294233875025920",
@@ -23502,7 +23502,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "1-0 · 6'"
+     "live": "1-0 · 13'"
     },
     {
      "event_id": "bc-1294288031875072",
@@ -23536,7 +23536,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 7'"
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -23567,7 +23567,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 7'"
+     "live": "0-0 · 13'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -24892,28 +24892,25 @@
     {
      "event_id": "bc-1294133309239296",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J16",
      "start": "2026-12-13T11:15:00.000Z",
      "home": "PSV Eindhoven",
      "away": "Telstar",
-     "label": "Telstar ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Telstar ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.4,
-     "p": 0.7321,
-     "p_market": 0.6938,
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.16,
+     "p": 0.8742,
+     "p_market": 0.8,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
+      "k": "total",
+      "over": 2.5
      },
-     "kind": "small_cap",
-     "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62 · proba 73 % · historique compatible : Telstar 14/15, PSV Eindhoven 11/15",
+     "kind": "other",
+     "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62 · proba 87 % · cote sous-estimée (Betclic 80 %)",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Plus de 2.5 buts",
+     "evo": "repris",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
@@ -25091,7 +25088,7 @@
     {
      "event_id": "bc-1294133318668288",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J16",
      "start": "2026-12-13T13:30:00.000Z",
      "home": "Groningen",
      "away": "Feyenoord",
@@ -26070,13 +26067,13 @@
      }
     }
    ],
-   "odds": 4454660.08,
+   "odds": 3691004.07,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:10:05.451111+00:00"
+   "created": "2026-12-12T13:13:22.246651+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -26254,7 +26251,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T13:10:05.451111+00:00",
+   "created": "2026-12-12T13:13:22.246651+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26480,14 +26477,14 @@
     {
      "event_id": "bc-1294133309239296",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J16",
      "start": "2026-12-13T11:15:00.000Z",
      "home": "PSV Eindhoven",
      "away": "Telstar",
      "label": "Telstar ne perd pas ou perd de 5 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Telstar ne perd pas ou perd de 5 buts ou -",
-     "odds": 1.05,
+     "odds": 1.06,
      "p": 0.9095,
      "p_market": 0.9192,
      "cond": {
@@ -26635,7 +26632,7 @@
     {
      "event_id": "bc-1294133318668288",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J16",
      "start": "2026-12-13T13:30:00.000Z",
      "home": "Groningen",
      "away": "Feyenoord",
@@ -27514,12 +27511,12 @@
      }
     }
    ],
-   "odds": 13.26,
+   "odds": 13.38,
    "p": 0.0239,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:10:05.451111+00:00"
+   "created": "2026-12-12T13:13:22.246651+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -27782,7 +27779,7 @@
     {
      "event_id": "bc-1294133309239296",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J16",
      "start": "2026-12-13T11:15:00.000Z",
      "home": "PSV Eindhoven",
      "away": "Telstar",
@@ -27974,7 +27971,7 @@
     {
      "event_id": "bc-1294133318668288",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J16",
      "start": "2026-12-13T13:30:00.000Z",
      "home": "Groningen",
      "away": "Feyenoord",
@@ -28921,7 +28918,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:10:05.451111+00:00"
+   "created": "2026-12-12T13:13:22.246651+00:00"
   }
  },
  "log": [
@@ -28986,7 +28983,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T13:10:05.451111+00:00",
+ "last_run": "2026-12-12T13:13:22.246651+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -35355,7 +35352,7 @@
   "bc-1294133508476931": {
    "id": "bc-1294133508476931",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "Zwolle",
    "away": "SBV Excelsior",
@@ -35457,34 +35454,14 @@
      "label": "S. Hooijdonk ou K. Kostons buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Hooijdonk / K. Kostons",
-     "odds": 1.42,
-     "p": 0.66,
+     "odds": 1.43,
+     "p": 0.6566,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "S. Hooijdonk",
        "K. Kostons"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Hooijdonk ou E. Sorensen buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Hooijdonk / E. Sorensen",
-     "odds": 1.46,
-     "p": 0.6466,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Hooijdonk",
-       "E. Sorensen"
       ],
       "min": 1
      },
@@ -35524,6 +35501,26 @@
      "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Hooijdonk ou E. Sorensen buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Hooijdonk / E. Sorensen",
+     "odds": 1.48,
+     "p": 0.6402,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Hooijdonk",
+       "E. Sorensen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -39453,18 +39450,18 @@
   "bc-1294133309239296": {
    "id": "bc-1294133309239296",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-13T11:15:00.000Z",
    "home": "PSV Eindhoven",
    "away": "Telstar",
    "lg": "ned.1",
    "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62",
-   "n_markets": 84,
+   "n_markets": 85,
    "safe": {
     "label": "Telstar ne perd pas ou perd de 5 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Telstar ne perd pas ou perd de 5 buts ou -",
-    "odds": 1.05,
+    "odds": 1.06,
     "p": 0.9095,
     "cond": {
      "k": "diff",
@@ -39502,7 +39499,7 @@
      "label": "Telstar ne perd pas ou perd de 5 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Telstar ne perd pas ou perd de 5 buts ou -",
-     "odds": 1.05,
+     "odds": 1.06,
      "p": 0.9095,
      "cond": {
       "k": "diff",
@@ -39640,7 +39637,7 @@
   "bc-1294133318668288": {
    "id": "bc-1294133318668288",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-13T13:30:00.000Z",
    "home": "Groningen",
    "away": "Feyenoord",
