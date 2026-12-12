@@ -25356,7 +25356,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:14:38.772752+00:00"
+   "created": "2026-12-12T09:18:10.644278+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -25526,7 +25526,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:14:38.772752+00:00",
+   "created": "2026-12-12T09:18:10.644278+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26146,7 +26146,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:14:38.772752+00:00"
+   "created": "2026-12-12T09:18:10.644278+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -26853,7 +26853,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:14:38.772752+00:00"
+   "created": "2026-12-12T09:18:10.644278+00:00"
   }
  },
  "log": [
@@ -26918,7 +26918,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T09:14:38.772752+00:00",
+ "last_run": "2026-12-12T09:18:10.644278+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -33420,18 +33420,18 @@
   "bc-1294133699309568": {
    "id": "bc-1294133699309568",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-12T17:45:00.000Z",
    "home": "Heerenveen",
    "away": "Go Ahead Eagles",
    "lg": "ned.1",
    "why": "Heerenveen 4e vs Go Ahead Eagles 8e · forme 15/15 vs 6/15 · écart moyen en défaite 2.86 · 2 confrontations",
-   "n_markets": 86,
+   "n_markets": 88,
    "safe": {
     "label": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.04,
+    "odds": 1.05,
     "p": 0.8387,
     "cond": {
      "k": "diff",
@@ -33453,7 +33453,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.09,
+     "odds": 1.1,
      "p": 0.9221,
      "cond": {
       "k": "total",
@@ -33469,7 +33469,7 @@
      "label": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.04,
+     "odds": 1.05,
      "p": 0.8387,
      "cond": {
       "k": "diff",
@@ -33509,7 +33509,7 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.35,
+     "odds": 1.37,
      "p": 0.7937,
      "cond": {
       "k": "total",
@@ -33525,7 +33525,7 @@
      "label": "Heerenveen ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Heerenveen ou Nul",
-     "odds": 1.2,
+     "odds": 1.18,
      "p": 0.7738,
      "cond": {
       "k": "diff",
@@ -33540,17 +33540,17 @@
      ]
     },
     {
-     "label": "J. Trenskow ou L. Machine buteur ou passeur décisif (au moins un)",
+     "label": "L. Oyen ou J. Trenskow buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Trenskow / L. Machine",
-     "odds": 1.22,
-     "p": 0.759,
+     "sel": "L. Oyen / J. Trenskow",
+     "odds": 1.24,
+     "p": 0.7728,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "J. Trenskow",
-       "L. Machine"
+       "L. Oyen",
+       "J. Trenskow"
       ],
       "min": 1
      },
@@ -33563,8 +33563,8 @@
      "label": "J. Trenskow ou M. Rivera buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Trenskow / M. Rivera",
-     "odds": 1.25,
-     "p": 0.7589,
+     "odds": 1.23,
+     "p": 0.7661,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -33580,20 +33580,22 @@
      ]
     },
     {
-     "label": "Go Ahead Eagles ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Go Ahead Eagles ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.15,
-     "p": 0.7493,
+     "label": "J. Trenskow ou L. Machine buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Trenskow / L. Machine",
+     "odds": 1.21,
+     "p": 0.7652,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Trenskow",
+       "L. Machine"
+      ],
+      "min": 1
      },
-     "kind": "small_cap",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
