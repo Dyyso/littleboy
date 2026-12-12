@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T07:48:59.657172+00:00",
+ "generated": "2026-12-12T07:50:42.527150+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -73,7 +73,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T07:48:59.657172+00:00",
+   "created": "2026-12-12T07:50:42.527150+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -150,7 +150,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T07:48:59.657172+00:00",
+   "created": "2026-12-12T07:50:42.527150+00:00",
    "name": "Semi-safe"
   },
   {
@@ -224,7 +224,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T07:48:59.657172+00:00",
+   "created": "2026-12-12T07:50:42.527150+00:00",
    "name": "Safe"
   },
   {
@@ -330,7 +330,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T07:48:59.657172+00:00",
+   "created": "2026-12-12T07:50:42.527150+00:00",
    "name": "Hard"
   },
   {
@@ -43494,10 +43494,10 @@
   "events_upcoming": 175,
   "analysed": 175,
   "with_stats": 160,
-  "stats_calls": 65,
+  "stats_calls": 63,
   "stats_errors": 63,
   "settled": 0,
-  "last_odds": "2026-12-12T07:48:46.488Z",
+  "last_odds": "2026-12-12T07:50:28.773Z",
   "skipped": [
    [
     "Matchs Amicaux",
