@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T12:45:31.508399+00:00",
+ "generated": "2026-12-12T12:56:53.573680+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T12:45:31.508399+00:00",
+   "created": "2026-12-12T12:56:53.573680+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1268,7 +1268,7 @@
     {
      "event_id": "bc-1300750322921472",
      "sport": "football",
-     "competition": "Liga Betclic",
+     "competition": "Liga Betclic • J14",
      "start": "2026-12-13T18:00:00.000Z",
      "home": "Vitoria Guimaraes",
      "away": "Alverca Futebol",
@@ -1546,14 +1546,14 @@
     {
      "event_id": "bc-1300852927135744",
      "sport": "football",
-     "competition": "Liga Betclic",
+     "competition": "Liga Betclic • J14",
      "start": "2026-12-13T20:30:00.000Z",
      "home": "FC Porto",
      "away": "Estrela",
      "label": "Estrela ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Estrela ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.21,
+     "odds": 1.22,
      "p": 0.8657,
      "p_market": 0.7839,
      "cond": {
@@ -1576,13 +1576,13 @@
      }
     }
    ],
-   "odds": 1667.15,
+   "odds": 1680.93,
    "p": 0.0004,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T12:45:31.508399+00:00",
+   "created": "2026-12-12T12:56:53.573680+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2546,7 +2546,7 @@
     {
      "event_id": "bc-1300750322921472",
      "sport": "football",
-     "competition": "Liga Betclic",
+     "competition": "Liga Betclic • J14",
      "start": "2026-12-13T18:00:00.000Z",
      "home": "Vitoria Guimaraes",
      "away": "Alverca Futebol",
@@ -2813,14 +2813,14 @@
     {
      "event_id": "bc-1300852927135744",
      "sport": "football",
-     "competition": "Liga Betclic",
+     "competition": "Liga Betclic • J14",
      "start": "2026-12-13T20:30:00.000Z",
      "home": "FC Porto",
      "away": "Estrela",
      "label": "Estrela ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Estrela ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.21,
+     "odds": 1.22,
      "p": 0.8657,
      "p_market": 0.7839,
      "cond": {
@@ -2842,12 +2842,12 @@
      }
     }
    ],
-   "odds": 13.15,
+   "odds": 13.26,
    "p": 0.0239,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T12:45:31.508399+00:00",
+   "created": "2026-12-12T12:56:53.573680+00:00",
    "name": "Safe"
   },
   {
@@ -3971,7 +3971,7 @@
     {
      "event_id": "bc-1300750322921472",
      "sport": "football",
-     "competition": "Liga Betclic",
+     "competition": "Liga Betclic • J14",
      "start": "2026-12-13T18:00:00.000Z",
      "home": "Vitoria Guimaraes",
      "away": "Alverca Futebol",
@@ -4254,28 +4254,27 @@
     {
      "event_id": "bc-1300852927135744",
      "sport": "football",
-     "competition": "Liga Betclic",
+     "competition": "Liga Betclic • J14",
      "start": "2026-12-13T20:30:00.000Z",
      "home": "FC Porto",
      "away": "Estrela",
-     "label": "Estrela ne perd pas ou perd de 2 buts ou moins",
+     "label": "Estrela ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "sel": "Estrela ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.56,
-     "p": 0.736,
-     "p_market": 0.6016,
+     "sel": "Estrela ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.22,
+     "p": 0.8657,
+     "p_market": 0.7839,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": -2,
+      "min": -3,
       "max": null
      },
      "kind": "small_cap",
-     "why": "FC Porto 1e vs Estrela 12e · forme 13/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 74 % · cote sous-estimée (Betclic 60 %) · historique compatible : Estrela 14/15, FC Porto 11/15",
+     "why": "FC Porto 1e vs Estrela 12e · forme 13/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 87 % · cote sous-estimée (Betclic 78 %) · historique compatible : Estrela 14/15, FC Porto 14/15",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Estrela ne perd pas ou perd de 3 buts ou moins",
+     "evo": "repris",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
@@ -4285,13 +4284,13 @@
      }
     }
    ],
-   "odds": 5696122.72,
+   "odds": 4454660.08,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T12:45:31.508399+00:00",
+   "created": "2026-12-12T12:56:53.573680+00:00",
    "name": "Hard"
   },
   {
@@ -4601,7 +4600,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 6'"
+     "live": "0-0 · 17'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -5840,7 +5839,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 6'"
+     "live": "0-0 · 17'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -7013,7 +7012,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 6'"
+     "live": "0-0 · 17'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -41689,7 +41688,7 @@
   {
    "id": "bc-1299938835197958",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-12T20:30:00.000Z",
    "home": "Gil Vicente",
    "away": "Sporting Portugal",
@@ -41774,7 +41773,7 @@
      "label": "Sporting Portugal ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Sporting Portugal",
-     "odds": 1.19,
+     "odds": 1.2,
      "p": 0.7356,
      "cond": {
       "k": "diff",
@@ -41829,7 +41828,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.28,
+     "odds": 1.27,
      "p": 0.702,
      "cond": {
       "k": "total",
@@ -48976,13 +48975,13 @@
   {
    "id": "bc-1300750322921472",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-13T18:00:00.000Z",
    "home": "Vitoria Guimaraes",
    "away": "Alverca Futebol",
    "lg": "por.1",
    "why": "Vitoria Guimaraes 14e vs Alverca Futebol 9e · forme 6/15 vs 7/15 · écart moyen en défaite 1.4",
-   "n_markets": 102,
+   "n_markets": 104,
    "safe": {
     "label": "Alverca Futebol ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -50982,18 +50981,18 @@
   {
    "id": "bc-1300852927135744",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-13T20:30:00.000Z",
    "home": "FC Porto",
    "away": "Estrela",
    "lg": "por.1",
    "why": "FC Porto 1e vs Estrela 12e · forme 13/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations",
-   "n_markets": 101,
+   "n_markets": 102,
    "safe": {
     "label": "Estrela ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Estrela ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.21,
+    "odds": 1.22,
     "p": 0.8657,
     "cond": {
      "k": "diff",
@@ -51015,7 +51014,7 @@
      "label": "Estrela ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Estrela ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.06,
+     "odds": 1.07,
      "p": 0.954,
      "cond": {
       "k": "diff",
@@ -51068,7 +51067,7 @@
      "label": "Estrela ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Estrela ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.21,
+     "odds": 1.22,
      "p": 0.8657,
      "cond": {
       "k": "diff",
@@ -51079,6 +51078,43 @@
      "kind": "small_cap",
      "cats": [
       "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.1,
+     "p": 0.8478,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Veiga ou B. Sainz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Veiga / B. Sainz",
+     "odds": 1.15,
+     "p": 0.8429,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Veiga",
+       "B. Sainz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "semi",
       "hard"
      ]
@@ -51124,55 +51160,13 @@
       "semi",
       "hard"
      ]
-    },
-    {
-     "label": "Samu Ag. ou G. Veiga buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Samu Ag. / G. Veiga",
-     "odds": 1.12,
-     "p": 0.8267,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Samu Ag.",
-       "G. Veiga"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "W. Gomes ou Samu Ag. buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "W. Gomes / Samu Ag.",
-     "odds": 1.12,
-     "p": 0.8267,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "W. Gomes",
-       "Samu Ag."
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-13",
-     "label": "Estrela ne perd pas ou perd de 2 buts ou moins"
+     "label": "Estrela ne perd pas ou perd de 3 buts ou moins"
     },
     {
      "cat": "safe",
@@ -54877,10 +54871,10 @@
   "events_upcoming": 181,
   "analysed": 181,
   "with_stats": 166,
-  "stats_calls": 86,
+  "stats_calls": 85,
   "stats_errors": 72,
-  "settled": 3,
-  "last_odds": "2026-12-12T12:02:12.770Z",
+  "settled": 0,
+  "last_odds": "2026-12-12T12:56:36.161Z",
   "skipped": [
    [
     "Matchs Amicaux",
