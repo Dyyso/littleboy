@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T12:56:53.573680+00:00",
+ "generated": "2026-12-12T13:00:18.733462+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T12:56:53.573680+00:00",
+   "created": "2026-12-12T13:00:18.733462+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1582,7 +1582,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T12:56:53.573680+00:00",
+   "created": "2026-12-12T13:00:18.733462+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2847,7 +2847,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T12:56:53.573680+00:00",
+   "created": "2026-12-12T13:00:18.733462+00:00",
    "name": "Safe"
   },
   {
@@ -4290,7 +4290,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T12:56:53.573680+00:00",
+   "created": "2026-12-12T13:00:18.733462+00:00",
    "name": "Hard"
   },
   {
@@ -4663,7 +4663,8 @@
       "id": "401876666",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -4694,7 +4695,8 @@
       "id": "401876667",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -5901,7 +5903,8 @@
       "id": "401876666",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -5932,7 +5935,8 @@
       "id": "401876667",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -7078,7 +7082,8 @@
       "id": "401876666",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1294288169226240",
@@ -7108,7 +7113,8 @@
       "id": "401876667",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 1'"
     },
     {
      "event_id": "bc-1299652487966720",
@@ -37422,7 +37428,7 @@
   {
    "id": "bc-1299055115259904",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-12T16:00:00.000Z",
    "home": "Eyupspor",
    "away": "Galatasaray",
@@ -37434,7 +37440,7 @@
     "market": "Double chance (t. rég)",
     "sel": "Nul ou Galatasaray",
     "odds": 1.02,
-    "p": 0.9256,
+    "p": 0.9254,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -37456,7 +37462,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Galatasaray",
      "odds": 1.02,
-     "p": 0.9256,
+     "p": 0.9254,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37475,7 +37481,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.09,
-     "p": 0.9032,
+     "p": 0.9053,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -37491,7 +37497,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Galatasaray",
      "odds": 1.12,
-     "p": 0.8353,
+     "p": 0.835,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37550,8 +37556,8 @@
      "label": "D. Gul ou A. Batrakov buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "D. Gul / A. Batrakov",
-     "odds": 1.13,
-     "p": 0.8194,
+     "odds": 1.14,
+     "p": 0.8122,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -54868,13 +54874,13 @@
  },
  "diag": {
   "events_received": 542,
-  "events_upcoming": 181,
-  "analysed": 181,
-  "with_stats": 166,
-  "stats_calls": 85,
+  "events_upcoming": 176,
+  "analysed": 176,
+  "with_stats": 161,
+  "stats_calls": 84,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-12T12:56:36.161Z",
+  "last_odds": "2026-12-12T13:00:01.720Z",
   "skipped": [
    [
     "Matchs Amicaux",
