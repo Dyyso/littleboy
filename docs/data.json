@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T07:50:42.527150+00:00",
+ "generated": "2026-12-12T07:53:46.680239+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -73,7 +73,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T07:50:42.527150+00:00",
+   "created": "2026-12-12T07:53:46.680239+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -150,7 +150,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T07:50:42.527150+00:00",
+   "created": "2026-12-12T07:53:46.680239+00:00",
    "name": "Semi-safe"
   },
   {
@@ -224,7 +224,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T07:50:42.527150+00:00",
+   "created": "2026-12-12T07:53:46.680239+00:00",
    "name": "Safe"
   },
   {
@@ -330,7 +330,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T07:50:42.527150+00:00",
+   "created": "2026-12-12T07:53:46.680239+00:00",
    "name": "Hard"
   },
   {
@@ -29908,13 +29908,13 @@
    "away": "Grenoble",
    "lg": "fra.2",
    "why": "Red Star FC 10e vs Grenoble 18e · forme 3/15 vs 3/15 · Grenoble : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
-   "n_markets": 86,
+   "n_markets": 97,
    "safe": {
     "label": "Grenoble ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Grenoble ne perd pas ou perd de 2 buts ou -",
     "odds": 1.12,
-    "p": 0.925,
+    "p": 0.9253,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -29935,8 +29935,8 @@
      "label": "Grenoble ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Grenoble ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9575,
+     "odds": 1.03,
+     "p": 0.9577,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29954,8 +29954,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9274,
+     "odds": 1.04,
+     "p": 0.9259,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -29971,7 +29971,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Grenoble ne perd pas ou perd de 2 buts ou -",
      "odds": 1.12,
-     "p": 0.925,
+     "p": 0.9253,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29989,8 +29989,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.25,
-     "p": 0.7688,
+     "odds": 1.28,
+     "p": 0.7648,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -30005,8 +30005,8 @@
      "label": "Red Star FC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Red Star FC ou Nul",
-     "odds": 1.15,
-     "p": 0.7406,
+     "odds": 1.14,
+     "p": 0.741,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -30023,8 +30023,8 @@
      "label": "Grenoble ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Grenoble ne perd pas ou perd de 1 but exactement",
-     "odds": 1.4,
-     "p": 0.7314,
+     "odds": 1.41,
+     "p": 0.7316,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30038,36 +30038,42 @@
      ]
     },
     {
-     "label": "Victoire Red Star FC",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Red Star FC",
-     "odds": 1.59,
-     "p": 0.5481,
+     "label": "G. Trani ou D. Durand buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Trani / D. Durand",
+     "odds": 1.32,
+     "p": 0.7015,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Trani",
+       "D. Durand"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.81,
-     "p": 0.5184,
+     "label": "G. Trani ou J. Ikanga buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Trani / J. Ikanga",
+     "odds": 1.34,
+     "p": 0.691,
      "cond": {
-      "k": "total",
-      "over": 2.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Trani",
+       "J. Ikanga"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -30099,13 +30105,13 @@
    "away": "ASSE",
    "lg": "fra.2",
    "why": "ASSE 1e vs Pau FC 9e · forme 10/15 vs 6/15 · Pau FC : 3 défaites de suite · écart moyen en défaite 1.78",
-   "n_markets": 86,
+   "n_markets": 97,
    "safe": {
     "label": "ASSE ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "ASSE ne perd pas ou perd de 1 but exactement",
-    "odds": 1.04,
-    "p": 0.9049,
+    "odds": 1.03,
+    "p": 0.9083,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -30126,8 +30132,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9219,
+     "odds": 1.05,
+     "p": 0.9158,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -30142,8 +30148,8 @@
      "label": "ASSE ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "ASSE ne perd pas ou perd de 1 but exactement",
-     "odds": 1.04,
-     "p": 0.9049,
+     "odds": 1.03,
+     "p": 0.9083,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30158,27 +30164,11 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.23,
-     "p": 0.7561,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "ASSE ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou ASSE",
-     "odds": 1.19,
-     "p": 0.7454,
+     "odds": 1.16,
+     "p": 0.7511,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30192,33 +30182,34 @@
      ]
     },
     {
-     "label": "Victoire ASSE",
-     "market": "Résultat du match (t. rég)",
-     "sel": "ASSE",
-     "odds": 1.77,
-     "p": 0.5657,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.3,
+     "p": 0.7399,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Marten-Chris Paalberg buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
-     "sel": "Marten-Chris Paalberg – 1 fois ou +",
-     "odds": 1.75,
-     "p": 0.5291,
+     "label": "A. Boakye ou I. Cardona buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Boakye / I. Cardona",
+     "odds": 1.38,
+     "p": 0.6359,
      "cond": {
-      "k": "player",
+      "k": "players_any",
       "stat": "ga",
-      "player": "Marten-Chris Paalberg",
+      "players": [
+       "A. Boakye",
+       "I. Cardona"
+      ],
       "min": 1
      },
      "kind": "player",
@@ -30227,34 +30218,62 @@
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.73,
-     "p": 0.522,
+     "label": "A. Boakye ou Z. Davitashvili buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Boakye / Z. Davitashvili",
+     "odds": 1.35,
+     "p": 0.6071,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Boakye",
+       "Z. Davitashvili"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.76,
-     "p": 0.5008,
+     "label": "Z. Davitashvili ou I. Cardona buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Z. Davitashvili / I. Cardona",
+     "odds": 1.31,
+     "p": 0.5986,
      "cond": {
-      "k": "total",
-      "over": 2.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Z. Davitashvili",
+       "I. Cardona"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Breum ou Z. Davitashvili buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Breum / Z. Davitashvili",
+     "odds": 1.37,
+     "p": 0.58,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Breum",
+       "Z. Davitashvili"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -35504,7 +35523,7 @@
   {
    "id": "bc-1294288363212832",
    "sport": "football",
-   "competition": "Ligue 2 BKT® • J15",
+   "competition": "Ligue 2 BKT®",
    "start": "2026-12-12T19:00:00.000Z",
    "home": "FC Metz",
    "away": "Reims",
@@ -35516,7 +35535,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Reims ne perd pas ou perd de 1 but exactement",
     "odds": 1.15,
-    "p": 0.8848,
+    "p": 0.8875,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -35538,7 +35557,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9472,
+     "p": 0.9478,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -35554,7 +35573,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Reims ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.9259,
+     "p": 0.9273,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35573,7 +35592,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Reims ne perd pas ou perd de 1 but exactement",
      "odds": 1.15,
-     "p": 0.8848,
+     "p": 0.8875,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35592,7 +35611,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.19,
-     "p": 0.8271,
+     "p": 0.8287,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -35608,7 +35627,7 @@
      "market": "Double chance (t. rég)",
      "sel": "FC Metz ou Nul",
      "odds": 1.43,
-     "p": 0.6763,
+     "p": 0.6721,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35626,7 +35645,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Reims",
      "odds": 1.48,
-     "p": 0.6603,
+     "p": 0.6643,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35644,7 +35663,7 @@
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
      "odds": 1.56,
-     "p": 0.6335,
+     "p": 0.6355,
      "cond": {
       "k": "btts",
       "yes": true
@@ -35660,7 +35679,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
      "odds": 1.63,
-     "p": 0.6055,
+     "p": 0.608,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -43494,10 +43513,10 @@
   "events_upcoming": 175,
   "analysed": 175,
   "with_stats": 160,
-  "stats_calls": 63,
+  "stats_calls": 68,
   "stats_errors": 63,
   "settled": 0,
-  "last_odds": "2026-12-12T07:50:28.773Z",
+  "last_odds": "2026-12-12T07:53:34.064Z",
   "skipped": [
    [
     "Matchs Amicaux",
