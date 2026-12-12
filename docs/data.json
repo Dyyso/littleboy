@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:03:07.725873+00:00",
+ "generated": "2026-12-12T11:08:10.139242+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:03:07.725873+00:00",
+   "created": "2026-12-12T11:08:10.139242+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -250,6 +250,37 @@
      }
     },
     {
+     "event_id": "bc-1300340718718976",
+     "sport": "football",
+     "competition": "Japon J-League",
+     "start": "2026-12-13T05:00:00.000Z",
+     "home": "Fagiano Okayama",
+     "away": "Kashiwa Reysol",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7999,
+     "p_market": 0.7779,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Kashiwa Reysol 3e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71 · proba 80 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Fagiano Okayama ne perd pas ou perd de 2 buts ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877506",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1300291485990912",
      "sport": "football",
      "competition": "Japon J-League",
@@ -282,7 +313,7 @@
     {
      "event_id": "bc-1300321543409779",
      "sport": "football",
-     "competition": "Japon J-League",
+     "competition": "Japon J-League • J19",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Nagoya Grampus",
      "away": "Mito Hollyhock",
@@ -1518,13 +1549,13 @@
      }
     }
    ],
-   "odds": 1167.48,
-   "p": 0.0007,
+   "odds": 1400.97,
+   "p": 0.0005,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:03:07.725873+00:00",
+   "created": "2026-12-12T11:08:10.139242+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1593,9 +1624,40 @@
      }
     },
     {
-     "event_id": "bc-1300321543409779",
+     "event_id": "bc-1300340718718976",
      "sport": "football",
      "competition": "Japon J-League",
+     "start": "2026-12-13T05:00:00.000Z",
+     "home": "Fagiano Okayama",
+     "away": "Kashiwa Reysol",
+     "label": "Fagiano Okayama ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fagiano Okayama ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.07,
+     "p": 0.8902,
+     "p_market": 0.8688,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Kashiwa Reysol 3e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71 · proba 89 % · historique compatible : Fagiano Okayama 13/15, Kashiwa Reysol 14/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877506",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1300321543409779",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Nagoya Grampus",
      "away": "Mito Hollyhock",
@@ -2728,12 +2790,12 @@
      }
     }
    ],
-   "odds": 11.93,
-   "p": 0.029,
+   "odds": 12.76,
+   "p": 0.0258,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:03:07.725873+00:00",
+   "created": "2026-12-12T11:08:10.139242+00:00",
    "name": "Safe"
   },
   {
@@ -2802,6 +2864,36 @@
      }
     },
     {
+     "event_id": "bc-1300340718718976",
+     "sport": "football",
+     "competition": "Japon J-League",
+     "start": "2026-12-13T05:00:00.000Z",
+     "home": "Fagiano Okayama",
+     "away": "Kashiwa Reysol",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7999,
+     "p_market": 0.7779,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Kashiwa Reysol 3e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71 · proba 80 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877506",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1300291485990912",
      "sport": "football",
      "competition": "Japon J-League",
@@ -2835,7 +2927,7 @@
     {
      "event_id": "bc-1300321543409779",
      "sport": "football",
-     "competition": "Japon J-League",
+     "competition": "Japon J-League • J19",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Nagoya Grampus",
      "away": "Mito Hollyhock",
@@ -4116,13 +4208,13 @@
      }
     }
    ],
-   "odds": 3305235.53,
+   "odds": 3966282.64,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:03:07.725873+00:00",
+   "created": "2026-12-12T11:08:10.139242+00:00",
    "name": "Hard"
   },
   {
@@ -4399,7 +4491,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 30'"
+     "live": "0-1 · 38'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -5640,7 +5732,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 30'"
+     "live": "0-1 · 38'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -6812,7 +6904,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 30'"
+     "live": "0-1 · 38'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -42103,6 +42195,40 @@
      ]
     },
     {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.03,
+     "p": 0.9034,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Kyoto ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kyoto ne perd pas ou perd de 1 but exactement",
+     "odds": 1.06,
+     "p": 0.8544,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
@@ -42111,6 +42237,22 @@
      "cond": {
       "k": "total",
       "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.07,
+     "p": 0.7992,
+     "cond": {
+      "k": "total",
+      "under": 4.5
      },
      "kind": "other",
      "cats": [
@@ -42155,66 +42297,6 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "M. Tulio ou R. Elias buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Tulio / R. Elias",
-     "odds": 1.3,
-     "p": 0.7123,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Tulio",
-       "R. Elias"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Elias ou Alex Souza buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Elias / Alex Souza",
-     "odds": 1.31,
-     "p": 0.7068,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Elias",
-       "Alex Souza"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Silva ou R. Elias buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Silva / R. Elias",
-     "odds": 1.32,
-     "p": 0.7015,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Silva",
-       "R. Elias"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
@@ -42245,8 +42327,27 @@
    "lg": "jpn.1",
    "why": "Kashiwa Reysol 3e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71",
    "n_markets": 98,
-   "safe": null,
-   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
+   "safe": {
+    "label": "Fagiano Okayama ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Fagiano Okayama ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.07,
+    "p": 0.8902,
+    "cond": {
+     "k": "diff",
+     "side": "home",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
      "label": "Plus de 0.5 buts",
@@ -42260,6 +42361,41 @@
      },
      "kind": "other",
      "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.04,
+     "p": 0.9206,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Fagiano Okayama ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fagiano Okayama ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.07,
+     "p": 0.8902,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
       "semi",
       "hard"
      ]
@@ -42283,6 +42419,22 @@
      ]
     },
     {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.09,
+     "p": 0.8236,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
@@ -42293,6 +42445,24 @@
       "over": 1.5
      },
      "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Fagiano Okayama ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fagiano Okayama ne perd pas ou perd de 1 but exactement",
+     "odds": 1.27,
+     "p": 0.7485,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
@@ -42315,100 +42485,36 @@
       "semi",
       "hard"
      ]
-    },
-    {
-     "label": "M. Hosoya ou S. Furuya buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Hosoya / S. Furuya",
-     "odds": 1.43,
-     "p": 0.6475,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Hosoya",
-       "S. Furuya"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. Kakita ou S. Furuya buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Y. Kakita / S. Furuya",
-     "odds": 1.45,
-     "p": 0.6386,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Y. Kakita",
-       "S. Furuya"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Okubo ou M. Hosoya buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Okubo / M. Hosoya",
-     "odds": 1.46,
-     "p": 0.6342,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Okubo",
-       "M. Hosoya"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Fujio ou S. Furuya buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Fujio / S. Furuya",
-     "odds": 1.46,
-     "p": 0.6342,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Fujio",
-       "S. Furuya"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "Fagiano Okayama ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1300321543409779",
    "sport": "football",
-   "competition": "Japon J-League",
+   "competition": "Japon J-League • J19",
    "start": "2026-12-13T06:00:00.000Z",
    "home": "Nagoya Grampus",
    "away": "Mito Hollyhock",
    "lg": "jpn.1",
    "why": "Nagoya Grampus 12e vs Mito Hollyhock 16e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82",
-   "n_markets": 99,
+   "n_markets": 100,
    "safe": {
     "label": "Mito Hollyhock ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -54509,10 +54615,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 71,
+  "stats_calls": 82,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T11:02:50.860Z",
+  "last_odds": "2026-12-12T11:07:46.829Z",
   "skipped": [
    [
     "Matchs Amicaux",
