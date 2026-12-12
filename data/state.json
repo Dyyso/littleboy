@@ -25676,7 +25676,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:45:38.893105+00:00"
+   "created": "2026-12-12T09:47:06.594028+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -25854,7 +25854,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:45:38.893105+00:00",
+   "created": "2026-12-12T09:47:06.594028+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26753,7 +26753,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:45:38.893105+00:00"
+   "created": "2026-12-12T09:47:06.594028+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -27775,7 +27775,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:45:38.893105+00:00"
+   "created": "2026-12-12T09:47:06.594028+00:00"
   }
  },
  "log": [
@@ -27840,7 +27840,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T09:45:38.893105+00:00",
+ "last_run": "2026-12-12T09:47:06.594028+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -29675,13 +29675,13 @@
    "away": "Racing Santander",
    "lg": "esp.1",
    "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57",
-   "n_markets": 172,
+   "n_markets": 173,
    "safe": {
     "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.1,
-    "p": 0.9001,
+    "odds": 1.09,
+    "p": 0.901,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -29703,7 +29703,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.06,
-     "p": 0.9313,
+     "p": 0.9296,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -29719,7 +29719,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 4 buts ou -",
      "odds": 1.02,
-     "p": 0.9288,
+     "p": 0.9294,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29737,8 +29737,8 @@
      "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.1,
-     "p": 0.9001,
+     "odds": 1.09,
+     "p": 0.901,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29756,8 +29756,8 @@
      "label": "Isco ou Cucho Hernandez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Isco / Cucho Hernandez",
-     "odds": 1.11,
-     "p": 0.8362,
+     "odds": 1.12,
+     "p": 0.8317,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -29799,8 +29799,8 @@
      "label": "Racing Santander ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Racing Santander ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.28,
-     "p": 0.8095,
+     "odds": 1.27,
+     "p": 0.8108,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29818,8 +29818,8 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.25,
-     "p": 0.8046,
+     "odds": 1.27,
+     "p": 0.8011,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -29834,8 +29834,8 @@
      "label": "Cucho Hernandez ou Antony buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Cucho Hernandez / Antony",
-     "odds": 1.11,
-     "p": 0.804,
+     "odds": 1.12,
+     "p": 0.7996,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -29847,7 +29847,6 @@
      },
      "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -29862,13 +29861,13 @@
    "away": "Barcelone",
    "lg": "esp.1",
    "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1",
-   "n_markets": 169,
+   "n_markets": 240,
    "safe": {
     "label": "Barcelone ou nul (VN)",
     "market": "Double chance (t. rég)",
     "sel": "Nul ou Barcelone",
-    "odds": 1.02,
-    "p": 0.9679,
+    "odds": 1.04,
+    "p": 0.9638,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -29889,8 +29888,8 @@
      "label": "Barcelone ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Barcelone",
-     "odds": 1.02,
-     "p": 0.9679,
+     "odds": 1.04,
+     "p": 0.9638,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29909,7 +29908,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.04,
-     "p": 0.9523,
+     "p": 0.9533,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -29945,8 +29944,8 @@
      "label": "A. Gordon ou Raphinha buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Gordon / Raphinha",
-     "odds": 1.02,
-     "p": 0.9147,
+     "odds": 1.03,
+     "p": 0.9094,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -29966,55 +29965,13 @@
      "label": "D. Olmo ou Raphinha buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "D. Olmo / Raphinha",
-     "odds": 1.04,
-     "p": 0.9098,
+     "odds": 1.05,
+     "p": 0.9047,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "D. Olmo",
-       "Raphinha"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "K.Adeyemi ou Raphinha buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "K.Adeyemi / Raphinha",
-     "odds": 1.03,
-     "p": 0.899,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "K.Adeyemi",
-       "Raphinha"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "F. Lopez ou Raphinha buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "F. Lopez / Raphinha",
-     "odds": 1.03,
-     "p": 0.899,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "F. Lopez",
        "Raphinha"
       ],
       "min": 1
@@ -30046,6 +30003,48 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "K.Adeyemi ou Raphinha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K.Adeyemi / Raphinha",
+     "odds": 1.04,
+     "p": 0.8903,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K.Adeyemi",
+       "Raphinha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Lopez ou Raphinha buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Lopez / Raphinha",
+     "odds": 1.05,
+     "p": 0.8818,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Lopez",
+       "Raphinha"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   },
@@ -30058,13 +30057,13 @@
    "away": "Alaves",
    "lg": "esp.1",
    "why": "Alaves 9e vs Levante 18e · forme 8/15 vs 2/15 · Levante : 2 défaites de suite · écart moyen en défaite 1.86",
-   "n_markets": 171,
+   "n_markets": 240,
    "safe": {
     "label": "Alaves ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Alaves ne perd pas ou perd de 1 but exactement",
-    "odds": 1.12,
-    "p": 0.8837,
+    "odds": 1.13,
+    "p": 0.8838,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -30082,11 +30081,27 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9407,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Alaves ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Alaves ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9379,
+     "p": 0.9377,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30101,27 +30116,11 @@
      ]
     },
     {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9364,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Alaves ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Alaves ne perd pas ou perd de 1 but exactement",
-     "odds": 1.12,
-     "p": 0.8837,
+     "odds": 1.13,
+     "p": 0.8838,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30139,8 +30138,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.25,
-     "p": 0.7974,
+     "odds": 1.22,
+     "p": 0.8088,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -30155,8 +30154,8 @@
      "label": "Alaves ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Alaves",
-     "odds": 1.44,
-     "p": 0.7365,
+     "odds": 1.43,
+     "p": 0.7375,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30173,8 +30172,8 @@
      "label": "T. Martinez ou M. Diaz ou K. Etta marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "T. Martinez / M. Diaz / K. Etta",
-     "odds": 1.41,
-     "p": 0.6567,
+     "odds": 1.38,
+     "p": 0.671,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -30194,8 +30193,8 @@
      "label": "T. Martinez ou Iv. Romero ou K. Etta marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "T. Martinez / Iv. Romero / K. Etta",
-     "odds": 1.41,
-     "p": 0.6567,
+     "odds": 1.39,
+     "p": 0.6661,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -30215,8 +30214,8 @@
      "label": "T. Martinez ou M. Diaz ou Iv. Romero marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "T. Martinez / M. Diaz / Iv. Romero",
-     "odds": 1.43,
-     "p": 0.6202,
+     "odds": 1.39,
+     "p": 0.6314,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -30243,13 +30242,13 @@
    "away": "Rayo Vallecano",
    "lg": "esp.1",
    "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations",
-   "n_markets": 170,
+   "n_markets": 243,
    "safe": {
     "label": "Rayo Vallecano ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Rayo Vallecano ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.03,
-    "p": 0.9413,
+    "odds": 1.04,
+    "p": 0.9407,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -30267,27 +30266,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9583,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Rayo Vallecano ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Rayo Vallecano ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.03,
-     "p": 0.9413,
+     "odds": 1.04,
+     "p": 0.9407,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30305,8 +30288,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.14,
-     "p": 0.8556,
+     "odds": 1.12,
+     "p": 0.8677,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -30321,8 +30304,8 @@
      "label": "Rayo Vallecano ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Rayo Vallecano ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.14,
-     "p": 0.8337,
+     "odds": 1.15,
+     "p": 0.833,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30361,8 +30344,8 @@
      "label": "G. Mikautadze ou Ayoze ou G. Moreno marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "G. Mikautadze / Ayoze / G. Moreno",
-     "odds": 1.18,
-     "p": 0.7799,
+     "odds": 1.14,
+     "p": 0.7965,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -30379,16 +30362,16 @@
      ]
     },
     {
-     "label": "I. Akhomach ou G. Mikautadze buteur ou passeur décisif (au moins un)",
+     "label": "N. Pepe ou G. Mikautadze buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Akhomach / G. Mikautadze",
-     "odds": 1.22,
-     "p": 0.7654,
+     "sel": "N. Pepe / G. Mikautadze",
+     "odds": 1.2,
+     "p": 0.7603,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "I. Akhomach",
+       "N. Pepe",
        "G. Mikautadze"
       ],
       "min": 1
@@ -30399,17 +30382,38 @@
      ]
     },
     {
-     "label": "N. Pepe ou G. Mikautadze buteur ou passeur décisif (au moins un)",
+     "label": "T. Oluwaseyi ou G. Mikautadze ou G. Moreno marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "T. Oluwaseyi / G. Mikautadze / G. Moreno",
+     "odds": 1.17,
+     "p": 0.7549,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "T. Oluwaseyi",
+       "G. Mikautadze",
+       "G. Moreno"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Mikautadze ou T. Oluwaseyi buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Pepe / G. Mikautadze",
-     "odds": 1.19,
-     "p": 0.7652,
+     "sel": "G. Mikautadze / T. Oluwaseyi",
+     "odds": 1.18,
+     "p": 0.7497,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "N. Pepe",
-       "G. Mikautadze"
+       "G. Mikautadze",
+       "T. Oluwaseyi"
       ],
       "min": 1
      },
@@ -35240,8 +35244,8 @@
      "label": "Victoire Atlético Madrid",
      "market": "Résultat du match (t. rég)",
      "sel": "Atlético Madrid",
-     "odds": 1.29,
-     "p": 0.6235,
+     "odds": 1.3,
+     "p": 0.6241,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35273,8 +35277,8 @@
      "label": "Victoire Athletic Bilbao",
      "market": "Résultat du match (t. rég)",
      "sel": "Athletic Bilbao",
-     "odds": 2.08,
-     "p": 0.3984,
+     "odds": 2.13,
+     "p": 0.3986,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35291,8 +35295,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.27,
-     "p": 0.3344,
+     "odds": 3.33,
+     "p": 0.334,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35324,8 +35328,8 @@
      "label": "Victoire Real Madrid",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Madrid",
-     "odds": 1.1,
-     "p": 0.6621,
+     "odds": 1.11,
+     "p": 0.6644,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35357,8 +35361,8 @@
      "label": "Victoire Real Sociedad",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Sociedad",
-     "odds": 1.48,
-     "p": 0.5346,
+     "odds": 1.51,
+     "p": 0.5345,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38738,7 +38742,7 @@
      "label": "Victoire Espanyol",
      "market": "Résultat du match (t. rég)",
      "sel": "Espanyol",
-     "odds": 2.42,
+     "odds": 2.4,
      "p": 0.3812,
      "cond": {
       "k": "diff",
@@ -40022,8 +40026,8 @@
      "label": "Victoire Séville",
      "market": "Résultat du match (t. rég)",
      "sel": "Séville",
-     "odds": 1.44,
-     "p": 0.5093,
+     "odds": 1.46,
+     "p": 0.51,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -46510,7 +46514,7 @@
      "label": "Victoire Espanyol",
      "market": "Résultat du match (t. rég)",
      "sel": "Espanyol",
-     "odds": 3.15,
+     "odds": 3.18,
      "p": 0.3539,
      "cond": {
       "k": "diff",
@@ -46528,7 +46532,7 @@
      "label": "Victoire Valence",
      "market": "Résultat du match (t. rég)",
      "sel": "Valence",
-     "odds": 2.05,
+     "odds": 2.1,
      "p": 0.3427,
      "cond": {
       "k": "diff",
@@ -46546,7 +46550,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.17,
+     "odds": 3.23,
      "p": 0.3034,
      "cond": {
       "k": "diff",
@@ -46576,8 +46580,8 @@
      "label": "Victoire Villarreal",
      "market": "Résultat du match (t. rég)",
      "sel": "Villarreal",
-     "odds": 2.22,
-     "p": 0.4202,
+     "odds": 2.25,
+     "p": 0.4203,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -46594,8 +46598,8 @@
      "label": "Victoire Osasuna",
      "market": "Résultat du match (t. rég)",
      "sel": "Osasuna",
-     "odds": 2.7,
-     "p": 0.3385,
+     "odds": 2.73,
+     "p": 0.3387,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -46627,8 +46631,8 @@
      "label": "Victoire Barcelone",
      "market": "Résultat du match (t. rég)",
      "sel": "Barcelone",
-     "odds": 1.1,
-     "p": 0.7635,
+     "odds": 1.11,
+     "p": 0.7644,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -48832,7 +48836,7 @@
      "label": "Victoire Atlético Madrid",
      "market": "Résultat du match (t. rég)",
      "sel": "Atlético Madrid",
-     "odds": 1.8,
+     "odds": 1.81,
      "p": 0.5309,
      "cond": {
       "k": "diff",
@@ -49600,8 +49604,8 @@
      "label": "Victoire Alaves",
      "market": "Résultat du match (t. rég)",
      "sel": "Alaves",
-     "odds": 1.68,
-     "p": 0.4805,
+     "odds": 1.69,
+     "p": 0.4796,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49618,8 +49622,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.53,
-     "p": 0.3014,
+     "odds": 3.47,
+     "p": 0.3021,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49717,8 +49721,8 @@
      "label": "Victoire Real Madrid",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Madrid",
-     "odds": 1.25,
-     "p": 0.5898,
+     "odds": 1.24,
+     "p": 0.5902,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -49978,6 +49982,57 @@
       "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1300882992951479": {
+   "id": "bc-1300882992951479",
+   "sport": "football",
+   "competition": "Espagne LaLiga",
+   "start": "2026-12-21T20:00:00.000Z",
+   "home": "Athletic Bilbao",
+   "away": "Betis",
+   "lg": "esp.1",
+   "why": "Athletic Bilbao 6e vs Betis 4e · forme 8/15 vs 10/15 · écart moyen en défaite 2.5 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Betis",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Betis",
+     "odds": 3.22,
+     "p": 0.3739,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Athletic Bilbao",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Athletic Bilbao",
+     "odds": 1.93,
+     "p": 0.3664,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
