@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:42:49.536268+00:00",
+ "generated": "2026-12-12T11:46:35.815058+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:42:49.536268+00:00",
+   "created": "2026-12-12T11:46:35.815058+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -857,7 +857,7 @@
     {
      "event_id": "bc-1294350129586176",
      "sport": "football",
-     "competition": "Allemagne Bundesliga",
+     "competition": "Allemagne Bundesliga • J13",
      "start": "2026-12-13T14:30:00.000Z",
      "home": "Mayence",
      "away": "Fribourg",
@@ -1108,7 +1108,7 @@
     {
      "event_id": "bc-1294350294216704",
      "sport": "football",
-     "competition": "Allemagne Bundesliga",
+     "competition": "Allemagne Bundesliga • J13",
      "start": "2026-12-13T16:30:00.000Z",
      "home": "Hoffenheim",
      "away": "Bayern Munich",
@@ -1582,7 +1582,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:42:49.536268+00:00",
+   "created": "2026-12-12T11:46:35.815058+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2180,7 +2180,7 @@
     {
      "event_id": "bc-1294350129586176",
      "sport": "football",
-     "competition": "Allemagne Bundesliga",
+     "competition": "Allemagne Bundesliga • J13",
      "start": "2026-12-13T14:30:00.000Z",
      "home": "Mayence",
      "away": "Fribourg",
@@ -2422,7 +2422,7 @@
     {
      "event_id": "bc-1294350294216704",
      "sport": "football",
-     "competition": "Allemagne Bundesliga",
+     "competition": "Allemagne Bundesliga • J13",
      "start": "2026-12-13T16:30:00.000Z",
      "home": "Hoffenheim",
      "away": "Bayern Munich",
@@ -2847,7 +2847,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:42:49.536268+00:00",
+   "created": "2026-12-12T11:46:35.815058+00:00",
    "name": "Safe"
   },
   {
@@ -3529,7 +3529,7 @@
     {
      "event_id": "bc-1294350129586176",
      "sport": "football",
-     "competition": "Allemagne Bundesliga",
+     "competition": "Allemagne Bundesliga • J13",
      "start": "2026-12-13T14:30:00.000Z",
      "home": "Mayence",
      "away": "Fribourg",
@@ -3814,7 +3814,7 @@
     {
      "event_id": "bc-1294350294216704",
      "sport": "football",
-     "competition": "Allemagne Bundesliga",
+     "competition": "Allemagne Bundesliga • J13",
      "start": "2026-12-13T16:30:00.000Z",
      "home": "Hoffenheim",
      "away": "Bayern Munich",
@@ -4291,7 +4291,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:42:49.536268+00:00",
+   "created": "2026-12-12T11:46:35.815058+00:00",
    "name": "Hard"
   },
   {
@@ -45988,7 +45988,7 @@
   {
    "id": "bc-1294350129586176",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-13T14:30:00.000Z",
    "home": "Mayence",
    "away": "Fribourg",
@@ -47780,7 +47780,7 @@
   {
    "id": "bc-1294350294216704",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-13T16:30:00.000Z",
    "home": "Hoffenheim",
    "away": "Bayern Munich",
@@ -54851,10 +54851,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 85,
+  "stats_calls": 72,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-12T11:42:34.966Z",
+  "last_odds": "2026-12-12T11:46:20.217Z",
   "skipped": [
    [
     "Matchs Amicaux",
