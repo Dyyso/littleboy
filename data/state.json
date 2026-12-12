@@ -24873,15 +24873,65 @@
       "swap": false,
       "day": "20261213"
      }
+    },
+    {
+     "event_id": "bc-1303892722716672",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-13T18:00:00.000Z",
+     "home": "Wydad Casablanca",
+     "away": "Mas Maghrib A Fes",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.51,
+     "p": 0.6362,
+     "p_market": 0.6362,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Wydad Casablanca 2e vs Mas Maghrib A Fes 8e · forme 10/15 vs 5/15 · proba 64 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou moins",
+     "lg": "mar.1"
+    },
+    {
+     "event_id": "bc-1303890683236352",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-13T20:00:00.000Z",
+     "home": "Union Touarga",
+     "away": "FAR Rabat",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.38,
+     "p": 0.697,
+     "p_market": 0.697,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "FAR Rabat 10e vs Union Touarga 9e · forme 6/15 vs 4/15 · Union Touarga : 1 défaites de suite · proba 70 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FAR Rabat ou nul (VN)",
+     "lg": "mar.1"
     }
    ],
-   "odds": 11.15,
-   "p": 0.1129,
+   "odds": 23.24,
+   "p": 0.05,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:14:18.364795+00:00"
+   "created": "2026-12-12T08:29:42.990098+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -25048,7 +25098,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T08:14:18.364795+00:00",
+   "created": "2026-12-12T08:29:42.990098+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -25270,14 +25320,64 @@
       "swap": false,
       "day": "20261213"
      }
+    },
+    {
+     "event_id": "bc-1303892722716672",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-13T18:00:00.000Z",
+     "home": "Wydad Casablanca",
+     "away": "Mas Maghrib A Fes",
+     "label": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9447,
+     "p_market": 0.9447,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Wydad Casablanca 2e vs Mas Maghrib A Fes 8e · forme 10/15 vs 5/15 · proba 94 %",
+     "result": null,
+     "score": "",
+     "lg": "mar.1"
+    },
+    {
+     "event_id": "bc-1303890683236352",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-13T20:00:00.000Z",
+     "home": "Union Touarga",
+     "away": "FAR Rabat",
+     "label": "FAR Rabat ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FAR Rabat ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9275,
+     "p_market": 0.9275,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "FAR Rabat 10e vs Union Touarga 9e · forme 6/15 vs 4/15 · Union Touarga : 1 défaites de suite · proba 93 %",
+     "result": null,
+     "score": "",
+     "lg": "mar.1"
     }
    ],
-   "odds": 1.72,
-   "p": 0.5445,
+   "odds": 1.81,
+   "p": 0.4771,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:14:18.364795+00:00"
+   "created": "2026-12-12T08:29:42.990098+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -25536,15 +25636,68 @@
       "swap": false,
       "day": "20261213"
      }
+    },
+    {
+     "event_id": "bc-1303892722716672",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-13T18:00:00.000Z",
+     "home": "Wydad Casablanca",
+     "away": "Mas Maghrib A Fes",
+     "label": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9447,
+     "p_market": 0.9447,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Wydad Casablanca 2e vs Mas Maghrib A Fes 8e · forme 10/15 vs 5/15 · proba 94 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "mar.1"
+    },
+    {
+     "event_id": "bc-1303890683236352",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-13T20:00:00.000Z",
+     "home": "Union Touarga",
+     "away": "FAR Rabat",
+     "label": "FAR Rabat ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou FAR Rabat",
+     "odds": 1.19,
+     "p": 0.7889,
+     "p_market": 0.7889,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "FAR Rabat 10e vs Union Touarga 9e · forme 6/15 vs 4/15 · Union Touarga : 1 défaites de suite · proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FAR Rabat ne perd pas ou perd de 1 but ou moins",
+     "lg": "mar.1"
     }
    ],
-   "odds": 4.42,
-   "p": 0.2495,
+   "odds": 5.37,
+   "p": 0.1859,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:14:18.364795+00:00"
+   "created": "2026-12-12T08:29:42.990098+00:00"
   }
  },
  "log": [
@@ -25609,7 +25762,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T08:14:18.364795+00:00",
+ "last_run": "2026-12-12T08:29:42.990098+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -41391,19 +41544,19 @@
   "bc-1303890038378496": {
    "id": "bc-1303890038378496",
    "sport": "football",
-   "competition": "Maroc Botola Pro",
+   "competition": "Maroc Botola Pro • J10",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "CODM Meknes",
    "away": "Raja Casablanca",
    "lg": "mar.1",
    "why": "CODM Meknes 3e vs Raja Casablanca 6e · forme 13/15 vs 7/15 · Raja Casablanca : 1 défaites de suite",
-   "n_markets": 69,
+   "n_markets": 77,
    "safe": {
     "label": "Raja Casablanca ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Raja Casablanca ne perd pas ou perd de 1 but exactement",
-    "odds": 1.07,
-    "p": 0.8497,
+    "odds": 1.1,
+    "p": 0.8494,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -41425,7 +41578,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.1,
-     "p": 0.8692,
+     "p": 0.8762,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -41440,8 +41593,8 @@
      "label": "Raja Casablanca ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Raja Casablanca ne perd pas ou perd de 1 but exactement",
-     "odds": 1.07,
-     "p": 0.8497,
+     "odds": 1.1,
+     "p": 0.8494,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41459,8 +41612,8 @@
      "label": "CODM Meknes ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "CODM Meknes ou Nul",
-     "odds": 1.44,
-     "p": 0.68,
+     "odds": 1.38,
+     "p": 0.6723,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41474,14 +41627,14 @@
      ]
     },
     {
-     "label": "Moins de 2.5 buts",
+     "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.44,
-     "p": 0.6442,
+     "sel": "+ de 1,5",
+     "odds": 1.49,
+     "p": 0.6513,
      "cond": {
       "k": "total",
-      "under": 2.5
+      "over": 1.5
      },
      "kind": "other",
      "cats": [
@@ -41493,8 +41646,8 @@
      "label": "Raja Casablanca ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Raja Casablanca",
-     "odds": 1.34,
-     "p": 0.6391,
+     "odds": 1.43,
+     "p": 0.6419,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41508,14 +41661,14 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
+     "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.51,
-     "p": 0.6363,
+     "sel": "- de 2,5",
+     "odds": 1.48,
+     "p": 0.6281,
      "cond": {
       "k": "total",
-      "over": 1.5
+      "under": 2.5
      },
      "kind": "other",
      "cats": [
@@ -41524,31 +41677,37 @@
      ]
     },
     {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.62,
-     "p": 0.5627,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Bettaieb ou M. Oyewusi marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "A. Bettaieb / M. Oyewusi",
-     "odds": 1.86,
-     "p": 0.4978,
+     "label": "Z. Bahrou ou A. Bettaieb ou M. Oyewusi marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "Z. Bahrou / A. Bettaieb / M. Oyewusi",
+     "odds": 1.5,
+     "p": 0.6173,
      "cond": {
       "k": "players_any",
       "stat": "goals",
       "players": [
+       "Z. Bahrou",
+       "A. Bettaieb",
+       "M. Oyewusi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Z. Eddib ou A. Bettaieb ou M. Oyewusi marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "Z. Eddib / A. Bettaieb / M. Oyewusi",
+     "odds": 1.5,
+     "p": 0.6173,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Z. Eddib",
        "A. Bettaieb",
        "M. Oyewusi"
       ],
@@ -41749,22 +41908,142 @@
   "bc-1303890683236352": {
    "id": "bc-1303890683236352",
    "sport": "football",
-   "competition": "Maroc Botola Pro",
+   "competition": "Maroc Botola Pro • J10",
    "start": "2026-12-13T20:00:00.000Z",
    "home": "Union Touarga",
    "away": "FAR Rabat",
    "lg": "mar.1",
    "why": "FAR Rabat 10e vs Union Touarga 9e · forme 6/15 vs 4/15 · Union Touarga : 1 défaites de suite",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 69,
+   "safe": {
+    "label": "FAR Rabat ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "FAR Rabat ne perd pas ou perd de 1 but exactement",
+    "odds": 1.03,
+    "p": 0.9275,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "FAR Rabat ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "FAR Rabat ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9275,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.06,
+     "p": 0.8977,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "FAR Rabat ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou FAR Rabat",
+     "odds": 1.19,
+     "p": 0.7889,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.38,
+     "p": 0.697,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.61,
+     "p": 0.5749,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.69,
+     "p": 0.5356,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire FAR Rabat",
      "market": "Résultat du match (t. rég)",
      "sel": "FAR Rabat",
      "odds": 1.83,
-     "p": 0.5076,
+     "p": 0.5078,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41776,54 +42055,196 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Union Touarga ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Union Touarga ou Nul",
+     "odds": 1.84,
+     "p": 0.4922,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   },
   "bc-1303892722716672": {
    "id": "bc-1303892722716672",
    "sport": "football",
-   "competition": "Maroc Botola Pro",
+   "competition": "Maroc Botola Pro • J10",
    "start": "2026-12-13T18:00:00.000Z",
    "home": "Wydad Casablanca",
    "away": "Mas Maghrib A Fes",
    "lg": "mar.1",
    "why": "Wydad Casablanca 2e vs Mas Maghrib A Fes 8e · forme 10/15 vs 5/15",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 69,
+   "safe": {
+    "label": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9447,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Wydad Casablanca",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Wydad Casablanca",
-     "odds": 2.38,
-     "p": 0.3911,
+     "label": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9447,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.1,
+     "p": 0.8693,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 2.87,
-     "p": 0.3207,
+     "label": "Mas Maghrib A Fes ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mas Maghrib A Fes ne perd pas ou perd de 1 but exactement",
+     "odds": 1.12,
+     "p": 0.8295,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Wydad Casablanca ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Wydad Casablanca ou Nul",
+     "odds": 1.31,
+     "p": 0.7097,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.45,
+     "p": 0.6442,
+     "cond": {
+      "k": "total",
+      "under": 2.5
      },
      "kind": "other",
-     "cats": []
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.51,
+     "p": 0.6362,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Mas Maghrib A Fes ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Mas Maghrib A Fes",
+     "odds": 1.49,
+     "p": 0.6076,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.62,
+     "p": 0.5657,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   },
