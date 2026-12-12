@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:15:59.598152+00:00",
+ "generated": "2026-12-12T10:17:30.894998+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T10:15:59.598152+00:00",
+   "created": "2026-12-12T10:17:30.894998+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -698,7 +698,7 @@
     {
      "event_id": "bc-1294286707519488",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s® • J14",
+     "competition": "Ligue 1 McDonald’s®",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "FC Lorient",
      "away": "Lille",
@@ -1019,7 +1019,7 @@
     {
      "event_id": "bc-1294286765187072",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s® • J14",
+     "competition": "Ligue 1 McDonald’s®",
      "start": "2026-12-13T16:15:00.000Z",
      "home": "Rennes",
      "away": "AS Monaco",
@@ -1493,7 +1493,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:15:59.598152+00:00",
+   "created": "2026-12-12T10:17:30.894998+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1936,7 +1936,7 @@
     {
      "event_id": "bc-1294286707519488",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s® • J14",
+     "competition": "Ligue 1 McDonald’s®",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "FC Lorient",
      "away": "Lille",
@@ -2246,7 +2246,7 @@
     {
      "event_id": "bc-1294286765187072",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s® • J14",
+     "competition": "Ligue 1 McDonald’s®",
      "start": "2026-12-13T16:15:00.000Z",
      "home": "Rennes",
      "away": "AS Monaco",
@@ -2671,7 +2671,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:15:59.598152+00:00",
+   "created": "2026-12-12T10:17:30.894998+00:00",
    "name": "Safe"
   },
   {
@@ -3193,7 +3193,7 @@
     {
      "event_id": "bc-1294286707519488",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s® • J14",
+     "competition": "Ligue 1 McDonald’s®",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "FC Lorient",
      "away": "Lille",
@@ -3553,7 +3553,7 @@
     {
      "event_id": "bc-1294286765187072",
      "sport": "football",
-     "competition": "Ligue 1 McDonald’s® • J14",
+     "competition": "Ligue 1 McDonald’s®",
      "start": "2026-12-13T16:15:00.000Z",
      "home": "Rennes",
      "away": "AS Monaco",
@@ -4024,7 +4024,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:15:59.598152+00:00",
+   "created": "2026-12-12T10:17:30.894998+00:00",
    "name": "Hard"
   },
   {
@@ -37530,8 +37530,8 @@
     "label": "Paris FC ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Paris FC ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.22,
-    "p": 0.8953,
+    "odds": 1.21,
+    "p": 0.8976,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -37552,8 +37552,8 @@
      "label": "Paris FC ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Paris FC ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.07,
-     "p": 0.9517,
+     "odds": 1.06,
+     "p": 0.9532,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37571,8 +37571,8 @@
      "label": "Paris FC ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Paris FC ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.22,
-     "p": 0.8953,
+     "odds": 1.21,
+     "p": 0.8976,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37669,22 +37669,6 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.12,
-     "p": 0.759,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Q. Ndjantou ou O. Dembélé buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Q. Ndjantou / O. Dembélé",
@@ -37701,6 +37685,22 @@
      },
      "kind": "player",
      "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.12,
+     "p": 0.7554,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
       "hard"
      ]
     }
@@ -39765,7 +39765,7 @@
   {
    "id": "bc-1294286907797504",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
+   "competition": "Ligue 1 McDonald’s®",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "OGC Nice",
    "away": "RC Lens",
@@ -39963,7 +39963,7 @@
   {
    "id": "bc-1294286969659392",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
+   "competition": "Ligue 1 McDonald’s®",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Angers SCO",
    "away": "Strasbourg",
@@ -39978,7 +39978,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9551,
+     "p": 0.9557,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -39994,7 +39994,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.19,
-     "p": 0.8506,
+     "p": 0.8522,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40010,7 +40010,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Strasbourg ne perd pas ou perd de 1 but exactement",
      "odds": 1.06,
-     "p": 0.8109,
+     "p": 0.8103,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40140,7 +40140,7 @@
   {
    "id": "bc-1294287414251520",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
+   "competition": "Ligue 1 McDonald’s®",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Brest",
    "away": "Troyes",
@@ -40152,7 +40152,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
     "odds": 1.02,
-    "p": 0.9109,
+    "p": 0.9108,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -40174,7 +40174,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9501,
+     "p": 0.9495,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -40190,7 +40190,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9109,
+     "p": 0.9108,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40209,7 +40209,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Troyes ne perd pas ou perd de 2 buts ou -",
      "odds": 1.1,
-     "p": 0.8438,
+     "p": 0.8434,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40228,7 +40228,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.2,
-     "p": 0.8311,
+     "p": 0.8294,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40244,7 +40244,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Brest ou Nul",
      "odds": 1.19,
-     "p": 0.7614,
+     "p": 0.7623,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40339,7 +40339,7 @@
   {
    "id": "bc-1294287487655936",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
+   "competition": "Ligue 1 McDonald’s®",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Havre AC",
    "away": "Le Mans",
@@ -40351,7 +40351,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Le Mans ne perd pas ou perd de 1 but exactement",
     "odds": 1.13,
-    "p": 0.8794,
+    "p": 0.8802,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -40373,7 +40373,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Le Mans ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9588,
+     "p": 0.9592,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40392,7 +40392,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.04,
-     "p": 0.9353,
+     "p": 0.9345,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -40408,7 +40408,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Le Mans ne perd pas ou perd de 1 but exactement",
      "odds": 1.13,
-     "p": 0.8794,
+     "p": 0.8802,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40427,7 +40427,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.26,
-     "p": 0.7943,
+     "p": 0.7923,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40443,7 +40443,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Le Mans",
      "odds": 1.44,
-     "p": 0.7494,
+     "p": 0.7504,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -44818,7 +44818,7 @@
   {
    "id": "bc-1294286707519488",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
+   "competition": "Ligue 1 McDonald’s®",
    "start": "2026-12-13T14:00:00.000Z",
    "home": "FC Lorient",
    "away": "Lille",
@@ -47039,7 +47039,7 @@
   {
    "id": "bc-1294286765187072",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
+   "competition": "Ligue 1 McDonald’s®",
    "start": "2026-12-13T16:15:00.000Z",
    "home": "Rennes",
    "away": "AS Monaco",
@@ -54162,10 +54162,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 69,
+  "stats_calls": 81,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T10:15:44.381Z",
+  "last_odds": "2026-12-12T10:17:08.144Z",
   "skipped": [
    [
     "Matchs Amicaux",
