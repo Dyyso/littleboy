@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T07:42:35.325441+00:00",
+ "generated": "2026-12-12T07:45:21.727405+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -41,7 +41,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T07:42:35.325441+00:00",
+   "created": "2026-12-12T07:45:21.727405+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -85,7 +85,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T07:42:35.325441+00:00",
+   "created": "2026-12-12T07:45:21.727405+00:00",
    "name": "Hard"
   },
   {
@@ -35849,7 +35849,7 @@
    "away": "Strasbourg",
    "lg": "fra.1",
    "why": "Strasbourg 14e vs Angers SCO 17e · forme 6/15 vs 0/15 · Angers SCO : 5 défaites de suite · écart moyen en défaite 2.15 · 2 confrontations",
-   "n_markets": 106,
+   "n_markets": 118,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -36020,19 +36020,19 @@
   {
    "id": "bc-1294287414251520",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Brest",
    "away": "Troyes",
    "lg": "fra.1",
    "why": "Brest 7e vs Troyes 16e · forme 12/15 vs 6/15 · Troyes : 2 défaites de suite · écart moyen en défaite 2.12",
-   "n_markets": 106,
+   "n_markets": 107,
    "safe": {
     "label": "Troyes ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
     "odds": 1.02,
-    "p": 0.9113,
+    "p": 0.9109,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -36053,8 +36053,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9475,
+     "odds": 1.02,
+     "p": 0.9501,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -36070,7 +36070,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9113,
+     "p": 0.9109,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36089,7 +36089,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Troyes ne perd pas ou perd de 2 buts ou -",
      "odds": 1.1,
-     "p": 0.8444,
+     "p": 0.8438,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36107,8 +36107,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.824,
+     "odds": 1.2,
+     "p": 0.8311,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -36123,8 +36123,8 @@
      "label": "Brest ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Brest ou Nul",
-     "odds": 1.18,
-     "p": 0.7621,
+     "odds": 1.19,
+     "p": 0.7614,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -36141,8 +36141,8 @@
      "label": "N. Edjouma ou L. Ajorque buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "N. Edjouma / L. Ajorque",
-     "odds": 1.39,
-     "p": 0.7479,
+     "odds": 1.36,
+     "p": 0.7567,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -36158,16 +36158,16 @@
      ]
     },
     {
-     "label": "K. Doumbia ou L. Ajorque buteur ou passeur décisif (au moins un)",
+     "label": "G. Versini ou L. Ajorque buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "K. Doumbia / L. Ajorque",
-     "odds": 1.35,
-     "p": 0.7401,
+     "sel": "G. Versini / L. Ajorque",
+     "odds": 1.34,
+     "p": 0.746,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "K. Doumbia",
+       "G. Versini",
        "L. Ajorque"
       ],
       "min": 1
@@ -36178,16 +36178,16 @@
      ]
     },
     {
-     "label": "G. Versini ou L. Ajorque buteur ou passeur décisif (au moins un)",
+     "label": "K. Doumbia ou L. Ajorque buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Versini / L. Ajorque",
-     "odds": 1.37,
-     "p": 0.7369,
+     "sel": "K. Doumbia / L. Ajorque",
+     "odds": 1.34,
+     "p": 0.7432,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "G. Versini",
+       "K. Doumbia",
        "L. Ajorque"
       ],
       "min": 1
@@ -36219,19 +36219,19 @@
   {
    "id": "bc-1294287487655936",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s®",
+   "competition": "Ligue 1 McDonald’s® • J14",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Havre AC",
    "away": "Le Mans",
    "lg": "fra.1",
    "why": "Le Mans 13e vs Havre AC 18e · forme 8/15 vs 3/15 · écart moyen en défaite 1.85",
-   "n_markets": 105,
+   "n_markets": 107,
    "safe": {
     "label": "Le Mans ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Le Mans ne perd pas ou perd de 1 but exactement",
-    "odds": 1.11,
-    "p": 0.879,
+    "odds": 1.13,
+    "p": 0.8794,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -36253,7 +36253,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Le Mans ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9586,
+     "p": 0.9588,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36271,8 +36271,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9368,
+     "odds": 1.04,
+     "p": 0.9353,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -36287,8 +36287,8 @@
      "label": "Le Mans ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Le Mans ne perd pas ou perd de 1 but exactement",
-     "odds": 1.11,
-     "p": 0.879,
+     "odds": 1.13,
+     "p": 0.8794,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36306,8 +36306,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.24,
-     "p": 0.7982,
+     "odds": 1.26,
+     "p": 0.7943,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -36322,8 +36322,8 @@
      "label": "Le Mans ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Le Mans",
-     "odds": 1.4,
-     "p": 0.7491,
+     "odds": 1.44,
+     "p": 0.7494,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36340,8 +36340,8 @@
      "label": "L. Mafouta ou J. Maja buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "L. Mafouta / J. Maja",
-     "odds": 1.49,
-     "p": 0.6462,
+     "odds": 1.51,
+     "p": 0.6413,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -36360,8 +36360,8 @@
      "label": "L. Mafouta ou E. Colas buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "L. Mafouta / E. Colas",
-     "odds": 1.51,
-     "p": 0.6387,
+     "odds": 1.52,
+     "p": 0.6357,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -36377,17 +36377,17 @@
      ]
     },
     {
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.5,
-     "p": 0.6173,
+     "label": "J. Maja ou E. Colas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Maja / E. Colas",
+     "odds": 1.59,
+     "p": 0.6223,
      "cond": {
       "k": "players_any",
-      "stat": "goals",
+      "stat": "ga",
       "players": [
-       "Tête",
-       "Pénalty"
+       "J. Maja",
+       "E. Colas"
       ],
       "min": 1
      },
@@ -42976,10 +42976,10 @@
   "events_upcoming": 175,
   "analysed": 175,
   "with_stats": 160,
-  "stats_calls": 63,
+  "stats_calls": 68,
   "stats_errors": 63,
   "settled": 0,
-  "last_odds": "2026-12-12T07:42:05.437Z",
+  "last_odds": "2026-12-12T07:45:07.635Z",
   "skipped": [
    [
     "Matchs Amicaux",
