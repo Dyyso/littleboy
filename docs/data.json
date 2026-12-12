@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:00:01.135420+00:00",
+ "generated": "2026-12-12T11:03:07.725873+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:00:01.135420+00:00",
+   "created": "2026-12-12T11:03:07.725873+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -188,7 +188,7 @@
     {
      "event_id": "bc-1300304556486656",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T04:00:00.000Z",
      "home": "Yokohama Marinos",
      "away": "V-Varen Nagasaki",
@@ -221,7 +221,7 @@
     {
      "event_id": "bc-1300291499622401",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T05:00:00.000Z",
      "home": "Kyoto",
      "away": "JEF United Chiba",
@@ -252,7 +252,7 @@
     {
      "event_id": "bc-1300291485990912",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T05:00:00.000Z",
      "home": "Sanfrecce Hiroshima",
      "away": "Kashima Antlers",
@@ -282,7 +282,7 @@
     {
      "event_id": "bc-1300321543409779",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Nagoya Grampus",
      "away": "Mito Hollyhock",
@@ -315,7 +315,7 @@
     {
      "event_id": "bc-1300321608429568",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Urawa Red Diamonds",
      "away": "Kawasaki Frontale",
@@ -347,7 +347,7 @@
     {
      "event_id": "bc-1300340689358848",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Avispa Fukuoka",
      "away": "FC Tokyo",
@@ -1524,7 +1524,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:00:01.135420+00:00",
+   "created": "2026-12-12T11:03:07.725873+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1533,7 +1533,7 @@
     {
      "event_id": "bc-1300304556486656",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T04:00:00.000Z",
      "home": "Yokohama Marinos",
      "away": "V-Varen Nagasaki",
@@ -1564,7 +1564,7 @@
     {
      "event_id": "bc-1300291499622401",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T05:00:00.000Z",
      "home": "Kyoto",
      "away": "JEF United Chiba",
@@ -1595,7 +1595,7 @@
     {
      "event_id": "bc-1300321543409779",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Nagoya Grampus",
      "away": "Mito Hollyhock",
@@ -1626,7 +1626,7 @@
     {
      "event_id": "bc-1300321608429568",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Urawa Red Diamonds",
      "away": "Kawasaki Frontale",
@@ -1657,7 +1657,7 @@
     {
      "event_id": "bc-1300340689358848",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Avispa Fukuoka",
      "away": "FC Tokyo",
@@ -2733,7 +2733,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:00:01.135420+00:00",
+   "created": "2026-12-12T11:03:07.725873+00:00",
    "name": "Safe"
   },
   {
@@ -2742,7 +2742,7 @@
     {
      "event_id": "bc-1300304556486656",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T04:00:00.000Z",
      "home": "Yokohama Marinos",
      "away": "V-Varen Nagasaki",
@@ -2774,7 +2774,7 @@
     {
      "event_id": "bc-1300291499622401",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T05:00:00.000Z",
      "home": "Kyoto",
      "away": "JEF United Chiba",
@@ -2804,7 +2804,7 @@
     {
      "event_id": "bc-1300291485990912",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T05:00:00.000Z",
      "home": "Sanfrecce Hiroshima",
      "away": "Kashima Antlers",
@@ -2835,7 +2835,7 @@
     {
      "event_id": "bc-1300321543409779",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Nagoya Grampus",
      "away": "Mito Hollyhock",
@@ -2867,7 +2867,7 @@
     {
      "event_id": "bc-1300321608429568",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Urawa Red Diamonds",
      "away": "Kawasaki Frontale",
@@ -2898,7 +2898,7 @@
     {
      "event_id": "bc-1300340689358848",
      "sport": "football",
-     "competition": "Japon J-League • J19",
+     "competition": "Japon J-League",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Avispa Fukuoka",
      "away": "FC Tokyo",
@@ -4122,7 +4122,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:00:01.135420+00:00",
+   "created": "2026-12-12T11:03:07.725873+00:00",
    "name": "Hard"
   },
   {
@@ -41682,7 +41682,7 @@
   {
    "id": "bc-1300304556486656",
    "sport": "football",
-   "competition": "Japon J-League • J19",
+   "competition": "Japon J-League",
    "start": "2026-12-13T04:00:00.000Z",
    "home": "Yokohama Marinos",
    "away": "V-Varen Nagasaki",
@@ -41711,6 +41711,41 @@
    },
    "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.05,
+     "p": 0.9395,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Yokohama Marinos ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Yokohama Marinos ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9347,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "V-Varen Nagasaki ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
@@ -41743,6 +41778,22 @@
       "max": null
      },
      "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.11,
+     "p": 0.8566,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -41801,66 +41852,6 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "J. Amano ou D. David buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Amano / D. David",
-     "odds": 1.33,
-     "p": 0.6962,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Amano",
-       "D. David"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Croux ou R. Nitta buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Croux / R. Nitta",
-     "odds": 1.32,
-     "p": 0.6724,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Croux",
-       "R. Nitta"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "K. Tanimura ou D. David marque (au moins un)",
-     "market": "Double chance buteur (remplaçants inclus - t. rég)",
-     "sel": "K. Tanimura / D. David",
-     "odds": 1.47,
-     "p": 0.6299,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "K. Tanimura",
-       "D. David"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
@@ -41884,13 +41875,13 @@
   {
    "id": "bc-1300291485990912",
    "sport": "football",
-   "competition": "Japon J-League • J19",
+   "competition": "Japon J-League",
    "start": "2026-12-13T05:00:00.000Z",
    "home": "Sanfrecce Hiroshima",
    "away": "Kashima Antlers",
    "lg": "jpn.1",
    "why": "Sanfrecce Hiroshima 5e vs Kashima Antlers 8e · forme 3/15 vs 5/15 · Kashima Antlers : 1 défaites de suite · écart moyen en défaite 1.86 · 2 confrontations",
-   "n_markets": 100,
+   "n_markets": 102,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -41903,6 +41894,22 @@
      "cond": {
       "k": "total",
       "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.06,
+     "p": 0.8655,
+     "cond": {
+      "k": "total",
+      "under": 5.5
      },
      "kind": "other",
      "cats": [
@@ -41945,6 +41952,40 @@
      ]
     },
     {
+     "label": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but exactement",
+     "odds": 1.06,
+     "p": 0.832,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.12,
+     "p": 0.7438,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Sanfrecce Hiroshima ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Sanfrecce Hiroshima ou Nul",
@@ -41979,66 +42020,6 @@
       "semi",
       "hard"
      ]
-    },
-    {
-     "label": "A. Suzuki ou L. Ceará buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Suzuki / L. Ceará",
-     "odds": 1.4,
-     "p": 0.6614,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Suzuki",
-       "L. Ceará"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Ceará ou Shun Ayukawa buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Ceará / Shun Ayukawa",
-     "odds": 1.41,
-     "p": 0.6567,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "L. Ceará",
-       "Shun Ayukawa"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Suzuki ou Shun Ayukawa buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Suzuki / Shun Ayukawa",
-     "odds": 1.35,
-     "p": 0.6478,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Suzuki",
-       "Shun Ayukawa"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
@@ -42057,7 +42038,7 @@
   {
    "id": "bc-1300291499622401",
    "sport": "football",
-   "competition": "Japon J-League • J19",
+   "competition": "Japon J-League",
    "start": "2026-12-13T05:00:00.000Z",
    "home": "Kyoto",
    "away": "JEF United Chiba",
@@ -42262,44 +42243,156 @@
    "home": "Fagiano Okayama",
    "away": "Kashiwa Reysol",
    "lg": "jpn.1",
-   "why": "Kashiwa Reysol 2e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71",
-   "n_markets": 1,
+   "why": "Kashiwa Reysol 3e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71",
+   "n_markets": 98,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Victoire Kashiwa Reysol",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kashiwa Reysol",
-     "odds": 1.73,
-     "p": 0.5257,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9381,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Fagiano Okayama",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fagiano Okayama",
-     "odds": 4.05,
-     "p": 0.3027,
+     "label": "Kashiwa Reysol ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kashiwa Reysol ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.8563,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.2,
+     "p": 0.7999,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Kashiwa Reysol ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Kashiwa Reysol",
+     "odds": 1.21,
+     "p": 0.698,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Hosoya ou S. Furuya buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Hosoya / S. Furuya",
+     "odds": 1.43,
+     "p": 0.6475,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Hosoya",
+       "S. Furuya"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Kakita ou S. Furuya buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Kakita / S. Furuya",
+     "odds": 1.45,
+     "p": 0.6386,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Kakita",
+       "S. Furuya"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Okubo ou M. Hosoya buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Okubo / M. Hosoya",
+     "odds": 1.46,
+     "p": 0.6342,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Okubo",
+       "M. Hosoya"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Fujio ou S. Furuya buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Fujio / S. Furuya",
+     "odds": 1.46,
+     "p": 0.6342,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Fujio",
+       "S. Furuya"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -42309,7 +42402,7 @@
   {
    "id": "bc-1300321543409779",
    "sport": "football",
-   "competition": "Japon J-League • J19",
+   "competition": "Japon J-League",
    "start": "2026-12-13T06:00:00.000Z",
    "home": "Nagoya Grampus",
    "away": "Mito Hollyhock",
@@ -42508,7 +42601,7 @@
   {
    "id": "bc-1300321608429568",
    "sport": "football",
-   "competition": "Japon J-League • J19",
+   "competition": "Japon J-League",
    "start": "2026-12-13T06:00:00.000Z",
    "home": "Urawa Red Diamonds",
    "away": "Kawasaki Frontale",
@@ -42705,7 +42798,7 @@
   {
    "id": "bc-1300340689358848",
    "sport": "football",
-   "competition": "Japon J-League • J19",
+   "competition": "Japon J-League",
    "start": "2026-12-13T06:00:00.000Z",
    "home": "Avispa Fukuoka",
    "away": "FC Tokyo",
@@ -54413,13 +54506,13 @@
  },
  "diag": {
   "events_received": 591,
-  "events_upcoming": 181,
-  "analysed": 181,
-  "with_stats": 166,
-  "stats_calls": 82,
+  "events_upcoming": 182,
+  "analysed": 182,
+  "with_stats": 167,
+  "stats_calls": 71,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T10:59:44.518Z",
+  "last_odds": "2026-12-12T11:02:50.860Z",
   "skipped": [
    [
     "Matchs Amicaux",
