@@ -26011,7 +26011,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:30:06.802126+00:00"
+   "created": "2026-12-12T10:35:04.412453+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -26189,7 +26189,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T10:30:06.802126+00:00",
+   "created": "2026-12-12T10:35:04.412453+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -27398,7 +27398,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:30:06.802126+00:00"
+   "created": "2026-12-12T10:35:04.412453+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -28742,7 +28742,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T10:30:06.802126+00:00"
+   "created": "2026-12-12T10:35:04.412453+00:00"
   }
  },
  "log": [
@@ -28807,7 +28807,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T10:30:06.802126+00:00",
+ "last_run": "2026-12-12T10:35:04.412453+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -34794,8 +34794,8 @@
     "label": "ASSE ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "ASSE ne perd pas ou perd de 1 but exactement",
-    "odds": 1.03,
-    "p": 0.9083,
+    "odds": 1.04,
+    "p": 0.905,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -34817,7 +34817,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.05,
-     "p": 0.9158,
+     "p": 0.9139,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -34832,8 +34832,8 @@
      "label": "ASSE ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "ASSE ne perd pas ou perd de 1 but exactement",
-     "odds": 1.03,
-     "p": 0.9083,
+     "odds": 1.04,
+     "p": 0.905,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34851,8 +34851,8 @@
      "label": "ASSE ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou ASSE",
-     "odds": 1.16,
-     "p": 0.7511,
+     "odds": 1.21,
+     "p": 0.7443,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34869,8 +34869,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.3,
-     "p": 0.7399,
+     "odds": 1.31,
+     "p": 0.7359,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -34882,16 +34882,16 @@
      ]
     },
     {
-     "label": "A. Boakye ou I. Cardona buteur ou passeur décisif (au moins un)",
+     "label": "J. Breum ou I. Cardona buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Boakye / I. Cardona",
-     "odds": 1.38,
-     "p": 0.6359,
+     "sel": "J. Breum / I. Cardona",
+     "odds": 1.41,
+     "p": 0.6101,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "A. Boakye",
+       "J. Breum",
        "I. Cardona"
       ],
       "min": 1
@@ -34905,8 +34905,8 @@
      "label": "A. Boakye ou Z. Davitashvili buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Boakye / Z. Davitashvili",
-     "odds": 1.35,
-     "p": 0.6071,
+     "odds": 1.37,
+     "p": 0.6011,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -34925,8 +34925,8 @@
      "label": "Z. Davitashvili ou I. Cardona buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Z. Davitashvili / I. Cardona",
-     "odds": 1.31,
-     "p": 0.5986,
+     "odds": 1.32,
+     "p": 0.5953,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -34978,7 +34978,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Reims ne perd pas ou perd de 1 but exactement",
     "odds": 1.13,
-    "p": 0.8885,
+    "p": 0.8892,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -35000,7 +35000,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9439,
+     "p": 0.9411,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -35015,8 +35015,8 @@
      "label": "Reims ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Reims ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.928,
+     "odds": 1.02,
+     "p": 0.9285,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35035,7 +35035,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Reims ne perd pas ou perd de 1 but exactement",
      "odds": 1.13,
-     "p": 0.8885,
+     "p": 0.8892,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35053,8 +35053,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.8184,
+     "odds": 1.24,
+     "p": 0.811,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -35062,26 +35062,6 @@
      "kind": "other",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Savanier ou Y. K. Fofana buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Savanier / Y. K. Fofana",
-     "odds": 1.38,
-     "p": 0.7282,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Savanier",
-       "Y. K. Fofana"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -35106,11 +35086,31 @@
      ]
     },
     {
+     "label": "T. Savanier ou Y. K. Fofana buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Savanier / Y. K. Fofana",
+     "odds": 1.41,
+     "p": 0.7196,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Savanier",
+       "Y. K. Fofana"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "P.M. Fall ou T. Savanier buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "P.M. Fall / T. Savanier",
-     "odds": 1.36,
-     "p": 0.7154,
+     "odds": 1.37,
+     "p": 0.7124,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -35130,7 +35130,7 @@
      "market": "Double chance (t. rég)",
      "sel": "FC Metz ou Nul",
      "odds": 1.47,
-     "p": 0.6726,
+     "p": 0.673,
      "cond": {
       "k": "diff",
       "side": "home",
