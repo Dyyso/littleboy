@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:56:24.712655+00:00",
+ "generated": "2026-12-12T11:59:26.886819+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:56:24.712655+00:00",
+   "created": "2026-12-12T11:59:26.886819+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1390,7 +1390,7 @@
     {
      "event_id": "bc-1294236532113408",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J15",
      "start": "2026-12-13T19:45:00.000Z",
      "home": "Naples",
      "away": "Milan AC",
@@ -1582,7 +1582,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:56:24.712655+00:00",
+   "created": "2026-12-12T11:59:26.886819+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2664,7 +2664,7 @@
     {
      "event_id": "bc-1294236532113408",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J15",
      "start": "2026-12-13T19:45:00.000Z",
      "home": "Naples",
      "away": "Milan AC",
@@ -2847,7 +2847,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:56:24.712655+00:00",
+   "created": "2026-12-12T11:59:26.886819+00:00",
    "name": "Safe"
   },
   {
@@ -4095,7 +4095,7 @@
     {
      "event_id": "bc-1294236532113408",
      "sport": "football",
-     "competition": "Italie Serie A",
+     "competition": "Italie Serie A • J15",
      "start": "2026-12-13T19:45:00.000Z",
      "home": "Naples",
      "away": "Milan AC",
@@ -4291,7 +4291,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:56:24.712655+00:00",
+   "created": "2026-12-12T11:59:26.886819+00:00",
    "name": "Hard"
   },
   {
@@ -48187,7 +48187,7 @@
    "away": "Fiorentina",
    "lg": "ita.1",
    "why": "Fiorentina 16e vs Parme 20e · forme 7/15 vs 3/15 · Parme : 4 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations",
-   "n_markets": 52,
+   "n_markets": 106,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -49994,13 +49994,13 @@
   {
    "id": "bc-1294236532113408",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J15",
    "start": "2026-12-13T19:45:00.000Z",
    "home": "Naples",
    "away": "Milan AC",
    "lg": "ita.1",
    "why": "Milan AC 4e vs Naples 9e · forme 15/15 vs 5/15 · Naples : 1 défaites de suite · écart moyen en défaite 1.2 · 2 confrontations",
-   "n_markets": 106,
+   "n_markets": 107,
    "safe": {
     "label": "Milan AC ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -50147,17 +50147,17 @@
      ]
     },
     {
-     "label": "K. De Bruyne ou C. Pulisic buteur ou passeur décisif (au moins un)",
+     "label": "C. Pulisic ou G. Ramos buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "K. De Bruyne / C. Pulisic",
-     "odds": 1.47,
-     "p": 0.5482,
+     "sel": "C. Pulisic / G. Ramos",
+     "odds": 1.53,
+     "p": 0.5448,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "K. De Bruyne",
-       "C. Pulisic"
+       "C. Pulisic",
+       "G. Ramos"
       ],
       "min": 1
      },
@@ -54873,14 +54873,14 @@
   }
  },
  "diag": {
-  "events_received": 591,
+  "events_received": 542,
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 85,
+  "stats_calls": 72,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-12T11:56:06.088Z",
+  "last_odds": "2026-12-12T11:59:05.030Z",
   "skipped": [
    [
     "Matchs Amicaux",
