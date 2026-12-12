@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T08:59:21.403264+00:00",
+ "generated": "2026-12-12T09:02:20.853119+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -137,38 +137,38 @@
      }
     },
     {
-     "event_id": "bc-1300321543409779",
+     "event_id": "bc-1300750322921472",
      "sport": "football",
-     "competition": "Japon J-League • J19",
-     "start": "2026-12-13T06:00:00.000Z",
-     "home": "Nagoya Grampus",
-     "away": "Mito Hollyhock",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-13T18:00:00.000Z",
+     "home": "Vitoria Guimaraes",
+     "away": "Alverca Futebol",
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
      "odds": 1.84,
-     "p": 0.5485,
-     "p_market": 0.4839,
+     "p": 0.5639,
+     "p_market": 0.5035,
      "cond": {
       "k": "total",
       "under": 2.5
      },
      "kind": "other",
-     "why": "Nagoya Grampus 12e vs Mito Hollyhock 14e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 55 % · cote sous-estimée (Betclic 48 %)",
+     "why": "Vitoria Guimaraes 14e vs Alverca Futebol 9e · forme 6/15 vs 7/15 · écart moyen en défaite 1.4 · proba 56 % · cote sous-estimée (Betclic 50 %)",
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "jpn.1",
+     "lg": "por.1",
      "espn": {
-      "lg": "jpn.1",
-      "id": "401877518",
+      "lg": "por.1",
+      "id": "401885367",
       "swap": false,
       "day": "20261213"
      }
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T08:59:21.403264+00:00",
+   "created": "2026-12-12T09:02:20.853119+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -590,6 +590,39 @@
      }
     },
     {
+     "event_id": "bc-1300750322921472",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-13T18:00:00.000Z",
+     "home": "Vitoria Guimaraes",
+     "away": "Alverca Futebol",
+     "label": "Alverca Futebol ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Alverca Futebol ne perd pas ou perd de 1 but exactement",
+     "odds": 1.25,
+     "p": 0.8572,
+     "p_market": 0.7465,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Vitoria Guimaraes 14e vs Alverca Futebol 9e · forme 6/15 vs 7/15 · écart moyen en défaite 1.4 · proba 86 % · cote sous-estimée (Betclic 75 %) · historique compatible : Alverca 11/13, Vitória de Guimaraes 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Alverca Futebol ne perd pas ou perd de 2 buts ou moins",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885367",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1303892722716672",
      "sport": "football",
      "competition": "Maroc Botola Pro • J10",
@@ -675,13 +708,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 12.96,
-   "p": 0.0718,
+   "odds": 16.19,
+   "p": 0.0616,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:59:21.403264+00:00",
+   "created": "2026-12-12T09:02:20.853119+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1029,6 +1062,37 @@
      }
     },
     {
+     "event_id": "bc-1300750322921472",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-13T18:00:00.000Z",
+     "home": "Vitoria Guimaraes",
+     "away": "Alverca Futebol",
+     "label": "Alverca Futebol ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Alverca Futebol ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.949,
+     "p_market": 0.8954,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Vitoria Guimaraes 14e vs Alverca Futebol 9e · forme 6/15 vs 7/15 · écart moyen en défaite 1.4 · proba 95 % · cote sous-estimée (Betclic 90 %) · historique compatible : Alverca 13/13, Vitória de Guimaraes 14/15",
+     "result": null,
+     "score": "",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885367",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1303892722716672",
      "sport": "football",
      "competition": "Maroc Botola Pro • J10",
@@ -1110,12 +1174,12 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 2.5,
-   "p": 0.3222,
+   "odds": 2.65,
+   "p": 0.3058,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:59:21.403264+00:00",
+   "created": "2026-12-12T09:02:20.853119+00:00",
    "name": "Safe"
   },
   {
@@ -1560,6 +1624,39 @@
      }
     },
     {
+     "event_id": "bc-1300750322921472",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-13T18:00:00.000Z",
+     "home": "Vitoria Guimaraes",
+     "away": "Alverca Futebol",
+     "label": "Alverca Futebol ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Alverca Futebol",
+     "odds": 1.75,
+     "p": 0.6875,
+     "p_market": 0.5203,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Vitoria Guimaraes 14e vs Alverca Futebol 9e · forme 6/15 vs 7/15 · écart moyen en défaite 1.4 · proba 69 % · cote sous-estimée (Betclic 52 %) · historique compatible : Alverca 8/13, Vitória de Guimaraes 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Alverca Futebol ne perd pas ou perd de 1 but ou moins",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885367",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1303892722716672",
      "sport": "football",
      "competition": "Maroc Botola Pro • J10",
@@ -1643,13 +1740,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 270.4,
-   "p": 0.0053,
+   "odds": 473.2,
+   "p": 0.0037,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:59:21.403264+00:00",
+   "created": "2026-12-12T09:02:20.853119+00:00",
    "name": "Hard"
   },
   {
@@ -39871,11 +39968,6 @@
      "label": "Mito Hollyhock ne perd pas ou perd de 1 but ou moins"
     },
     {
-     "cat": "shot",
-     "date": "2026-12-13",
-     "label": "Moins de 2.5 buts"
-    },
-    {
      "cat": "safe",
      "date": "2026-12-13",
      "label": "Mito Hollyhock ne perd pas ou perd de 2 buts ou moins"
@@ -41881,7 +41973,7 @@
    "away": "Famalicao",
    "lg": "por.1",
    "why": "Famalicao 10e vs Moreirense 11e · forme 9/15 vs 6/15 · Moreirense : 3 défaites de suite · écart moyen en défaite 2.1 · 2 confrontations",
-   "n_markets": 50,
+   "n_markets": 102,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -42902,26 +42994,115 @@
   {
    "id": "bc-1300750322921472",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-13T18:00:00.000Z",
    "home": "Vitoria Guimaraes",
    "away": "Alverca Futebol",
    "lg": "por.1",
    "why": "Vitoria Guimaraes 14e vs Alverca Futebol 9e · forme 6/15 vs 7/15 · écart moyen en défaite 1.4",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 102,
+   "safe": {
+    "label": "Alverca Futebol ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Alverca Futebol ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.06,
+    "p": 0.949,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Alverca Futebol",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Alverca Futebol",
-     "odds": 3.78,
-     "p": 0.3992,
+     "label": "Alverca Futebol ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Alverca Futebol ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.949,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.8987,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Alverca Futebol ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Alverca Futebol ne perd pas ou perd de 1 but exactement",
+     "odds": 1.25,
+     "p": 0.8572,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.27,
+     "p": 0.7035,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Alverca Futebol ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Alverca Futebol",
+     "odds": 1.75,
+     "p": 0.6875,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -42931,25 +43112,82 @@
      ]
     },
     {
-     "label": "Victoire Vitoria Guimaraes",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Vitoria Guimaraes",
-     "odds": 1.93,
-     "p": 0.3123,
+     "label": "Vitoria Guimaraes ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Vitoria Guimaraes ou Nul",
+     "odds": 1.23,
+     "p": 0.6001,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Gus. Silva ou A. Jakupovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Gus. Silva / A. Jakupovic",
+     "odds": 1.51,
+     "p": 0.5903,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Gus. Silva",
+       "A. Jakupovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.84,
+     "p": 0.5639,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "Alverca Futebol ou nul (VN)"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-13",
+     "label": "Moins de 2.5 buts"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "Alverca Futebol ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "Alverca Futebol ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1303892722716672",
@@ -47329,10 +47567,10 @@
   "events_upcoming": 174,
   "analysed": 174,
   "with_stats": 159,
-  "stats_calls": 83,
+  "stats_calls": 71,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T08:59:05.153Z",
+  "last_odds": "2026-12-12T09:02:06.724Z",
   "skipped": [
    [
     "Matchs Amicaux",
