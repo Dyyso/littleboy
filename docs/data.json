@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:12:22.844424+00:00",
+ "generated": "2026-12-12T11:14:06.689107+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:12:22.844424+00:00",
+   "created": "2026-12-12T11:14:06.689107+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1274,7 +1274,7 @@
     {
      "event_id": "bc-1303892722716672",
      "sport": "football",
-     "competition": "Maroc Botola Pro • J10",
+     "competition": "Maroc Botola Pro",
      "start": "2026-12-13T18:00:00.000Z",
      "home": "Wydad Casablanca",
      "away": "Mas Maghrib A Fes",
@@ -1492,7 +1492,7 @@
     {
      "event_id": "bc-1303890683236352",
      "sport": "football",
-     "competition": "Maroc Botola Pro • J10",
+     "competition": "Maroc Botola Pro",
      "start": "2026-12-13T20:00:00.000Z",
      "home": "Union Touarga",
      "away": "FAR Rabat",
@@ -1555,7 +1555,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:12:22.844424+00:00",
+   "created": "2026-12-12T11:14:06.689107+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2525,7 +2525,7 @@
     {
      "event_id": "bc-1303892722716672",
      "sport": "football",
-     "competition": "Maroc Botola Pro • J10",
+     "competition": "Maroc Botola Pro",
      "start": "2026-12-13T18:00:00.000Z",
      "home": "Wydad Casablanca",
      "away": "Mas Maghrib A Fes",
@@ -2736,7 +2736,7 @@
     {
      "event_id": "bc-1303890683236352",
      "sport": "football",
-     "competition": "Maroc Botola Pro • J10",
+     "competition": "Maroc Botola Pro",
      "start": "2026-12-13T20:00:00.000Z",
      "home": "Union Touarga",
      "away": "FAR Rabat",
@@ -2795,7 +2795,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:12:22.844424+00:00",
+   "created": "2026-12-12T11:14:06.689107+00:00",
    "name": "Safe"
   },
   {
@@ -3927,7 +3927,7 @@
     {
      "event_id": "bc-1303892722716672",
      "sport": "football",
-     "competition": "Maroc Botola Pro • J10",
+     "competition": "Maroc Botola Pro",
      "start": "2026-12-13T18:00:00.000Z",
      "home": "Wydad Casablanca",
      "away": "Mas Maghrib A Fes",
@@ -4152,7 +4152,7 @@
     {
      "event_id": "bc-1303890683236352",
      "sport": "football",
-     "competition": "Maroc Botola Pro • J10",
+     "competition": "Maroc Botola Pro",
      "start": "2026-12-13T20:00:00.000Z",
      "home": "Union Touarga",
      "away": "FAR Rabat",
@@ -4214,7 +4214,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:12:22.844424+00:00",
+   "created": "2026-12-12T11:14:06.689107+00:00",
    "name": "Hard"
   },
   {
@@ -4491,7 +4491,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 38'"
+     "live": "0-1 · 44'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -5732,7 +5732,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 38'"
+     "live": "0-1 · 44'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -6904,7 +6904,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 38'"
+     "live": "0-1 · 44'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -37524,8 +37524,8 @@
     "label": "Renaissance Ezzmamra ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Renaissance Ezzmamra ne perd pas ou perd de 1 but exactement",
-    "odds": 1.07,
-    "p": 0.8847,
+    "odds": 1.06,
+    "p": 0.8889,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -37546,8 +37546,8 @@
      "label": "Renaissance Ezzmamra ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Renaissance Ezzmamra ne perd pas ou perd de 1 but exactement",
-     "odds": 1.07,
-     "p": 0.8847,
+     "odds": 1.06,
+     "p": 0.8889,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37565,8 +37565,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.09,
-     "p": 0.8829,
+     "odds": 1.12,
+     "p": 0.8566,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -37582,7 +37582,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Renaissance Ezzmamra",
      "odds": 1.33,
-     "p": 0.7036,
+     "p": 0.7001,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37596,14 +37596,14 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
+     "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.46,
-     "p": 0.6657,
+     "sel": "- de 2,5",
+     "odds": 1.4,
+     "p": 0.6713,
      "cond": {
       "k": "total",
-      "over": 1.5
+      "under": 2.5
      },
      "kind": "other",
      "cats": [
@@ -37675,16 +37675,18 @@
      ]
     },
     {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.52,
-     "p": 0.612,
+     "label": "Union Sportif Amal Tiznit ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Union Sportif Amal Tiznit ou Nul",
+     "odds": 1.47,
+     "p": 0.6271,
      "cond": {
-      "k": "total",
-      "under": 2.5
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
      },
-     "kind": "other",
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -41386,7 +41388,7 @@
   {
    "id": "bc-1303890038378496",
    "sport": "football",
-   "competition": "Maroc Botola Pro • J10",
+   "competition": "Maroc Botola Pro",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "CODM Meknes",
    "away": "Raja Casablanca",
@@ -48908,7 +48910,7 @@
   {
    "id": "bc-1303892722716672",
    "sport": "football",
-   "competition": "Maroc Botola Pro • J10",
+   "competition": "Maroc Botola Pro",
    "start": "2026-12-13T18:00:00.000Z",
    "home": "Wydad Casablanca",
    "away": "Mas Maghrib A Fes",
@@ -50533,7 +50535,7 @@
   {
    "id": "bc-1303890683236352",
    "sport": "football",
-   "competition": "Maroc Botola Pro • J10",
+   "competition": "Maroc Botola Pro",
    "start": "2026-12-13T20:00:00.000Z",
    "home": "Union Touarga",
    "away": "FAR Rabat",
@@ -54616,10 +54618,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 69,
+  "stats_calls": 82,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T11:12:08.525Z",
+  "last_odds": "2026-12-12T11:13:51.658Z",
   "skipped": [
    [
     "Matchs Amicaux",
