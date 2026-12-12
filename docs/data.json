@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:13:22.246651+00:00",
+ "generated": "2026-12-12T13:16:25.606484+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T13:13:22.246651+00:00",
+   "created": "2026-12-12T13:16:25.606484+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -666,7 +666,7 @@
     {
      "event_id": "bc-1294133623812096",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J16",
      "start": "2026-12-13T13:30:00.000Z",
      "home": "Willem II",
      "away": "ADO La Haye",
@@ -1582,7 +1582,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:13:22.246651+00:00",
+   "created": "2026-12-12T13:16:25.606484+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1994,7 +1994,7 @@
     {
      "event_id": "bc-1294133623812096",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J16",
      "start": "2026-12-13T13:30:00.000Z",
      "home": "Willem II",
      "away": "ADO La Haye",
@@ -2847,7 +2847,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:13:22.246651+00:00",
+   "created": "2026-12-12T13:16:25.606484+00:00",
    "name": "Safe"
   },
   {
@@ -3332,7 +3332,7 @@
     {
      "event_id": "bc-1294133623812096",
      "sport": "football",
-     "competition": "Pays-Bas Eredivisie",
+     "competition": "Pays-Bas Eredivisie • J16",
      "start": "2026-12-13T13:30:00.000Z",
      "home": "Willem II",
      "away": "ADO La Haye",
@@ -4287,7 +4287,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:13:22.246651+00:00",
+   "created": "2026-12-12T13:16:25.606484+00:00",
    "name": "Hard"
   },
   {
@@ -4597,7 +4597,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 31'"
+     "live": "0-0 · 37'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -5840,7 +5840,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 31'"
+     "live": "0-0 · 37'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -7017,7 +7017,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 31'"
+     "live": "0-0 · 37'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -44643,7 +44643,7 @@
    "away": "Feyenoord",
    "lg": "ned.1",
    "why": "Feyenoord 6e vs Groningen 11e · forme 2/15 vs 2/15 · écart moyen en défaite 2.12 · 2 confrontations",
-   "n_markets": 86,
+   "n_markets": 112,
    "safe": {
     "label": "Feyenoord ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -44753,6 +44753,48 @@
      ]
     },
     {
+     "label": "A. H. Moussa ou N. Ferri ou B. Willumsson marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "A. H. Moussa / N. Ferri / B. Willumsson",
+     "odds": 1.31,
+     "p": 0.7639,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "A. H. Moussa",
+       "N. Ferri",
+       "B. Willumsson"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Van Bergen ou N. Ferri ou B. Willumsson marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "T. Van Bergen / N. Ferri / B. Willumsson",
+     "odds": 1.32,
+     "p": 0.7612,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "T. Van Bergen",
+       "N. Ferri",
+       "B. Willumsson"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "A. H. Moussa ou N. Ferri buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. H. Moussa / N. Ferri",
@@ -44763,44 +44805,6 @@
       "stat": "ga",
       "players": [
        "A. H. Moussa",
-       "N. Ferri"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Feyenoord ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Feyenoord",
-     "odds": 1.3,
-     "p": 0.753,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Steijn ou N. Ferri buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Steijn / N. Ferri",
-     "odds": 1.38,
-     "p": 0.729,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Steijn",
        "N. Ferri"
       ],
       "min": 1
@@ -44832,13 +44836,13 @@
   {
    "id": "bc-1294133623812096",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-13T13:30:00.000Z",
    "home": "Willem II",
    "away": "ADO La Haye",
    "lg": "ned.1",
    "why": "ADO La Haye 17e vs Willem II 18e · forme 3/15 vs 5/15 · écart moyen en défaite 2.54",
-   "n_markets": 85,
+   "n_markets": 90,
    "safe": {
     "label": "ADO La Haye ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -47081,6 +47085,24 @@
      ]
     },
     {
+     "label": "AZ ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "AZ ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.8629,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "NEC Nimègue ne perd pas ou perd de 2 buts ou -",
@@ -47093,6 +47115,22 @@
       "max": null
      },
      "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.13,
+     "p": 0.8072,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -47148,42 +47186,6 @@
       "players": [
        "M. Meerdink",
        "J. Bergraaf"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.39,
-     "p": 0.7288,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Meerdink ou A. Oufkir buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Meerdink / A. Oufkir",
-     "odds": 1.26,
-     "p": 0.7046,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Meerdink",
-       "A. Oufkir"
       ],
       "min": 1
      },
@@ -54877,10 +54879,10 @@
   "events_upcoming": 176,
   "analysed": 176,
   "with_stats": 161,
-  "stats_calls": 75,
+  "stats_calls": 85,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-12T13:13:06.456Z",
+  "last_odds": "2026-12-12T13:16:08.959Z",
   "skipped": [
    [
     "Matchs Amicaux",
