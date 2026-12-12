@@ -20834,7 +20834,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 46'"
+     "live": "0-1 · 53'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -22004,7 +22004,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 46'"
+     "live": "0-1 · 53'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -23428,7 +23428,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 46'"
+     "live": "0-1 · 53'"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -26066,7 +26066,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:39:50.658353+00:00"
+   "created": "2026-12-12T11:42:49.536268+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -26244,7 +26244,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:39:50.658353+00:00",
+   "created": "2026-12-12T11:42:49.536268+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -27509,7 +27509,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:39:50.658353+00:00"
+   "created": "2026-12-12T11:42:49.536268+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -28911,7 +28911,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:39:50.658353+00:00"
+   "created": "2026-12-12T11:42:49.536268+00:00"
   }
  },
  "log": [
@@ -28976,7 +28976,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T11:39:50.658353+00:00",
+ "last_run": "2026-12-12T11:42:49.536268+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -33511,19 +33511,19 @@
   "bc-1294349692329984": {
    "id": "bc-1294349692329984",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Borussia M'gladbach",
    "away": "Eintracht Francfort",
    "lg": "ger.1",
    "why": "Eintracht Francfort 7e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations",
-   "n_markets": 107,
+   "n_markets": 109,
    "safe": {
     "label": "Eintracht Francfort ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Eintracht Francfort ne perd pas ou perd de 1 but exactement",
-    "odds": 1.13,
-    "p": 0.9077,
+    "odds": 1.14,
+    "p": 0.907,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -33545,7 +33545,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Eintracht Francfort ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.936,
+     "p": 0.9354,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33563,8 +33563,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.09,
-     "p": 0.9157,
+     "odds": 1.08,
+     "p": 0.9219,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -33579,8 +33579,8 @@
      "label": "Eintracht Francfort ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Eintracht Francfort ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.9077,
+     "odds": 1.14,
+     "p": 0.907,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33598,8 +33598,8 @@
      "label": "Eintracht Francfort ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Eintracht Francfort",
-     "odds": 1.38,
-     "p": 0.816,
+     "odds": 1.4,
+     "p": 0.8155,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33637,11 +33637,27 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.36,
-     "p": 0.7729,
+     "odds": 1.31,
+     "p": 0.7845,
      "cond": {
       "k": "total",
       "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.32,
+     "p": 0.7596,
+     "cond": {
+      "k": "btts",
+      "yes": true
      },
      "kind": "other",
      "cats": [
@@ -33668,29 +33684,13 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.36,
-     "p": 0.7507,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
     }
    ]
   },
   "bc-1294349720653824": {
    "id": "bc-1294349720653824",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-12T14:30:00.000Z",
    "home": "Stuttgart",
    "away": "Union Berlin",
@@ -33702,7 +33702,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Union Berlin ne perd pas ou perd de 4 buts ou -",
     "odds": 1.02,
-    "p": 0.9459,
+    "p": 0.9458,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -33724,7 +33724,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Union Berlin ne perd pas ou perd de 4 buts ou -",
      "odds": 1.02,
-     "p": 0.9459,
+     "p": 0.9458,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33743,7 +33743,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.09,
-     "p": 0.9037,
+     "p": 0.9058,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -33759,7 +33759,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Union Berlin ne perd pas ou perd de 3 buts ou -",
      "odds": 1.09,
-     "p": 0.8468,
+     "p": 0.8466,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33840,7 +33840,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Stuttgart ou Nul",
      "odds": 1.12,
-     "p": 0.7835,
+     "p": 0.7832,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33854,20 +33854,22 @@
      ]
     },
     {
-     "label": "Union Berlin ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Union Berlin ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.27,
-     "p": 0.7519,
+     "label": "B. El Khannouss ou D. Undav buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. El Khannouss / D. Undav",
+     "odds": 1.18,
+     "p": 0.7596,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. El Khannouss",
+       "D. Undav"
+      ],
+      "min": 1
      },
-     "kind": "small_cap",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     }
