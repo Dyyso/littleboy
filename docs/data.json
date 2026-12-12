@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T08:33:57.941399+00:00",
+ "generated": "2026-12-12T08:37:14.059332+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -167,7 +167,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T08:33:57.941399+00:00",
+   "created": "2026-12-12T08:37:14.059332+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -399,6 +399,37 @@
      }
     },
     {
+     "event_id": "bc-1294350129586176",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-13T14:30:00.000Z",
+     "home": "Mayence",
+     "away": "Fribourg",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.7946,
+     "p_market": 0.7946,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Mayence 9e vs Fribourg 4e · forme 6/15 vs 11/15 · proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Fribourg ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884706",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294286765187072",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -483,13 +514,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 5.37,
-   "p": 0.1859,
+   "odds": 6.39,
+   "p": 0.1477,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:33:57.941399+00:00",
+   "created": "2026-12-12T08:37:14.059332+00:00",
    "name": "Semi-safe"
   },
   {
@@ -682,6 +713,37 @@
      }
     },
     {
+     "event_id": "bc-1294350129586176",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-13T14:30:00.000Z",
+     "home": "Mayence",
+     "away": "Fribourg",
+     "label": "Fribourg ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fribourg ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.9217,
+     "p_market": 0.9217,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Mayence 9e vs Fribourg 4e · forme 6/15 vs 11/15 · proba 92 %",
+     "result": null,
+     "score": "",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884706",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294286765187072",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -763,12 +825,12 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 1.81,
-   "p": 0.4771,
+   "odds": 1.88,
+   "p": 0.4397,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:33:57.941399+00:00",
+   "created": "2026-12-12T08:37:14.059332+00:00",
    "name": "Safe"
   },
   {
@@ -994,6 +1056,36 @@
      }
     },
     {
+     "event_id": "bc-1294350129586176",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-13T14:30:00.000Z",
+     "home": "Mayence",
+     "away": "Fribourg",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.7946,
+     "p_market": 0.7946,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Mayence 9e vs Fribourg 4e · forme 6/15 vs 11/15 · proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884706",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294286765187072",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -1074,13 +1166,13 @@
      "lg": "mar.1"
     }
    ],
-   "odds": 23.24,
-   "p": 0.05,
+   "odds": 27.65,
+   "p": 0.0398,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:33:57.941399+00:00",
+   "created": "2026-12-12T08:37:14.059332+00:00",
    "name": "Hard"
   },
   {
@@ -32213,7 +32305,7 @@
    "away": "RB Leipzig",
    "lg": "ger.1",
    "why": "RB Leipzig 5e vs Cologne 13e · forme 10/15 vs 5/15 · Cologne : 1 défaites de suite · écart moyen en défaite 1.6",
-   "n_markets": 54,
+   "n_markets": 108,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -32263,6 +32355,26 @@
       "players": [
        "A. Nusa",
        "C. Nkunku"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
       ],
       "min": 1
      },
@@ -32342,24 +32454,6 @@
       "semi",
       "hard"
      ]
-    },
-    {
-     "label": "RB Leipzig ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou RB Leipzig",
-     "odds": 1.26,
-     "p": 0.7218,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
     }
    ],
    "in": []
@@ -32367,19 +32461,19 @@
   {
    "id": "bc-1294349720653824",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-12T14:30:00.000Z",
    "home": "Stuttgart",
    "away": "Union Berlin",
    "lg": "ger.1",
    "why": "Stuttgart 12e vs Union Berlin 17e · forme 8/15 vs 1/15 · Union Berlin : 4 défaites de suite · écart moyen en défaite 3.0 · 2 confrontations",
-   "n_markets": 106,
+   "n_markets": 107,
    "safe": {
     "label": "Union Berlin ne perd pas ou perd de 4 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Union Berlin ne perd pas ou perd de 4 buts ou -",
     "odds": 1.02,
-    "p": 0.9455,
+    "p": 0.9453,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -32401,7 +32495,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Union Berlin ne perd pas ou perd de 4 buts ou -",
      "odds": 1.02,
-     "p": 0.9455,
+     "p": 0.9453,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32420,7 +32514,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.09,
-     "p": 0.9037,
+     "p": 0.9047,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -32435,8 +32529,8 @@
      "label": "Union Berlin ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Union Berlin ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.1,
-     "p": 0.8461,
+     "odds": 1.09,
+     "p": 0.8456,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32446,27 +32540,6 @@
      "kind": "small_cap",
      "cats": [
       "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Undav ou D. Pejcinovic buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Undav / D. Pejcinovic",
-     "odds": 1.13,
-     "p": 0.8074,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Undav",
-       "D. Pejcinovic"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "semi",
       "hard"
      ]
@@ -32483,6 +32556,27 @@
       "players": [
        "E. Demirović",
        "D. Undav"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Undav ou D. Pejcinovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Undav / D. Pejcinovic",
+     "odds": 1.14,
+     "p": 0.8031,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Undav",
+       "D. Pejcinovic"
       ],
       "min": 1
      },
@@ -32516,8 +32610,8 @@
      "label": "Stuttgart ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Stuttgart ou Nul",
-     "odds": 1.1,
-     "p": 0.7845,
+     "odds": 1.12,
+     "p": 0.7849,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32531,22 +32625,20 @@
      ]
     },
     {
-     "label": "B. El Khannouss ou D. Undav buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "B. El Khannouss / D. Undav",
-     "odds": 1.17,
-     "p": 0.7636,
+     "label": "Union Berlin ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Union Berlin ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.27,
+     "p": 0.75,
      "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "B. El Khannouss",
-       "D. Undav"
-      ],
-      "min": 1
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
      },
-     "kind": "player",
+     "kind": "small_cap",
      "cats": [
+      "semi",
       "hard"
      ]
     }
@@ -34906,13 +34998,13 @@
   {
    "id": "bc-1294349692329984",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Borussia M'gladbach",
    "away": "Eintracht Francfort",
    "lg": "ger.1",
    "why": "Eintracht Francfort 7e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations",
-   "n_markets": 106,
+   "n_markets": 107,
    "safe": {
     "label": "Eintracht Francfort ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -34993,7 +35085,7 @@
      "label": "Eintracht Francfort ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Eintracht Francfort",
-     "odds": 1.39,
+     "odds": 1.38,
      "p": 0.8169,
      "cond": {
       "k": "diff",
@@ -35032,7 +35124,7 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.35,
+     "odds": 1.36,
      "p": 0.7709,
      "cond": {
       "k": "total",
@@ -35065,22 +35157,18 @@
      ]
     },
     {
-     "label": "J. Burkardt ou C. Uzun buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Burkardt / C. Uzun",
-     "odds": 1.31,
-     "p": 0.7497,
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.36,
+     "p": 0.7489,
      "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Burkardt",
-       "C. Uzun"
-      ],
-      "min": 1
+      "k": "btts",
+      "yes": true
      },
-     "kind": "player",
+     "kind": "other",
      "cats": [
+      "semi",
       "hard"
      ]
     }
@@ -40502,54 +40590,201 @@
   {
    "id": "bc-1294350129586176",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-13T14:30:00.000Z",
    "home": "Mayence",
    "away": "Fribourg",
    "lg": "ger.1",
    "why": "Mayence 9e vs Fribourg 4e · forme 6/15 vs 11/15",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "Fribourg ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Fribourg ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.04,
+    "p": 0.9217,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Mayence",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Mayence",
-     "odds": 2.32,
-     "p": 0.3976,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9357,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Fribourg",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fribourg",
-     "odds": 2.77,
-     "p": 0.3347,
+     "label": "Fribourg ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fribourg ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.9217,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Fribourg ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fribourg ne perd pas ou perd de 1 but exactement",
+     "odds": 1.16,
+     "p": 0.8003,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.7946,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Mayence ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Mayence ou Nul",
+     "odds": 1.39,
+     "p": 0.664,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Matanovic ou P. Tietz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Matanovic / P. Tietz",
+     "odds": 1.43,
+     "p": 0.6475,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Matanovic",
+       "P. Tietz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Becker ou P. Tietz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Becker / P. Tietz",
+     "odds": 1.47,
+     "p": 0.6299,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Becker",
+       "P. Tietz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "P. Tietz ou V. Grifo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. Tietz / V. Grifo",
+     "odds": 1.47,
+     "p": 0.6299,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. Tietz",
+       "V. Grifo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "Fribourg ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1295048176070656",
@@ -45534,10 +45769,10 @@
   "events_upcoming": 174,
   "analysed": 174,
   "with_stats": 159,
-  "stats_calls": 69,
+  "stats_calls": 75,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T08:33:44.796Z",
+  "last_odds": "2026-12-12T08:36:54.494Z",
   "skipped": [
    [
     "Matchs Amicaux",
