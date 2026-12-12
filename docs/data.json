@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T07:39:08.477689+00:00",
+ "generated": "2026-12-12T07:42:35.325441+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -41,7 +41,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T07:39:08.477689+00:00",
+   "created": "2026-12-12T07:42:35.325441+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -85,7 +85,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T07:39:08.477689+00:00",
+   "created": "2026-12-12T07:42:35.325441+00:00",
    "name": "Hard"
   },
   {
@@ -33219,13 +33219,13 @@
    "away": "Paris FC",
    "lg": "fra.1",
    "why": "Paris SG 3e vs Paris FC 3e · forme 10/15 vs 10/15 · écart moyen en défaite 1.0",
-   "n_markets": 106,
+   "n_markets": 120,
    "safe": {
     "label": "Paris FC ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Paris FC ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.25,
-    "p": 0.8912,
+    "odds": 1.22,
+    "p": 0.8953,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -33243,30 +33243,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Paris FC ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Paris FC ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.02,
-     "p": 0.9898,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Paris FC ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Paris FC ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.08,
-     "p": 0.9493,
+     "odds": 1.07,
+     "p": 0.9517,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33284,8 +33265,8 @@
      "label": "Paris FC ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Paris FC ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.25,
-     "p": 0.8912,
+     "odds": 1.22,
+     "p": 0.8953,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33303,8 +33284,8 @@
      "label": "O. Dembélé ou F. Torres buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "O. Dembélé / F. Torres",
-     "odds": 1.14,
-     "p": 0.8122,
+     "odds": 1.13,
+     "p": 0.8194,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -33324,8 +33305,8 @@
      "label": "M. Godts ou O. Dembélé buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Godts / O. Dembélé",
-     "odds": 1.16,
-     "p": 0.7982,
+     "odds": 1.15,
+     "p": 0.8052,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -33337,6 +33318,7 @@
      },
      "kind": "player",
      "cats": [
+      "semi",
       "hard"
      ]
     },
@@ -33361,17 +33343,17 @@
      ]
     },
     {
-     "label": "Q. Ndjantou ou O. Dembélé buteur ou passeur décisif (au moins un)",
+     "label": "M. Godts ou F. Torres buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Q. Ndjantou / O. Dembélé",
+     "sel": "M. Godts / F. Torres",
      "odds": 1.21,
      "p": 0.7652,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "Q. Ndjantou",
-       "O. Dembélé"
+       "M. Godts",
+       "F. Torres"
       ],
       "min": 1
      },
@@ -33385,7 +33367,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.12,
-     "p": 0.7552,
+     "p": 0.759,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -33393,6 +33375,26 @@
      "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Q. Ndjantou ou O. Dembélé buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Q. Ndjantou / O. Dembélé",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Q. Ndjantou",
+       "O. Dembélé"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -35649,13 +35651,13 @@
    "away": "RC Lens",
    "lg": "fra.1",
    "why": "OGC Nice 8e vs RC Lens 12e · forme 9/15 vs 4/15 · RC Lens : 1 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 106,
+   "n_markets": 166,
    "safe": {
     "label": "RC Lens ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "RC Lens ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.05,
-    "p": 0.892,
+    "odds": 1.04,
+    "p": 0.8925,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -35677,7 +35679,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9532,
+     "p": 0.9527,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -35689,11 +35691,30 @@
      ]
     },
     {
+     "label": "OGC Nice ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "OGC Nice ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.8948,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "RC Lens ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "RC Lens ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.05,
-     "p": 0.892,
+     "odds": 1.04,
+     "p": 0.8925,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35712,7 +35733,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8436,
+     "p": 0.8421,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -35728,7 +35749,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "RC Lens ne perd pas ou perd de 1 but exactement",
      "odds": 1.18,
-     "p": 0.8219,
+     "p": 0.8226,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35743,11 +35764,29 @@
      ]
     },
     {
+     "label": "OGC Nice ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "OGC Nice ne perd pas ou perd de 1 but exactement",
+     "odds": 1.12,
+     "p": 0.8218,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "E. Wahi ou M. Amoura buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "E. Wahi / M. Amoura",
-     "odds": 1.37,
-     "p": 0.775,
+     "odds": 1.38,
+     "p": 0.772,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -35766,54 +35805,14 @@
      "label": "E. Wahi ou F. Thauvin buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "E. Wahi / F. Thauvin",
-     "odds": 1.33,
-     "p": 0.768,
+     "odds": 1.32,
+     "p": 0.7712,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "E. Wahi",
        "F. Thauvin"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Wahi ou G. Hein buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Wahi / G. Hein",
-     "odds": 1.39,
-     "p": 0.7507,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Wahi",
-       "G. Hein"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Wahi ou A. Sima buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Wahi / A. Sima",
-     "odds": 1.37,
-     "p": 0.7372,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Wahi",
-       "A. Sima"
       ],
       "min": 1
      },
@@ -35850,7 +35849,7 @@
    "away": "Strasbourg",
    "lg": "fra.1",
    "why": "Strasbourg 14e vs Angers SCO 17e · forme 6/15 vs 0/15 · Angers SCO : 5 défaites de suite · écart moyen en défaite 2.15 · 2 confrontations",
-   "n_markets": 105,
+   "n_markets": 106,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -35859,7 +35858,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9563,
+     "p": 0.9551,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -35874,8 +35873,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.8539,
+     "odds": 1.19,
+     "p": 0.8506,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -35891,7 +35890,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Strasbourg ne perd pas ou perd de 1 but exactement",
      "odds": 1.06,
-     "p": 0.8114,
+     "p": 0.8109,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35925,11 +35924,31 @@
      ]
     },
     {
+     "label": "C. Harder ou O. Kellyman buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Harder / O. Kellyman",
+     "odds": 1.34,
+     "p": 0.691,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Harder",
+       "O. Kellyman"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "J. Ortega ou C. Harder buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Ortega / C. Harder",
-     "odds": 1.35,
-     "p": 0.6859,
+     "odds": 1.34,
+     "p": 0.691,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -35948,8 +35967,8 @@
      "label": "S. Nanasi ou C. Harder buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Nanasi / C. Harder",
-     "odds": 1.38,
-     "p": 0.676,
+     "odds": 1.39,
+     "p": 0.6731,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -35983,26 +36002,6 @@
      "cats": [
       "hard"
      ]
-    },
-    {
-     "label": "C. Harder ou O. Kellyman buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Harder / O. Kellyman",
-     "odds": 1.4,
-     "p": 0.6614,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Harder",
-       "O. Kellyman"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
     }
    ],
    "in": [
@@ -36021,7 +36020,7 @@
   {
    "id": "bc-1294287414251520",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
+   "competition": "Ligue 1 McDonald’s®",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Brest",
    "away": "Troyes",
@@ -36220,7 +36219,7 @@
   {
    "id": "bc-1294287487655936",
    "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
+   "competition": "Ligue 1 McDonald’s®",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Havre AC",
    "away": "Le Mans",
@@ -36232,7 +36231,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Le Mans ne perd pas ou perd de 1 but exactement",
     "odds": 1.11,
-    "p": 0.883,
+    "p": 0.879,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -36254,7 +36253,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Le Mans ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9604,
+     "p": 0.9586,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36273,7 +36272,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9375,
+     "p": 0.9368,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -36289,7 +36288,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Le Mans ne perd pas ou perd de 1 but exactement",
      "odds": 1.11,
-     "p": 0.883,
+     "p": 0.879,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36308,7 +36307,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.24,
-     "p": 0.8001,
+     "p": 0.7982,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -36324,7 +36323,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Le Mans",
      "odds": 1.4,
-     "p": 0.7551,
+     "p": 0.7491,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38213,8 +38212,8 @@
      "label": "Victoire Lille",
      "market": "Résultat du match (t. rég)",
      "sel": "Lille",
-     "odds": 2.35,
-     "p": 0.3778,
+     "odds": 2.4,
+     "p": 0.377,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38231,8 +38230,8 @@
      "label": "Victoire FC Lorient",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Lorient",
-     "odds": 2.9,
-     "p": 0.3154,
+     "odds": 2.95,
+     "p": 0.3164,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38249,8 +38248,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.05,
-     "p": 0.3068,
+     "odds": 3.1,
+     "p": 0.3066,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38799,8 +38798,8 @@
      "label": "Victoire AS Monaco",
      "market": "Résultat du match (t. rég)",
      "sel": "AS Monaco",
-     "odds": 2.75,
-     "p": 0.4217,
+     "odds": 2.82,
+     "p": 0.4214,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38817,8 +38816,8 @@
      "label": "Victoire Rennes",
      "market": "Résultat du match (t. rég)",
      "sel": "Rennes",
-     "odds": 2.23,
-     "p": 0.3423,
+     "odds": 2.27,
+     "p": 0.3422,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -39456,8 +39455,8 @@
      "label": "Victoire Marseille",
      "market": "Résultat du match (t. rég)",
      "sel": "Marseille",
-     "odds": 2.98,
-     "p": 0.4475,
+     "odds": 3.05,
+     "p": 0.4468,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39474,8 +39473,8 @@
      "label": "Victoire Lyon",
      "market": "Résultat du match (t. rég)",
      "sel": "Lyon",
-     "odds": 2.1,
-     "p": 0.4209,
+     "odds": 2.13,
+     "p": 0.4218,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -42977,10 +42976,10 @@
   "events_upcoming": 175,
   "analysed": 175,
   "with_stats": 160,
-  "stats_calls": 69,
+  "stats_calls": 63,
   "stats_errors": 63,
-  "settled": 4,
-  "last_odds": "2026-12-12T07:38:50.482Z",
+  "settled": 0,
+  "last_odds": "2026-12-12T07:42:05.437Z",
   "skipped": [
    [
     "Matchs Amicaux",
