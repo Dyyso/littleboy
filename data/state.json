@@ -24751,9 +24751,40 @@
      }
     },
     {
+     "event_id": "bc-1300321608429568",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T06:00:00.000Z",
+     "home": "Urawa Red Diamonds",
+     "away": "Kawasaki Frontale",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.45,
+     "p": 0.6817,
+     "p_market": 0.6159,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Kawasaki Frontale 7e vs Urawa Red Diamonds 10e · forme 6/15 vs 3/15 · écart moyen en défaite 2.0 · 4 confrontations · proba 68 % · cote sous-estimée (Betclic 62 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Kawasaki Frontale ne perd pas ou perd de 1 but ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877508",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1300340689358848",
      "sport": "football",
-     "competition": "Japon J-League",
+     "competition": "Japon J-League • J19",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Avispa Fukuoka",
      "away": "FC Tokyo",
@@ -24761,8 +24792,8 @@
      "market": "Résultat du match (t. rég)",
      "sel": "FC Tokyo",
      "odds": 1.37,
-     "p": 0.7581,
-     "p_market": 0.6625,
+     "p": 0.7575,
+     "p_market": 0.6596,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -24773,7 +24804,7 @@
      "why": "FC Tokyo 1e vs Avispa Fukuoka 20e · forme 11/15 vs 1/15 · Avispa Fukuoka : 4 défaites de suite · écart moyen en défaite 1.36 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 66 %) · historique compatible : FC Tokyo 11/15, Avispa Fukuoka 12/15",
      "result": null,
      "score": "",
-     "evo": "ajouté",
+     "evo": "repris",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
@@ -24844,13 +24875,13 @@
      }
     }
    ],
-   "odds": 7.69,
-   "p": 0.1657,
+   "odds": 11.15,
+   "p": 0.1129,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:03:21.974693+00:00"
+   "created": "2026-12-12T08:06:39.334506+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -24982,10 +25013,42 @@
       "swap": false,
       "day": "20261213"
      }
+    },
+    {
+     "event_id": "bc-1300340689358848",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T06:00:00.000Z",
+     "home": "Avispa Fukuoka",
+     "away": "FC Tokyo",
+     "label": "Motoki Nagakura buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "sel": "Motoki Nagakura – 1 fois ou +",
+     "odds": 1.95,
+     "p": 0.5159,
+     "p_market": 0.4748,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Motoki Nagakura",
+      "min": 1
+     },
+     "kind": "player",
+     "why": "FC Tokyo 1e vs Avispa Fukuoka 20e · forme 11/15 vs 1/15 · Avispa Fukuoka : 4 défaites de suite · écart moyen en défaite 1.36 · 2 confrontations · proba 52 % · cote sous-estimée (Betclic 47 %) · Motoki Nagakura : 7 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4)",
+     "result": null,
+     "score": "",
+     "surprise": false,
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877506",
+      "swap": false,
+      "day": "20261213"
+     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T08:03:21.974693+00:00",
+   "created": "2026-12-12T08:06:39.334506+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -25085,6 +25148,68 @@
      }
     },
     {
+     "event_id": "bc-1300321608429568",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T06:00:00.000Z",
+     "home": "Urawa Red Diamonds",
+     "away": "Kawasaki Frontale",
+     "label": "Kawasaki Frontale ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kawasaki Frontale ne perd pas ou perd de 1 but exactement",
+     "odds": 1.15,
+     "p": 0.8947,
+     "p_market": 0.7888,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Kawasaki Frontale 7e vs Urawa Red Diamonds 10e · forme 6/15 vs 3/15 · écart moyen en défaite 2.0 · 4 confrontations · proba 89 % · cote sous-estimée (Betclic 79 %) · historique compatible : Kawasaki Frontale 14/15, Urawa Red Diamonds 14/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877508",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1300340689358848",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T06:00:00.000Z",
+     "home": "Avispa Fukuoka",
+     "away": "FC Tokyo",
+     "label": "FC Tokyo ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou FC Tokyo",
+     "odds": 1.1,
+     "p": 0.951,
+     "p_market": 0.8817,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "FC Tokyo 1e vs Avispa Fukuoka 20e · forme 11/15 vs 1/15 · Avispa Fukuoka : 4 défaites de suite · écart moyen en défaite 1.36 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : FC Tokyo 15/15, Avispa Fukuoka 14/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877506",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294286707519488",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -25147,12 +25272,12 @@
      }
     }
    ],
-   "odds": 1.36,
-   "p": 0.6399,
+   "odds": 1.72,
+   "p": 0.5445,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:03:21.974693+00:00"
+   "created": "2026-12-12T08:06:39.334506+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -25285,6 +25410,71 @@
      }
     },
     {
+     "event_id": "bc-1300321608429568",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T06:00:00.000Z",
+     "home": "Urawa Red Diamonds",
+     "away": "Kawasaki Frontale",
+     "label": "Kawasaki Frontale ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kawasaki Frontale ne perd pas ou perd de 1 but exactement",
+     "odds": 1.15,
+     "p": 0.8947,
+     "p_market": 0.7888,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Kawasaki Frontale 7e vs Urawa Red Diamonds 10e · forme 6/15 vs 3/15 · écart moyen en défaite 2.0 · 4 confrontations · proba 89 % · cote sous-estimée (Betclic 79 %) · historique compatible : Kawasaki Frontale 14/15, Urawa Red Diamonds 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877508",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1300340689358848",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T06:00:00.000Z",
+     "home": "Avispa Fukuoka",
+     "away": "FC Tokyo",
+     "label": "Victoire FC Tokyo",
+     "market": "Résultat du match (t. rég)",
+     "sel": "FC Tokyo",
+     "odds": 1.37,
+     "p": 0.7575,
+     "p_market": 0.6596,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "why": "FC Tokyo 1e vs Avispa Fukuoka 20e · forme 11/15 vs 1/15 · Avispa Fukuoka : 4 défaites de suite · écart moyen en défaite 1.36 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 66 %) · historique compatible : FC Tokyo 11/15, Avispa Fukuoka 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "FC Tokyo ou nul (VN)",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877506",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294286707519488",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -25348,13 +25538,13 @@
      }
     }
    ],
-   "odds": 2.81,
-   "p": 0.3681,
+   "odds": 4.42,
+   "p": 0.2495,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:03:21.974693+00:00"
+   "created": "2026-12-12T08:06:39.334506+00:00"
   }
  },
  "log": [
@@ -25419,7 +25609,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T08:03:21.974693+00:00",
+ "last_run": "2026-12-12T08:06:39.334506+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -37803,49 +37993,178 @@
   "bc-1300321608429568": {
    "id": "bc-1300321608429568",
    "sport": "football",
-   "competition": "Japon J-League",
+   "competition": "Japon J-League • J19",
    "start": "2026-12-13T06:00:00.000Z",
    "home": "Urawa Red Diamonds",
    "away": "Kawasaki Frontale",
    "lg": "jpn.1",
    "why": "Kawasaki Frontale 7e vs Urawa Red Diamonds 10e · forme 6/15 vs 3/15 · écart moyen en défaite 2.0 · 4 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 99,
+   "safe": {
+    "label": "Kawasaki Frontale ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Kawasaki Frontale ne perd pas ou perd de 1 but exactement",
+    "odds": 1.15,
+    "p": 0.8947,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Kawasaki Frontale",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kawasaki Frontale",
-     "odds": 2.62,
-     "p": 0.4263,
+     "label": "Kawasaki Frontale ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kawasaki Frontale ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9749,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Kawasaki Frontale ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Kawasaki Frontale ne perd pas ou perd de 1 but exactement",
+     "odds": 1.15,
+     "p": 0.8947,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.11,
+     "p": 0.8705,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Urawa Red Diamonds",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Urawa Red Diamonds",
-     "odds": 2.25,
-     "p": 0.4072,
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.38,
+     "p": 0.6875,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "btts",
+      "yes": true
      },
-     "kind": "small_bet",
+     "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Romanic ou M. Savio buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Romanic / M. Savio",
+     "odds": 1.35,
+     "p": 0.6859,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Romanic",
+       "M. Savio"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.45,
+     "p": 0.6817,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Romanic ou R. Homma buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Romanic / R. Homma",
+     "odds": 1.37,
+     "p": 0.6759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Romanic",
+       "R. Homma"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Romanic ou K. Konno buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Romanic / K. Konno",
+     "odds": 1.38,
+     "p": 0.671,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Romanic",
+       "K. Konno"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -38037,22 +38356,92 @@
   "bc-1300340689358848": {
    "id": "bc-1300340689358848",
    "sport": "football",
-   "competition": "Japon J-League",
+   "competition": "Japon J-League • J19",
    "start": "2026-12-13T06:00:00.000Z",
    "home": "Avispa Fukuoka",
    "away": "FC Tokyo",
    "lg": "jpn.1",
    "why": "FC Tokyo 1e vs Avispa Fukuoka 20e · forme 11/15 vs 1/15 · Avispa Fukuoka : 4 défaites de suite · écart moyen en défaite 1.36 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 99,
+   "safe": {
+    "label": "FC Tokyo ou nul (VN)",
+    "market": "Double chance (t. rég)",
+    "sel": "Nul ou FC Tokyo",
+    "odds": 1.1,
+    "p": 0.951,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": 0,
+     "max": null
+    },
+    "kind": "vn",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "FC Tokyo ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou FC Tokyo",
+     "odds": 1.1,
+     "p": 0.951,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9297,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.7663,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire FC Tokyo",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Tokyo",
      "odds": 1.37,
-     "p": 0.7581,
+     "p": 0.7575,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38062,6 +38451,86 @@
      "kind": "big_win",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Nagakura ou Marcelo R. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Nagakura / Marcelo R.",
+     "odds": 1.26,
+     "p": 0.7324,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Nagakura",
+       "Marcelo R."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Vallys ou Marcelo R. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Vallys / Marcelo R.",
+     "odds": 1.27,
+     "p": 0.7291,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Vallys",
+       "Marcelo R."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Gomez Alcon ou Marcelo R. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Gomez Alcon / Marcelo R.",
+     "odds": 1.27,
+     "p": 0.7291,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Gomez Alcon",
+       "Marcelo R."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Sato ou M. Nagakura buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Sato / M. Nagakura",
+     "odds": 1.3,
+     "p": 0.7,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Sato",
+       "M. Nagakura"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
