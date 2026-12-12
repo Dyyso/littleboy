@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:46:35.815058+00:00",
+ "generated": "2026-12-12T11:48:17.241532+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -147,7 +147,7 @@
     {
      "event_id": "bc-1294350285819904",
      "sport": "football",
-     "competition": "Allemagne Bundesliga",
+     "competition": "Allemagne Bundesliga • J13",
      "start": "2026-12-13T18:30:00.000Z",
      "home": "Werder Brême",
      "away": "Bayer Leverkusen",
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:46:35.815058+00:00",
+   "created": "2026-12-12T11:48:17.241532+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1582,7 +1582,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:46:35.815058+00:00",
+   "created": "2026-12-12T11:48:17.241532+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2847,7 +2847,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:46:35.815058+00:00",
+   "created": "2026-12-12T11:48:17.241532+00:00",
    "name": "Safe"
   },
   {
@@ -4291,7 +4291,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:46:35.815058+00:00",
+   "created": "2026-12-12T11:48:17.241532+00:00",
    "name": "Hard"
   },
   {
@@ -49384,7 +49384,7 @@
   {
    "id": "bc-1294350285819904",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-13T18:30:00.000Z",
    "home": "Werder Brême",
    "away": "Bayer Leverkusen",
@@ -54854,7 +54854,7 @@
   "stats_calls": 72,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-12T11:46:20.217Z",
+  "last_odds": "2026-12-12T11:48:03.906Z",
   "skipped": [
    [
     "Matchs Amicaux",

@@ -26066,7 +26066,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:46:35.815058+00:00"
+   "created": "2026-12-12T11:48:17.241532+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -26213,7 +26213,7 @@
     {
      "event_id": "bc-1294350285819904",
      "sport": "football",
-     "competition": "Allemagne Bundesliga",
+     "competition": "Allemagne Bundesliga • J13",
      "start": "2026-12-13T18:30:00.000Z",
      "home": "Werder Brême",
      "away": "Bayer Leverkusen",
@@ -26244,7 +26244,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:46:35.815058+00:00",
+   "created": "2026-12-12T11:48:17.241532+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -27509,7 +27509,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:46:35.815058+00:00"
+   "created": "2026-12-12T11:48:17.241532+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -28911,7 +28911,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:46:35.815058+00:00"
+   "created": "2026-12-12T11:48:17.241532+00:00"
   }
  },
  "log": [
@@ -28976,7 +28976,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T11:46:35.815058+00:00",
+ "last_run": "2026-12-12T11:48:17.241532+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -37292,7 +37292,7 @@
   "bc-1294350285819904": {
    "id": "bc-1294350285819904",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-13T18:30:00.000Z",
    "home": "Werder Brême",
    "away": "Bayer Leverkusen",
