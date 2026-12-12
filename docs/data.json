@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:52:01.905308+00:00",
+ "generated": "2026-12-12T22:47:11.179820+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T21:52:01.905308+00:00",
+   "created": "2026-12-12T22:47:11.179820+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1549,7 +1549,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T21:52:01.905308+00:00",
+   "created": "2026-12-12T22:47:11.179820+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2783,7 +2783,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T21:52:01.905308+00:00",
+   "created": "2026-12-12T22:47:11.179820+00:00",
    "name": "Safe"
   },
   {
@@ -4184,7 +4184,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T21:52:01.905308+00:00",
+   "created": "2026-12-12T22:47:11.179820+00:00",
    "name": "Hard"
   },
   {
@@ -4319,8 +4319,8 @@
      },
      "kind": "player",
      "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 63 % · cote sous-estimée (Betclic 50 %) · Isco : 5 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3) · Pablo Fornals : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 0 passe(s), 4 tirs (2 cadrés) | absent",
      "surprise": true,
      "lg": "esp.1",
      "espn": {
@@ -4363,7 +4363,7 @@
      }
     }
    ],
-   "status": "pending",
+   "status": "done",
    "created": "2026-12-12T06:26:00.811398+00:00",
    "single": true,
    "name": "Gros coup"
@@ -5470,8 +5470,8 @@
      },
      "kind": "small_cap",
      "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 81 % · cote sous-estimée (Betclic 74 %) · historique compatible : Racing Santander 12/15, Real Betis 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
      "lg": "esp.1",
@@ -5480,8 +5480,7 @@
       "id": "401882775",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-1 · 90'+1'"
+     }
     },
     {
      "event_id": "bc-1294133508476931",
@@ -5502,8 +5501,8 @@
      },
      "kind": "other",
      "why": "Zwolle 13e vs SBV Excelsior 10e · forme 9/15 vs 6/15 · écart moyen en défaite 3.0 · proba 85 % · cote sous-estimée (Betclic 80 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "SBV Excelsior ne perd pas ou perd de 2 buts ou moins",
      "lg": "ned.1",
@@ -5512,8 +5511,7 @@
       "id": "401875515",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1299925491019776",
@@ -5536,8 +5534,8 @@
      },
      "kind": "small_cap",
      "why": "Las Palmas 9e vs Celta Fortuna 20e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88 · proba 87 % · cote sous-estimée (Betclic 81 %) · historique compatible : RC Celta Fortuna 13/15, Las Palmas 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "repris",
      "lg": "esp.2",
      "espn": {
@@ -5545,8 +5543,7 @@
       "id": "401883301",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-1 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1303890038378496",
@@ -5595,8 +5592,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Sporting Portugal 3e vs Gil Vicente 6e · forme 9/15 vs 7/15 · Gil Vicente : 1 défaites de suite · écart moyen en défaite 1.14 · 2 confrontations · proba 90 % · historique compatible : Sporting CP 14/15, Gil Vicente 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-4",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -5604,8 +5601,7 @@
       "id": "401885372",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · 59'"
+     }
     }
    ],
    "odds": 1304.56,
@@ -6649,16 +6645,15 @@
      },
      "kind": "small_cap",
      "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 90 % · historique compatible : Racing Santander 13/15, Real Betis 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882775",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-1 · 90'+1'"
+     }
     },
     {
      "event_id": "bc-1294133508476931",
@@ -6681,16 +6676,15 @@
      },
      "kind": "small_cap",
      "why": "Zwolle 13e vs SBV Excelsior 10e · forme 9/15 vs 6/15 · écart moyen en défaite 3.0 · proba 87 % · historique compatible : Excelsior 11/14, PEC Zwolle 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
       "id": "401875515",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1299925491019776",
@@ -6713,16 +6707,15 @@
      },
      "kind": "small_cap",
      "why": "Las Palmas 9e vs Celta Fortuna 20e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88 · proba 87 % · cote sous-estimée (Betclic 81 %) · historique compatible : RC Celta Fortuna 13/15, Las Palmas 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883301",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-1 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1303890038378496",
@@ -6770,16 +6763,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Sporting Portugal 3e vs Gil Vicente 6e · forme 9/15 vs 7/15 · Gil Vicente : 1 défaites de suite · écart moyen en défaite 1.14 · 2 confrontations · proba 90 % · historique compatible : Sporting CP 14/15, Gil Vicente 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-4",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885372",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · 59'"
+     }
     }
    ],
    "odds": 20.79,
@@ -7941,8 +7933,8 @@
      },
      "kind": "player",
      "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57 · proba 63 % · cote sous-estimée (Betclic 50 %) · Isco : 5 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3) · Pablo Fornals : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 0 passe(s), 4 tirs (2 cadrés) | absent",
      "evo": "modifié",
      "prev": "Racing Santander ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.1",
@@ -7972,8 +7964,8 @@
      },
      "kind": "other",
      "why": "Zwolle 13e vs SBV Excelsior 10e · forme 9/15 vs 6/15 · écart moyen en défaite 3.0 · proba 64 % · cote sous-estimée (Betclic 56 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "ned.1",
@@ -7982,8 +7974,7 @@
       "id": "401875515",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-2 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1299925491019776",
@@ -8006,8 +7997,8 @@
      },
      "kind": "small_cap",
      "why": "Las Palmas 9e vs Celta Fortuna 20e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88 · proba 74 % · cote sous-estimée (Betclic 63 %) · historique compatible : RC Celta Fortuna 12/15, Las Palmas 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -8016,8 +8007,7 @@
       "id": "401883301",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-1 · 90'+2'"
+     }
     },
     {
      "event_id": "bc-1303890038378496",
@@ -8065,8 +8055,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Sporting Portugal 3e vs Gil Vicente 6e · forme 9/15 vs 7/15 · Gil Vicente : 1 défaites de suite · écart moyen en défaite 1.14 · 2 confrontations · proba 90 % · historique compatible : Sporting CP 14/15, Gil Vicente 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-4",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -8074,8 +8064,7 @@
       "id": "401885372",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · 59'"
+     }
     }
    ],
    "odds": 2278752.7,
@@ -54664,8 +54653,8 @@
    "played": 12,
    "won": 5,
    "rate": 42,
-   "legs": 208,
-   "legs_won": 192,
+   "legs": 212,
+   "legs_won": 196,
    "legs_rate": 92,
    "roi": -32,
    "pending": 2
@@ -54674,9 +54663,9 @@
    "played": 13,
    "won": 2,
    "rate": 15,
-   "legs": 214,
-   "legs_won": 170,
-   "legs_rate": 79,
+   "legs": 218,
+   "legs_won": 174,
+   "legs_rate": 80,
    "roi": -81,
    "pending": 1
   },
@@ -54684,8 +54673,8 @@
    "played": 13,
    "won": 0,
    "rate": 0,
-   "legs": 216,
-   "legs_won": 138,
+   "legs": 220,
+   "legs_won": 141,
    "legs_rate": 64,
    "roi": -100,
    "pending": 1
@@ -54701,10 +54690,10 @@
    "pending": 0
   },
   "shot": {
-   "played": 31,
-   "won": 12,
-   "rate": 39,
-   "pending": 6
+   "played": 32,
+   "won": 13,
+   "rate": 41,
+   "pending": 5
   }
  },
  "diag": {
@@ -54712,9 +54701,9 @@
   "events_upcoming": 143,
   "analysed": 143,
   "with_stats": 133,
-  "stats_calls": 120,
-  "stats_errors": 91,
-  "settled": 17,
+  "stats_calls": 107,
+  "stats_errors": 90,
+  "settled": 13,
   "last_odds": "2026-12-12T20:07:52.227Z",
   "skipped": [
    [
