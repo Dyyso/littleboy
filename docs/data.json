@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T08:06:39.334506+00:00",
+ "generated": "2026-12-12T08:10:03.172837+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -167,7 +167,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T08:06:39.334506+00:00",
+   "created": "2026-12-12T08:10:03.172837+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -436,7 +436,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:06:39.334506+00:00",
+   "created": "2026-12-12T08:10:03.172837+00:00",
    "name": "Semi-safe"
   },
   {
@@ -665,7 +665,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:06:39.334506+00:00",
+   "created": "2026-12-12T08:10:03.172837+00:00",
    "name": "Safe"
   },
   {
@@ -927,7 +927,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:06:39.334506+00:00",
+   "created": "2026-12-12T08:10:03.172837+00:00",
    "name": "Hard"
   },
   {
@@ -33893,7 +33893,7 @@
    "away": "Renaissance Ezzmamra",
    "lg": "mar.1",
    "why": "Renaissance Ezzmamra 16e vs Union Sportif Amal Tiznit 13e · forme 1/15 vs 5/15",
-   "n_markets": 69,
+   "n_markets": 77,
    "safe": {
     "label": "Renaissance Ezzmamra ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -33986,6 +33986,69 @@
      ]
     },
     {
+     "label": "J. Essaghir ou A. Hamzaoui ou E. Obounou marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "J. Essaghir / A. Hamzaoui / E. Obounou",
+     "odds": 1.41,
+     "p": 0.6567,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "J. Essaghir",
+       "A. Hamzaoui",
+       "E. Obounou"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Zraa ou J. Essaghir ou A. Hamzaoui marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "Y. Zraa / J. Essaghir / A. Hamzaoui",
+     "odds": 1.47,
+     "p": 0.6299,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Y. Zraa",
+       "J. Essaghir",
+       "A. Hamzaoui"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Y. Zraa ou J. Essaghir ou E. Obounou marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "Y. Zraa / J. Essaghir / E. Obounou",
+     "odds": 1.47,
+     "p": 0.6299,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Y. Zraa",
+       "J. Essaghir",
+       "E. Obounou"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
@@ -33998,60 +34061,6 @@
      "kind": "other",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Union Sportif Amal Tiznit ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Union Sportif Amal Tiznit ou Nul",
-     "odds": 1.52,
-     "p": 0.6039,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.69,
-     "p": 0.5388,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Essaghir ou A. Hamzaoui marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "J. Essaghir / A. Hamzaoui",
-     "odds": 1.81,
-     "p": 0.5116,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "J. Essaghir",
-       "A. Hamzaoui"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
@@ -35947,23 +35956,23 @@
   {
    "id": "bc-1303890043600896",
    "sport": "football",
-   "competition": "Maroc Botola Pro",
+   "competition": "Maroc Botola Pro • J10",
    "start": "2026-12-12T18:00:00.000Z",
    "home": "Difaa Hassani El Jadidi",
    "away": "Hassania Agadir",
    "lg": "mar.1",
    "why": "Difaa Hassani El Jadidi 12e vs Hassania Agadir 5e · forme 8/15 vs 5/15",
-   "n_markets": 69,
+   "n_markets": 77,
    "safe": {
-    "label": "Hassania Agadir ne perd pas ou perd de 1 but ou moins",
+    "label": "Hassania Agadir ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
-    "sel": "Hassania Agadir ne perd pas ou perd de 1 but exactement",
-    "odds": 1.1,
-    "p": 0.8297,
+    "sel": "Hassania Agadir ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9411,
     "cond": {
      "k": "diff",
      "side": "away",
-     "min": -1,
+     "min": -2,
      "max": null
     },
     "kind": "small_cap",
@@ -35972,16 +35981,35 @@
      "semi",
      "hard"
     ],
-    "ok": false
+    "ok": true
    },
-   "reason": "Sous le seuil du Safe (83 % < 86 %)",
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Hassania Agadir ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hassania Agadir ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9411,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.06,
-     "p": 0.9007,
+     "p": 0.906,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -35996,8 +36024,8 @@
      "label": "Hassania Agadir ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Hassania Agadir ne perd pas ou perd de 1 but exactement",
-     "odds": 1.1,
-     "p": 0.8297,
+     "odds": 1.13,
+     "p": 0.8299,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36015,8 +36043,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.36,
-     "p": 0.7063,
+     "odds": 1.33,
+     "p": 0.7189,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -36031,8 +36059,8 @@
      "label": "Difaa Hassani El Jadidi ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Difaa Hassani El Jadidi ou Nul",
-     "odds": 1.44,
-     "p": 0.672,
+     "odds": 1.39,
+     "p": 0.6649,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -36046,68 +36074,65 @@
      ]
     },
     {
-     "label": "Hassania Agadir ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Hassania Agadir",
-     "odds": 1.4,
-     "p": 0.6237,
+     "label": "R. Dacosta ou M. Sahd ou Imad Riahi marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "R. Dacosta / M. Sahd / Imad Riahi",
+     "odds": 1.45,
+     "p": 0.6386,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "R. Dacosta",
+       "M. Sahd",
+       "Imad Riahi"
+      ],
+      "min": 1
      },
-     "kind": "small_bet",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.64,
-     "p": 0.5645,
+     "label": "R. Dacosta ou A. Kanou ou M. Sahd marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "R. Dacosta / A. Kanou / M. Sahd",
+     "odds": 1.47,
+     "p": 0.6299,
      "cond": {
-      "k": "total",
-      "under": 2.5
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "R. Dacosta",
+       "A. Kanou",
+       "M. Sahd"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
       "hard"
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.89,
-     "p": 0.5022,
+     "label": "R. Dacosta ou A. Kanou ou Imad Riahi marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "R. Dacosta / A. Kanou / Imad Riahi",
+     "odds": 1.47,
+     "p": 0.6299,
      "cond": {
-      "k": "btts",
-      "yes": true
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "R. Dacosta",
+       "A. Kanou",
+       "Imad Riahi"
+      ],
+      "min": 1
      },
-     "kind": "other",
+     "kind": "player",
      "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.82,
-     "p": 0.4978,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -45063,10 +45088,10 @@
   "events_upcoming": 174,
   "analysed": 174,
   "with_stats": 159,
-  "stats_calls": 77,
+  "stats_calls": 63,
   "stats_errors": 63,
   "settled": 0,
-  "last_odds": "2026-12-12T08:06:24.816Z",
+  "last_odds": "2026-12-12T08:09:48.037Z",
   "skipped": [
    [
     "Matchs Amicaux",
