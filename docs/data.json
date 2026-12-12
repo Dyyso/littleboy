@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:17:07.429157+00:00",
+ "generated": "2026-12-12T11:20:19.545869+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:17:07.429157+00:00",
+   "created": "2026-12-12T11:20:19.545869+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1048,6 +1048,33 @@
      }
     },
     {
+     "event_id": "bc-1303892872658944",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-13T16:00:00.000Z",
+     "home": "Ittihad Tanger",
+     "away": "RSB Berkane",
+     "label": "RSB Berkane ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou RSB Berkane",
+     "odds": 1.19,
+     "p": 0.7823,
+     "p_market": 0.7823,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 11/15 vs 7/15 · proba 78 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "RSB Berkane ne perd pas ou perd de 1 but ou moins",
+     "lg": "mar.1"
+    },
+    {
      "event_id": "bc-1294286765187072",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -1274,7 +1301,7 @@
     {
      "event_id": "bc-1303892722716672",
      "sport": "football",
-     "competition": "Maroc Botola Pro",
+     "competition": "Maroc Botola Pro • J10",
      "start": "2026-12-13T18:00:00.000Z",
      "home": "Wydad Casablanca",
      "away": "Mas Maghrib A Fes",
@@ -1492,7 +1519,7 @@
     {
      "event_id": "bc-1303890683236352",
      "sport": "football",
-     "competition": "Maroc Botola Pro",
+     "competition": "Maroc Botola Pro • J10",
      "start": "2026-12-13T20:00:00.000Z",
      "home": "Union Touarga",
      "away": "FAR Rabat",
@@ -1549,13 +1576,13 @@
      }
     }
    ],
-   "odds": 1400.97,
-   "p": 0.0005,
+   "odds": 1667.15,
+   "p": 0.0004,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:17:07.429157+00:00",
+   "created": "2026-12-12T11:20:19.545869+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2337,6 +2364,31 @@
      }
     },
     {
+     "event_id": "bc-1303892872658944",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-13T16:00:00.000Z",
+     "home": "Ittihad Tanger",
+     "away": "RSB Berkane",
+     "label": "RSB Berkane ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "RSB Berkane ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9261,
+     "p_market": 0.9261,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 11/15 vs 7/15 · proba 93 %",
+     "result": null,
+     "score": "",
+     "lg": "mar.1"
+    },
+    {
      "event_id": "bc-1294286765187072",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -2525,7 +2577,7 @@
     {
      "event_id": "bc-1303892722716672",
      "sport": "football",
-     "competition": "Maroc Botola Pro",
+     "competition": "Maroc Botola Pro • J10",
      "start": "2026-12-13T18:00:00.000Z",
      "home": "Wydad Casablanca",
      "away": "Mas Maghrib A Fes",
@@ -2736,7 +2788,7 @@
     {
      "event_id": "bc-1303890683236352",
      "sport": "football",
-     "competition": "Maroc Botola Pro",
+     "competition": "Maroc Botola Pro • J10",
      "start": "2026-12-13T20:00:00.000Z",
      "home": "Union Touarga",
      "away": "FAR Rabat",
@@ -2790,12 +2842,12 @@
      }
     }
    ],
-   "odds": 12.76,
-   "p": 0.0258,
+   "odds": 13.15,
+   "p": 0.0239,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:17:07.429157+00:00",
+   "created": "2026-12-12T11:20:19.545869+00:00",
    "name": "Safe"
   },
   {
@@ -3705,6 +3757,31 @@
      }
     },
     {
+     "event_id": "bc-1303892872658944",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J10",
+     "start": "2026-12-13T16:00:00.000Z",
+     "home": "Ittihad Tanger",
+     "away": "RSB Berkane",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.42,
+     "p": 0.6745,
+     "p_market": 0.6745,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 11/15 vs 7/15 · proba 67 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "RSB Berkane ou nul (VN)",
+     "lg": "mar.1"
+    },
+    {
      "event_id": "bc-1294286765187072",
      "sport": "football",
      "competition": "Ligue 1 McDonald’s® • J14",
@@ -3927,7 +4004,7 @@
     {
      "event_id": "bc-1303892722716672",
      "sport": "football",
-     "competition": "Maroc Botola Pro",
+     "competition": "Maroc Botola Pro • J10",
      "start": "2026-12-13T18:00:00.000Z",
      "home": "Wydad Casablanca",
      "away": "Mas Maghrib A Fes",
@@ -4152,7 +4229,7 @@
     {
      "event_id": "bc-1303890683236352",
      "sport": "football",
-     "competition": "Maroc Botola Pro",
+     "competition": "Maroc Botola Pro • J10",
      "start": "2026-12-13T20:00:00.000Z",
      "home": "Union Touarga",
      "away": "FAR Rabat",
@@ -4208,13 +4285,13 @@
      }
     }
    ],
-   "odds": 3966282.64,
+   "odds": 5632121.34,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:17:07.429157+00:00",
+   "created": "2026-12-12T11:20:19.545869+00:00",
    "name": "Hard"
   },
   {
@@ -4491,7 +4568,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 44'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -5732,7 +5809,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 44'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -6904,7 +6981,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 44'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1299662257549312",
@@ -47313,22 +47390,160 @@
   {
    "id": "bc-1303892872658944",
    "sport": "football",
-   "competition": "Maroc Botola Pro",
+   "competition": "Maroc Botola Pro • J10",
    "start": "2026-12-13T16:00:00.000Z",
    "home": "Ittihad Tanger",
    "away": "RSB Berkane",
    "lg": "mar.1",
    "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 11/15 vs 7/15",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 68,
+   "safe": {
+    "label": "RSB Berkane ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "RSB Berkane ne perd pas ou perd de 1 but exactement",
+    "odds": 1.03,
+    "p": 0.9261,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "RSB Berkane ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "RSB Berkane ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.9261,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.08,
+     "p": 0.8877,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "RSB Berkane ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou RSB Berkane",
+     "odds": 1.19,
+     "p": 0.7823,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.42,
+     "p": 0.6745,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.54,
+     "p": 0.6013,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.64,
+     "p": 0.5526,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Ittihad Tanger ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Ittihad Tanger ou Nul",
+     "odds": 1.79,
+     "p": 0.5086,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire RSB Berkane",
      "market": "Résultat du match (t. rég)",
      "sel": "RSB Berkane",
      "odds": 1.88,
-     "p": 0.491,
+     "p": 0.4914,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -47342,7 +47557,23 @@
      ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "Plus de 1.5 buts"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "RSB Berkane ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "RSB Berkane ou nul (VN)"
+    }
+   ]
   },
   {
    "id": "bc-1294286765187072",
@@ -48910,7 +49141,7 @@
   {
    "id": "bc-1303892722716672",
    "sport": "football",
-   "competition": "Maroc Botola Pro",
+   "competition": "Maroc Botola Pro • J10",
    "start": "2026-12-13T18:00:00.000Z",
    "home": "Wydad Casablanca",
    "away": "Mas Maghrib A Fes",
@@ -50535,7 +50766,7 @@
   {
    "id": "bc-1303890683236352",
    "sport": "football",
-   "competition": "Maroc Botola Pro",
+   "competition": "Maroc Botola Pro • J10",
    "start": "2026-12-13T20:00:00.000Z",
    "home": "Union Touarga",
    "away": "FAR Rabat",
@@ -54618,10 +54849,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 69,
-  "stats_errors": 69,
+  "stats_calls": 85,
+  "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-12T11:16:53.419Z",
+  "last_odds": "2026-12-12T11:20:05.834Z",
   "skipped": [
    [
     "Matchs Amicaux",
