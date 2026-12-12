@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T04:59:36.177089+00:00",
+ "generated": "2026-12-12T06:26:00.811398+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -31,11 +31,17 @@
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "esp.2"
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883092",
+      "swap": false,
+      "day": "20261213"
+     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T04:59:36.177089+00:00",
+   "created": "2026-12-12T06:26:00.811398+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -79,7 +85,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T04:59:36.177089+00:00",
+   "created": "2026-12-12T06:26:00.811398+00:00",
    "name": "Hard"
   },
   {
@@ -259,7 +265,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T04:59:36.177089+00:00",
+   "created": "2026-12-12T06:26:00.811398+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -42952,11 +42958,11 @@
  },
  "diag": {
   "events_received": 583,
-  "events_upcoming": 177,
-  "analysed": 177,
+  "events_upcoming": 176,
+  "analysed": 176,
   "with_stats": 161,
-  "stats_calls": 79,
-  "stats_errors": 55,
+  "stats_calls": 71,
+  "stats_errors": 63,
   "settled": 0,
   "last_odds": "2026-12-11T12:53:44.346Z",
   "skipped": [
@@ -42967,7 +42973,6 @@
   ]
  },
  "log": [
-  "ESPN /v2/sports/soccer/kor.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
@@ -42981,6 +42986,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request"
  ]
 }
