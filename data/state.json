@@ -20793,8 +20793,8 @@
      },
      "kind": "small_cap",
      "why": "Gamba Osaka 18e vs Tokyo Verdy 17e · forme 5/15 vs 7/15 · écart moyen en défaite 2.22 · 4 confrontations · proba 92 % · cote sous-estimée (Betclic 86 %) · historique compatible : Tokyo Verdy 1969 13/15, Gamba Osaka 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
@@ -21958,8 +21958,8 @@
      },
      "kind": "small_cap",
      "why": "Gamba Osaka 18e vs Tokyo Verdy 17e · forme 5/15 vs 7/15 · écart moyen en défaite 2.22 · 4 confrontations · proba 77 % · cote sous-estimée (Betclic 69 %) · historique compatible : Tokyo Verdy 1969 9/15, Gamba Osaka 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "evo": "modifié",
      "prev": "Tokyo Verdy ne perd pas ou perd de 2 buts ou moins",
      "lg": "jpn.1",
@@ -23247,8 +23247,8 @@
      },
      "kind": "small_bet",
      "why": "Gamba Osaka 18e vs Tokyo Verdy 17e · forme 5/15 vs 7/15 · écart moyen en défaite 2.22 · 4 confrontations · proba 63 % · cote sous-estimée (Betclic 45 %) · historique compatible : Tokyo Verdy 1969 8/15, Gamba Osaka 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "surprise": true,
      "lg": "jpn.1",
      "espn": {
@@ -23379,8 +23379,8 @@
      },
      "kind": "small_bet",
      "why": "Gamba Osaka 18e vs Tokyo Verdy 17e · forme 5/15 vs 7/15 · écart moyen en défaite 2.22 · 4 confrontations · proba 63 % · cote sous-estimée (Betclic 45 %) · historique compatible : Tokyo Verdy 1969 8/15, Gamba Osaka 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "evo": "modifié",
      "prev": "Tokyo Verdy ne perd pas ou perd de 1 but ou moins",
      "lg": "jpn.1",
@@ -24659,7 +24659,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T06:26:00.811398+00:00"
+   "created": "2026-12-12T07:39:08.477689+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -24700,7 +24700,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T06:26:00.811398+00:00",
+   "created": "2026-12-12T07:39:08.477689+00:00",
    "single": true
   }
  },
@@ -24766,7 +24766,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T06:26:00.811398+00:00",
+ "last_run": "2026-12-12T07:39:08.477689+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -34799,13 +34799,13 @@
    "away": "Ceuta",
    "lg": "esp.2",
    "why": "Leganes 16e vs Ceuta 22e · forme 7/15 vs 1/15 · écart moyen en défaite 2.08",
-   "n_markets": 87,
+   "n_markets": 88,
    "safe": {
     "label": "Ceuta ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Ceuta ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.06,
-    "p": 0.9029,
+    "odds": 1.07,
+    "p": 0.902,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -34842,8 +34842,8 @@
      "label": "Ceuta ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Ceuta ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.06,
-     "p": 0.9029,
+     "odds": 1.07,
+     "p": 0.902,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34897,8 +34897,8 @@
      "label": "Leganes ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Leganes ou Nul",
-     "odds": 1.19,
-     "p": 0.7387,
+     "odds": 1.2,
+     "p": 0.7401,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34983,15 +34983,69 @@
    "lg": "esp.2",
    "why": "Cadix 21e vs Sabadell 14e · forme 4/15 vs 4/15 · écart moyen en défaite 1.5",
    "n_markets": 86,
-   "safe": null,
-   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
+   "safe": {
+    "label": "Sabadell ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Sabadell ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9386,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Sabadell ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sabadell ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9386,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.04,
+     "p": 0.9344,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.05,
-     "p": 0.8579,
+     "p": 0.8589,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -35003,11 +35057,27 @@
      ]
     },
     {
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.18,
+     "p": 0.8366,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Sabadell ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Sabadell ne perd pas ou perd de 1 but exactement",
-     "odds": 1.08,
-     "p": 0.8395,
+     "odds": 1.1,
+     "p": 0.8352,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35024,8 +35094,8 @@
      "label": "Sabadell ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Sabadell",
-     "odds": 1.36,
-     "p": 0.7238,
+     "odds": 1.44,
+     "p": 0.7174,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35042,8 +35112,8 @@
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
-     "odds": 1.51,
-     "p": 0.6562,
+     "odds": 1.55,
+     "p": 0.6533,
      "cond": {
       "k": "total",
       "under": 2.5
@@ -35058,8 +35128,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.34,
-     "p": 0.6183,
+     "odds": 1.33,
+     "p": 0.6207,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -35067,60 +35137,6 @@
      "kind": "other",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Cadix ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Cadix ou Nul",
-     "odds": 1.38,
-     "p": 0.6066,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.68,
-     "p": 0.5774,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "N. Obolskiy ou Alvaro Pascual buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Obolskiy / Alvaro Pascual",
-     "odds": 1.65,
-     "p": 0.5612,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Obolskiy",
-       "Alvaro Pascual"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
@@ -35322,7 +35338,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
     "odds": 1.12,
-    "p": 0.8667,
+    "p": 0.8684,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -35344,7 +35360,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
      "odds": 1.12,
-     "p": 0.8667,
+     "p": 0.8684,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35362,8 +35378,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.13,
-     "p": 0.8524,
+     "odds": 1.15,
+     "p": 0.8463,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -35379,7 +35395,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Celta Fortuna ne perd pas ou perd de 1 but exactement",
      "odds": 1.39,
-     "p": 0.7394,
+     "p": 0.7413,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35397,7 +35413,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Las Palmas ou Nul",
      "odds": 1.18,
-     "p": 0.7383,
+     "p": 0.7377,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35509,8 +35525,8 @@
      "label": "Victoire Eibar",
      "market": "Résultat du match (t. rég)",
      "sel": "Eibar",
-     "odds": 1.76,
-     "p": 0.482,
+     "odds": 1.8,
+     "p": 0.4802,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35626,8 +35642,8 @@
      "label": "Victoire Majorque",
      "market": "Résultat du match (t. rég)",
      "sel": "Majorque",
-     "odds": 1.58,
-     "p": 0.564,
+     "odds": 1.61,
+     "p": 0.5537,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35707,8 +35723,8 @@
      "label": "Victoire Club Deportivo Eldense",
      "market": "Résultat du match (t. rég)",
      "sel": "Club Deportivo Eldense",
-     "odds": 2.25,
-     "p": 0.4777,
+     "odds": 2.27,
+     "p": 0.4766,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35726,7 +35742,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "FC Andorra",
      "odds": 2.73,
-     "p": 0.3444,
+     "p": 0.3448,
      "cond": {
       "k": "diff",
       "side": "away",
