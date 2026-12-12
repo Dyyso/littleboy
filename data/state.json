@@ -20770,7 +20770,8 @@
      "why": "proba 89 %",
      "result": null,
      "score": "",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1300304506146816",
@@ -21935,7 +21936,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1300304506146816",
@@ -23356,7 +23358,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
-     "lg": "kor.1"
+     "lg": "kor.1",
+     "warned": true
     },
     {
      "event_id": "bc-1300304506146816",
@@ -24655,6 +24658,36 @@
      }
     },
     {
+     "event_id": "bc-1300291499622401",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T05:00:00.000Z",
+     "home": "Kyoto",
+     "away": "JEF United Chiba",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8115,
+     "p_market": 0.761,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Kyoto 11e vs JEF United Chiba 13e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 81 % · cote sous-estimée (Betclic 76 %)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877517",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1300291485990912",
      "sport": "football",
      "competition": "Japon J-League • J19",
@@ -24779,13 +24812,13 @@
      }
     }
    ],
-   "odds": 4.74,
-   "p": 0.256,
+   "odds": 5.78,
+   "p": 0.2078,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T07:57:09.134377+00:00"
+   "created": "2026-12-12T08:00:00.123831+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -24890,7 +24923,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T07:57:09.134377+00:00",
+   "created": "2026-12-12T08:00:00.123831+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -24924,6 +24957,37 @@
       "lg": "jpn.1",
       "id": "401877518",
       "swap": true,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1300291499622401",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T05:00:00.000Z",
+     "home": "Kyoto",
+     "away": "JEF United Chiba",
+     "label": "JEF United Chiba ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "JEF United Chiba ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9316,
+     "p_market": 0.9104,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Kyoto 11e vs JEF United Chiba 13e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 93 % · historique compatible : JEF United Ichihara-Chiba 15/15, Kyoto Sanga 14/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877517",
+      "swap": false,
       "day": "20261213"
      }
     },
@@ -24990,12 +25054,12 @@
      }
     }
    ],
-   "odds": 1.21,
-   "p": 0.7494,
+   "odds": 1.25,
+   "p": 0.6981,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T07:57:09.134377+00:00"
+   "created": "2026-12-12T08:00:00.123831+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -25030,6 +25094,37 @@
       "lg": "jpn.1",
       "id": "401877518",
       "swap": true,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1300291499622401",
+     "sport": "football",
+     "competition": "Japon J-League • J19",
+     "start": "2026-12-13T05:00:00.000Z",
+     "home": "Kyoto",
+     "away": "JEF United Chiba",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8115,
+     "p_market": 0.761,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Kyoto 11e vs JEF United Chiba 13e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 81 % · cote sous-estimée (Betclic 76 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "JEF United Chiba ne perd pas ou perd de 2 buts ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877517",
+      "swap": false,
       "day": "20261213"
      }
     },
@@ -25127,13 +25222,13 @@
      }
     }
    ],
-   "odds": 1.73,
-   "p": 0.5688,
+   "odds": 2.11,
+   "p": 0.4616,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T07:57:09.134377+00:00"
+   "created": "2026-12-12T08:00:00.123831+00:00"
   }
  },
  "log": [
@@ -25174,11 +25269,17 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Gwangju FC – Seoul E-Land FC (Corée du Sud K-League) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Gwangju FC – Seoul E-Land FC (Corée du Sud K-League) · aucun match ESPN ce jour",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Gwangju FC – Seoul E-Land FC (Corée du Sud K-League) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
@@ -25190,15 +25291,9 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T07:57:09.134377+00:00",
+ "last_run": "2026-12-12T08:00:00.123831+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -36696,7 +36791,7 @@
    "away": "Kashima Antlers",
    "lg": "jpn.1",
    "why": "Sanfrecce Hiroshima 5e vs Kashima Antlers 8e · forme 3/15 vs 5/15 · Kashima Antlers : 1 défaites de suite · écart moyen en défaite 1.86 · 2 confrontations",
-   "n_markets": 53,
+   "n_markets": 100,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -36851,49 +36946,181 @@
   "bc-1300291499622401": {
    "id": "bc-1300291499622401",
    "sport": "football",
-   "competition": "Japon J-League",
+   "competition": "Japon J-League • J19",
    "start": "2026-12-13T05:00:00.000Z",
    "home": "Kyoto",
    "away": "JEF United Chiba",
    "lg": "jpn.1",
    "why": "Kyoto 11e vs JEF United Chiba 13e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 98,
+   "safe": {
+    "label": "JEF United Chiba ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "JEF United Chiba ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.9316,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Kyoto",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kyoto",
-     "odds": 2.05,
-     "p": 0.4364,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9414,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire JEF United Chiba",
-     "market": "Résultat du match (t. rég)",
-     "sel": "JEF United Chiba",
-     "odds": 3.1,
-     "p": 0.3283,
+     "label": "JEF United Chiba ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "JEF United Chiba ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9316,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.8115,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "JEF United Chiba ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "JEF United Chiba ne perd pas ou perd de 1 but exactement",
+     "odds": 1.17,
+     "p": 0.7912,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Kato ou R. Elias buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Kato / R. Elias",
+     "odds": 1.29,
+     "p": 0.7178,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Kato",
+       "R. Elias"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Tulio ou R. Elias buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Tulio / R. Elias",
+     "odds": 1.3,
+     "p": 0.7123,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Tulio",
+       "R. Elias"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Elias ou Alex Souza buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "R. Elias / Alex Souza",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Elias",
+       "Alex Souza"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Silva ou R. Elias buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Silva / R. Elias",
+     "odds": 1.32,
+     "p": 0.7015,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Silva",
+       "R. Elias"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
