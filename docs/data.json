@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:37:03.619242+00:00",
+ "generated": "2026-12-12T13:40:07.698550+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -10,7 +10,7 @@
     {
      "event_id": "bc-1294254853881856",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T19:00:00.000Z",
      "home": "Crystal Palace",
      "away": "Manchester United",
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T13:37:03.619242+00:00",
+   "created": "2026-12-12T13:40:07.698550+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -826,26 +826,27 @@
     {
      "event_id": "bc-1294256249524228",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Sunderland",
      "away": "Nottingham Forest",
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.2,
-     "p": 0.8431,
-     "p_market": 0.7993,
+     "label": "Nottingham Forest ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Nottingham Forest ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.8999,
+     "p_market": 0.9048,
      "cond": {
-      "k": "total",
-      "under": 3.5
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
      },
-     "kind": "other",
-     "why": "Nottingham Forest 15e vs Sunderland 18e · forme 8/15 vs 7/15 · écart moyen en défaite 1.75 · proba 84 % · cote sous-estimée (Betclic 80 %)",
+     "kind": "big_not_lose_by",
+     "why": "Nottingham Forest 15e vs Sunderland 18e · forme 8/15 vs 7/15 · écart moyen en défaite 1.75 · proba 90 % · historique compatible : Nottingham Forest 12/15, Sunderland 14/14",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Nottingham Forest ne perd pas ou perd de 1 but ou moins",
+     "evo": "repris",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
@@ -1141,7 +1142,7 @@
     {
      "event_id": "bc-1294254874841088",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T16:30:00.000Z",
      "home": "Coventry",
      "away": "Aston Villa",
@@ -1149,8 +1150,8 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8411,
-     "p_market": 0.8182,
+     "p": 0.8427,
+     "p_market": 0.821,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -1327,7 +1328,7 @@
     {
      "event_id": "bc-1294254853881856",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T19:00:00.000Z",
      "home": "Crystal Palace",
      "away": "Manchester United",
@@ -1576,13 +1577,13 @@
      }
     }
    ],
-   "odds": 1891.69,
+   "odds": 1655.23,
    "p": 0.0004,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:37:03.619242+00:00",
+   "created": "2026-12-12T13:40:07.698550+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2149,7 +2150,7 @@
     {
      "event_id": "bc-1294256249524228",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Sunderland",
      "away": "Nottingham Forest",
@@ -2602,7 +2603,7 @@
     {
      "event_id": "bc-1294254853881856",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T19:00:00.000Z",
      "home": "Crystal Palace",
      "away": "Manchester United",
@@ -2847,7 +2848,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:37:03.619242+00:00",
+   "created": "2026-12-12T13:40:07.698550+00:00",
    "name": "Safe"
   },
   {
@@ -3489,25 +3490,26 @@
     {
      "event_id": "bc-1294256249524228",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Sunderland",
      "away": "Nottingham Forest",
-     "label": "Moins de 3.5 buts",
+     "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.2,
-     "p": 0.8431,
-     "p_market": 0.7993,
+     "sel": "- de 2,5",
+     "odds": 1.56,
+     "p": 0.6605,
+     "p_market": 0.596,
      "cond": {
       "k": "total",
-      "under": 3.5
+      "under": 2.5
      },
      "kind": "other",
-     "why": "Nottingham Forest 15e vs Sunderland 18e · forme 8/15 vs 7/15 · écart moyen en défaite 1.75 · proba 84 % · cote sous-estimée (Betclic 80 %)",
+     "why": "Nottingham Forest 15e vs Sunderland 18e · forme 8/15 vs 7/15 · écart moyen en défaite 1.75 · proba 66 % · cote sous-estimée (Betclic 60 %)",
      "result": null,
      "score": "",
-     "evo": "repris",
+     "evo": "modifié",
+     "prev": "Nottingham Forest ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
@@ -3837,7 +3839,7 @@
     {
      "event_id": "bc-1294254874841088",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T16:30:00.000Z",
      "home": "Coventry",
      "away": "Aston Villa",
@@ -3845,8 +3847,8 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8411,
-     "p_market": 0.8182,
+     "p": 0.8427,
+     "p_market": 0.821,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -4019,7 +4021,7 @@
     {
      "event_id": "bc-1294254853881856",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T19:00:00.000Z",
      "home": "Crystal Palace",
      "away": "Manchester United",
@@ -4274,13 +4276,13 @@
      }
     }
    ],
-   "odds": 2272800.35,
+   "odds": 2954640.46,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:37:03.619242+00:00",
+   "created": "2026-12-12T13:40:07.698550+00:00",
    "name": "Hard"
   },
   {
@@ -45817,7 +45819,7 @@
   {
    "id": "bc-1294256249524228",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-13T14:00:00.000Z",
    "home": "Sunderland",
    "away": "Nottingham Forest",
@@ -45846,41 +45848,6 @@
    },
    "reason": "Retenu pour le Safe",
    "picks": [
-    {
-     "label": "Sunderland ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sunderland ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9792,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.06,
-     "p": 0.9386,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
     {
      "label": "Nottingham Forest ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
@@ -45911,40 +45878,6 @@
       "over": 0.5
      },
      "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.2,
-     "p": 0.8431,
-     "cond": {
-      "k": "total",
-      "under": 3.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sunderland ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sunderland ne perd pas ou perd de 1 but exactement",
-     "odds": 1.18,
-     "p": 0.779,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
@@ -45983,13 +45916,90 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "M. Gibbs-White ou B. Brobbey buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Gibbs-White / B. Brobbey",
+     "odds": 1.62,
+     "p": 0.6244,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Gibbs-White",
+       "B. Brobbey"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.41,
+     "p": 0.6158,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Gibbs-White ou Igor Jesus d.C. ou L. Delap marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "M. Gibbs-White / Igor Jesus d.C. / L. Delap",
+     "odds": 1.47,
+     "p": 0.6124,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "M. Gibbs-White",
+       "Igor Jesus d.C.",
+       "L. Delap"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Delap ou M. Gibbs-White buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Delap / M. Gibbs-White",
+     "odds": 1.57,
+     "p": 0.6112,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Delap",
+       "M. Gibbs-White"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-13",
-     "label": "Moins de 3.5 buts"
+     "label": "Moins de 2.5 buts"
     },
     {
      "cat": "safe",
@@ -45999,7 +46009,7 @@
     {
      "cat": "semi",
      "date": "2026-12-13",
-     "label": "Moins de 3.5 buts"
+     "label": "Nottingham Forest ne perd pas ou perd de 1 but ou moins"
     }
    ]
   },
@@ -47998,7 +48008,7 @@
   {
    "id": "bc-1294254874841088",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-13T16:30:00.000Z",
    "home": "Coventry",
    "away": "Aston Villa",
@@ -48013,7 +48023,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9523,
+     "p": 0.9528,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -48029,7 +48039,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.16,
-     "p": 0.8411,
+     "p": 0.8427,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -48045,7 +48055,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Aston Villa ne perd pas ou perd de 1 but exactement",
      "odds": 1.07,
-     "p": 0.841,
+     "p": 0.8404,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -48079,11 +48089,31 @@
      ]
     },
     {
+     "label": "Alysson da R. ou N. Jackson buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Alysson da R. / N. Jackson",
+     "odds": 1.36,
+     "p": 0.6977,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Alysson da R.",
+       "N. Jackson"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Aston Villa ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Aston Villa",
      "odds": 1.27,
-     "p": 0.697,
+     "p": 0.6962,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -48093,46 +48123,6 @@
      "kind": "vn",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Abraham ou E. Buendia buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Abraham / E. Buendia",
-     "odds": 1.34,
-     "p": 0.691,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Abraham",
-       "E. Buendia"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Manzambi ou N. Jackson buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Manzambi / N. Jackson",
-     "odds": 1.33,
-     "p": 0.6865,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Manzambi",
-       "N. Jackson"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -48148,6 +48138,26 @@
       "players": [
        "J. Manzambi",
        "T. Abraham"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Abraham ou E. Buendia buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Abraham / E. Buendia",
+     "odds": 1.35,
+     "p": 0.6859,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Abraham",
+       "E. Buendia"
       ],
       "min": 1
      },
@@ -49564,7 +49574,7 @@
   {
    "id": "bc-1294254853881856",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-13T19:00:00.000Z",
    "home": "Crystal Palace",
    "away": "Manchester United",
@@ -49616,7 +49626,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.14,
+     "odds": 1.13,
      "p": 0.8813,
      "cond": {
       "k": "total",
@@ -49668,32 +49678,11 @@
      ]
     },
     {
-     "label": "B. Mbeumo ou J. Mateta ou M. Cunha marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "B. Mbeumo / J. Mateta / M. Cunha",
-     "odds": 1.27,
-     "p": 0.7552,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "B. Mbeumo",
-       "J. Mateta",
-       "M. Cunha"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "B. Fernandes ou M. Cunha buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "B. Fernandes / M. Cunha",
-     "odds": 1.3,
-     "p": 0.7537,
+     "odds": 1.28,
+     "p": 0.7604,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -49712,14 +49701,35 @@
      "label": "B. Fernandes ou J. Mateta buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "B. Fernandes / J. Mateta",
-     "odds": 1.31,
-     "p": 0.7507,
+     "odds": 1.29,
+     "p": 0.7589,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "B. Fernandes",
        "J. Mateta"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Mbeumo ou J. Mateta ou M. Cunha marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "B. Mbeumo / J. Mateta / M. Cunha",
+     "odds": 1.27,
+     "p": 0.7552,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "B. Mbeumo",
+       "J. Mateta",
+       "M. Cunha"
       ],
       "min": 1
      },
@@ -54863,10 +54873,10 @@
   "events_upcoming": 176,
   "analysed": 176,
   "with_stats": 161,
-  "stats_calls": 88,
+  "stats_calls": 72,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-12T13:36:47.012Z",
+  "last_odds": "2026-12-12T13:39:49.020Z",
   "skipped": [
    [
     "Matchs Amicaux",
