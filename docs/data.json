@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:14:06.689107+00:00",
+ "generated": "2026-12-12T11:17:07.429157+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:14:06.689107+00:00",
+   "created": "2026-12-12T11:17:07.429157+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1555,7 +1555,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:14:06.689107+00:00",
+   "created": "2026-12-12T11:17:07.429157+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2795,7 +2795,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:14:06.689107+00:00",
+   "created": "2026-12-12T11:17:07.429157+00:00",
    "name": "Safe"
   },
   {
@@ -4214,7 +4214,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:14:06.689107+00:00",
+   "created": "2026-12-12T11:17:07.429157+00:00",
    "name": "Hard"
   },
   {
@@ -41388,7 +41388,7 @@
   {
    "id": "bc-1303890038378496",
    "sport": "football",
-   "competition": "Maroc Botola Pro",
+   "competition": "Maroc Botola Pro • J10",
    "start": "2026-12-12T20:00:00.000Z",
    "home": "CODM Meknes",
    "away": "Raja Casablanca",
@@ -54618,10 +54618,10 @@
   "events_upcoming": 182,
   "analysed": 182,
   "with_stats": 167,
-  "stats_calls": 82,
+  "stats_calls": 69,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T11:13:51.658Z",
+  "last_odds": "2026-12-12T11:16:53.419Z",
   "skipped": [
    [
     "Matchs Amicaux",
