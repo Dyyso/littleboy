@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:05:25.740017+00:00",
+ "generated": "2026-12-12T09:09:00.429872+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -168,7 +168,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:05:25.740017+00:00",
+   "created": "2026-12-12T09:09:00.429872+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -363,6 +363,38 @@
      "espn": {
       "lg": "jpn.1",
       "id": "401877506",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1299855928487936",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J15",
+     "start": "2026-12-13T10:30:00.000Z",
+     "home": "Kocaelispor",
+     "away": "Genclerbirligi",
+     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8766,
+     "p_market": 0.8704,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Kocaelispor 8e vs Genclerbirligi 12e · forme 9/15 vs 7/15 · écart moyen en défaite 2.57 · proba 88 % · historique compatible : Genclerbirligi 11/14, Kocaelispor 14/14",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888222",
       "swap": false,
       "day": "20261213"
      }
@@ -740,13 +772,13 @@
      }
     }
    ],
-   "odds": 19.6,
-   "p": 0.0533,
+   "odds": 21.36,
+   "p": 0.0467,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:05:25.740017+00:00",
+   "created": "2026-12-12T09:09:00.429872+00:00",
    "name": "Semi-safe"
   },
   {
@@ -903,6 +935,37 @@
      "espn": {
       "lg": "jpn.1",
       "id": "401877506",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1299855928487936",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J15",
+     "start": "2026-12-13T10:30:00.000Z",
+     "home": "Kocaelispor",
+     "away": "Genclerbirligi",
+     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8766,
+     "p_market": 0.8704,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Kocaelispor 8e vs Genclerbirligi 12e · forme 9/15 vs 7/15 · écart moyen en défaite 2.57 · proba 88 % · historique compatible : Genclerbirligi 11/14, Kocaelispor 14/14",
+     "result": null,
+     "score": "",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888222",
       "swap": false,
       "day": "20261213"
      }
@@ -1237,12 +1300,12 @@
      }
     }
    ],
-   "odds": 3.21,
-   "p": 0.2647,
+   "odds": 3.5,
+   "p": 0.232,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:05:25.740017+00:00",
+   "created": "2026-12-12T09:09:00.429872+00:00",
    "name": "Safe"
   },
   {
@@ -1432,6 +1495,38 @@
      "espn": {
       "lg": "jpn.1",
       "id": "401877506",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1299855928487936",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J15",
+     "start": "2026-12-13T10:30:00.000Z",
+     "home": "Kocaelispor",
+     "away": "Genclerbirligi",
+     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8766,
+     "p_market": 0.8704,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Kocaelispor 8e vs Genclerbirligi 12e · forme 9/15 vs 7/15 · écart moyen en défaite 2.57 · proba 88 % · historique compatible : Genclerbirligi 11/14, Kocaelispor 14/14",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888222",
       "swap": false,
       "day": "20261213"
      }
@@ -1836,13 +1931,13 @@
      }
     }
    ],
-   "odds": 738.19,
-   "p": 0.0027,
+   "odds": 804.63,
+   "p": 0.0024,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:05:25.740017+00:00",
+   "created": "2026-12-12T09:09:00.429872+00:00",
    "name": "Hard"
   },
   {
@@ -32014,13 +32109,13 @@
   {
    "id": "bc-1299055176089600",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-12T13:00:00.000Z",
    "home": "Alanyaspor",
    "away": "Samsunspor",
    "lg": "tur.1",
    "why": "Alanyaspor 15e vs Samsunspor 16e · forme 1/15 vs 6/15 · Samsunspor : 1 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations",
-   "n_markets": 86,
+   "n_markets": 87,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -32029,7 +32124,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9349,
+     "p": 0.9363,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -32045,7 +32140,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Samsunspor ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.8634,
+     "p": 0.8632,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32063,7 +32158,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.24,
-     "p": 0.7927,
+     "p": 0.7964,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -32078,8 +32173,8 @@
      "label": "Samsunspor ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Samsunspor ne perd pas ou perd de 1 but exactement",
-     "odds": 1.16,
-     "p": 0.7794,
+     "odds": 1.14,
+     "p": 0.7791,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32096,8 +32191,8 @@
      "label": "O. Ali ou M. Bayo buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "O. Ali / M. Bayo",
-     "odds": 1.42,
-     "p": 0.6521,
+     "odds": 1.41,
+     "p": 0.6567,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -32113,31 +32208,11 @@
      ]
     },
     {
-     "label": "E. Kilinc ou O. Ali buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Kilinc / O. Ali",
-     "odds": 1.43,
-     "p": 0.6475,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Kilinc",
-       "O. Ali"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "Alanyaspor ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Alanyaspor ou Nul",
-     "odds": 1.37,
-     "p": 0.6413,
+     "odds": 1.43,
+     "p": 0.6411,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32151,17 +32226,37 @@
      ]
     },
     {
-     "label": "I. Cedric ou O. Ali buteur ou passeur décisif (au moins un)",
+     "label": "O. Ali ou S. Jarju buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Cedric / O. Ali",
+     "sel": "O. Ali / S. Jarju",
      "odds": 1.45,
      "p": 0.6386,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "I. Cedric",
-       "O. Ali"
+       "O. Ali",
+       "S. Jarju"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "O. Ali ou F. Kaya buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "O. Ali / F. Kaya",
+     "odds": 1.45,
+     "p": 0.6386,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "O. Ali",
+       "F. Kaya"
       ],
       "min": 1
      },
@@ -34745,22 +34840,76 @@
   {
    "id": "bc-1299055115259904",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-12T16:00:00.000Z",
    "home": "Eyupspor",
    "away": "Galatasaray",
    "lg": "tur.1",
    "why": "Galatasaray 1e vs Eyupspor 18e · forme 13/15 vs 1/15 · écart moyen en défaite 2.65 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 85,
+   "safe": {
+    "label": "Galatasaray ou nul (VN)",
+    "market": "Double chance (t. rég)",
+    "sel": "Nul ou Galatasaray",
+    "odds": 1.02,
+    "p": 0.9242,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": 0,
+     "max": null
+    },
+    "kind": "vn",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Galatasaray ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Galatasaray",
+     "odds": 1.02,
+     "p": 0.9242,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.09,
+     "p": 0.9033,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Victoire Galatasaray",
      "market": "Résultat du match (t. rég)",
      "sel": "Galatasaray",
      "odds": 1.14,
-     "p": 0.8322,
+     "p": 0.8321,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34770,6 +34919,109 @@
      "kind": "big_win",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Yılmaz ou A. Batrakov buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Yılmaz / A. Batrakov",
+     "odds": 1.12,
+     "p": 0.8267,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Yılmaz",
+       "A. Batrakov"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Gul ou B. Yılmaz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Gul / B. Yılmaz",
+     "odds": 1.13,
+     "p": 0.8194,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Gul",
+       "B. Yılmaz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Gul ou A. Batrakov buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Gul / A. Batrakov",
+     "odds": 1.13,
+     "p": 0.8194,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Gul",
+       "A. Batrakov"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Gul ou V. Osimhen marque (au moins un)",
+     "market": "Double chance buteur (t. rég)",
+     "sel": "D. Gul / V. Osimhen",
+     "odds": 1.16,
+     "p": 0.7982,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "D. Gul",
+       "V. Osimhen"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Yılmaz ou Y. Akgün buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Yılmaz / Y. Akgün",
+     "odds": 1.16,
+     "p": 0.7982,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Yılmaz",
+       "Y. Akgün"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -40475,36 +40727,199 @@
   {
    "id": "bc-1299855928487936",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-13T10:30:00.000Z",
    "home": "Kocaelispor",
    "away": "Genclerbirligi",
    "lg": "tur.1",
    "why": "Kocaelispor 8e vs Genclerbirligi 12e · forme 9/15 vs 7/15 · écart moyen en défaite 2.57",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.09,
+    "p": 0.8766,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Kocaelispor",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kocaelispor",
-     "odds": 1.74,
-     "p": 0.529,
+     "label": "Genclerbirligi ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Genclerbirligi ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9334,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9158,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8766,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Kocaelispor ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Kocaelispor ou Nul",
+     "odds": 1.19,
+     "p": 0.7543,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.26,
+     "p": 0.7386,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Genclerbirligi ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Genclerbirligi ne perd pas ou perd de 1 but exactement",
+     "odds": 1.32,
+     "p": 0.6967,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Aye ou B. Petkovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Aye / B. Petkovic",
+     "odds": 1.33,
+     "p": 0.6962,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Aye",
+       "B. Petkovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "O. Arda ou B. Petkovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "O. Arda / B. Petkovic",
+     "odds": 1.33,
+     "p": 0.6962,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "O. Arda",
+       "B. Petkovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1294133309239296",
@@ -47836,10 +48251,10 @@
   "events_upcoming": 174,
   "analysed": 174,
   "with_stats": 159,
-  "stats_calls": 72,
+  "stats_calls": 79,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T09:05:07.059Z",
+  "last_odds": "2026-12-12T09:08:46.785Z",
   "skipped": [
    [
     "Matchs Amicaux",
