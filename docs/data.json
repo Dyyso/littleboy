@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:31:00.733546+00:00",
+ "generated": "2026-12-12T13:34:04.566892+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T13:31:00.733546+00:00",
+   "created": "2026-12-12T13:34:04.566892+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -762,16 +762,16 @@
     {
      "event_id": "bc-1294256179273728",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Brighton",
      "away": "Everton",
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.7672,
-     "p_market": 0.8032,
+     "odds": 1.18,
+     "p": 0.7704,
+     "p_market": 0.8092,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -1577,13 +1577,13 @@
      }
     }
    ],
-   "odds": 1680.93,
+   "odds": 1666.81,
    "p": 0.0004,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:31:00.733546+00:00",
+   "created": "2026-12-12T13:34:04.566892+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2088,16 +2088,16 @@
     {
      "event_id": "bc-1294256179273728",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Brighton",
      "away": "Everton",
      "label": "Everton ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Everton ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.03,
-     "p": 0.8837,
-     "p_market": 0.9403,
+     "odds": 1.02,
+     "p": 0.8835,
+     "p_market": 0.9392,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -2843,12 +2843,12 @@
      }
     }
    ],
-   "odds": 13.38,
+   "odds": 13.25,
    "p": 0.0239,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:31:00.733546+00:00",
+   "created": "2026-12-12T13:34:04.566892+00:00",
    "name": "Safe"
   },
   {
@@ -3428,31 +3428,25 @@
     {
      "event_id": "bc-1294256179273728",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T14:00:00.000Z",
      "home": "Brighton",
      "away": "Everton",
-     "label": "T. Barry ou Promise David marque (au moins un)",
-     "market": "Double chance buteur (remplaçants inclus - t. rég)",
-     "sel": "T. Barry / Promise David",
-     "odds": 1.54,
-     "p": 0.6013,
-     "p_market": 0.6013,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.18,
+     "p": 0.7704,
+     "p_market": 0.8092,
      "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "T. Barry",
-       "Promise David"
-      ],
-      "min": 1
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "player",
-     "why": "Brighton 4e vs Everton 13e · forme 5/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations · proba 60 %",
+     "kind": "other",
+     "why": "Brighton 4e vs Everton 13e · forme 5/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations · proba 77 %",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Plus de 1.5 buts",
+     "evo": "repris",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
@@ -4282,13 +4276,13 @@
      }
     }
    ],
-   "odds": 3883021.62,
+   "odds": 2975302.28,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T13:31:00.733546+00:00",
+   "created": "2026-12-12T13:34:04.566892+00:00",
    "name": "Hard"
   },
   {
@@ -36200,7 +36194,7 @@
   {
    "id": "bc-1294255129661440",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-12T15:00:00.000Z",
    "home": "Liverpool",
    "away": "Leeds",
@@ -36212,7 +36206,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Leeds ne perd pas ou perd de 2 buts ou -",
     "odds": 1.08,
-    "p": 0.9494,
+    "p": 0.9483,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -36234,7 +36228,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Leeds ne perd pas ou perd de 2 buts ou -",
      "odds": 1.08,
-     "p": 0.9494,
+     "p": 0.9483,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36253,7 +36247,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9068,
+     "p": 0.9097,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -36269,7 +36263,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Leeds ne perd pas ou perd de 1 but exactement",
      "odds": 1.27,
-     "p": 0.793,
+     "p": 0.7916,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36286,8 +36280,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.7263,
+     "odds": 1.17,
+     "p": 0.7343,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -36322,7 +36316,7 @@
      "label": "Liverpool ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Liverpool ou Nul",
-     "odds": 1.26,
+     "odds": 1.27,
      "p": 0.6942,
      "cond": {
       "k": "diff",
@@ -38691,7 +38685,7 @@
   {
    "id": "bc-1294255255490560",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Manchester City",
    "away": "Chelsea",
@@ -38702,8 +38696,8 @@
     "label": "Chelsea ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Chelsea ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.05,
-    "p": 0.9652,
+    "odds": 1.04,
+    "p": 0.9661,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -38724,8 +38718,8 @@
      "label": "Chelsea ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Chelsea ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.05,
-     "p": 0.9652,
+     "odds": 1.04,
+     "p": 0.9661,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38743,8 +38737,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.12,
-     "p": 0.8864,
+     "odds": 1.14,
+     "p": 0.8773,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -38759,8 +38753,8 @@
      "label": "Chelsea ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Chelsea ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.17,
-     "p": 0.8376,
+     "odds": 1.15,
+     "p": 0.839,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38775,32 +38769,11 @@
      ]
     },
     {
-     "label": "E. Haaland ou A. Semenyo buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Haaland / A. Semenyo",
-     "odds": 1.16,
-     "p": 0.816,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Haaland",
-       "A. Semenyo"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "R. Cherki ou E. Haaland buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "R. Cherki / E. Haaland",
-     "odds": 1.13,
-     "p": 0.811,
+     "odds": 1.14,
+     "p": 0.8067,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -38861,17 +38834,39 @@
      ]
     },
     {
-     "label": "E. Haaland ou I. Ndiaye buteur ou passeur décisif (au moins un)",
+     "label": "E. Haaland ou A. Semenyo buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Haaland / I. Ndiaye",
-     "odds": 1.17,
-     "p": 0.7881,
+     "sel": "E. Haaland / A. Semenyo",
+     "odds": 1.19,
+     "p": 0.8009,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "E. Haaland",
-       "I. Ndiaye"
+       "A. Semenyo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Haaland ou D. Welbeck ou A. Semenyo marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "E. Haaland / D. Welbeck / A. Semenyo",
+     "odds": 1.2,
+     "p": 0.7794,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "E. Haaland",
+       "D. Welbeck",
+       "A. Semenyo"
       ],
       "min": 1
      },
@@ -45428,7 +45423,7 @@
   {
    "id": "bc-1294256179273728",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-13T14:00:00.000Z",
    "home": "Brighton",
    "away": "Everton",
@@ -45439,8 +45434,8 @@
     "label": "Everton ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Everton ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.03,
-    "p": 0.8837,
+    "odds": 1.02,
+    "p": 0.8835,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -45462,7 +45457,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9278,
+     "p": 0.929,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -45477,8 +45472,8 @@
      "label": "Everton ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Everton ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.03,
-     "p": 0.8837,
+     "odds": 1.02,
+     "p": 0.8835,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45497,7 +45492,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Everton ne perd pas ou perd de 2 buts ou -",
      "odds": 1.12,
-     "p": 0.8006,
+     "p": 0.8003,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45514,8 +45509,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.7672,
+     "odds": 1.18,
+     "p": 0.7704,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -45531,7 +45526,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Brighton ou Nul",
      "odds": 1.18,
-     "p": 0.7515,
+     "p": 0.7512,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -45545,16 +45540,16 @@
      ]
     },
     {
-     "label": "G. Rutter ou Promise David buteur ou passeur décisif (au moins un)",
+     "label": "C. Kostoulas ou Promise David buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Rutter / Promise David",
-     "odds": 1.29,
-     "p": 0.7178,
+     "sel": "C. Kostoulas / Promise David",
+     "odds": 1.27,
+     "p": 0.7291,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "G. Rutter",
+       "C. Kostoulas",
        "Promise David"
       ],
       "min": 1
@@ -45565,16 +45560,16 @@
      ]
     },
     {
-     "label": "C. Kostoulas ou Promise David buteur ou passeur décisif (au moins un)",
+     "label": "G. Rutter ou Promise David buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Kostoulas / Promise David",
-     "odds": 1.29,
-     "p": 0.7178,
+     "sel": "G. Rutter / Promise David",
+     "odds": 1.28,
+     "p": 0.7234,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "C. Kostoulas",
+       "G. Rutter",
        "Promise David"
       ],
       "min": 1
@@ -45609,7 +45604,7 @@
     {
      "cat": "hard",
      "date": "2026-12-13",
-     "label": "T. Barry ou Promise David marque (au moins un)"
+     "label": "Plus de 1.5 buts"
     },
     {
      "cat": "safe",
@@ -54878,10 +54873,10 @@
   "events_upcoming": 176,
   "analysed": 176,
   "with_stats": 161,
-  "stats_calls": 88,
+  "stats_calls": 72,
   "stats_errors": 72,
   "settled": 0,
-  "last_odds": "2026-12-12T13:30:42.870Z",
+  "last_odds": "2026-12-12T13:33:47.027Z",
   "skipped": [
    [
     "Matchs Amicaux",
