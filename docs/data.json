@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T17:51:58.946807+00:00",
+ "generated": "2026-12-12T18:26:16.841571+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T17:51:58.946807+00:00",
+   "created": "2026-12-12T18:26:16.841571+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1583,7 +1583,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T17:51:58.946807+00:00",
+   "created": "2026-12-12T18:26:16.841571+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2848,7 +2848,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T17:51:58.946807+00:00",
+   "created": "2026-12-12T18:26:16.841571+00:00",
    "name": "Safe"
   },
   {
@@ -4282,7 +4282,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T17:51:58.946807+00:00",
+   "created": "2026-12-12T18:26:16.841571+00:00",
    "name": "Hard"
   },
   {
@@ -5162,7 +5162,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · HT"
+     "live": "0-1 · 67'"
     },
     {
      "event_id": "bc-1294192760348672",
@@ -5227,7 +5227,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "1-0 · 22'"
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1294255255490560",
@@ -5261,7 +5261,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 21'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1299831929700352",
@@ -5284,8 +5284,8 @@
      },
      "kind": "small_cap",
      "why": "Al-Nassr 3e vs Al-Shabab 7e · forme 12/15 vs 13/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 86 % · cote sous-estimée (Betclic 75 %) · historique compatible : Al Shabab 15/15, Al Nassr 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -5293,8 +5293,7 @@
       "id": "401900858",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "2-1 · 90'+1'"
+     }
     },
     {
      "event_id": "bc-1299824947265536",
@@ -5326,7 +5325,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 22'"
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1299843757666304",
@@ -5359,7 +5358,8 @@
       "id": "401885371",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-1 · 28'"
     },
     {
      "event_id": "bc-1294288363212832",
@@ -6381,7 +6381,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · HT"
+     "live": "0-1 · 67'"
     },
     {
      "event_id": "bc-1294192760348672",
@@ -6444,7 +6444,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "1-0 · 22'"
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1294255255490560",
@@ -6476,7 +6476,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 21'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1299831929700352",
@@ -6499,16 +6499,15 @@
      },
      "kind": "small_cap",
      "why": "Al-Nassr 3e vs Al-Shabab 7e · forme 12/15 vs 13/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 86 % · cote sous-estimée (Betclic 75 %) · historique compatible : Al Shabab 15/15, Al Nassr 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "ksa.1",
      "espn": {
       "lg": "ksa.1",
       "id": "401900858",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "2-1 · 90'+1'"
+     }
     },
     {
      "event_id": "bc-1299824947265536",
@@ -6540,7 +6539,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-0 · 22'"
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1299843757666304",
@@ -6571,7 +6570,8 @@
       "id": "401885371",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-1 · 28'"
     },
     {
      "event_id": "bc-1294288363212832",
@@ -7591,7 +7591,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · HT"
+     "live": "0-1 · 67'"
     },
     {
      "event_id": "bc-1294192760348672",
@@ -7654,7 +7654,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "1-0 · 22'"
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1294255255490560",
@@ -7688,7 +7688,7 @@
       "swap": false,
       "day": "20261212"
      },
-     "live": "0-1 · 21'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1299831929700352",
@@ -7711,8 +7711,8 @@
      },
      "kind": "small_cap",
      "why": "Al-Nassr 3e vs Al-Shabab 7e · forme 12/15 vs 13/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 86 % · cote sous-estimée (Betclic 75 %) · historique compatible : Al Shabab 15/15, Al Nassr 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "repris",
      "lg": "ksa.1",
      "espn": {
@@ -7720,8 +7720,7 @@
       "id": "401900858",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "2-1 · 90'+1'"
+     }
     },
     {
      "event_id": "bc-1299824947265536",
@@ -7790,7 +7789,8 @@
       "id": "401885371",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-1 · 28'"
     },
     {
      "event_id": "bc-1303890043600896",
@@ -51393,7 +51393,7 @@
    "home": "Al-Ahli",
    "away": "Al Ettifaq",
    "lg": "ksa.1",
-   "why": "Al-Ahli 4e vs Al Ettifaq 9e · forme 10/15 vs 4/15 · Al Ettifaq : 2 défaites de suite · écart moyen en défaite 1.71 · 2 confrontations",
+   "why": "Al-Ahli 4e vs Al Ettifaq 9e · forme 10/15 vs 7/15 · écart moyen en défaite 1.83 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51403,7 +51403,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Ahli",
      "odds": 1.34,
-     "p": 0.5653,
+     "p": 0.5608,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -52316,7 +52316,7 @@
    "home": "Kasimpasa",
    "away": "Fenerbahçe",
    "lg": "tur.1",
-   "why": "Fenerbahçe 6e vs Kasimpasa 5e · forme 8/15 vs 8/15 · écart moyen en défaite 1.25 · 2 confrontations",
+   "why": "Fenerbahçe 6e vs Kasimpasa 5e · forme 8/15 vs 10/15 · écart moyen en défaite 1.25 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -52326,7 +52326,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Fenerbahçe",
      "odds": 1.48,
-     "p": 0.4427,
+     "p": 0.4175,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -52334,6 +52334,24 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Kasimpasa",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Kasimpasa",
+     "odds": 5.1,
+     "p": 0.3091,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -52418,7 +52436,7 @@
    "home": "Al-Taawoun",
    "away": "Al Faisaly FC",
    "lg": "ksa.1",
-   "why": "Al-Taawoun 17e vs Al Faisaly FC 13e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0",
+   "why": "Al-Taawoun 17e vs Al Faisaly FC 13e · forme 5/15 vs 7/15 · écart moyen en défaite 2.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -52428,7 +52446,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Al Faisaly FC",
      "odds": 3.43,
-     "p": 0.3854,
+     "p": 0.3619,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -52446,7 +52464,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.48,
-     "p": 0.3123,
+     "p": 0.3346,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -52461,7 +52479,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Al-Taawoun",
      "odds": 1.92,
-     "p": 0.3024,
+     "p": 0.3035,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -52602,7 +52620,7 @@
    "home": "Konyaspor",
    "away": "Eyupspor",
    "lg": "tur.1",
-   "why": "Konyaspor 14e vs Eyupspor 18e · forme 6/15 vs 1/15 · écart moyen en défaite 2.65 · 2 confrontations",
+   "why": "Konyaspor 14e vs Eyupspor 18e · forme 6/15 vs 1/15 · Eyupspor : 1 défaites de suite · écart moyen en défaite 2.82 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -52612,7 +52630,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Konyaspor",
      "odds": 1.39,
-     "p": 0.5899,
+     "p": 0.6121,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -52719,7 +52737,7 @@
    "home": "Istanbul Basaksehir",
    "away": "BB Erzurumspor",
    "lg": "tur.1",
-   "why": "Istanbul Basaksehir 7e vs BB Erzurumspor 13e · forme 13/15 vs 1/15 · écart moyen en défaite 2.43",
+   "why": "Istanbul Basaksehir 7e vs BB Erzurumspor 13e · forme 13/15 vs 1/15 · BB Erzurumspor : 1 défaites de suite · écart moyen en défaite 2.25",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -52729,7 +52747,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Istanbul Basaksehir",
      "odds": 1.67,
-     "p": 0.549,
+     "p": 0.5591,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -53195,7 +53213,7 @@
    "home": "Galatasaray",
    "away": "Alanyaspor",
    "lg": "tur.1",
-   "why": "Galatasaray 1e vs Alanyaspor 15e · forme 13/15 vs 1/15 · écart moyen en défaite 1.88 · 2 confrontations",
+   "why": "Galatasaray 1e vs Alanyaspor 15e · forme 13/15 vs 1/15 · Alanyaspor : 1 défaites de suite · écart moyen en défaite 1.88 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -53205,7 +53223,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Galatasaray",
      "odds": 1.16,
-     "p": 0.6975,
+     "p": 0.7197,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -53742,7 +53760,7 @@
    "home": "Samsunspor",
    "away": "Gazisehir Gaziantep FK",
    "lg": "tur.1",
-   "why": "Samsunspor 16e vs Gazisehir Gaziantep FK 17e · forme 6/15 vs 0/15 · Gazisehir Gaziantep FK : 9 défaites de suite · écart moyen en défaite 1.69 · 2 confrontations",
+   "why": "Samsunspor 16e vs Gazisehir Gaziantep FK 17e · forme 9/15 vs 0/15 · Gazisehir Gaziantep FK : 9 défaites de suite · écart moyen en défaite 1.69 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -53752,7 +53770,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Samsunspor",
      "odds": 2.02,
-     "p": 0.4823,
+     "p": 0.4869,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -53770,7 +53788,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Gazisehir Gaziantep FK",
      "odds": 2.93,
-     "p": 0.3485,
+     "p": 0.3458,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -54752,8 +54770,8 @@
    "played": 12,
    "won": 5,
    "rate": 42,
-   "legs": 197,
-   "legs_won": 182,
+   "legs": 198,
+   "legs_won": 183,
    "legs_rate": 92,
    "roi": -32,
    "pending": 2
@@ -54762,8 +54780,8 @@
    "played": 13,
    "won": 2,
    "rate": 15,
-   "legs": 202,
-   "legs_won": 162,
+   "legs": 203,
+   "legs_won": 163,
    "legs_rate": 80,
    "roi": -81,
    "pending": 1
@@ -54772,9 +54790,9 @@
    "played": 13,
    "won": 0,
    "rate": 0,
-   "legs": 205,
-   "legs_won": 130,
-   "legs_rate": 63,
+   "legs": 206,
+   "legs_won": 131,
+   "legs_rate": 64,
    "roi": -100,
    "pending": 1
   },
@@ -54797,12 +54815,12 @@
  },
  "diag": {
   "events_received": 545,
-  "events_upcoming": 154,
-  "analysed": 154,
-  "with_stats": 142,
-  "stats_calls": 104,
-  "stats_errors": 80,
-  "settled": 0,
+  "events_upcoming": 152,
+  "analysed": 152,
+  "with_stats": 141,
+  "stats_calls": 190,
+  "stats_errors": 82,
+  "settled": 3,
   "last_odds": "2026-12-12T17:51:39.551Z",
   "skipped": [
    [
@@ -54816,7 +54834,6 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
@@ -54826,6 +54843,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request"
  ]
 }
