@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:37:35.089759+00:00",
+ "generated": "2026-12-12T09:40:42.179111+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -170,7 +170,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:37:35.089759+00:00",
+   "created": "2026-12-12T09:40:42.179111+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -655,6 +655,70 @@
      }
     },
     {
+     "event_id": "bc-1294256179273728",
+     "sport": "football",
+     "competition": "Angl. Premier League • J15",
+     "start": "2026-12-13T14:00:00.000Z",
+     "home": "Brighton",
+     "away": "Everton",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.7688,
+     "p_market": 0.8062,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Brighton 4e vs Everton 13e · forme 5/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations · proba 77 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Everton ne perd pas ou perd de 3 buts ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878745",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294256198148097",
+     "sport": "football",
+     "competition": "Angl. Premier League • J15",
+     "start": "2026-12-13T14:00:00.000Z",
+     "home": "Arsenal",
+     "away": "Bournemouth",
+     "label": "Bournemouth ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bournemouth ne perd pas ou perd de 1 but exactement",
+     "odds": 1.44,
+     "p": 0.7945,
+     "p_market": 0.641,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Arsenal 1e vs Bournemouth 8e · forme 7/15 vs 10/15 · Bournemouth : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 64 %) · historique compatible : AFC Bournemouth 13/15, Arsenal 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Bournemouth ne perd pas ou perd de 2 buts ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878746",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294350129586176",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J13",
@@ -1030,13 +1094,13 @@
      }
     }
    ],
-   "odds": 124.03,
-   "p": 0.009,
+   "odds": 212.54,
+   "p": 0.0055,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:37:35.089759+00:00",
+   "created": "2026-12-12T09:40:42.179111+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1446,6 +1510,68 @@
      }
     },
     {
+     "event_id": "bc-1294256179273728",
+     "sport": "football",
+     "competition": "Angl. Premier League • J15",
+     "start": "2026-12-13T14:00:00.000Z",
+     "home": "Brighton",
+     "away": "Everton",
+     "label": "Everton ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Everton ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.8833,
+     "p_market": 0.9384,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Brighton 4e vs Everton 13e · forme 5/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations · proba 88 % · historique compatible : Everton 14/15, Brighton & Hove Albion 12/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878745",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294256198148097",
+     "sport": "football",
+     "competition": "Angl. Premier League • J15",
+     "start": "2026-12-13T14:00:00.000Z",
+     "home": "Arsenal",
+     "away": "Bournemouth",
+     "label": "Bournemouth ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bournemouth ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.14,
+     "p": 0.9139,
+     "p_market": 0.8262,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Arsenal 1e vs Bournemouth 8e · forme 7/15 vs 10/15 · Bournemouth : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations · proba 91 % · cote sous-estimée (Betclic 83 %) · historique compatible : AFC Bournemouth 14/15, Arsenal 14/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878746",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294350129586176",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J13",
@@ -1806,12 +1932,12 @@
      }
     }
    ],
-   "odds": 5.16,
-   "p": 0.1192,
+   "odds": 6.06,
+   "p": 0.0962,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:37:35.089759+00:00",
+   "created": "2026-12-12T09:40:42.179111+00:00",
    "name": "Safe"
   },
   {
@@ -2298,6 +2424,74 @@
      }
     },
     {
+     "event_id": "bc-1294256179273728",
+     "sport": "football",
+     "competition": "Angl. Premier League • J15",
+     "start": "2026-12-13T14:00:00.000Z",
+     "home": "Brighton",
+     "away": "Everton",
+     "label": "T. Barry ou Promise David marque (au moins un)",
+     "market": "Double chance buteur (remplaçants inclus - t. rég)",
+     "sel": "T. Barry / Promise David",
+     "odds": 1.54,
+     "p": 0.6013,
+     "p_market": 0.6013,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "T. Barry",
+       "Promise David"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Brighton 4e vs Everton 13e · forme 5/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations · proba 60 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878745",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294256198148097",
+     "sport": "football",
+     "competition": "Angl. Premier League • J15",
+     "start": "2026-12-13T14:00:00.000Z",
+     "home": "Arsenal",
+     "away": "Bournemouth",
+     "label": "Bournemouth ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bournemouth ne perd pas ou perd de 1 but exactement",
+     "odds": 1.44,
+     "p": 0.7945,
+     "p_market": 0.641,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Arsenal 1e vs Bournemouth 8e · forme 7/15 vs 10/15 · Bournemouth : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 64 %) · historique compatible : AFC Bournemouth 13/15, Arsenal 12/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878746",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294350129586176",
      "sport": "football",
      "competition": "Allemagne Bundesliga • J13",
@@ -2701,13 +2895,13 @@
      }
     }
    ],
-   "odds": 25381.62,
+   "odds": 56286.28,
    "p": 0.0001,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:37:35.089759+00:00",
+   "created": "2026-12-12T09:40:42.179111+00:00",
    "name": "Hard"
   },
   {
@@ -36872,19 +37066,19 @@
   {
    "id": "bc-1294255255490560",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-12T17:30:00.000Z",
    "home": "Manchester City",
    "away": "Chelsea",
    "lg": "eng.1",
    "why": "Manchester City 2e vs Chelsea 7e · forme 6/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations",
-   "n_markets": 191,
+   "n_markets": 245,
    "safe": {
     "label": "Chelsea ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Chelsea ne perd pas ou perd de 3 buts ou -",
     "odds": 1.05,
-    "p": 0.9638,
+    "p": 0.964,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -36906,7 +37100,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Chelsea ne perd pas ou perd de 3 buts ou -",
      "odds": 1.05,
-     "p": 0.9638,
+     "p": 0.964,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36924,8 +37118,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.11,
-     "p": 0.8888,
+     "odds": 1.12,
+     "p": 0.8864,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -36941,7 +37135,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Chelsea ne perd pas ou perd de 2 buts ou -",
      "odds": 1.17,
-     "p": 0.8352,
+     "p": 0.8355,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36956,11 +37150,32 @@
      ]
     },
     {
+     "label": "E. Haaland ou A. Semenyo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Haaland / A. Semenyo",
+     "odds": 1.16,
+     "p": 0.816,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Haaland",
+       "A. Semenyo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "R. Cherki ou E. Haaland buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "R. Cherki / E. Haaland",
-     "odds": 1.12,
-     "p": 0.8154,
+     "odds": 1.13,
+     "p": 0.811,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -36977,32 +37192,11 @@
      ]
     },
     {
-     "label": "E. Haaland ou A. Semenyo buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Haaland / A. Semenyo",
-     "odds": 1.17,
-     "p": 0.8109,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Haaland",
-       "A. Semenyo"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "E. Haaland ou E. Emegha ou A. Semenyo marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "E. Haaland / E. Emegha / A. Semenyo",
-     "odds": 1.2,
-     "p": 0.8007,
+     "odds": 1.19,
+     "p": 0.8056,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -37016,27 +37210,6 @@
      "kind": "player",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Haaland ou E. Emegha ou R. Cherki marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "E. Haaland / E. Emegha / R. Cherki",
-     "odds": 1.2,
-     "p": 0.7961,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "E. Haaland",
-       "E. Emegha",
-       "R. Cherki"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -37044,8 +37217,8 @@
      "label": "E. Haaland ou R. Cherki ou A. Semenyo marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "E. Haaland / R. Cherki / A. Semenyo",
-     "odds": 1.2,
-     "p": 0.7957,
+     "odds": 1.18,
+     "p": 0.8055,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -37053,6 +37226,27 @@
        "E. Haaland",
        "R. Cherki",
        "A. Semenyo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Haaland ou I. Ndiaye buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Haaland / I. Ndiaye",
+     "odds": 1.17,
+     "p": 0.7881,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Haaland",
+       "I. Ndiaye"
       ],
       "min": 1
      },
@@ -43385,70 +43579,398 @@
   {
    "id": "bc-1294256179273728",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-13T14:00:00.000Z",
    "home": "Brighton",
    "away": "Everton",
    "lg": "eng.1",
    "why": "Brighton 4e vs Everton 13e · forme 5/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 188,
+   "safe": {
+    "label": "Everton ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Everton ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.03,
+    "p": 0.8833,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Brighton",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Brighton",
-     "odds": 1.67,
-     "p": 0.479,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9284,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Everton ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Everton ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.8833,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Everton ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Everton ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.12,
+     "p": 0.7999,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.7688,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Brighton ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Brighton ou Nul",
+     "odds": 1.18,
+     "p": 0.752,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Rutter ou Promise David buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Rutter / Promise David",
+     "odds": 1.29,
+     "p": 0.7178,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Rutter",
+       "Promise David"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Kostoulas ou Promise David buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Kostoulas / Promise David",
+     "odds": 1.29,
+     "p": 0.7178,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Kostoulas",
+       "Promise David"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. De Cuyper ou Promise David buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. De Cuyper / Promise David",
+     "odds": 1.39,
+     "p": 0.6661,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. De Cuyper",
+       "Promise David"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "T. Barry ou Promise David marque (au moins un)"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "Everton ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1294256198148097",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-13T14:00:00.000Z",
    "home": "Arsenal",
    "away": "Bournemouth",
    "lg": "eng.1",
    "why": "Arsenal 1e vs Bournemouth 8e · forme 7/15 vs 10/15 · Bournemouth : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 191,
+   "safe": {
+    "label": "Bournemouth ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Bournemouth ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.14,
+    "p": 0.9139,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Arsenal",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Arsenal",
-     "odds": 1.56,
-     "p": 0.4828,
+     "label": "Bournemouth ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bournemouth ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9623,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Bournemouth ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bournemouth ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.14,
+     "p": 0.9139,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9088,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Bournemouth ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bournemouth ne perd pas ou perd de 1 but exactement",
+     "odds": 1.44,
+     "p": 0.7945,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Arsenal ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Arsenal ou Nul",
+     "odds": 1.14,
+     "p": 0.75,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.21,
+     "p": 0.7269,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Gyökeres ou E. Eze ou K. Havertz marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "V. Gyökeres / E. Eze / K. Havertz",
+     "odds": 1.31,
+     "p": 0.7068,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "V. Gyökeres",
+       "E. Eze",
+       "K. Havertz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Gyökeres ou E. Eze buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Gyökeres / E. Eze",
+     "odds": 1.35,
+     "p": 0.6859,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Gyökeres",
+       "E. Eze"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "Bournemouth ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "Bournemouth ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "Bournemouth ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1294256249524228",
@@ -50449,10 +50971,10 @@
   "events_upcoming": 177,
   "analysed": 177,
   "with_stats": 162,
-  "stats_calls": 82,
+  "stats_calls": 76,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T09:37:20.861Z",
+  "last_odds": "2026-12-12T09:40:20.643Z",
   "skipped": [
    [
     "Matchs Amicaux",
