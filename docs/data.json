@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:12:10.143524+00:00",
+ "generated": "2026-12-12T09:14:38.772752+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -7,6 +7,38 @@
    "cat": "shot",
    "date": "2026-12-13",
    "legs": [
+    {
+     "event_id": "bc-1299858409418756",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J15",
+     "start": "2026-12-13T16:00:00.000Z",
+     "home": "Fenerbahçe",
+     "away": "Trabzonspor",
+     "label": "Trabzonspor ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Trabzonspor",
+     "odds": 1.95,
+     "p": 0.6272,
+     "p_market": 0.4667,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Fenerbahçe 5e vs Trabzonspor 2e · forme 8/15 vs 15/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 47 %) · historique compatible : Trabzonspor 13/15, Fenerbahce 7/15",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888223",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
     {
      "event_id": "bc-1294235179442176",
      "sport": "football",
@@ -105,41 +137,6 @@
      }
     },
     {
-     "event_id": "bc-1299857812750336",
-     "sport": "football",
-     "competition": "Turquie Super Lig",
-     "start": "2026-12-13T13:00:00.000Z",
-     "home": "Caykur Rizespor",
-     "away": "Istanbul Basaksehir",
-     "label": "Emr. Bulut ou B. Yildirim marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "Emr. Bulut / B. Yildirim",
-     "odds": 1.87,
-     "p": 0.57,
-     "p_market": 0.4951,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Emr. Bulut",
-       "B. Yildirim"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "why": "Istanbul Basaksehir 6e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · Caykur Rizespor : 1 défaites de suite · écart moyen en défaite 1.38 · 2 confrontations · proba 57 % · cote sous-estimée (Betclic 50 %) · Emrecan Bulut : 3 but(s) sur 10 matchs joués (5 derniers : 2) · Bertug Yildirim : 4 but(s) sur 10 matchs joués (5 derniers : 4)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "tur.1",
-     "espn": {
-      "lg": "tur.1",
-      "id": "401888225",
-      "swap": false,
-      "day": "20261213"
-     }
-    },
-    {
      "event_id": "bc-1300304556486656",
      "sport": "football",
      "competition": "Japon J-League • J19",
@@ -173,7 +170,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:12:10.143524+00:00",
+   "created": "2026-12-12T09:14:38.772752+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -470,7 +467,7 @@
     {
      "event_id": "bc-1299857812750336",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Caykur Rizespor",
      "away": "Istanbul Basaksehir",
@@ -624,6 +621,39 @@
      "espn": {
       "lg": "por.1",
       "id": "401885374",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1299858409418756",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J15",
+     "start": "2026-12-13T16:00:00.000Z",
+     "home": "Fenerbahçe",
+     "away": "Trabzonspor",
+     "label": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Trabzonspor ne perd pas ou perd de 1 but exactement",
+     "odds": 1.37,
+     "p": 0.7608,
+     "p_market": 0.6781,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Fenerbahçe 5e vs Trabzonspor 2e · forme 8/15 vs 15/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 68 %) · historique compatible : Trabzonspor 15/15, Fenerbahce 8/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Trabzonspor ne perd pas ou perd de 3 buts ou moins",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888223",
       "swap": false,
       "day": "20261213"
      }
@@ -843,13 +873,13 @@
      }
     }
    ],
-   "odds": 32.83,
-   "p": 0.0293,
+   "odds": 44.98,
+   "p": 0.0223,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:12:10.143524+00:00",
+   "created": "2026-12-12T09:14:38.772752+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1075,7 +1105,7 @@
     {
      "event_id": "bc-1299857812750336",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Caykur Rizespor",
      "away": "Istanbul Basaksehir",
@@ -1223,6 +1253,37 @@
      "espn": {
       "lg": "por.1",
       "id": "401885374",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1299858409418756",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J15",
+     "start": "2026-12-13T16:00:00.000Z",
+     "home": "Fenerbahçe",
+     "away": "Trabzonspor",
+     "label": "Trabzonspor ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Trabzonspor ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9409,
+     "p_market": 0.9343,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Fenerbahçe 5e vs Trabzonspor 2e · forme 8/15 vs 15/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 94 % · historique compatible : Trabzonspor 15/15, Fenerbahce 13/15",
+     "result": null,
+     "score": "",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888223",
       "swap": false,
       "day": "20261213"
      }
@@ -1433,12 +1494,12 @@
      }
     }
    ],
-   "odds": 3.97,
-   "p": 0.1951,
+   "odds": 4.09,
+   "p": 0.1835,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:12:10.143524+00:00",
+   "created": "2026-12-12T09:14:38.772752+00:00",
    "name": "Safe"
   },
   {
@@ -1733,27 +1794,27 @@
     {
      "event_id": "bc-1299857812750336",
      "sport": "football",
-     "competition": "Turquie Super Lig",
+     "competition": "Turquie Super Lig • J15",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Caykur Rizespor",
      "away": "Istanbul Basaksehir",
-     "label": "B. Yildirim ou G. Borrelli marque (au moins un)",
+     "label": "E. Shomurodov ou G. Borrelli marque (au moins un)",
      "market": "Double chance buteur (t. rég)",
-     "sel": "B. Yildirim / G. Borrelli",
-     "odds": 1.68,
-     "p": 0.6526,
-     "p_market": 0.5511,
+     "sel": "E. Shomurodov / G. Borrelli",
+     "odds": 1.53,
+     "p": 0.6661,
+     "p_market": 0.6052,
      "cond": {
       "k": "players_any",
       "stat": "goals",
       "players": [
-       "B. Yildirim",
+       "E. Shomurodov",
        "G. Borrelli"
       ],
       "min": 1
      },
      "kind": "player",
-     "why": "Istanbul Basaksehir 6e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · Caykur Rizespor : 1 défaites de suite · écart moyen en défaite 1.38 · 2 confrontations · proba 65 % · cote sous-estimée (Betclic 55 %) · Bertug Yildirim : 4 but(s) sur 10 matchs joués (5 derniers : 4) · Gennaro Borrelli : 4 but(s) sur 6 matchs joués (5 derniers : 4)",
+     "why": "Istanbul Basaksehir 6e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · Caykur Rizespor : 1 défaites de suite · écart moyen en défaite 1.38 · 2 confrontations · proba 67 % · cote sous-estimée (Betclic 61 %) · Eldor Shomurodov : 5 but(s) sur 10 matchs joués (5 derniers : 2) · Gennaro Borrelli : 4 but(s) sur 6 matchs joués (5 derniers : 4)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -1919,6 +1980,39 @@
      "espn": {
       "lg": "por.1",
       "id": "401885370",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1299858409418756",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J15",
+     "start": "2026-12-13T16:00:00.000Z",
+     "home": "Fenerbahçe",
+     "away": "Trabzonspor",
+     "label": "Trabzonspor ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Trabzonspor",
+     "odds": 1.95,
+     "p": 0.6272,
+     "p_market": 0.4667,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Fenerbahçe 5e vs Trabzonspor 2e · forme 8/15 vs 15/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 47 %) · historique compatible : Trabzonspor 13/15, Fenerbahce 7/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888223",
       "swap": false,
       "day": "20261213"
      }
@@ -2136,13 +2230,13 @@
      }
     }
    ],
-   "odds": 1933.04,
-   "p": 0.001,
+   "odds": 3432.88,
+   "p": 0.0006,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:12:10.143524+00:00",
+   "created": "2026-12-12T09:14:38.772752+00:00",
    "name": "Hard"
   },
   {
@@ -41658,13 +41752,13 @@
   {
    "id": "bc-1299857812750336",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-13T13:00:00.000Z",
    "home": "Caykur Rizespor",
    "away": "Istanbul Basaksehir",
    "lg": "tur.1",
    "why": "Istanbul Basaksehir 6e vs Caykur Rizespor 9e · forme 13/15 vs 10/15 · Caykur Rizespor : 1 défaites de suite · écart moyen en défaite 1.38 · 2 confrontations",
-   "n_markets": 21,
+   "n_markets": 85,
    "safe": {
     "label": "Istanbul Basaksehir ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -41723,41 +41817,6 @@
      ]
     },
     {
-     "label": "Caykur Rizespor ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Caykur Rizespor ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.8763,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.11,
-     "p": 0.8278,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Istanbul Basaksehir ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Istanbul Basaksehir ne perd pas ou perd de 1 but exactement",
@@ -41770,24 +41829,6 @@
       "max": null
      },
      "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Caykur Rizespor ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Caykur Rizespor ne perd pas ou perd de 1 but exactement",
-     "odds": 1.11,
-     "p": 0.7698,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
@@ -41832,18 +41873,65 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "G. Borrelli ou D. Selke buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Borrelli / D. Selke",
+     "odds": 1.35,
+     "p": 0.7115,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Borrelli",
+       "D. Selke"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.42,
+     "p": 0.7071,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.41,
+     "p": 0.706,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
    "in": [
     {
      "cat": "hard",
      "date": "2026-12-13",
-     "label": "B. Yildirim ou G. Borrelli marque (au moins un)"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-13",
-     "label": "Emr. Bulut ou B. Yildirim marque (au moins un)"
+     "label": "E. Shomurodov ou G. Borrelli marque (au moins un)"
     },
     {
      "cat": "safe",
@@ -43199,36 +43287,211 @@
   {
    "id": "bc-1299858409418756",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J15",
    "start": "2026-12-13T16:00:00.000Z",
    "home": "Fenerbahçe",
    "away": "Trabzonspor",
    "lg": "tur.1",
    "why": "Fenerbahçe 5e vs Trabzonspor 2e · forme 8/15 vs 15/15 · écart moyen en défaite 1.33 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 86,
+   "safe": {
+    "label": "Trabzonspor ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Trabzonspor ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.03,
+    "p": 0.9409,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Fenerbahçe",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fenerbahçe",
-     "odds": 1.74,
-     "p": 0.3728,
+     "label": "Trabzonspor ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Trabzonspor ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9409,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Trabzonspor ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Trabzonspor ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.12,
+     "p": 0.851,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.1,
+     "p": 0.8211,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Ekici ou M. Greenwood buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Ekici / M. Greenwood",
+     "odds": 1.14,
+     "p": 0.8122,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Ekici",
+       "M. Greenwood"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Ekici ou V. Muriqi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Ekici / V. Muriqi",
+     "odds": 1.15,
+     "p": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Ekici",
+       "V. Muriqi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Trabzonspor ne perd pas ou perd de 1 but exactement",
+     "odds": 1.37,
+     "p": 0.7608,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Ekici ou K. Akturkoglu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Ekici / K. Akturkoglu",
+     "odds": 1.22,
+     "p": 0.759,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Ekici",
+       "K. Akturkoglu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Akturkoglu ou M. Greenwood buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Akturkoglu / M. Greenwood",
+     "odds": 1.19,
+     "p": 0.7281,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Akturkoglu",
+       "M. Greenwood"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "hard",
+     "date": "2026-12-13",
+     "label": "Trabzonspor ou nul (VN)"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-13",
+     "label": "Trabzonspor ou nul (VN)"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-13",
+     "label": "Trabzonspor ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-13",
+     "label": "Trabzonspor ne perd pas ou perd de 1 but ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1303892872658944",
@@ -48765,10 +49028,10 @@
   "events_upcoming": 174,
   "analysed": 174,
   "with_stats": 159,
-  "stats_calls": 79,
+  "stats_calls": 71,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T09:11:48.592Z",
+  "last_odds": "2026-12-12T09:14:24.897Z",
   "skipped": [
    [
     "Matchs Amicaux",
