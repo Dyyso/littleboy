@@ -25530,24 +25530,23 @@
      "start": "2026-12-13T17:30:00.000Z",
      "home": "Real Sociedad",
      "away": "Getafe",
-     "label": "Getafe ne perd pas ou perd de 1 but ou moins",
+     "label": "Getafe ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
-     "sel": "Getafe ne perd pas ou perd de 1 but exactement",
-     "odds": 1.48,
-     "p": 0.723,
-     "p_market": 0.6286,
+     "sel": "Getafe ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.9542,
+     "p_market": 0.9263,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": -1,
+      "min": -3,
       "max": null
      },
      "kind": "small_cap",
-     "why": "Real Sociedad 7e vs Getafe 17e · forme 3/15 vs 4/15 · Getafe : 1 défaites de suite · écart moyen en défaite 2.25 · 2 confrontations · proba 72 % · cote sous-estimée (Betclic 63 %) · historique compatible : Getafe 9/15, Real Sociedad 14/15",
+     "why": "Real Sociedad 7e vs Getafe 17e · forme 3/15 vs 4/15 · Getafe : 1 défaites de suite · écart moyen en défaite 2.25 · 2 confrontations · proba 95 % · historique compatible : Getafe 14/15, Real Sociedad 15/15",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Getafe ne perd pas ou perd de 3 buts ou moins",
+     "evo": "repris",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
@@ -25714,6 +25713,38 @@
      }
     },
     {
+     "event_id": "bc-1294192708976640",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T20:00:00.000Z",
+     "home": "Real Madrid",
+     "away": "Osasuna",
+     "label": "Osasuna ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Osasuna ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.32,
+     "p": 0.835,
+     "p_market": 0.7301,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Real Madrid 2e vs Osasuna 11e · forme 10/15 vs 8/15 · écart moyen en défaite 2.43 · 2 confrontations · proba 84 % · cote sous-estimée (Betclic 73 %) · historique compatible : Osasuna 14/15, Real Madrid 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882776",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1303890683236352",
      "sport": "football",
      "competition": "Maroc Botola Pro • J10",
@@ -25772,13 +25803,13 @@
      }
     }
    ],
-   "odds": 425703.49,
+   "odds": 394868.75,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:50:07.581861+00:00"
+   "created": "2026-12-12T09:53:09.158012+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -25956,7 +25987,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:50:07.581861+00:00",
+   "created": "2026-12-12T09:53:09.158012+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26887,6 +26918,37 @@
      }
     },
     {
+     "event_id": "bc-1294192708976640",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T20:00:00.000Z",
+     "home": "Real Madrid",
+     "away": "Osasuna",
+     "label": "Osasuna ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Osasuna ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.12,
+     "p": 0.9482,
+     "p_market": 0.8611,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Real Madrid 2e vs Osasuna 11e · forme 10/15 vs 8/15 · écart moyen en défaite 2.43 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 86 %) · historique compatible : Osasuna 15/15, Real Madrid 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882776",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1303890683236352",
      "sport": "football",
      "competition": "Maroc Botola Pro • J10",
@@ -26943,12 +27005,12 @@
      }
     }
    ],
-   "odds": 7.8,
-   "p": 0.0594,
+   "odds": 8.74,
+   "p": 0.0563,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:50:07.581861+00:00"
+   "created": "2026-12-12T09:53:09.158012+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -28001,6 +28063,39 @@
      }
     },
     {
+     "event_id": "bc-1294192708976640",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T20:00:00.000Z",
+     "home": "Real Madrid",
+     "away": "Osasuna",
+     "label": "Osasuna ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Osasuna ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.32,
+     "p": 0.835,
+     "p_market": 0.7301,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Real Madrid 2e vs Osasuna 11e · forme 10/15 vs 8/15 · écart moyen en défaite 2.43 · 2 confrontations · proba 84 % · cote sous-estimée (Betclic 73 %) · historique compatible : Osasuna 14/15, Real Madrid 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Osasuna ne perd pas ou perd de 4 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882776",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1303890683236352",
      "sport": "football",
      "competition": "Maroc Botola Pro • J10",
@@ -28060,13 +28155,13 @@
      }
     }
    ],
-   "odds": 439.43,
-   "p": 0.0022,
+   "odds": 580.05,
+   "p": 0.0018,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:50:07.581861+00:00"
+   "created": "2026-12-12T09:53:09.158012+00:00"
   }
  },
  "log": [
@@ -28131,7 +28226,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T09:50:07.581861+00:00",
+ "last_run": "2026-12-12T09:53:09.158012+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -35888,29 +35983,187 @@
   "bc-1294192708976640": {
    "id": "bc-1294192708976640",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J16",
    "start": "2026-12-13T20:00:00.000Z",
    "home": "Real Madrid",
    "away": "Osasuna",
    "lg": "esp.1",
    "why": "Real Madrid 2e vs Osasuna 11e · forme 10/15 vs 8/15 · écart moyen en défaite 2.43 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 104,
+   "safe": {
+    "label": "Osasuna ne perd pas ou perd de 4 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Osasuna ne perd pas ou perd de 4 buts ou -",
+    "odds": 1.12,
+    "p": 0.9482,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -4,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Real Madrid",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Real Madrid",
-     "odds": 1.11,
-     "p": 0.6644,
+     "label": "Osasuna ne perd pas ou perd de 5 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Osasuna ne perd pas ou perd de 5 buts ou -",
+     "odds": 1.03,
+     "p": 0.9761,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -5,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Osasuna ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Osasuna ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.12,
+     "p": 0.9482,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.06,
+     "p": 0.8954,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Güler ou K. Mbappé buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Güler / K. Mbappé",
+     "odds": 1.02,
+     "p": 0.8919,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Güler",
+       "K. Mbappé"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Mbappé ou Ju. Bellingham buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Mbappé / Ju. Bellingham",
+     "odds": 1.04,
+     "p": 0.8607,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Mbappé",
+       "Ju. Bellingham"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Mbappé ou Vinícius Jr. buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Mbappé / Vinícius Jr.",
+     "odds": 1.02,
+     "p": 0.8511,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Mbappé",
+       "Vinícius Jr."
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Osasuna ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Osasuna ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.32,
+     "p": 0.835,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Mbappé ou Yan Diomandé buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Mbappé / Yan Diomandé",
+     "odds": 1.03,
+     "p": 0.8283,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Mbappé",
+       "Yan Diomandé"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
@@ -35927,7 +36180,7 @@
    "away": "Getafe",
    "lg": "esp.1",
    "why": "Real Sociedad 7e vs Getafe 17e · forme 3/15 vs 4/15 · Getafe : 1 défaites de suite · écart moyen en défaite 2.25 · 2 confrontations",
-   "n_markets": 52,
+   "n_markets": 188,
    "safe": {
     "label": "Getafe ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -40067,7 +40320,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Taawoun ne perd pas ou perd de 2 buts ou -",
     "odds": 1.08,
-    "p": 0.8772,
+    "p": 0.8769,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -40089,7 +40342,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9093,
+     "p": 0.9129,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -40105,7 +40358,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Taawoun ne perd pas ou perd de 2 buts ou -",
      "odds": 1.08,
-     "p": 0.8772,
+     "p": 0.8769,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40123,8 +40376,8 @@
      "label": "Neom SC ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Neom SC ou Nul",
-     "odds": 1.21,
-     "p": 0.7859,
+     "odds": 1.23,
+     "p": 0.7843,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40203,8 +40456,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.26,
-     "p": 0.7216,
+     "odds": 1.23,
+     "p": 0.7312,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40238,7 +40491,7 @@
   "bc-1299717729308672": {
    "id": "bc-1299717729308672",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J15",
+   "competition": "Arabie Saoudite PL",
    "start": "2026-12-12T14:25:00.000Z",
    "home": "Al Ettifaq",
    "away": "Al-Hazem",
@@ -40250,7 +40503,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Hazem ne perd pas ou perd de 2 buts ou -",
     "odds": 1.08,
-    "p": 0.9388,
+    "p": 0.9434,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -40268,27 +40521,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.942,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Al-Hazem ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Hazem ne perd pas ou perd de 2 buts ou -",
      "odds": 1.08,
-     "p": 0.9388,
+     "p": 0.9434,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40303,11 +40540,27 @@
      ]
     },
     {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9432,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Al-Hazem ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Hazem ne perd pas ou perd de 1 but exactement",
      "odds": 1.28,
-     "p": 0.821,
+     "p": 0.829,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40326,30 +40579,12 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.2,
-     "p": 0.8115,
+     "p": 0.8151,
      "cond": {
       "k": "total",
       "over": 1.5
      },
      "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Al Ettifaq ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Al Ettifaq ou Nul",
-     "odds": 1.24,
-     "p": 0.7239,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
      "cats": [
       "semi",
       "hard"
@@ -40372,6 +40607,24 @@
      },
      "kind": "player",
      "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Al Ettifaq ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Al Ettifaq ou Nul",
+     "odds": 1.24,
+     "p": 0.7145,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
       "hard"
      ]
     },
@@ -40539,8 +40792,8 @@
   "bc-1299831929700352": {
    "id": "bc-1299831929700352",
    "sport": "football",
-   "competition": "Arabie Saoudite PL • J15",
-   "start": "2026-12-12T17:30:00.000Z",
+   "competition": "Arabie Saoudite PL",
+   "start": "2026-12-12T16:00:00.000Z",
    "home": "Al-Nassr",
    "away": "Al-Shabab",
    "lg": "ksa.1",
@@ -40551,7 +40804,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Al-Shabab ne perd pas ou perd de 2 buts ou -",
     "odds": 1.26,
-    "p": 0.8628,
+    "p": 0.8656,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -40573,7 +40826,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Shabab ne perd pas ou perd de 4 buts ou -",
      "odds": 1.02,
-     "p": 0.9874,
+     "p": 0.9882,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40592,7 +40845,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Shabab ne perd pas ou perd de 3 buts ou -",
      "odds": 1.08,
-     "p": 0.9457,
+     "p": 0.9473,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40611,7 +40864,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Al-Shabab ne perd pas ou perd de 2 buts ou -",
      "odds": 1.26,
-     "p": 0.8628,
+     "p": 0.8656,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40630,7 +40883,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.09,
-     "p": 0.8624,
+     "p": 0.8636,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -50749,6 +51002,171 @@
      "cond": {
       "k": "diff",
       "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1305096320208899": {
+   "id": "bc-1305096320208899",
+   "sport": "football",
+   "competition": "Arabie Saoudite PL",
+   "start": "2026-12-18T13:00:00.000Z",
+   "home": "Al-Khaleej",
+   "away": "Diriyah Club",
+   "lg": "ksa.1",
+   "why": "Al-Khaleej 11e vs Diriyah Club 10e · forme 4/15 vs 2/15 · écart moyen en défaite 2.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.45,
+     "p": 0.3607,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    },
+    {
+     "label": "Victoire Al-Khaleej",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Al-Khaleej",
+     "odds": 2.58,
+     "p": 0.3289,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Diriyah Club",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Diriyah Club",
+     "odds": 2.37,
+     "p": 0.3104,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1305172432130048": {
+   "id": "bc-1305172432130048",
+   "sport": "football",
+   "competition": "Arabie Saoudite PL",
+   "start": "2026-12-16T14:30:00.000Z",
+   "home": "Al-Fateh",
+   "away": "Al Kholood",
+   "lg": "ksa.1",
+   "why": "Al Kholood 8e vs Al-Fateh 16e · forme 8/15 vs 3/15 · Al-Fateh : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Al Kholood",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Al Kholood",
+     "odds": 2.02,
+     "p": 0.501,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1305172455198720": {
+   "id": "bc-1305172455198720",
+   "sport": "football",
+   "competition": "Arabie Saoudite PL",
+   "start": "2026-12-17T17:30:00.000Z",
+   "home": "Al-Hilal",
+   "away": "Abha",
+   "lg": "ksa.1",
+   "why": "Al-Hilal 1e vs Abha 18e · forme 13/15 vs 3/15 · écart moyen en défaite 1.4",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Al-Hilal",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Al-Hilal",
+     "odds": 1.04,
+     "p": 0.8104,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1305265515266048": {
+   "id": "bc-1305265515266048",
+   "sport": "football",
+   "competition": "Arabie Saoudite PL",
+   "start": "2026-12-17T14:45:00.000Z",
+   "home": "Al-Riyadh",
+   "away": "Al-Ittihad",
+   "lg": "ksa.1",
+   "why": "Al-Ittihad 5e vs Al-Riyadh 15e · forme 9/15 vs 4/15 · écart moyen en défaite 2.64 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Al-Ittihad",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Al-Ittihad",
+     "odds": 1.46,
+     "p": 0.6102,
+     "cond": {
+      "k": "diff",
+      "side": "away",
       "min": 1,
       "max": null
      },
