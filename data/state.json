@@ -25018,7 +25018,7 @@
     {
      "event_id": "bc-1300569581977600",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Eibar",
      "away": "Sporting Gijon",
@@ -25026,8 +25026,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Sporting Gijon ne perd pas ou perd de 2 buts ou -",
      "odds": 1.05,
-     "p": 0.8759,
-     "p_market": 0.8897,
+     "p": 0.8776,
+     "p_market": 0.8986,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -25371,7 +25371,7 @@
     {
      "event_id": "bc-1300645836521472",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T15:15:00.000Z",
      "home": "Grenade",
      "away": "Gérone",
@@ -25684,7 +25684,7 @@
     {
      "event_id": "bc-1300729505513472",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T17:30:00.000Z",
      "home": "Cordoue",
      "away": "CD Castellon",
@@ -25692,14 +25692,14 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 3,5",
      "odds": 1.54,
-     "p": 0.6744,
-     "p_market": 0.5848,
+     "p": 0.6768,
+     "p_market": 0.5892,
      "cond": {
       "k": "total",
       "under": 3.5
      },
      "kind": "other",
-     "why": "CD Castellon 1e vs Cordoue 6e · forme 13/15 vs 13/15 · écart moyen en défaite 1.62 · 2 confrontations · proba 67 % · cote sous-estimée (Betclic 58 %)",
+     "why": "CD Castellon 1e vs Cordoue 6e · forme 13/15 vs 13/15 · écart moyen en défaite 1.62 · 2 confrontations · proba 68 % · cote sous-estimée (Betclic 59 %)",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -25715,22 +25715,27 @@
     {
      "event_id": "bc-1300737165389824",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T17:30:00.000Z",
      "home": "Majorque",
      "away": "Real Burgos CF",
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.34,
-     "p": 0.6921,
-     "p_market": 0.6921,
+     "label": "A. Buksa ou A. Prats buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Buksa / A. Prats",
+     "odds": 1.42,
+     "p": 0.6521,
+     "p_market": 0.6521,
      "cond": {
-      "k": "total",
-      "over": 1.5
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Buksa",
+       "A. Prats"
+      ],
+      "min": 1
      },
-     "kind": "other",
-     "why": "Majorque 7e vs Real Burgos CF 5e · forme 5/15 vs 6/15 · proba 69 %",
+     "kind": "player",
+     "why": "Majorque 7e vs Real Burgos CF 5e · forme 5/15 vs 6/15 · proba 65 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -25971,7 +25976,7 @@
     {
      "event_id": "bc-1300821958459392",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T20:00:00.000Z",
      "home": "Real Valladolid",
      "away": "Tenerife",
@@ -26059,13 +26064,13 @@
      }
     }
    ],
-   "odds": 2926230.45,
+   "odds": 3100930.78,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T19:47:16.739858+00:00"
+   "created": "2026-12-12T19:49:07.563998+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -26244,7 +26249,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T19:47:16.739858+00:00",
+   "created": "2026-12-12T19:49:07.563998+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26563,7 +26568,7 @@
     {
      "event_id": "bc-1300569581977600",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Eibar",
      "away": "Sporting Gijon",
@@ -26571,8 +26576,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Sporting Gijon ne perd pas ou perd de 2 buts ou -",
      "odds": 1.05,
-     "p": 0.8759,
-     "p_market": 0.8897,
+     "p": 0.8776,
+     "p_market": 0.8986,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -26904,7 +26909,7 @@
     {
      "event_id": "bc-1300645836521472",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T15:15:00.000Z",
      "home": "Grenade",
      "away": "Gérone",
@@ -27146,7 +27151,7 @@
     {
      "event_id": "bc-1300729505513472",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T17:30:00.000Z",
      "home": "Cordoue",
      "away": "CD Castellon",
@@ -27154,8 +27159,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "CD Castellon ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.9188,
-     "p_market": 0.9246,
+     "p": 0.9192,
+     "p_market": 0.9268,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27177,7 +27182,7 @@
     {
      "event_id": "bc-1300737165389824",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T17:30:00.000Z",
      "home": "Majorque",
      "away": "Real Burgos CF",
@@ -27185,8 +27190,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Real Burgos CF ne perd pas ou perd de 2 buts ou -",
      "odds": 1.06,
-     "p": 0.8725,
-     "p_market": 0.8725,
+     "p": 0.8601,
+     "p_market": 0.8601,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -27194,7 +27199,7 @@
       "max": null
      },
      "kind": "small_cap",
-     "why": "Majorque 7e vs Real Burgos CF 5e · forme 5/15 vs 6/15 · proba 87 %",
+     "why": "Majorque 7e vs Real Burgos CF 5e · forme 5/15 vs 6/15 · proba 86 %",
      "result": null,
      "score": "",
      "lg": "esp.2",
@@ -27419,7 +27424,7 @@
     {
      "event_id": "bc-1300821958459392",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T20:00:00.000Z",
      "home": "Real Valladolid",
      "away": "Tenerife",
@@ -27505,11 +27510,11 @@
     }
    ],
    "odds": 13.12,
-   "p": 0.0239,
+   "p": 0.0236,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T19:47:16.739858+00:00"
+   "created": "2026-12-12T19:49:07.563998+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -27899,7 +27904,7 @@
     {
      "event_id": "bc-1300569581977600",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T13:00:00.000Z",
      "home": "Eibar",
      "away": "Sporting Gijon",
@@ -27907,8 +27912,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Sporting Gijon ne perd pas ou perd de 2 buts ou -",
      "odds": 1.05,
-     "p": 0.8759,
-     "p_market": 0.8897,
+     "p": 0.8776,
+     "p_market": 0.8986,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28248,7 +28253,7 @@
     {
      "event_id": "bc-1300645836521472",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T15:15:00.000Z",
      "home": "Grenade",
      "away": "Gérone",
@@ -28532,7 +28537,7 @@
     {
      "event_id": "bc-1300729505513472",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T17:30:00.000Z",
      "home": "Cordoue",
      "away": "CD Castellon",
@@ -28540,8 +28545,8 @@
      "market": "Écart de buts (t. rég)",
      "sel": "CD Castellon ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.9188,
-     "p_market": 0.9246,
+     "p": 0.9192,
+     "p_market": 0.9268,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -28564,7 +28569,7 @@
     {
      "event_id": "bc-1300737165389824",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T17:30:00.000Z",
      "home": "Majorque",
      "away": "Real Burgos CF",
@@ -28572,8 +28577,8 @@
      "market": "Double chance (t. rég)",
      "sel": "Majorque ou Nul",
      "odds": 1.16,
-     "p": 0.8252,
-     "p_market": 0.8252,
+     "p": 0.8448,
+     "p_market": 0.8448,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -28581,7 +28586,7 @@
       "max": null
      },
      "kind": "vn",
-     "why": "Majorque 7e vs Real Burgos CF 5e · forme 5/15 vs 6/15 · proba 83 %",
+     "why": "Majorque 7e vs Real Burgos CF 5e · forme 5/15 vs 6/15 · proba 84 %",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -28815,7 +28820,7 @@
     {
      "event_id": "bc-1300821958459392",
      "sport": "football",
-     "competition": "Espagne LaLiga 2 • J18",
+     "competition": "Espagne LaLiga 2",
      "start": "2026-12-13T20:00:00.000Z",
      "home": "Real Valladolid",
      "away": "Tenerife",
@@ -28911,7 +28916,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T19:47:16.739858+00:00"
+   "created": "2026-12-12T19:49:07.563998+00:00"
   }
  },
  "log": [
@@ -28976,7 +28981,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T19:47:16.739858+00:00",
+ "last_run": "2026-12-12T19:49:07.563998+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -42806,8 +42811,8 @@
     "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.11,
-    "p": 0.8702,
+    "odds": 1.12,
+    "p": 0.8685,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -42829,7 +42834,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9493,
+     "p": 0.95,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -42844,8 +42849,8 @@
      "label": "Celta Fortuna ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Celta Fortuna ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9284,
+     "odds": 1.03,
+     "p": 0.9275,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -42863,8 +42868,8 @@
      "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.11,
-     "p": 0.8702,
+     "odds": 1.12,
+     "p": 0.8685,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -42882,8 +42887,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.8312,
+     "odds": 1.18,
+     "p": 0.8329,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -42895,11 +42900,31 @@
      ]
     },
     {
+     "label": "Jefte Betancor ou R. Suarez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Jefte Betancor / R. Suarez",
+     "odds": 1.23,
+     "p": 0.7528,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Jefte Betancor",
+       "R. Suarez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Celta Fortuna ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Celta Fortuna ne perd pas ou perd de 1 but exactement",
-     "odds": 1.38,
-     "p": 0.743,
+     "odds": 1.41,
+     "p": 0.7406,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -42916,8 +42941,8 @@
      "label": "Las Palmas ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Las Palmas ou Nul",
-     "odds": 1.18,
-     "p": 0.7387,
+     "odds": 1.17,
+     "p": 0.7404,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -42931,31 +42956,11 @@
      ]
     },
     {
-     "label": "Jefte Betancor ou R. Suarez buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Jefte Betancor / R. Suarez",
-     "odds": 1.27,
-     "p": 0.7291,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Jefte Betancor",
-       "R. Suarez"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "R. Suarez ou Jesé buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "R. Suarez / Jesé",
-     "odds": 1.3,
-     "p": 0.7123,
+     "odds": 1.28,
+     "p": 0.7234,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -42975,7 +42980,7 @@
   "bc-1300569581977600": {
    "id": "bc-1300569581977600",
    "sport": "football",
-   "competition": "Espagne LaLiga 2 • J18",
+   "competition": "Espagne LaLiga 2",
    "start": "2026-12-13T13:00:00.000Z",
    "home": "Eibar",
    "away": "Sporting Gijon",
@@ -42987,7 +42992,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Sporting Gijon ne perd pas ou perd de 2 buts ou -",
     "odds": 1.05,
-    "p": 0.8759,
+    "p": 0.8776,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -43009,7 +43014,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.8949,
+     "p": 0.8948,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -43025,7 +43030,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Sporting Gijon ne perd pas ou perd de 2 buts ou -",
      "odds": 1.05,
-     "p": 0.8759,
+     "p": 0.8776,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43044,7 +43049,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Sporting Gijon ne perd pas ou perd de 1 but exactement",
      "odds": 1.22,
-     "p": 0.7345,
+     "p": 0.7373,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43062,7 +43067,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Eibar ou Nul",
      "odds": 1.2,
-     "p": 0.7076,
+     "p": 0.7046,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43080,7 +43085,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.24,
-     "p": 0.6924,
+     "p": 0.6925,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -43156,7 +43161,7 @@
   "bc-1300645836521472": {
    "id": "bc-1300645836521472",
    "sport": "football",
-   "competition": "Espagne LaLiga 2 • J18",
+   "competition": "Espagne LaLiga 2",
    "start": "2026-12-13T15:15:00.000Z",
    "home": "Grenade",
    "away": "Gérone",
@@ -43337,7 +43342,7 @@
   "bc-1300729505513472": {
    "id": "bc-1300729505513472",
    "sport": "football",
-   "competition": "Espagne LaLiga 2 • J18",
+   "competition": "Espagne LaLiga 2",
    "start": "2026-12-13T17:30:00.000Z",
    "home": "Cordoue",
    "away": "CD Castellon",
@@ -43349,7 +43354,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "CD Castellon ne perd pas ou perd de 2 buts ou -",
     "odds": 1.03,
-    "p": 0.9188,
+    "p": 0.9192,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -43371,7 +43376,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "CD Castellon ne perd pas ou perd de 2 buts ou -",
      "odds": 1.03,
-     "p": 0.9188,
+     "p": 0.9192,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43390,7 +43395,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "CD Castellon ne perd pas ou perd de 1 but exactement",
      "odds": 1.12,
-     "p": 0.8507,
+     "p": 0.8513,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43408,7 +43413,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.1,
-     "p": 0.7781,
+     "p": 0.7768,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -43424,7 +43429,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou CD Castellon",
      "odds": 1.42,
-     "p": 0.7166,
+     "p": 0.7175,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43522,7 +43527,7 @@
   "bc-1300737165389824": {
    "id": "bc-1300737165389824",
    "sport": "football",
-   "competition": "Espagne LaLiga 2 • J18",
+   "competition": "Espagne LaLiga 2",
    "start": "2026-12-13T17:30:00.000Z",
    "home": "Majorque",
    "away": "Real Burgos CF",
@@ -43534,7 +43539,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Real Burgos CF ne perd pas ou perd de 2 buts ou -",
     "odds": 1.06,
-    "p": 0.8725,
+    "p": 0.8601,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -43556,7 +43561,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.04,
-     "p": 0.8963,
+     "p": 0.8947,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -43572,7 +43577,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Real Burgos CF ne perd pas ou perd de 2 buts ou -",
      "odds": 1.06,
-     "p": 0.8725,
+     "p": 0.8601,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43591,7 +43596,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Majorque ou Nul",
      "odds": 1.16,
-     "p": 0.8252,
+     "p": 0.8448,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43605,11 +43610,27 @@
      ]
     },
     {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.34,
+     "p": 0.6873,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Real Burgos CF ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Real Burgos CF ne perd pas ou perd de 1 but exactement",
      "odds": 1.27,
-     "p": 0.6981,
+     "p": 0.6768,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43619,22 +43640,6 @@
      "kind": "small_cap",
      "cats": [
       "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.34,
-     "p": 0.6921,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
       "semi",
       "hard"
      ]
@@ -43704,7 +43709,7 @@
   "bc-1300821958459392": {
    "id": "bc-1300821958459392",
    "sport": "football",
-   "competition": "Espagne LaLiga 2 • J18",
+   "competition": "Espagne LaLiga 2",
    "start": "2026-12-13T20:00:00.000Z",
    "home": "Real Valladolid",
    "away": "Tenerife",
@@ -43899,8 +43904,8 @@
      "label": "Victoire Club Deportivo Eldense",
      "market": "Résultat du match (t. rég)",
      "sel": "Club Deportivo Eldense",
-     "odds": 2.22,
-     "p": 0.478,
+     "odds": 2.3,
+     "p": 0.4752,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43917,8 +43922,8 @@
      "label": "Victoire FC Andorra",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Andorra",
-     "odds": 2.85,
-     "p": 0.3426,
+     "odds": 2.73,
+     "p": 0.345,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -52961,6 +52966,189 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1305999201816576": {
+   "id": "bc-1305999201816576",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-19T13:00:00.000Z",
+   "home": "Sabadell",
+   "away": "Las Palmas",
+   "lg": "esp.2",
+   "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 9/15 · Las Palmas : 1 défaites de suite · écart moyen en défaite 2.0",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Sabadell",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Sabadell",
+     "odds": 1.95,
+     "p": 0.3608,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.33,
+     "p": 0.3254,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    },
+    {
+     "label": "Victoire Las Palmas",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Las Palmas",
+     "odds": 3.73,
+     "p": 0.3138,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1306089854357504": {
+   "id": "bc-1306089854357504",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-19T15:15:00.000Z",
+   "home": "Ceuta",
+   "away": "Eibar",
+   "lg": "esp.2",
+   "why": "Eibar 8e vs Ceuta 22e · forme 5/15 vs 2/15 · écart moyen en défaite 2.08",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Eibar",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Eibar",
+     "odds": 2.08,
+     "p": 0.5629,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1306165391654930": {
+   "id": "bc-1306165391654930",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-19T17:30:00.000Z",
+   "home": "Real Sociedad B",
+   "away": "Cordoue",
+   "lg": "esp.2",
+   "why": "Cordoue 6e vs Real Sociedad B 19e · forme 13/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Cordoue",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Cordoue",
+     "odds": 2.3,
+     "p": 0.545,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1306176051482624": {
+   "id": "bc-1306176051482624",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-19T17:30:00.000Z",
+   "home": "Real Burgos CF",
+   "away": "Gérone",
+   "lg": "esp.2",
+   "why": "Gérone 4e vs Real Burgos CF 5e · forme 9/15 vs 9/15 · écart moyen en défaite 1.43",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Gérone",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Gérone",
+     "odds": 2.4,
+     "p": 0.4274,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Real Burgos CF",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Real Burgos CF",
+     "odds": 2.8,
+     "p": 0.3697,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
