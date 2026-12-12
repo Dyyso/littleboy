@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:11:03.392403+00:00",
+ "generated": "2026-12-12T11:12:22.844424+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T11:11:03.392403+00:00",
+   "created": "2026-12-12T11:12:22.844424+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -378,7 +378,7 @@
     {
      "event_id": "bc-1300340689358848",
      "sport": "football",
-     "competition": "Japon J-League",
+     "competition": "Japon J-League • J19",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Avispa Fukuoka",
      "away": "FC Tokyo",
@@ -1555,7 +1555,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:11:03.392403+00:00",
+   "created": "2026-12-12T11:12:22.844424+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1719,7 +1719,7 @@
     {
      "event_id": "bc-1300340689358848",
      "sport": "football",
-     "competition": "Japon J-League",
+     "competition": "Japon J-League • J19",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Avispa Fukuoka",
      "away": "FC Tokyo",
@@ -2795,7 +2795,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:11:03.392403+00:00",
+   "created": "2026-12-12T11:12:22.844424+00:00",
    "name": "Safe"
   },
   {
@@ -2990,7 +2990,7 @@
     {
      "event_id": "bc-1300340689358848",
      "sport": "football",
-     "competition": "Japon J-League",
+     "competition": "Japon J-League • J19",
      "start": "2026-12-13T06:00:00.000Z",
      "home": "Avispa Fukuoka",
      "away": "FC Tokyo",
@@ -4214,7 +4214,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T11:11:03.392403+00:00",
+   "created": "2026-12-12T11:12:22.844424+00:00",
    "name": "Hard"
   },
   {
@@ -42904,13 +42904,13 @@
   {
    "id": "bc-1300340689358848",
    "sport": "football",
-   "competition": "Japon J-League",
+   "competition": "Japon J-League • J19",
    "start": "2026-12-13T06:00:00.000Z",
    "home": "Avispa Fukuoka",
    "away": "FC Tokyo",
    "lg": "jpn.1",
    "why": "FC Tokyo 1e vs Avispa Fukuoka 20e · forme 11/15 vs 1/15 · Avispa Fukuoka : 4 défaites de suite · écart moyen en défaite 1.36 · 2 confrontations",
-   "n_markets": 99,
+   "n_markets": 124,
    "safe": {
     "label": "FC Tokyo ou nul (VN)",
     "market": "Double chance (t. rég)",
@@ -42965,6 +42965,27 @@
      "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Nagakura ou D. Gomez Alcon ou T. Kominato marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "M. Nagakura / D. Gomez Alcon / T. Kominato",
+     "odds": 1.19,
+     "p": 0.7781,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "M. Nagakura",
+       "D. Gomez Alcon",
+       "T. Kominato"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -43054,26 +43075,6 @@
       "players": [
        "D. Gomez Alcon",
        "Marcelo R."
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "K. Sato ou M. Nagakura buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "K. Sato / M. Nagakura",
-     "odds": 1.3,
-     "p": 0.7,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "K. Sato",
-       "M. Nagakura"
       ],
       "min": 1
      },
@@ -54618,7 +54619,7 @@
   "stats_calls": 69,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T11:10:49.293Z",
+  "last_odds": "2026-12-12T11:12:08.525Z",
   "skipped": [
    [
     "Matchs Amicaux",
