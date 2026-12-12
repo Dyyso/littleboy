@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T12:02:28.160078+00:00",
+ "generated": "2026-12-12T12:45:31.508399+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -178,7 +178,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T12:02:28.160078+00:00",
+   "created": "2026-12-12T12:45:31.508399+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1582,7 +1582,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T12:02:28.160078+00:00",
+   "created": "2026-12-12T12:45:31.508399+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2847,7 +2847,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T12:02:28.160078+00:00",
+   "created": "2026-12-12T12:45:31.508399+00:00",
    "name": "Safe"
   },
   {
@@ -4291,7 +4291,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T12:02:28.160078+00:00",
+   "created": "2026-12-12T12:45:31.508399+00:00",
    "name": "Hard"
   },
   {
@@ -4558,8 +4558,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Kasimpasa 7e vs BB Erzurumspor 13e · forme 8/15 vs 1/15 · écart moyen en défaite 2.43 · proba 89 % · cote sous-estimée (Betclic 82 %) · historique compatible : Kasimpasa 14/15, Erzurum BB 12/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "evo": "repris",
      "lg": "tur.1",
      "espn": {
@@ -4567,8 +4567,7 @@
       "id": "401888221",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · 73'"
+     }
     },
     {
      "event_id": "bc-1299662257549312",
@@ -4601,7 +4600,8 @@
       "id": "401900855",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 6'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -5800,16 +5800,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Kasimpasa 7e vs BB Erzurumspor 13e · forme 8/15 vs 1/15 · écart moyen en défaite 2.43 · proba 89 % · cote sous-estimée (Betclic 82 %) · historique compatible : Kasimpasa 14/15, Erzurum BB 12/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888221",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · 73'"
+     }
     },
     {
      "event_id": "bc-1299662257549312",
@@ -5840,7 +5839,8 @@
       "id": "401900855",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 6'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -6970,8 +6970,8 @@
      },
      "kind": "vn",
      "why": "Kasimpasa 7e vs BB Erzurumspor 13e · forme 8/15 vs 1/15 · écart moyen en défaite 2.43 · proba 75 % · cote sous-estimée (Betclic 61 %) · historique compatible : Kasimpasa 12/15, Erzurum BB 10/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Kasimpasa ne perd pas ou perd de 1 but ou moins",
      "lg": "tur.1",
@@ -6980,8 +6980,7 @@
       "id": "401888221",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-1 · 73'"
+     }
     },
     {
      "event_id": "bc-1299662257549312",
@@ -7013,7 +7012,8 @@
       "id": "401900855",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 6'"
     },
     {
      "event_id": "bc-1294192912388096",
@@ -54829,8 +54829,8 @@
    "played": 11,
    "won": 5,
    "rate": 45,
-   "legs": 179,
-   "legs_won": 165,
+   "legs": 180,
+   "legs_won": 166,
    "legs_rate": 92,
    "roi": -26,
    "pending": 3
@@ -54839,8 +54839,8 @@
    "played": 12,
    "won": 2,
    "rate": 17,
-   "legs": 184,
-   "legs_won": 146,
+   "legs": 185,
+   "legs_won": 147,
    "legs_rate": 79,
    "roi": -79,
    "pending": 2
@@ -54849,8 +54849,8 @@
    "played": 12,
    "won": 0,
    "rate": 0,
-   "legs": 187,
-   "legs_won": 116,
+   "legs": 188,
+   "legs_won": 117,
    "legs_rate": 62,
    "roi": -100,
    "pending": 2
@@ -54874,12 +54874,12 @@
  },
  "diag": {
   "events_received": 542,
-  "events_upcoming": 182,
-  "analysed": 182,
-  "with_stats": 167,
-  "stats_calls": 85,
+  "events_upcoming": 181,
+  "analysed": 181,
+  "with_stats": 166,
+  "stats_calls": 86,
   "stats_errors": 72,
-  "settled": 0,
+  "settled": 3,
   "last_odds": "2026-12-12T12:02:12.770Z",
   "skipped": [
    [
