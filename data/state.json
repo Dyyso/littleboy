@@ -24909,6 +24909,38 @@
      }
     },
     {
+     "event_id": "bc-1294192443686912",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T13:00:00.000Z",
+     "home": "Atlético Madrid",
+     "away": "Valence",
+     "label": "Valence ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Valence ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.27,
+     "p": 0.7916,
+     "p_market": 0.7402,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Atlético Madrid 3e vs Valence 15e · forme 6/15 vs 10/15 · écart moyen en défaite 1.78 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 74 %) · historique compatible : Valencia 13/15, Atlético Madrid 12/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882776",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1295067542220800",
      "sport": "football",
      "competition": "Turquie Super Lig • J15",
@@ -25235,6 +25267,43 @@
      }
     },
     {
+     "event_id": "bc-1294192507641856",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T15:15:00.000Z",
+     "home": "Deportivo La Corogne",
+     "away": "Athletic Bilbao",
+     "label": "O. Sancet ou A. Berenguer ou N. Williams buteur ou passeur décisif (au moins un)",
+     "market": "Triple chance - Passeur décisif",
+     "sel": "O. Sancet / A. Berenguer / N. Williams",
+     "odds": 2.18,
+     "p": 0.6001,
+     "p_market": 0.4247,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "O. Sancet",
+       "A. Berenguer",
+       "N. Williams"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Athletic Bilbao 6e vs Deportivo La Corogne 12e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8 · proba 60 % · cote sous-estimée (Betclic 42 %) · Oihan Sancet : 3 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 3) · Álex Berenguer : 10 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4) · Nico Williams : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Plus de 1.5 buts",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882774",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1300659637878784",
      "sport": "football",
      "competition": "Liga Betclic • J14",
@@ -25455,6 +25524,39 @@
      }
     },
     {
+     "event_id": "bc-1294192834801664",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T17:30:00.000Z",
+     "home": "Real Sociedad",
+     "away": "Getafe",
+     "label": "Getafe ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Getafe ne perd pas ou perd de 1 but exactement",
+     "odds": 1.48,
+     "p": 0.723,
+     "p_market": 0.6286,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Real Sociedad 7e vs Getafe 17e · forme 3/15 vs 4/15 · Getafe : 1 défaites de suite · écart moyen en défaite 2.25 · 2 confrontations · proba 72 % · cote sous-estimée (Betclic 63 %) · historique compatible : Getafe 9/15, Real Sociedad 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Getafe ne perd pas ou perd de 3 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882768",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1300750322921472",
      "sport": "football",
      "competition": "Liga Betclic • J14",
@@ -25670,13 +25772,13 @@
      }
     }
    ],
-   "odds": 103892.76,
+   "odds": 425703.49,
    "p": 0.0,
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:47:06.594028+00:00"
+   "created": "2026-12-12T09:50:07.581861+00:00"
   },
   "2026-12-13-shots": {
    "id": "2026-12-13-shots",
@@ -25752,6 +25854,42 @@
      }
     },
     {
+     "event_id": "bc-1294192507641856",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T15:15:00.000Z",
+     "home": "Deportivo La Corogne",
+     "away": "Athletic Bilbao",
+     "label": "I. Williams ou A. Berenguer ou N. Williams buteur ou passeur décisif (au moins un)",
+     "market": "Triple chance - Passeur décisif",
+     "sel": "I. Williams / A. Berenguer / N. Williams",
+     "odds": 1.98,
+     "p": 0.6262,
+     "p_market": 0.4676,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Williams",
+       "A. Berenguer",
+       "N. Williams"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Athletic Bilbao 6e vs Deportivo La Corogne 12e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8 · proba 63 % · cote sous-estimée (Betclic 47 %) · Nico Williams : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3) · Álex Berenguer : 10 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4) · Nico Williams : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882774",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1294235179442176",
      "sport": "football",
      "competition": "Italie Serie A • J15",
@@ -25815,46 +25953,10 @@
       "swap": false,
       "day": "20261213"
      }
-    },
-    {
-     "event_id": "bc-1294254874841088",
-     "sport": "football",
-     "competition": "Angl. Premier League • J15",
-     "start": "2026-12-13T16:30:00.000Z",
-     "home": "Coventry",
-     "away": "Aston Villa",
-     "label": "E. Buendia ou J. Manzambi ou Alysson da R. buteur ou passeur décisif (au moins un)",
-     "market": "Triple chance - Passeur décisif",
-     "sel": "E. Buendia / J. Manzambi / Alysson da R.",
-     "odds": 1.96,
-     "p": 0.5807,
-     "p_market": 0.4724,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Buendia",
-       "J. Manzambi",
-       "Alysson da R."
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "why": "Aston Villa 11e vs Coventry 14e · forme 7/15 vs 6/15 · Coventry : 1 défaites de suite · écart moyen en défaite 2.22 · proba 58 % · cote sous-estimée (Betclic 47 %) · Emiliano Buendía : 2 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 1) · Johan Manzambi : 6 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 1) · Alysson : 3 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "eng.1",
-     "espn": {
-      "lg": "eng.1",
-      "id": "401879208",
-      "swap": false,
-      "day": "20261213"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T09:47:06.594028+00:00",
+   "created": "2026-12-12T09:50:07.581861+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26073,6 +26175,37 @@
      "espn": {
       "lg": "ned.1",
       "id": "401875514",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294192443686912",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T13:00:00.000Z",
+     "home": "Atlético Madrid",
+     "away": "Valence",
+     "label": "Valence ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Valence ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.08,
+     "p": 0.9089,
+     "p_market": 0.8806,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Atlético Madrid 3e vs Valence 15e · forme 6/15 vs 10/15 · écart moyen en défaite 1.78 · 2 confrontations · proba 91 % · historique compatible : Valencia 14/15, Atlético Madrid 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882776",
       "swap": false,
       "day": "20261213"
      }
@@ -26388,6 +26521,37 @@
      }
     },
     {
+     "event_id": "bc-1294192507641856",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T15:15:00.000Z",
+     "home": "Deportivo La Corogne",
+     "away": "Athletic Bilbao",
+     "label": "Athletic Bilbao ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Athletic Bilbao ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8739,
+     "p_market": 0.8784,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Athletic Bilbao 6e vs Deportivo La Corogne 12e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8 · proba 87 % · historique compatible : Athletic Club 12/15, Deportivo 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882774",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1300659637878784",
      "sport": "football",
      "competition": "Liga Betclic • J14",
@@ -26538,6 +26702,37 @@
      "espn": {
       "lg": "ger.1",
       "id": "401884707",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294192834801664",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T17:30:00.000Z",
+     "home": "Real Sociedad",
+     "away": "Getafe",
+     "label": "Getafe ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Getafe ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.9542,
+     "p_market": 0.9263,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Real Sociedad 7e vs Getafe 17e · forme 3/15 vs 4/15 · Getafe : 1 défaites de suite · écart moyen en défaite 2.25 · 2 confrontations · proba 95 % · historique compatible : Getafe 14/15, Real Sociedad 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882768",
       "swap": false,
       "day": "20261213"
      }
@@ -26748,12 +26943,12 @@
      }
     }
    ],
-   "odds": 6.49,
-   "p": 0.0783,
+   "odds": 7.8,
+   "p": 0.0594,
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:47:06.594028+00:00"
+   "created": "2026-12-12T09:50:07.581861+00:00"
   },
   "2026-12-13-semi": {
    "cat": "semi",
@@ -27039,6 +27234,39 @@
      "espn": {
       "lg": "ita.1",
       "id": "401875007",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294192443686912",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T13:00:00.000Z",
+     "home": "Atlético Madrid",
+     "away": "Valence",
+     "label": "Valence ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Valence ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.27,
+     "p": 0.7916,
+     "p_market": 0.7402,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Atlético Madrid 3e vs Valence 15e · forme 6/15 vs 10/15 · écart moyen en défaite 1.78 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 74 %) · historique compatible : Valencia 13/15, Atlético Madrid 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Valence ne perd pas ou perd de 3 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882776",
       "swap": false,
       "day": "20261213"
      }
@@ -27363,6 +27591,37 @@
      }
     },
     {
+     "event_id": "bc-1294192507641856",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T15:15:00.000Z",
+     "home": "Deportivo La Corogne",
+     "away": "Athletic Bilbao",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.26,
+     "p": 0.7695,
+     "p_market": 0.7574,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Athletic Bilbao 6e vs Deportivo La Corogne 12e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8 · proba 77 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Athletic Bilbao ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882774",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
      "event_id": "bc-1300659637878784",
      "sport": "football",
      "competition": "Liga Betclic • J14",
@@ -27551,6 +27810,38 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879208",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294192834801664",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J16",
+     "start": "2026-12-13T17:30:00.000Z",
+     "home": "Real Sociedad",
+     "away": "Getafe",
+     "label": "Getafe ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Getafe ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.9542,
+     "p_market": 0.9263,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Real Sociedad 7e vs Getafe 17e · forme 3/15 vs 4/15 · Getafe : 1 défaites de suite · écart moyen en défaite 2.25 · 2 confrontations · proba 95 % · historique compatible : Getafe 14/15, Real Sociedad 15/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882768",
       "swap": false,
       "day": "20261213"
      }
@@ -27769,13 +28060,13 @@
      }
     }
    ],
-   "odds": 264.05,
-   "p": 0.0038,
+   "odds": 439.43,
+   "p": 0.0022,
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T09:47:06.594028+00:00"
+   "created": "2026-12-12T09:50:07.581861+00:00"
   }
  },
  "log": [
@@ -27840,7 +28131,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-12T09:47:06.594028+00:00",
+ "last_run": "2026-12-12T09:50:07.581861+00:00",
  "analysed": {
   "bc-1294232081956864": {
    "id": "bc-1294232081956864",
@@ -29675,7 +29966,7 @@
    "away": "Racing Santander",
    "lg": "esp.1",
    "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57",
-   "n_markets": 173,
+   "n_markets": 241,
    "safe": {
     "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -29774,11 +30065,33 @@
      ]
     },
     {
+     "label": "Cucho Hernandez ou Y. Zabiri ou T. Parrott marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "Cucho Hernandez / Y. Zabiri / T. Parrott",
+     "odds": 1.1,
+     "p": 0.8274,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Cucho Hernandez",
+       "Y. Zabiri",
+       "T. Parrott"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Cucho Hernandez ou A. Ezzalzouli ou T. Parrott marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "Cucho Hernandez / A. Ezzalzouli / T. Parrott",
-     "odds": 1.11,
-     "p": 0.8168,
+     "odds": 1.1,
+     "p": 0.8214,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -29827,26 +30140,6 @@
      "kind": "other",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Cucho Hernandez ou Antony buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Cucho Hernandez / Antony",
-     "odds": 1.12,
-     "p": 0.7996,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Cucho Hernandez",
-       "Antony"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
@@ -35230,31 +35523,179 @@
   "bc-1294192443686912": {
    "id": "bc-1294192443686912",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J16",
    "start": "2026-12-13T13:00:00.000Z",
    "home": "Atlético Madrid",
    "away": "Valence",
    "lg": "esp.1",
    "why": "Atlético Madrid 3e vs Valence 15e · forme 6/15 vs 10/15 · écart moyen en défaite 1.78 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 173,
+   "safe": {
+    "label": "Valence ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Valence ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.08,
+    "p": 0.9089,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Atlético Madrid",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Atlético Madrid",
-     "odds": 1.3,
-     "p": 0.6241,
+     "label": "Valence ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Valence ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.02,
+     "p": 0.9587,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9447,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Valence ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Valence ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.08,
+     "p": 0.9089,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. David ou J. Álvarez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. David / J. Álvarez",
+     "odds": 1.17,
+     "p": 0.818,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. David",
+       "J. Álvarez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.8093,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Atlético Madrid ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Atlético Madrid ou Nul",
+     "odds": 1.07,
+     "p": 0.7933,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Valence ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Valence ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.27,
+     "p": 0.7916,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Á. Grimaldo ou J. Álvarez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Á. Grimaldo / J. Álvarez",
+     "odds": 1.27,
+     "p": 0.7825,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Á. Grimaldo",
+       "J. Álvarez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -35263,49 +35704,182 @@
   "bc-1294192507641856": {
    "id": "bc-1294192507641856",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J16",
    "start": "2026-12-13T15:15:00.000Z",
    "home": "Deportivo La Corogne",
    "away": "Athletic Bilbao",
    "lg": "esp.1",
    "why": "Athletic Bilbao 6e vs Deportivo La Corogne 12e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 187,
+   "safe": {
+    "label": "Athletic Bilbao ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Athletic Bilbao ne perd pas ou perd de 1 but exactement",
+    "odds": 1.07,
+    "p": 0.8739,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Athletic Bilbao",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Athletic Bilbao",
-     "odds": 2.13,
-     "p": 0.3986,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.9265,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.33,
-     "p": 0.334,
+     "label": "Athletic Bilbao ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Athletic Bilbao ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8739,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
+      "side": "away",
+      "min": -1,
+      "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.26,
+     "p": 0.7695,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Athletic Bilbao ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Athletic Bilbao",
+     "odds": 1.3,
+     "p": 0.7323,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Williams ou A. Berenguer buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Williams / A. Berenguer",
+     "odds": 1.46,
+     "p": 0.6863,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Williams",
+       "A. Berenguer"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Berenguer ou N. Williams buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Berenguer / N. Williams",
+     "odds": 1.48,
+     "p": 0.6812,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Berenguer",
+       "N. Williams"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Berenguer ou P. Aubameyang buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Berenguer / P. Aubameyang",
+     "odds": 1.48,
+     "p": 0.6569,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Berenguer",
+       "P. Aubameyang"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Williams ou P. Aubameyang ou Z. Eddahchouri marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "I. Williams / P. Aubameyang / Z. Eddahchouri",
+     "odds": 1.42,
+     "p": 0.6521,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "I. Williams",
+       "P. Aubameyang",
+       "Z. Eddahchouri"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -35347,31 +35921,177 @@
   "bc-1294192834801664": {
    "id": "bc-1294192834801664",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J16",
    "start": "2026-12-13T17:30:00.000Z",
    "home": "Real Sociedad",
    "away": "Getafe",
    "lg": "esp.1",
    "why": "Real Sociedad 7e vs Getafe 17e · forme 3/15 vs 4/15 · Getafe : 1 défaites de suite · écart moyen en défaite 2.25 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 52,
+   "safe": {
+    "label": "Getafe ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Getafe ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.04,
+    "p": 0.9542,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Real Sociedad",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Real Sociedad",
-     "odds": 1.51,
-     "p": 0.5345,
+     "label": "Getafe ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Getafe ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.04,
+     "p": 0.9542,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9316,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Getafe ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Getafe ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.15,
+     "p": 0.8079,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.22,
+     "p": 0.7792,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Oyarzabal ou O.S. Óskarsson buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Oyarzabal / O.S. Óskarsson",
+     "odds": 1.2,
+     "p": 0.7316,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Oyarzabal",
+       "O.S. Óskarsson"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Real Sociedad ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Real Sociedad ou Nul",
+     "odds": 1.13,
+     "p": 0.7233,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Getafe ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Getafe ne perd pas ou perd de 1 but exactement",
+     "odds": 1.48,
+     "p": 0.723,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Oyarzabal ou G. Guedes buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Oyarzabal / G. Guedes",
+     "odds": 1.27,
+     "p": 0.7155,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Oyarzabal",
+       "G. Guedes"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
