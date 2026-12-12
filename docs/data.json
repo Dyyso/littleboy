@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T16:30:01.003406+00:00",
+ "generated": "2026-12-12T17:33:04.369213+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T16:30:01.003406+00:00",
+   "created": "2026-12-12T17:33:04.369213+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -1583,7 +1583,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T16:30:01.003406+00:00",
+   "created": "2026-12-12T17:33:04.369213+00:00",
    "name": "Semi-safe"
   },
   {
@@ -2848,7 +2848,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T16:30:01.003406+00:00",
+   "created": "2026-12-12T17:33:04.369213+00:00",
    "name": "Safe"
   },
   {
@@ -4282,7 +4282,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T16:30:01.003406+00:00",
+   "created": "2026-12-12T17:33:04.369213+00:00",
    "name": "Hard"
   },
   {
@@ -4314,8 +4314,8 @@
      },
      "kind": "player",
      "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1 · proba 63 % · cote sous-estimée (Betclic 45 %) · Gabriel Jesus : 2 but(s) sur 7 matchs joués (5 derniers : 1) · Raphinha : 12 but(s) sur 9 matchs joués (5 derniers : 6)",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "joueur absent (remboursé)",
      "surprise": true,
      "lg": "esp.1",
      "espn": {
@@ -4350,8 +4350,8 @@
      },
      "kind": "player",
      "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations · proba 64 % · cote sous-estimée (Betclic 51 %) · Gerard Moreno : 0 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 0) · Georges Mikautadze : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3) · Ayoze Pérez : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2) · contre cet adversaire : 2 en 2",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 1 tirs (0 cadrés) | 0 but(s), 0 passe(s), 7 tirs (2 cadrés) | 0 but(s), 0 passe(s), 0 tirs (0 cadrés)",
      "surprise": true,
      "lg": "esp.1",
      "espn": {
@@ -4449,8 +4449,8 @@
      },
      "kind": "small_bet",
      "why": "Liverpool 3e vs Leeds 5e · forme 10/15 vs 12/15 · écart moyen en défaite 1.67 · proba 62 % · cote sous-estimée (Betclic 48 %) · historique compatible : Leeds United 11/14, Liverpool 8/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "surprise": true,
      "lg": "eng.1",
      "espn": {
@@ -4458,8 +4458,7 @@
       "id": "401878743",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-0 · 72'"
+     }
     }
    ],
    "status": "pending",
@@ -4901,8 +4900,8 @@
      },
      "kind": "other",
      "why": "Newcastle 12e vs Ipswich 17e · forme 8/15 vs 1/15 · Ipswich : 2 défaites de suite · écart moyen en défaite 1.92 · 2 confrontations · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-3",
      "evo": "modifié",
      "prev": "Newcastle ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.1",
@@ -4911,8 +4910,7 @@
       "id": "401878744",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-3 · 73'"
+     }
     },
     {
      "event_id": "bc-1294253593485320",
@@ -4935,8 +4933,8 @@
      },
      "kind": "vn",
      "why": "Brentford 6e vs Fulham 16e · forme 8/15 vs 4/15 · écart moyen en défaite 1.22 · 2 confrontations · proba 82 % · cote sous-estimée (Betclic 68 %) · historique compatible : Brentford 13/15, Fulham 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "Brentford ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.1",
@@ -4945,8 +4943,7 @@
       "id": "401879206",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-2 · 69'"
+     }
     },
     {
      "event_id": "bc-1294255129661440",
@@ -4969,8 +4966,8 @@
      },
      "kind": "small_cap",
      "why": "Liverpool 3e vs Leeds 5e · forme 10/15 vs 12/15 · écart moyen en défaite 1.67 · proba 79 % · cote sous-estimée (Betclic 71 %) · historique compatible : Leeds United 12/14, Liverpool 11/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Leeds ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
@@ -4979,8 +4976,7 @@
       "id": "401878743",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-0 · 72'"
+     }
     },
     {
      "event_id": "bc-1294192982650880",
@@ -5006,8 +5002,8 @@
      },
      "kind": "player",
      "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations · proba 81 % · Ayoze Pérez : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2) · contre cet adversaire : 2 en 2 · Georges Mikautadze : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 0 tirs (0 cadrés) | 0 but(s), 0 passe(s), 7 tirs (2 cadrés)",
      "evo": "modifié",
      "prev": "Rayo Vallecano ne perd pas ou perd de 3 buts ou moins",
      "lg": "esp.1",
@@ -5039,8 +5035,8 @@
      },
      "kind": "small_cap",
      "why": "Utrecht 14e vs Fortuna Sittard 7e · forme 3/15 vs 6/15 · écart moyen en défaite 2.5 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 66 %) · historique compatible : Fortuna Sittard 13/15, FC Utrecht 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Fortuna Sittard ne perd pas ou perd de 2 buts ou moins",
      "lg": "ned.1",
@@ -5049,8 +5045,7 @@
       "id": "401875516",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-0 · HT"
+     }
     },
     {
      "event_id": "bc-1299754987319346",
@@ -5073,8 +5068,8 @@
      },
      "kind": "vn",
      "why": "Santa Clara 4e vs Estoril Praia 12e · forme 7/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 68 %) · historique compatible : Santa Clara 13/15, Estrela 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-0",
      "evo": "modifié",
      "prev": "Santa Clara ne perd pas ou perd de 1 but ou moins",
      "lg": "por.1",
@@ -5083,8 +5078,7 @@
       "id": "401885373",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-0 · HT"
+     }
     },
     {
      "event_id": "bc-1303889560207360",
@@ -5167,7 +5161,8 @@
       "id": "401874982",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 33'"
     },
     {
      "event_id": "bc-1294192760348672",
@@ -5188,8 +5183,8 @@
      },
      "kind": "other",
      "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1 · proba 86 % · cote sous-estimée (Betclic 78 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "evo": "modifié",
      "prev": "Barcelone ou nul (VN)",
      "lg": "esp.1",
@@ -5231,7 +5226,8 @@
       "id": "401884705",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 4'"
     },
     {
      "event_id": "bc-1294255255490560",
@@ -5264,7 +5260,8 @@
       "id": "401878742",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1299831929700352",
@@ -5296,7 +5293,8 @@
       "id": "401900858",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-1 · 72'"
     },
     {
      "event_id": "bc-1299824947265536",
@@ -5327,7 +5325,8 @@
       "id": "401882288",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 4'"
     },
     {
      "event_id": "bc-1299843757666304",
@@ -5711,7 +5710,7 @@
    "based_on": "2026-12-12-safe",
    "id": "2026-12-12-semi",
    "date": "2026-12-12",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-12T04:59:36.177089+00:00",
    "name": "Semi-safe"
   },
@@ -6137,16 +6136,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Newcastle 12e vs Ipswich 17e · forme 8/15 vs 1/15 · Ipswich : 2 défaites de suite · écart moyen en défaite 1.92 · 2 confrontations · proba 92 % · historique compatible : Newcastle United 13/15, Ipswich Town 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-3",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401878744",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-3 · 73'"
+     }
     },
     {
      "event_id": "bc-1294253593485320",
@@ -6169,16 +6167,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Brentford 6e vs Fulham 16e · forme 8/15 vs 4/15 · écart moyen en défaite 1.22 · 2 confrontations · proba 94 % · cote sous-estimée (Betclic 85 %) · historique compatible : Brentford 14/15, Fulham 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401879206",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-2 · 69'"
+     }
     },
     {
      "event_id": "bc-1294255129661440",
@@ -6201,16 +6198,15 @@
      },
      "kind": "small_cap",
      "why": "Liverpool 3e vs Leeds 5e · forme 10/15 vs 12/15 · écart moyen en défaite 1.67 · proba 95 % · cote sous-estimée (Betclic 87 %) · historique compatible : Leeds United 14/14, Liverpool 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401878743",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-0 · 72'"
+     }
     },
     {
      "event_id": "bc-1294192982650880",
@@ -6233,16 +6229,15 @@
      },
      "kind": "small_cap",
      "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations · proba 94 % · historique compatible : Rayo Vallecano 14/15, Villarreal 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882767",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-0 · 58'"
+     }
     },
     {
      "event_id": "bc-1294133440303104",
@@ -6265,16 +6260,15 @@
      },
      "kind": "small_cap",
      "why": "Utrecht 14e vs Fortuna Sittard 7e · forme 3/15 vs 6/15 · écart moyen en défaite 2.5 · 2 confrontations · proba 94 % · cote sous-estimée (Betclic 83 %) · historique compatible : Fortuna Sittard 14/15, FC Utrecht 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
       "id": "401875516",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-0 · HT"
+     }
     },
     {
      "event_id": "bc-1299754987319346",
@@ -6297,16 +6291,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Santa Clara 4e vs Estoril Praia 12e · forme 7/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 96 % · cote sous-estimée (Betclic 86 %) · historique compatible : Santa Clara 15/15, Estrela 15/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-0",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885373",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-0 · HT"
+     }
     },
     {
      "event_id": "bc-1303889560207360",
@@ -6387,7 +6380,8 @@
       "id": "401874982",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 33'"
     },
     {
      "event_id": "bc-1294192760348672",
@@ -6410,8 +6404,8 @@
      },
      "kind": "vn",
      "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1 · proba 97 % · historique compatible : Barcelona 14/15, Málaga 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
@@ -6449,7 +6443,8 @@
       "id": "401884705",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 4'"
     },
     {
      "event_id": "bc-1294255255490560",
@@ -6480,7 +6475,8 @@
       "id": "401878742",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1299831929700352",
@@ -6511,7 +6507,8 @@
       "id": "401900858",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-1 · 72'"
     },
     {
      "event_id": "bc-1299824947265536",
@@ -6542,7 +6539,8 @@
       "id": "401882288",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 4'"
     },
     {
      "event_id": "bc-1299843757666304",
@@ -6884,7 +6882,7 @@
    "p": 0.0263,
    "id": "2026-12-12-safe",
    "date": "2026-12-12",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-12T04:59:36.177089+00:00",
    "name": "Safe"
   },
@@ -7334,8 +7332,8 @@
      },
      "kind": "other",
      "why": "Newcastle 12e vs Ipswich 17e · forme 8/15 vs 1/15 · Ipswich : 2 défaites de suite · écart moyen en défaite 1.92 · 2 confrontations · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-3",
      "evo": "repris",
      "lg": "eng.1",
      "espn": {
@@ -7343,8 +7341,7 @@
       "id": "401878744",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-3 · 73'"
+     }
     },
     {
      "event_id": "bc-1294253593485320",
@@ -7367,8 +7364,8 @@
      },
      "kind": "vn",
      "why": "Brentford 6e vs Fulham 16e · forme 8/15 vs 4/15 · écart moyen en défaite 1.22 · 2 confrontations · proba 82 % · cote sous-estimée (Betclic 68 %) · historique compatible : Brentford 13/15, Fulham 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "repris",
      "lg": "eng.1",
      "espn": {
@@ -7376,8 +7373,7 @@
       "id": "401879206",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-2 · 69'"
+     }
     },
     {
      "event_id": "bc-1294255129661440",
@@ -7400,8 +7396,8 @@
      },
      "kind": "small_bet",
      "why": "Liverpool 3e vs Leeds 5e · forme 10/15 vs 12/15 · écart moyen en défaite 1.67 · proba 62 % · cote sous-estimée (Betclic 48 %) · historique compatible : Leeds United 11/14, Liverpool 8/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Leeds ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.1",
@@ -7410,8 +7406,7 @@
       "id": "401878743",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "0-0 · 72'"
+     }
     },
     {
      "event_id": "bc-1294192982650880",
@@ -7437,8 +7432,8 @@
      },
      "kind": "player",
      "why": "Villarreal 8e vs Rayo Vallecano 13e · forme 9/15 vs 6/15 · Rayo Vallecano : 1 défaites de suite · écart moyen en défaite 2.43 · 2 confrontations · proba 81 % · Ayoze Pérez : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2) · contre cet adversaire : 2 en 2 · Georges Mikautadze : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 0 tirs (0 cadrés) | 0 but(s), 0 passe(s), 7 tirs (2 cadrés)",
      "evo": "repris",
      "lg": "esp.1",
      "espn": {
@@ -7469,8 +7464,8 @@
      },
      "kind": "small_cap",
      "why": "Utrecht 14e vs Fortuna Sittard 7e · forme 3/15 vs 6/15 · écart moyen en défaite 2.5 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 66 %) · historique compatible : Fortuna Sittard 13/15, FC Utrecht 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "repris",
      "lg": "ned.1",
      "espn": {
@@ -7478,8 +7473,7 @@
       "id": "401875516",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-0 · HT"
+     }
     },
     {
      "event_id": "bc-1299754987319346",
@@ -7502,8 +7496,8 @@
      },
      "kind": "vn",
      "why": "Santa Clara 4e vs Estoril Praia 12e · forme 7/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 80 % · cote sous-estimée (Betclic 68 %) · historique compatible : Santa Clara 13/15, Estrela 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-0",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -7511,8 +7505,7 @@
       "id": "401885373",
       "swap": false,
       "day": "20261212"
-     },
-     "live": "1-0 · HT"
+     }
     },
     {
      "event_id": "bc-1303889560207360",
@@ -7597,7 +7590,8 @@
       "id": "401874982",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 33'"
     },
     {
      "event_id": "bc-1294192760348672",
@@ -7618,8 +7612,8 @@
      },
      "kind": "other",
      "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1 · proba 86 % · cote sous-estimée (Betclic 78 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-3",
      "evo": "repris",
      "lg": "esp.1",
      "espn": {
@@ -7659,7 +7653,8 @@
       "id": "401884705",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 4'"
     },
     {
      "event_id": "bc-1294255255490560",
@@ -7692,7 +7687,8 @@
       "id": "401878742",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1299831929700352",
@@ -7724,7 +7720,8 @@
       "id": "401900858",
       "swap": false,
       "day": "20261212"
-     }
+     },
+     "live": "1-1 · 72'"
     },
     {
      "event_id": "bc-1299824947265536",
@@ -54830,31 +54827,31 @@
  ],
  "stats": {
   "safe": {
-   "played": 11,
+   "played": 12,
    "won": 5,
-   "rate": 45,
-   "legs": 190,
-   "legs_won": 176,
-   "legs_rate": 93,
-   "roi": -26,
-   "pending": 3
+   "rate": 42,
+   "legs": 197,
+   "legs_won": 182,
+   "legs_rate": 92,
+   "roi": -32,
+   "pending": 2
   },
   "semi": {
-   "played": 12,
+   "played": 13,
    "won": 2,
-   "rate": 17,
-   "legs": 195,
-   "legs_won": 157,
-   "legs_rate": 81,
-   "roi": -79,
-   "pending": 2
+   "rate": 15,
+   "legs": 202,
+   "legs_won": 162,
+   "legs_rate": 80,
+   "roi": -81,
+   "pending": 1
   },
   "hard": {
    "played": 13,
    "won": 0,
    "rate": 0,
-   "legs": 198,
-   "legs_won": 125,
+   "legs": 205,
+   "legs_won": 130,
    "legs_rate": 63,
    "roi": -100,
    "pending": 1
@@ -54870,20 +54867,20 @@
    "pending": 0
   },
   "shot": {
-   "played": 29,
-   "won": 11,
-   "rate": 38,
-   "pending": 9
+   "played": 31,
+   "won": 12,
+   "rate": 39,
+   "pending": 6
   }
  },
  "diag": {
   "events_received": 542,
-  "events_upcoming": 158,
-  "analysed": 158,
-  "with_stats": 145,
-  "stats_calls": 226,
+  "events_upcoming": 152,
+  "analysed": 152,
+  "with_stats": 140,
+  "stats_calls": 102,
   "stats_errors": 80,
-  "settled": 12,
+  "settled": 23,
   "last_odds": "2026-12-12T16:08:44.528Z",
   "skipped": [
    [
