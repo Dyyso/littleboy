@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T08:43:14.979809+00:00",
+ "generated": "2026-12-12T08:46:26.642291+00:00",
  "today": "2026-12-12",
  "coupons": [
   {
@@ -167,7 +167,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-12T08:43:14.979809+00:00",
+   "created": "2026-12-12T08:46:26.642291+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -553,7 +553,7 @@
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:43:14.979809+00:00",
+   "created": "2026-12-12T08:46:26.642291+00:00",
    "name": "Semi-safe"
   },
   {
@@ -894,7 +894,7 @@
    "id": "2026-12-13-safe",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:43:14.979809+00:00",
+   "created": "2026-12-12T08:46:26.642291+00:00",
    "name": "Safe"
   },
   {
@@ -1269,7 +1269,7 @@
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
    "status": "pending",
-   "created": "2026-12-12T08:43:14.979809+00:00",
+   "created": "2026-12-12T08:46:26.642291+00:00",
    "name": "Hard"
   },
   {
@@ -34613,19 +34613,19 @@
   {
    "id": "bc-1294234754781184",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J15",
    "start": "2026-12-12T17:00:00.000Z",
    "home": "Lecce",
    "away": "Sassuolo",
    "lg": "ita.1",
    "why": "Lecce 15e vs Sassuolo 18e · forme 4/15 vs 1/15 · Sassuolo : 1 défaites de suite · écart moyen en défaite 2.0",
-   "n_markets": 106,
+   "n_markets": 107,
    "safe": {
     "label": "Sassuolo ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Sassuolo ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.03,
-    "p": 0.9005,
+    "odds": 1.02,
+    "p": 0.9009,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -34647,7 +34647,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9446,
+     "p": 0.9439,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -34662,8 +34662,8 @@
      "label": "Sassuolo ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Sassuolo ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9005,
+     "odds": 1.02,
+     "p": 0.9009,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34681,8 +34681,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.8204,
+     "odds": 1.23,
+     "p": 0.8186,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -34697,8 +34697,8 @@
      "label": "Sassuolo ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Sassuolo ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.7446,
+     "odds": 1.12,
+     "p": 0.7453,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34708,6 +34708,26 @@
      "kind": "small_cap",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Esposito ou A.Lauriente buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Esposito / A.Lauriente",
+     "odds": 1.44,
+     "p": 0.643,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Esposito",
+       "A.Lauriente"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -34735,8 +34755,8 @@
      "label": "Lecce ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Lecce ou Nul",
-     "odds": 1.44,
-     "p": 0.6352,
+     "odds": 1.48,
+     "p": 0.6344,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34750,31 +34770,11 @@
      ]
     },
     {
-     "label": "S. Esposito ou A.Lauriente buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Esposito / A.Lauriente",
-     "odds": 1.47,
-     "p": 0.6299,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Esposito",
-       "A.Lauriente"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.62,
-     "p": 0.623,
+     "odds": 1.63,
+     "p": 0.6209,
      "cond": {
       "k": "btts",
       "yes": true
@@ -36663,19 +36663,19 @@
   {
    "id": "bc-1294234513592324",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J15",
    "start": "2026-12-12T19:45:00.000Z",
    "home": "Côme",
    "away": "Bologne",
    "lg": "ita.1",
    "why": "Côme 5e vs Bologne 8e · forme 9/15 vs 11/15 · écart moyen en défaite 1.43 · 2 confrontations",
-   "n_markets": 51,
+   "n_markets": 106,
    "safe": {
     "label": "Bologne ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Bologne ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.14,
-    "p": 0.9125,
+    "odds": 1.15,
+    "p": 0.9122,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -36697,7 +36697,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Bologne ne perd pas ou perd de 3 buts ou -",
      "odds": 1.03,
-     "p": 0.9841,
+     "p": 0.9839,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36715,8 +36715,8 @@
      "label": "Bologne ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Bologne ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.14,
-     "p": 0.9125,
+     "odds": 1.15,
+     "p": 0.9122,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36735,7 +36735,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9074,
+     "p": 0.9087,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -36750,8 +36750,8 @@
      "label": "A. Douvikas ou N. Paz buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "A. Douvikas / N. Paz",
-     "odds": 1.25,
-     "p": 0.7407,
+     "odds": 1.24,
+     "p": 0.7467,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -36767,11 +36767,27 @@
      ]
     },
     {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.21,
+     "p": 0.7265,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Bologne ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Bologne ne perd pas ou perd de 1 but exactement",
      "odds": 1.45,
-     "p": 0.7245,
+     "p": 0.7243,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36785,16 +36801,18 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.7229,
+     "label": "Côme ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Côme ou Nul",
+     "odds": 1.14,
+     "p": 0.7099,
      "cond": {
-      "k": "total",
-      "over": 1.5
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
      },
-     "kind": "other",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
@@ -36804,8 +36822,8 @@
      "label": "N. Paz ou M. Baturina buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "N. Paz / M. Baturina",
-     "odds": 1.3,
-     "p": 0.7123,
+     "odds": 1.32,
+     "p": 0.7015,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -36817,24 +36835,6 @@
      },
      "kind": "player",
      "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Côme ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Côme ou Nul",
-     "odds": 1.13,
-     "p": 0.7103,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -46125,10 +46125,10 @@
   "events_upcoming": 174,
   "analysed": 174,
   "with_stats": 159,
-  "stats_calls": 75,
+  "stats_calls": 69,
   "stats_errors": 69,
   "settled": 0,
-  "last_odds": "2026-12-12T08:43:01.467Z",
+  "last_odds": "2026-12-12T08:46:12.060Z",
   "skipped": [
    [
     "Matchs Amicaux",
