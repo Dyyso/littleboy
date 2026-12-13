@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T12:35:29.599087+00:00",
+ "generated": "2026-12-13T14:02:00.878052+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -137,7 +137,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T12:35:29.599087+00:00",
+   "created": "2026-12-13T14:02:00.878052+00:00",
    "name": "Semi-safe"
   },
   {
@@ -273,7 +273,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T12:35:29.599087+00:00",
+   "created": "2026-12-13T14:02:00.878052+00:00",
    "name": "Safe"
   },
   {
@@ -413,7 +413,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T12:35:29.599087+00:00",
+   "created": "2026-12-13T14:02:00.878052+00:00",
    "name": "Hard"
   },
   {
@@ -880,8 +880,8 @@
      },
      "kind": "other",
      "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62 · proba 87 % · cote sous-estimée (Betclic 80 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-1",
      "evo": "modifié",
      "prev": "Telstar ne perd pas ou perd de 5 buts ou moins",
      "lg": "ned.1",
@@ -890,8 +890,7 @@
       "id": "401875514",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-0 · 61'"
+     }
     },
     {
      "event_id": "bc-1294258440015872",
@@ -912,8 +911,8 @@
      },
      "kind": "other",
      "why": "Roma 2e vs Lazio 1e · forme 12/15 vs 11/15 · écart moyen en défaite 1.0 · 2 confrontations · proba 83 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "ajouté",
      "lg": "ita.1",
      "espn": {
@@ -921,8 +920,7 @@
       "id": "401875007",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1294192443686912",
@@ -955,7 +953,8 @@
       "id": "401882776",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "2-2 · HT"
     },
     {
      "event_id": "bc-1295067542220800",
@@ -988,7 +987,8 @@
       "id": "401888224",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1300569581977600",
@@ -1019,7 +1019,8 @@
       "id": "401883091",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1299857812750336",
@@ -1052,7 +1053,8 @@
       "id": "401888225",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1294133318668288",
@@ -1083,7 +1085,8 @@
       "id": "401875518",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "2-0 · 31'"
     },
     {
      "event_id": "bc-1294133623812096",
@@ -1114,7 +1117,8 @@
       "id": "401875512",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 29'"
     },
     {
      "event_id": "bc-1294235179442176",
@@ -1146,7 +1150,8 @@
       "id": "401874766",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1294286707519488",
@@ -1178,7 +1183,8 @@
       "id": "401876372",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 2'"
     },
     {
      "event_id": "bc-1294256179273728",
@@ -1209,7 +1215,8 @@
       "id": "401878745",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1294256198148097",
@@ -1242,7 +1249,8 @@
       "id": "401878746",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1294256249524228",
@@ -1274,7 +1282,8 @@
       "id": "401878741",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 2'"
     },
     {
      "event_id": "bc-1294350129586176",
@@ -2215,16 +2224,15 @@
      },
      "kind": "small_cap",
      "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62 · proba 91 % · historique compatible : Telstar 15/15, PSV Eindhoven 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-1",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
       "id": "401875514",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-0 · 61'"
+     }
     },
     {
      "event_id": "bc-1294192443686912",
@@ -2255,7 +2263,8 @@
       "id": "401882776",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "2-2 · HT"
     },
     {
      "event_id": "bc-1295067542220800",
@@ -2286,7 +2295,8 @@
       "id": "401888224",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1300569581977600",
@@ -2317,7 +2327,8 @@
       "id": "401883091",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1299857812750336",
@@ -2348,7 +2359,8 @@
       "id": "401888225",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1294133318668288",
@@ -2379,7 +2391,8 @@
       "id": "401875518",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "2-0 · 31'"
     },
     {
      "event_id": "bc-1294133623812096",
@@ -2410,7 +2423,8 @@
       "id": "401875512",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 29'"
     },
     {
      "event_id": "bc-1294235179442176",
@@ -2441,7 +2455,8 @@
       "id": "401874766",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1294286707519488",
@@ -2472,7 +2487,8 @@
       "id": "401876372",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 2'"
     },
     {
      "event_id": "bc-1294256179273728",
@@ -2503,7 +2519,8 @@
       "id": "401878745",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1294256198148097",
@@ -2534,7 +2551,8 @@
       "id": "401878746",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1294256249524228",
@@ -2565,7 +2583,8 @@
       "id": "401878741",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 2'"
     },
     {
      "event_id": "bc-1294350129586176",
@@ -3481,8 +3500,8 @@
      },
      "kind": "other",
      "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62 · proba 87 % · cote sous-estimée (Betclic 80 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-1",
      "evo": "repris",
      "lg": "ned.1",
      "espn": {
@@ -3490,8 +3509,7 @@
       "id": "401875514",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-0 · 61'"
+     }
     },
     {
      "event_id": "bc-1294258440015872",
@@ -3512,8 +3530,8 @@
      },
      "kind": "other",
      "why": "Roma 2e vs Lazio 1e · forme 12/15 vs 11/15 · écart moyen en défaite 1.0 · 2 confrontations · proba 83 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "repris",
      "lg": "ita.1",
      "espn": {
@@ -3521,8 +3539,7 @@
       "id": "401875007",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1294192443686912",
@@ -3554,7 +3571,8 @@
       "id": "401882776",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "2-2 · HT"
     },
     {
      "event_id": "bc-1295067542220800",
@@ -3620,7 +3638,8 @@
       "id": "401883091",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1299857812750336",
@@ -3686,7 +3705,8 @@
       "id": "401875518",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "2-0 · 31'"
     },
     {
      "event_id": "bc-1294133623812096",
@@ -3717,7 +3737,8 @@
       "id": "401875512",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 29'"
     },
     {
      "event_id": "bc-1294235179442176",
@@ -3750,7 +3771,8 @@
       "id": "401874766",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1294286707519488",
@@ -3781,7 +3803,8 @@
       "id": "401876372",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 2'"
     },
     {
      "event_id": "bc-1294256179273728",
@@ -3811,7 +3834,8 @@
       "id": "401878745",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1294256198148097",
@@ -3843,7 +3867,8 @@
       "id": "401878746",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 3'"
     },
     {
      "event_id": "bc-1294256249524228",
@@ -3874,7 +3899,8 @@
       "id": "401878741",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 2'"
     },
     {
      "event_id": "bc-1294350129586176",
@@ -29296,209 +29322,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1300304506146816",
-   "sport": "football",
-   "competition": "Japon J-League • J19",
-   "start": "2026-12-12T07:00:00.000Z",
-   "home": "Gamba Osaka",
-   "away": "Tokyo Verdy",
-   "lg": "jpn.1",
-   "why": "Gamba Osaka 18e vs Tokyo Verdy 17e · forme 5/15 vs 7/15 · écart moyen en défaite 2.22 · 4 confrontations",
-   "n_markets": 88,
-   "safe": {
-    "label": "Tokyo Verdy ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Tokyo Verdy ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.07,
-    "p": 0.9173,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Tokyo Verdy ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Tokyo Verdy ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.07,
-     "p": 0.9173,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.8965,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Tokyo Verdy ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Tokyo Verdy ne perd pas ou perd de 1 but exactement",
-     "odds": 1.29,
-     "p": 0.7744,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Usami ou I. Jebali buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Usami / I. Jebali",
-     "odds": 1.28,
-     "p": 0.7308,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Usami",
-       "I. Jebali"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Usami ou A. Uenaka buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Usami / A. Uenaka",
-     "odds": 1.32,
-     "p": 0.7015,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Usami",
-       "A. Uenaka"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.25,
-     "p": 0.6963,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Gamba Osaka ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Gamba Osaka ou Nul",
-     "odds": 1.18,
-     "p": 0.6888,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Yamashita ou I. Jebali buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Yamashita / I. Jebali",
-     "odds": 1.32,
-     "p": 0.6684,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Yamashita",
-       "I. Jebali"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-12",
-     "label": "Tokyo Verdy ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-12",
-     "label": "Tokyo Verdy ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-12",
-     "label": "Tokyo Verdy ou nul (VN)"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-12",
-     "label": "Tokyo Verdy ou nul (VN)"
-    }
-   ]
-  },
-  {
    "id": "bc-1299054904508417",
    "sport": "football",
    "competition": "Turquie Super Lig • J15",
@@ -52854,8 +52677,8 @@
    "played": 12,
    "won": 5,
    "rate": 42,
-   "legs": 219,
-   "legs_won": 203,
+   "legs": 220,
+   "legs_won": 204,
    "legs_rate": 93,
    "roi": -32,
    "pending": 3
@@ -52864,8 +52687,8 @@
    "played": 14,
    "won": 2,
    "rate": 14,
-   "legs": 226,
-   "legs_won": 180,
+   "legs": 228,
+   "legs_won": 182,
    "legs_rate": 80,
    "roi": -82,
    "pending": 1
@@ -52874,9 +52697,9 @@
    "played": 14,
    "won": 0,
    "rate": 0,
-   "legs": 228,
-   "legs_won": 147,
-   "legs_rate": 64,
+   "legs": 230,
+   "legs_won": 149,
+   "legs_rate": 65,
    "roi": -100,
    "pending": 1
   },
@@ -52899,12 +52722,12 @@
  },
  "diag": {
   "events_received": 533,
-  "events_upcoming": 144,
-  "analysed": 144,
-  "with_stats": 133,
-  "stats_calls": 109,
+  "events_upcoming": 133,
+  "analysed": 133,
+  "with_stats": 122,
+  "stats_calls": 103,
   "stats_errors": 91,
-  "settled": 3,
+  "settled": 5,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": [
    [
