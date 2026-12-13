@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:13:25.312621+00:00",
+ "generated": "2026-12-13T17:29:52.944965+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -137,7 +137,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T16:13:25.312621+00:00",
+   "created": "2026-12-13T17:29:52.944965+00:00",
    "name": "Semi-safe"
   },
   {
@@ -273,7 +273,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T16:13:25.312621+00:00",
+   "created": "2026-12-13T17:29:52.944965+00:00",
    "name": "Safe"
   },
   {
@@ -413,7 +413,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T16:13:25.312621+00:00",
+   "created": "2026-12-13T17:29:52.944965+00:00",
    "name": "Hard"
   },
   {
@@ -524,7 +524,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-1 · 11'"
+     "live": "3-1 · 67'"
     },
     {
      "event_id": "bc-1294192507641856",
@@ -551,8 +551,8 @@
      },
      "kind": "player",
      "why": "Athletic Bilbao 7e vs Deportivo La Corogne 12e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8 · proba 63 % · cote sous-estimée (Betclic 47 %) · Nico Williams : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3) · Álex Berenguer : 10 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4) · Nico Williams : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 3 tirs (1 cadrés) | 0 but(s), 0 passe(s), 4 tirs (0 cadrés) | 0 but(s), 0 passe(s), 3 tirs (1 cadrés)",
      "surprise": true,
      "lg": "esp.1",
      "espn": {
@@ -1294,8 +1294,8 @@
      },
      "kind": "other",
      "why": "Mayence 9e vs Fribourg 4e · forme 6/15 vs 11/15 · proba 79 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-4",
      "evo": "modifié",
      "prev": "Fribourg ne perd pas ou perd de 2 buts ou moins",
      "lg": "ger.1",
@@ -1304,8 +1304,7 @@
       "id": "401884706",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-3 · 85'"
+     }
     },
     {
      "event_id": "bc-1294192507641856",
@@ -1326,8 +1325,8 @@
      },
      "kind": "other",
      "why": "Athletic Bilbao 7e vs Deportivo La Corogne 12e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8 · proba 77 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Athletic Bilbao ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.1",
@@ -1336,8 +1335,7 @@
       "id": "401882774",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-0 · HT"
+     }
     },
     {
      "event_id": "bc-1300645836521472",
@@ -1360,8 +1358,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Gérone 4e vs Grenade 3e · forme 9/15 vs 8/15 · Grenade : 1 défaites de suite · écart moyen en défaite 1.6 · proba 86 % · historique compatible : Girona 15/15, Granada 11/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "repris",
      "lg": "esp.2",
      "espn": {
@@ -1369,8 +1367,7 @@
       "id": "401883090",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · HT"
+     }
     },
     {
      "event_id": "bc-1300659637878784",
@@ -1393,8 +1390,8 @@
      },
      "kind": "small_cap",
      "why": "Casa Pia Atletico 16e vs Nacional Madère 13e · forme 6/15 vs 9/15 · Nacional Madère : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations · proba 81 % · historique compatible : C.D. Nacional 10/15, Casa Pia 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Nacional Madère ne perd pas ou perd de 2 buts ou moins",
      "lg": "por.1",
@@ -1403,8 +1400,7 @@
       "id": "401885374",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 43'"
+     }
     },
     {
      "event_id": "bc-1294133250510848",
@@ -1438,7 +1434,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-1 · 28'"
+     "live": "0-1 · 87'"
     },
     {
      "event_id": "bc-1299858409418756",
@@ -1472,7 +1468,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-1 · 11'"
+     "live": "3-1 · 67'"
     },
     {
      "event_id": "bc-1303892872658944",
@@ -1530,7 +1526,8 @@
       "id": "401876369",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "2-1 · 54'"
     },
     {
      "event_id": "bc-1294350294216704",
@@ -1563,7 +1560,8 @@
       "id": "401884707",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1294254874841088",
@@ -1593,7 +1591,8 @@
       "id": "401879208",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-2 · HT"
     },
     {
      "event_id": "bc-1294192834801664",
@@ -2592,16 +2591,15 @@
      },
      "kind": "small_cap",
      "why": "Mayence 9e vs Fribourg 4e · forme 6/15 vs 11/15 · proba 92 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-4",
      "lg": "ger.1",
      "espn": {
       "lg": "ger.1",
       "id": "401884706",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-3 · 85'"
+     }
     },
     {
      "event_id": "bc-1294192507641856",
@@ -2624,16 +2622,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Athletic Bilbao 7e vs Deportivo La Corogne 12e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8 · proba 87 % · historique compatible : Athletic Club 12/15, Deportivo 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882774",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-0 · HT"
+     }
     },
     {
      "event_id": "bc-1300645836521472",
@@ -2656,16 +2653,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Gérone 4e vs Grenade 3e · forme 9/15 vs 8/15 · Grenade : 1 défaites de suite · écart moyen en défaite 1.6 · proba 86 % · historique compatible : Girona 15/15, Granada 11/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883090",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · HT"
+     }
     },
     {
      "event_id": "bc-1300659637878784",
@@ -2688,16 +2684,15 @@
      },
      "kind": "small_cap",
      "why": "Casa Pia Atletico 16e vs Nacional Madère 13e · forme 6/15 vs 9/15 · Nacional Madère : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations · proba 91 % · historique compatible : C.D. Nacional 12/15, Casa Pia 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885374",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 43'"
+     }
     },
     {
      "event_id": "bc-1294133250510848",
@@ -2729,7 +2724,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-1 · 28'"
+     "live": "0-1 · 87'"
     },
     {
      "event_id": "bc-1299858409418756",
@@ -2761,7 +2756,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-1 · 11'"
+     "live": "3-1 · 67'"
     },
     {
      "event_id": "bc-1303892872658944",
@@ -2817,7 +2812,8 @@
       "id": "401876369",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "2-1 · 54'"
     },
     {
      "event_id": "bc-1294350294216704",
@@ -2848,7 +2844,8 @@
       "id": "401884707",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1294192834801664",
@@ -3903,8 +3900,8 @@
      },
      "kind": "other",
      "why": "Mayence 9e vs Fribourg 4e · forme 6/15 vs 11/15 · proba 79 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-4",
      "evo": "repris",
      "lg": "ger.1",
      "espn": {
@@ -3912,8 +3909,7 @@
       "id": "401884706",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-3 · 85'"
+     }
     },
     {
      "event_id": "bc-1294192507641856",
@@ -3940,8 +3936,8 @@
      },
      "kind": "player",
      "why": "Athletic Bilbao 7e vs Deportivo La Corogne 12e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8 · proba 60 % · cote sous-estimée (Betclic 42 %) · Oihan Sancet : 3 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 3) · Álex Berenguer : 10 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4) · Nico Williams : 4 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 5 tirs (1 cadrés) | 0 but(s), 0 passe(s), 4 tirs (0 cadrés) | 0 but(s), 0 passe(s), 3 tirs (1 cadrés)",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "esp.1",
@@ -3976,8 +3972,8 @@
      },
      "kind": "player",
      "why": "Gérone 4e vs Grenade 3e · forme 9/15 vs 8/15 · Grenade : 1 défaites de suite · écart moyen en défaite 1.6 · proba 60 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 2 tirs (1 cadrés) | absent",
      "evo": "modifié",
      "prev": "Gérone ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.2",
@@ -4009,8 +4005,8 @@
      },
      "kind": "small_bet",
      "why": "Casa Pia Atletico 16e vs Nacional Madère 13e · forme 6/15 vs 9/15 · Nacional Madère : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations · proba 61 % · historique compatible : C.D. Nacional 6/15, Casa Pia 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "Nacional Madère ne perd pas ou perd de 1 but ou moins",
      "lg": "por.1",
@@ -4019,8 +4015,7 @@
       "id": "401885374",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 43'"
+     }
     },
     {
      "event_id": "bc-1300660981100544",
@@ -4041,8 +4036,8 @@
      },
      "kind": "other",
      "why": "Famalicao 10e vs Moreirense 11e · forme 9/15 vs 6/15 · Moreirense : 3 défaites de suite · écart moyen en défaite 2.1 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 70 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "ajouté",
      "lg": "por.1",
      "espn": {
@@ -4050,8 +4045,7 @@
       "id": "401885370",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-1 · 44'"
+     }
     },
     {
      "event_id": "bc-1294133250510848",
@@ -4083,7 +4077,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-1 · 28'"
+     "live": "0-1 · 87'"
     },
     {
      "event_id": "bc-1299858409418756",
@@ -4117,7 +4111,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-1 · 11'"
+     "live": "3-1 · 67'"
     },
     {
      "event_id": "bc-1303892872658944",
@@ -4172,7 +4166,8 @@
       "id": "401876369",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "2-1 · 54'"
     },
     {
      "event_id": "bc-1294350294216704",
@@ -4205,7 +4200,8 @@
       "id": "401884707",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1294254874841088",
@@ -4235,7 +4231,8 @@
       "id": "401879208",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-2 · HT"
     },
     {
      "event_id": "bc-1294192834801664",
@@ -29309,205 +29306,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1299054904508417",
-   "sport": "football",
-   "competition": "Turquie Super Lig • J15",
-   "start": "2026-12-12T10:30:00.000Z",
-   "home": "BB Erzurumspor",
-   "away": "Kasimpasa",
-   "lg": "tur.1",
-   "why": "Kasimpasa 7e vs BB Erzurumspor 13e · forme 8/15 vs 1/15 · écart moyen en défaite 2.43",
-   "n_markets": 88,
-   "safe": {
-    "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Kasimpasa ne perd pas ou perd de 1 but exactement",
-    "odds": 1.15,
-    "p": 0.8899,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Kasimpasa ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Kasimpasa ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9856,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.04,
-     "p": 0.9171,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Kasimpasa ne perd pas ou perd de 1 but exactement",
-     "odds": 1.15,
-     "p": 0.8899,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Kasimpasa ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Kasimpasa",
-     "odds": 1.5,
-     "p": 0.7453,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.26,
-     "p": 0.7437,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Benedyczak ou H. Hajradinovic buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Benedyczak / H. Hajradinovic",
-     "odds": 1.54,
-     "p": 0.6725,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Benedyczak",
-       "H. Hajradinovic"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "I. Diabate ou A. Benedyczak buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Diabate / A. Benedyczak",
-     "odds": 1.49,
-     "p": 0.6264,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "I. Diabate",
-       "A. Benedyczak"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Tozlu ou A. Benedyczak buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Tozlu / A. Benedyczak",
-     "odds": 1.48,
-     "p": 0.6181,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Tozlu",
-       "A. Benedyczak"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-12",
-     "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-12",
-     "label": "Kasimpasa ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-12",
-     "label": "Kasimpasa ou nul (VN)"
-    }
-   ]
-  },
-  {
    "id": "bc-1299662257549312",
    "sport": "football",
    "competition": "Arabie Saoudite PL • J15",
@@ -52664,8 +52462,8 @@
    "played": 13,
    "won": 5,
    "rate": 38,
-   "legs": 231,
-   "legs_won": 213,
+   "legs": 235,
+   "legs_won": 217,
    "legs_rate": 92,
    "roi": -37,
    "pending": 2
@@ -52674,8 +52472,8 @@
    "played": 14,
    "won": 2,
    "rate": 14,
-   "legs": 239,
-   "legs_won": 188,
+   "legs": 243,
+   "legs_won": 192,
    "legs_rate": 79,
    "roi": -82,
    "pending": 1
@@ -52684,8 +52482,8 @@
    "played": 14,
    "won": 0,
    "rate": 0,
-   "legs": 241,
-   "legs_won": 156,
+   "legs": 246,
+   "legs_won": 159,
    "legs_rate": 65,
    "roi": -100,
    "pending": 1
@@ -52701,20 +52499,20 @@
    "pending": 0
   },
   "shot": {
-   "played": 33,
+   "played": 34,
    "won": 13,
-   "rate": 39,
-   "pending": 4
+   "rate": 38,
+   "pending": 3
   }
  },
  "diag": {
   "events_received": 533,
-  "events_upcoming": 124,
-  "analysed": 124,
-  "with_stats": 115,
-  "stats_calls": 113,
+  "events_upcoming": 120,
+  "analysed": 120,
+  "with_stats": 111,
+  "stats_calls": 114,
   "stats_errors": 99,
-  "settled": 21,
+  "settled": 14,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": [
    [
