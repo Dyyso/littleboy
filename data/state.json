@@ -24665,7 +24665,8 @@
       "id": "401877518",
       "swap": true,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 42'"
     },
     {
      "event_id": "bc-1300291499622401",
@@ -24695,7 +24696,8 @@
       "id": "401877517",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-2 · 81'"
     },
     {
      "event_id": "bc-1300340718718976",
@@ -24725,7 +24727,8 @@
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 84'"
     },
     {
      "event_id": "bc-1300291485990912",
@@ -24756,7 +24759,8 @@
       "id": "401877505",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "3-1 · 81'"
     },
     {
      "event_id": "bc-1300321543409779",
@@ -24788,7 +24792,8 @@
       "id": "401877518",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 42'"
     },
     {
      "event_id": "bc-1300321608429568",
@@ -24819,7 +24824,8 @@
       "id": "401877508",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-1 · 41'"
     },
     {
      "event_id": "bc-1300340689358848",
@@ -24851,7 +24857,8 @@
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 84'"
     },
     {
      "event_id": "bc-1299855928487936",
@@ -26209,7 +26216,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T04:32:57.587573+00:00",
+   "created": "2026-12-13T06:43:51.028021+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26244,7 +26251,8 @@
       "id": "401877518",
       "swap": true,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 42'"
     },
     {
      "event_id": "bc-1300291499622401",
@@ -26275,7 +26283,8 @@
       "id": "401877517",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-2 · 81'"
     },
     {
      "event_id": "bc-1300340718718976",
@@ -26306,7 +26315,8 @@
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 84'"
     },
     {
      "event_id": "bc-1300321543409779",
@@ -26337,7 +26347,8 @@
       "id": "401877518",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 42'"
     },
     {
      "event_id": "bc-1300321608429568",
@@ -26368,7 +26379,8 @@
       "id": "401877508",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-1 · 41'"
     },
     {
      "event_id": "bc-1300340689358848",
@@ -26399,7 +26411,8 @@
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 84'"
     },
     {
      "event_id": "bc-1299855928487936",
@@ -27479,7 +27492,8 @@
       "id": "401877518",
       "swap": true,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 42'"
     },
     {
      "event_id": "bc-1300291499622401",
@@ -27510,7 +27524,8 @@
       "id": "401877517",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-2 · 81'"
     },
     {
      "event_id": "bc-1300340718718976",
@@ -27541,7 +27556,8 @@
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 84'"
     },
     {
      "event_id": "bc-1300291485990912",
@@ -27571,7 +27587,8 @@
       "id": "401877505",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "3-1 · 81'"
     },
     {
      "event_id": "bc-1300321543409779",
@@ -27604,7 +27621,8 @@
       "id": "401877518",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 42'"
     },
     {
      "event_id": "bc-1300321608429568",
@@ -27636,7 +27654,8 @@
       "id": "401877508",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-1 · 41'"
     },
     {
      "event_id": "bc-1300340689358848",
@@ -27669,7 +27688,8 @@
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 84'"
     },
     {
      "event_id": "bc-1299855928487936",
@@ -28876,7 +28896,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-13T04:32:57.587573+00:00",
+ "last_run": "2026-12-13T06:43:51.028021+00:00",
  "analysed": {
   "bc-1294192624033792": {
    "id": "bc-1294192624033792",
@@ -45972,7 +45992,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Benfica",
      "odds": 1.39,
-     "p": 0.5151,
+     "p": 0.5091,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49803,7 +49823,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.33,
-     "p": 0.3453,
+     "p": 0.3459,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49818,7 +49838,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Sabadell",
      "odds": 1.95,
-     "p": 0.3426,
+     "p": 0.342,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49892,7 +49912,7 @@
    "home": "Real Sociedad B",
    "away": "Cordoue",
    "lg": "esp.2",
-   "why": "Cordoue 6e vs Real Sociedad B 19e · forme 13/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7",
+   "why": "Cordoue 6e vs Real Sociedad B 20e · forme 13/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
