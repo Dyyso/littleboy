@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T11:30:03.440992+00:00",
+ "generated": "2026-12-13T12:35:29.599087+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -137,7 +137,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T11:30:03.440992+00:00",
+   "created": "2026-12-13T12:35:29.599087+00:00",
    "name": "Semi-safe"
   },
   {
@@ -273,7 +273,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T11:30:03.440992+00:00",
+   "created": "2026-12-13T12:35:29.599087+00:00",
    "name": "Safe"
   },
   {
@@ -413,7 +413,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T11:30:03.440992+00:00",
+   "created": "2026-12-13T12:35:29.599087+00:00",
    "name": "Hard"
   },
   {
@@ -599,7 +599,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T11:30:03.440992+00:00",
+   "created": "2026-12-13T12:35:29.599087+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -850,8 +850,8 @@
      },
      "kind": "small_cap",
      "why": "Kocaelispor 8e vs Genclerbirligi 12e · forme 9/15 vs 7/15 · écart moyen en défaite 2.57 · proba 88 % · historique compatible : Genclerbirligi 11/14, Kocaelispor 14/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "repris",
      "lg": "tur.1",
      "espn": {
@@ -859,8 +859,7 @@
       "id": "401888222",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · HT"
+     }
     },
     {
      "event_id": "bc-1294133309239296",
@@ -892,7 +891,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-0 · 14'"
+     "live": "2-0 · 61'"
     },
     {
      "event_id": "bc-1294258440015872",
@@ -922,7 +921,8 @@
       "id": "401875007",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1294192443686912",
@@ -2184,16 +2184,15 @@
      },
      "kind": "small_cap",
      "why": "Kocaelispor 8e vs Genclerbirligi 12e · forme 9/15 vs 7/15 · écart moyen en défaite 2.57 · proba 88 % · historique compatible : Genclerbirligi 11/14, Kocaelispor 14/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888222",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · HT"
+     }
     },
     {
      "event_id": "bc-1294133309239296",
@@ -2225,7 +2224,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-0 · 14'"
+     "live": "2-0 · 61'"
     },
     {
      "event_id": "bc-1294192443686912",
@@ -3452,8 +3451,8 @@
      },
      "kind": "small_cap",
      "why": "Kocaelispor 8e vs Genclerbirligi 12e · forme 9/15 vs 7/15 · écart moyen en défaite 2.57 · proba 88 % · historique compatible : Genclerbirligi 11/14, Kocaelispor 14/14",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "repris",
      "lg": "tur.1",
      "espn": {
@@ -3461,8 +3460,7 @@
       "id": "401888222",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · HT"
+     }
     },
     {
      "event_id": "bc-1294133309239296",
@@ -3493,7 +3491,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-0 · 14'"
+     "live": "2-0 · 61'"
     },
     {
      "event_id": "bc-1294258440015872",
@@ -3523,7 +3521,8 @@
       "id": "401875007",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1294192443686912",
@@ -48849,7 +48848,7 @@
    "home": "Gamba Osaka",
    "away": "Kashiwa Reysol",
    "lg": "jpn.1",
-   "why": "Kashiwa Reysol 2e vs Gamba Osaka 16e · forme 12/15 vs 7/15 · écart moyen en défaite 1.57 · 2 confrontations",
+   "why": "Kashiwa Reysol 2e vs Gamba Osaka 16e · forme 10/15 vs 7/15 · écart moyen en défaite 1.57 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -48859,7 +48858,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Kashiwa Reysol",
      "odds": 1.73,
-     "p": 0.5302,
+     "p": 0.5046,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -50187,7 +50186,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Kyoto",
      "odds": 2.15,
-     "p": 0.4179,
+     "p": 0.3956,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -52855,8 +52854,8 @@
    "played": 12,
    "won": 5,
    "rate": 42,
-   "legs": 218,
-   "legs_won": 202,
+   "legs": 219,
+   "legs_won": 203,
    "legs_rate": 93,
    "roi": -32,
    "pending": 3
@@ -52865,8 +52864,8 @@
    "played": 14,
    "won": 2,
    "rate": 14,
-   "legs": 225,
-   "legs_won": 179,
+   "legs": 226,
+   "legs_won": 180,
    "legs_rate": 80,
    "roi": -82,
    "pending": 1
@@ -52875,8 +52874,8 @@
    "played": 14,
    "won": 0,
    "rate": 0,
-   "legs": 227,
-   "legs_won": 146,
+   "legs": 228,
+   "legs_won": 147,
    "legs_rate": 64,
    "roi": -100,
    "pending": 1
@@ -52900,12 +52899,12 @@
  },
  "diag": {
   "events_received": 533,
-  "events_upcoming": 145,
-  "analysed": 145,
-  "with_stats": 134,
-  "stats_calls": 196,
+  "events_upcoming": 144,
+  "analysed": 144,
+  "with_stats": 133,
+  "stats_calls": 109,
   "stats_errors": 91,
-  "settled": 0,
+  "settled": 3,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": [
    [
