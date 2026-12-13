@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T06:43:51.028021+00:00",
+ "generated": "2026-12-13T08:48:21.740532+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T06:43:51.028021+00:00",
+   "created": "2026-12-13T08:48:21.740532+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -207,8 +207,8 @@
      },
      "kind": "vn",
      "why": "Yokohama Marinos 6e vs V-Varen Nagasaki 19e · forme 7/15 vs 3/15 · écart moyen en défaite 1.56 · proba 87 % · cote sous-estimée (Betclic 80 %) · historique compatible : Yokohama F. Marinos 14/15, V-Varen Nagasaki 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "V-Varen Nagasaki ne perd pas ou perd de 2 buts ou moins",
      "lg": "jpn.1",
@@ -217,8 +217,7 @@
       "id": "401877518",
       "swap": true,
       "day": "20261213"
-     },
-     "live": "0-0 · 42'"
+     }
     },
     {
      "event_id": "bc-1300291499622401",
@@ -239,8 +238,8 @@
      },
      "kind": "other",
      "why": "Kyoto 11e vs JEF United Chiba 15e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 81 % · cote sous-estimée (Betclic 76 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-3",
      "evo": "modifié",
      "prev": "JEF United Chiba ne perd pas ou perd de 2 buts ou moins",
      "lg": "jpn.1",
@@ -249,8 +248,7 @@
       "id": "401877517",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-2 · 81'"
+     }
     },
     {
      "event_id": "bc-1300340718718976",
@@ -271,8 +269,8 @@
      },
      "kind": "other",
      "why": "Kashiwa Reysol 3e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71 · proba 80 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Fagiano Okayama ne perd pas ou perd de 2 buts ou moins",
      "lg": "jpn.1",
@@ -281,8 +279,7 @@
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 84'"
+     }
     },
     {
      "event_id": "bc-1300291485990912",
@@ -303,8 +300,8 @@
      },
      "kind": "other",
      "why": "Sanfrecce Hiroshima 5e vs Kashima Antlers 8e · forme 3/15 vs 5/15 · Kashima Antlers : 1 défaites de suite · écart moyen en défaite 1.86 · 2 confrontations · proba 85 % · cote sous-estimée (Betclic 80 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "ajouté",
      "lg": "jpn.1",
      "espn": {
@@ -312,8 +309,7 @@
       "id": "401877505",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "3-1 · 81'"
+     }
     },
     {
      "event_id": "bc-1300321543409779",
@@ -336,8 +332,8 @@
      },
      "kind": "small_cap",
      "why": "Nagoya Grampus 12e vs Mito Hollyhock 16e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 80 % · cote sous-estimée (Betclic 67 %) · historique compatible : Mito Hollyhock 11/15, Nagoya Grampus 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Mito Hollyhock ne perd pas ou perd de 2 buts ou moins",
      "lg": "jpn.1",
@@ -346,8 +342,7 @@
       "id": "401877518",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 42'"
+     }
     },
     {
      "event_id": "bc-1300321608429568",
@@ -370,8 +365,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Kawasaki Frontale 7e vs Urawa Red Diamonds 10e · forme 6/15 vs 3/15 · écart moyen en défaite 2.0 · 4 confrontations · proba 89 % · cote sous-estimée (Betclic 79 %) · historique compatible : Kawasaki Frontale 14/15, Urawa Red Diamonds 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-3",
      "evo": "repris",
      "lg": "jpn.1",
      "espn": {
@@ -379,8 +374,7 @@
       "id": "401877508",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-1 · 41'"
+     }
     },
     {
      "event_id": "bc-1300340689358848",
@@ -403,8 +397,8 @@
      },
      "kind": "big_win",
      "why": "FC Tokyo 1e vs Avispa Fukuoka 20e · forme 11/15 vs 1/15 · Avispa Fukuoka : 4 défaites de suite · écart moyen en défaite 1.36 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 66 %) · historique compatible : FC Tokyo 11/15, Avispa Fukuoka 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "FC Tokyo ou nul (VN)",
      "lg": "jpn.1",
@@ -413,8 +407,7 @@
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 84'"
+     }
     },
     {
      "event_id": "bc-1299855928487936",
@@ -1555,7 +1548,7 @@
    "based_on": "2026-12-13-safe",
    "id": "2026-12-13-semi",
    "date": "2026-12-13",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-13T02:45:21.418847+00:00",
    "name": "Semi-safe"
   },
@@ -1583,16 +1576,15 @@
      },
      "kind": "small_cap",
      "why": "Yokohama Marinos 6e vs V-Varen Nagasaki 19e · forme 7/15 vs 3/15 · écart moyen en défaite 1.56 · proba 93 % · cote sous-estimée (Betclic 85 %) · historique compatible : V-Varen Nagasaki 14/15, Yokohama F. Marinos 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877518",
       "swap": true,
       "day": "20261213"
-     },
-     "live": "0-0 · 42'"
+     }
     },
     {
      "event_id": "bc-1300291499622401",
@@ -1615,16 +1607,15 @@
      },
      "kind": "small_cap",
      "why": "Kyoto 11e vs JEF United Chiba 15e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 93 % · historique compatible : JEF United Ichihara-Chiba 15/15, Kyoto Sanga 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-3",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877517",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-2 · 81'"
+     }
     },
     {
      "event_id": "bc-1300340718718976",
@@ -1647,16 +1638,15 @@
      },
      "kind": "small_cap",
      "why": "Kashiwa Reysol 3e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71 · proba 89 % · historique compatible : Fagiano Okayama 13/15, Kashiwa Reysol 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 84'"
+     }
     },
     {
      "event_id": "bc-1300321543409779",
@@ -1679,16 +1669,15 @@
      },
      "kind": "small_cap",
      "why": "Nagoya Grampus 12e vs Mito Hollyhock 16e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 92 % · cote sous-estimée (Betclic 85 %) · historique compatible : Mito Hollyhock 13/15, Nagoya Grampus 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877518",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 42'"
+     }
     },
     {
      "event_id": "bc-1300321608429568",
@@ -1711,16 +1700,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Kawasaki Frontale 7e vs Urawa Red Diamonds 10e · forme 6/15 vs 3/15 · écart moyen en défaite 2.0 · 4 confrontations · proba 89 % · cote sous-estimée (Betclic 79 %) · historique compatible : Kawasaki Frontale 14/15, Urawa Red Diamonds 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-3",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877508",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-1 · 41'"
+     }
     },
     {
      "event_id": "bc-1300340689358848",
@@ -1743,16 +1731,15 @@
      },
      "kind": "vn",
      "why": "FC Tokyo 1e vs Avispa Fukuoka 20e · forme 11/15 vs 1/15 · Avispa Fukuoka : 4 défaites de suite · écart moyen en défaite 1.36 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : FC Tokyo 15/15, Avispa Fukuoka 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 84'"
+     }
     },
     {
      "event_id": "bc-1299855928487936",
@@ -2823,8 +2810,8 @@
      },
      "kind": "vn",
      "why": "Yokohama Marinos 6e vs V-Varen Nagasaki 19e · forme 7/15 vs 3/15 · écart moyen en défaite 1.56 · proba 87 % · cote sous-estimée (Betclic 80 %) · historique compatible : Yokohama F. Marinos 14/15, V-Varen Nagasaki 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "repris",
      "lg": "jpn.1",
      "espn": {
@@ -2832,8 +2819,7 @@
       "id": "401877518",
       "swap": true,
       "day": "20261213"
-     },
-     "live": "0-0 · 42'"
+     }
     },
     {
      "event_id": "bc-1300291499622401",
@@ -2854,8 +2840,8 @@
      },
      "kind": "other",
      "why": "Kyoto 11e vs JEF United Chiba 15e · forme 12/15 vs 9/15 · écart moyen en défaite 1.8 · proba 81 % · cote sous-estimée (Betclic 76 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-3",
      "evo": "repris",
      "lg": "jpn.1",
      "espn": {
@@ -2863,8 +2849,7 @@
       "id": "401877517",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-2 · 81'"
+     }
     },
     {
      "event_id": "bc-1300340718718976",
@@ -2885,8 +2870,8 @@
      },
      "kind": "other",
      "why": "Kashiwa Reysol 3e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71 · proba 80 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "evo": "repris",
      "lg": "jpn.1",
      "espn": {
@@ -2894,8 +2879,7 @@
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 84'"
+     }
     },
     {
      "event_id": "bc-1300291485990912",
@@ -2916,8 +2900,8 @@
      },
      "kind": "other",
      "why": "Sanfrecce Hiroshima 5e vs Kashima Antlers 8e · forme 3/15 vs 5/15 · Kashima Antlers : 1 défaites de suite · écart moyen en défaite 1.86 · 2 confrontations · proba 65 % · cote sous-estimée (Betclic 56 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "jpn.1",
@@ -2926,8 +2910,7 @@
       "id": "401877505",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "3-1 · 81'"
+     }
     },
     {
      "event_id": "bc-1300321543409779",
@@ -2950,8 +2933,8 @@
      },
      "kind": "small_cap",
      "why": "Nagoya Grampus 12e vs Mito Hollyhock 16e · forme 8/15 vs 10/15 · écart moyen en défaite 1.82 · proba 80 % · cote sous-estimée (Betclic 67 %) · historique compatible : Mito Hollyhock 11/15, Nagoya Grampus 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "repris",
      "lg": "jpn.1",
      "espn": {
@@ -2959,8 +2942,7 @@
       "id": "401877518",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 42'"
+     }
     },
     {
      "event_id": "bc-1300321608429568",
@@ -2981,8 +2963,8 @@
      },
      "kind": "other",
      "why": "Kawasaki Frontale 7e vs Urawa Red Diamonds 10e · forme 6/15 vs 3/15 · écart moyen en défaite 2.0 · 4 confrontations · proba 68 % · cote sous-estimée (Betclic 62 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-3",
      "evo": "modifié",
      "prev": "Kawasaki Frontale ne perd pas ou perd de 1 but ou moins",
      "lg": "jpn.1",
@@ -2991,8 +2973,7 @@
       "id": "401877508",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-1 · 41'"
+     }
     },
     {
      "event_id": "bc-1300340689358848",
@@ -3015,8 +2996,8 @@
      },
      "kind": "big_win",
      "why": "FC Tokyo 1e vs Avispa Fukuoka 20e · forme 11/15 vs 1/15 · Avispa Fukuoka : 4 défaites de suite · écart moyen en défaite 1.36 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 66 %) · historique compatible : FC Tokyo 11/15, Avispa Fukuoka 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "evo": "repris",
      "lg": "jpn.1",
      "espn": {
@@ -3024,8 +3005,7 @@
       "id": "401877506",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-0 · 84'"
+     }
     },
     {
      "event_id": "bc-1299855928487936",
@@ -4203,7 +4183,7 @@
    "based_on": "2026-12-13-semi",
    "id": "2026-12-13-hard",
    "date": "2026-12-13",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-13T02:45:21.418847+00:00",
    "name": "Hard"
   },
@@ -51534,31 +51514,31 @@
    "played": 12,
    "won": 5,
    "rate": 42,
-   "legs": 212,
-   "legs_won": 196,
-   "legs_rate": 92,
+   "legs": 218,
+   "legs_won": 202,
+   "legs_rate": 93,
    "roi": -32,
    "pending": 2
   },
   "semi": {
-   "played": 13,
+   "played": 14,
    "won": 2,
-   "rate": 15,
-   "legs": 218,
-   "legs_won": 174,
+   "rate": 14,
+   "legs": 225,
+   "legs_won": 179,
    "legs_rate": 80,
-   "roi": -81,
-   "pending": 1
+   "roi": -82,
+   "pending": 0
   },
   "hard": {
-   "played": 13,
+   "played": 14,
    "won": 0,
    "rate": 0,
-   "legs": 220,
-   "legs_won": 141,
+   "legs": 227,
+   "legs_won": 146,
    "legs_rate": 64,
    "roi": -100,
-   "pending": 1
+   "pending": 0
   },
   "long": {
    "played": 3,
@@ -51582,9 +51562,9 @@
   "events_upcoming": 136,
   "analysed": 136,
   "with_stats": 126,
-  "stats_calls": 108,
+  "stats_calls": 99,
   "stats_errors": 90,
-  "settled": 0,
+  "settled": 20,
   "last_odds": "2026-12-12T20:07:52.227Z",
   "skipped": [
    [
