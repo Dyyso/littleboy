@@ -24883,7 +24883,8 @@
       "id": "401888222",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · 7'"
     },
     {
      "event_id": "bc-1294133309239296",
@@ -26040,7 +26041,7 @@
     {
      "event_id": "bc-1294254853881856",
      "sport": "football",
-     "competition": "Angl. Premier League • J15",
+     "competition": "Angl. Premier League",
      "start": "2026-12-13T19:00:00.000Z",
      "home": "Crystal Palace",
      "away": "Manchester United",
@@ -26215,7 +26216,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T10:28:58.335657+00:00",
+   "created": "2026-12-13T10:38:13.652169+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -26436,7 +26437,8 @@
       "id": "401888222",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · 7'"
     },
     {
      "event_id": "bc-1294133309239296",
@@ -27707,7 +27709,8 @@
       "id": "401888222",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · 7'"
     },
     {
      "event_id": "bc-1294133309239296",
@@ -28952,7 +28955,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:28:58.335657+00:00"
+   "created": "2026-12-13T10:38:13.652169+00:00"
   },
   "2026-12-14-semi": {
    "cat": "semi",
@@ -29089,7 +29092,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:28:58.335657+00:00"
+   "created": "2026-12-13T10:38:13.652169+00:00"
   },
   "2026-12-14-hard": {
    "cat": "hard",
@@ -29228,7 +29231,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:28:58.335657+00:00"
+   "created": "2026-12-13T10:38:13.652169+00:00"
   }
  },
  "log": [
@@ -29293,7 +29296,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-13T10:28:58.335657+00:00",
+ "last_run": "2026-12-13T10:38:13.652169+00:00",
  "analysed": {
   "bc-1294192624033792": {
    "id": "bc-1294192624033792",
@@ -36750,7 +36753,7 @@
   "bc-1294254853881856": {
    "id": "bc-1294254853881856",
    "sport": "football",
-   "competition": "Angl. Premier League • J15",
+   "competition": "Angl. Premier League",
    "start": "2026-12-13T19:00:00.000Z",
    "home": "Crystal Palace",
    "away": "Manchester United",
@@ -36762,7 +36765,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Manchester United ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9047,
+    "p": 0.9048,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -36784,7 +36787,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Manchester United ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9047,
+     "p": 0.9048,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36803,7 +36806,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.13,
-     "p": 0.8813,
+     "p": 0.8827,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -36819,7 +36822,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Manchester United ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.8021,
+     "p": 0.8024,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -36946,7 +36949,7 @@
    "away": "Aston Villa",
    "lg": "eng.1",
    "why": "Aston Villa 12e vs Coventry 14e · forme 7/15 vs 6/15 · Coventry : 1 défaites de suite · écart moyen en défaite 2.22",
-   "n_markets": 187,
+   "n_markets": 188,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -36955,7 +36958,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.9528,
+     "p": 0.9501,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -36967,27 +36970,11 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.16,
-     "p": 0.8427,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Aston Villa ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Aston Villa ne perd pas ou perd de 1 but exactement",
-     "odds": 1.07,
-     "p": 0.8404,
+     "odds": 1.05,
+     "p": 0.8442,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37001,11 +36988,27 @@
      ]
     },
     {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.8347,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "N. Jackson ou T. Abraham buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "N. Jackson / T. Abraham",
-     "odds": 1.27,
-     "p": 0.7291,
+     "odds": 1.28,
+     "p": 0.7234,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37017,6 +37020,24 @@
      },
      "kind": "player",
      "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Aston Villa ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Aston Villa",
+     "odds": 1.23,
+     "p": 0.702,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
       "hard"
      ]
     },
@@ -37041,35 +37062,17 @@
      ]
     },
     {
-     "label": "Aston Villa ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Aston Villa",
-     "odds": 1.27,
-     "p": 0.6962,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Manzambi ou T. Abraham buteur ou passeur décisif (au moins un)",
+     "label": "J. Manzambi ou N. Jackson buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Manzambi / T. Abraham",
+     "sel": "J. Manzambi / N. Jackson",
      "odds": 1.35,
-     "p": 0.6859,
+     "p": 0.6803,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "J. Manzambi",
-       "T. Abraham"
+       "N. Jackson"
       ],
       "min": 1
      },
@@ -37082,8 +37085,8 @@
      "label": "T. Abraham ou E. Buendia buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "T. Abraham / E. Buendia",
-     "odds": 1.35,
-     "p": 0.6859,
+     "odds": 1.37,
+     "p": 0.6759,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37109,13 +37112,13 @@
    "away": "Everton",
    "lg": "eng.1",
    "why": "Brighton 5e vs Everton 13e · forme 5/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations",
-   "n_markets": 188,
+   "n_markets": 242,
    "safe": {
     "label": "Everton ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Everton ne perd pas ou perd de 3 buts ou -",
     "odds": 1.02,
-    "p": 0.8835,
+    "p": 0.885,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -37136,8 +37139,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.929,
+     "odds": 1.03,
+     "p": 0.9233,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -37153,7 +37156,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Everton ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.8835,
+     "p": 0.885,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37171,8 +37174,8 @@
      "label": "Everton ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Everton ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.12,
-     "p": 0.8003,
+     "odds": 1.1,
+     "p": 0.803,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37189,8 +37192,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.7704,
+     "odds": 1.23,
+     "p": 0.755,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -37205,8 +37208,8 @@
      "label": "Brighton ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Brighton ou Nul",
-     "odds": 1.18,
-     "p": 0.7512,
+     "odds": 1.19,
+     "p": 0.7507,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -37223,8 +37226,8 @@
      "label": "C. Kostoulas ou Promise David buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "C. Kostoulas / Promise David",
-     "odds": 1.27,
-     "p": 0.7291,
+     "odds": 1.32,
+     "p": 0.7015,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37243,8 +37246,8 @@
      "label": "G. Rutter ou Promise David buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "G. Rutter / Promise David",
-     "odds": 1.28,
-     "p": 0.7234,
+     "odds": 1.33,
+     "p": 0.6962,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37263,8 +37266,8 @@
      "label": "M. De Cuyper ou Promise David buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. De Cuyper / Promise David",
-     "odds": 1.39,
-     "p": 0.6661,
+     "odds": 1.42,
+     "p": 0.6521,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37290,13 +37293,13 @@
    "away": "Bournemouth",
    "lg": "eng.1",
    "why": "Arsenal 1e vs Bournemouth 8e · forme 7/15 vs 10/15 · Bournemouth : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations",
-   "n_markets": 191,
+   "n_markets": 244,
    "safe": {
     "label": "Bournemouth ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Bournemouth ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.14,
-    "p": 0.9143,
+    "odds": 1.13,
+    "p": 0.9156,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -37318,7 +37321,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Bournemouth ne perd pas ou perd de 3 buts ou -",
      "odds": 1.03,
-     "p": 0.9625,
+     "p": 0.9632,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37336,8 +37339,8 @@
      "label": "Bournemouth ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Bournemouth ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.14,
-     "p": 0.9143,
+     "odds": 1.13,
+     "p": 0.9156,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37356,7 +37359,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9094,
+     "p": 0.908,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -37371,8 +37374,8 @@
      "label": "Bournemouth ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Bournemouth ne perd pas ou perd de 1 but exactement",
-     "odds": 1.43,
-     "p": 0.7951,
+     "odds": 1.42,
+     "p": 0.7969,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37389,8 +37392,8 @@
      "label": "Arsenal ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Arsenal ou Nul",
-     "odds": 1.14,
-     "p": 0.7492,
+     "odds": 1.15,
+     "p": 0.7484,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -37407,8 +37410,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.21,
-     "p": 0.7287,
+     "odds": 1.22,
+     "p": 0.7251,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -37444,8 +37447,8 @@
      "label": "V. Gyökeres ou E. Eze buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "V. Gyökeres / E. Eze",
-     "odds": 1.35,
-     "p": 0.6859,
+     "odds": 1.38,
+     "p": 0.671,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37471,13 +37474,13 @@
    "away": "Nottingham Forest",
    "lg": "eng.1",
    "why": "Nottingham Forest 15e vs Sunderland 17e · forme 8/15 vs 7/15 · écart moyen en défaite 1.75",
-   "n_markets": 188,
+   "n_markets": 241,
    "safe": {
     "label": "Nottingham Forest ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Nottingham Forest ne perd pas ou perd de 1 but exactement",
     "odds": 1.05,
-    "p": 0.8999,
+    "p": 0.9009,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -37499,7 +37502,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Nottingham Forest ne perd pas ou perd de 1 but exactement",
      "odds": 1.05,
-     "p": 0.8999,
+     "p": 0.9009,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37517,8 +37520,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.07,
-     "p": 0.8576,
+     "odds": 1.09,
+     "p": 0.8542,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -37534,7 +37537,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Nottingham Forest",
      "odds": 1.25,
-     "p": 0.6817,
+     "p": 0.6832,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37551,8 +37554,8 @@
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
-     "odds": 1.56,
-     "p": 0.6605,
+     "odds": 1.53,
+     "p": 0.6693,
      "cond": {
       "k": "total",
       "under": 2.5
@@ -37564,11 +37567,53 @@
      ]
     },
     {
+     "label": "M. Gibbs-White ou L. Delap ou B. Brobbey marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "M. Gibbs-White / L. Delap / B. Brobbey",
+     "odds": 1.52,
+     "p": 0.6526,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "M. Gibbs-White",
+       "L. Delap",
+       "B. Brobbey"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Igor Jesus d.C. ou L. Delap ou B. Brobbey marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "Igor Jesus d.C. / L. Delap / B. Brobbey",
+     "odds": 1.53,
+     "p": 0.6409,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Igor Jesus d.C.",
+       "L. Delap",
+       "B. Brobbey"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "M. Gibbs-White ou B. Brobbey buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Gibbs-White / B. Brobbey",
-     "odds": 1.62,
-     "p": 0.6244,
+     "odds": 1.66,
+     "p": 0.6141,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37584,27 +37629,11 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.41,
-     "p": 0.6158,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "M. Gibbs-White ou Igor Jesus d.C. ou L. Delap marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "M. Gibbs-White / Igor Jesus d.C. / L. Delap",
-     "odds": 1.47,
-     "p": 0.6124,
+     "odds": 1.48,
+     "p": 0.6098,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -37612,26 +37641,6 @@
        "M. Gibbs-White",
        "Igor Jesus d.C.",
        "L. Delap"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Delap ou M. Gibbs-White buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Delap / M. Gibbs-White",
-     "odds": 1.57,
-     "p": 0.6112,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "L. Delap",
-       "M. Gibbs-White"
       ],
       "min": 1
      },
@@ -39910,8 +39919,8 @@
      "label": "Victoire Brentford",
      "market": "Résultat du match (t. rég)",
      "sel": "Brentford",
-     "odds": 1.76,
-     "p": 0.4419,
+     "odds": 1.84,
+     "p": 0.4369,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -39928,8 +39937,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.83,
-     "p": 0.3181,
+     "odds": 3.73,
+     "p": 0.3196,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -39958,8 +39967,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.5,
-     "p": 0.3504,
+     "odds": 3.55,
+     "p": 0.35,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -39977,7 +39986,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Hull",
      "odds": 4.25,
-     "p": 0.3324,
+     "p": 0.3327,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -39994,7 +40003,7 @@
      "label": "Victoire Tottenham",
      "market": "Résultat du match (t. rég)",
      "sel": "Tottenham",
-     "odds": 1.73,
+     "odds": 1.77,
      "p": 0.3173,
      "cond": {
       "k": "diff",
@@ -47143,8 +47152,8 @@
      "label": "Victoire Sunderland",
      "market": "Résultat du match (t. rég)",
      "sel": "Sunderland",
-     "odds": 2.0,
-     "p": 0.45,
+     "odds": 2.05,
+     "p": 0.4491,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47161,8 +47170,8 @@
      "label": "Victoire Crystal Palace",
      "market": "Résultat du match (t. rég)",
      "sel": "Crystal Palace",
-     "odds": 3.28,
-     "p": 0.3206,
+     "odds": 3.32,
+     "p": 0.3212,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -47194,8 +47203,8 @@
      "label": "Victoire Manchester City",
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester City",
-     "odds": 1.15,
-     "p": 0.4623,
+     "odds": 1.17,
+     "p": 0.4603,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47227,8 +47236,8 @@
      "label": "Victoire Liverpool",
      "market": "Résultat du match (t. rég)",
      "sel": "Liverpool",
-     "odds": 1.72,
-     "p": 0.4461,
+     "odds": 1.84,
+     "p": 0.4402,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47245,8 +47254,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.78,
-     "p": 0.3123,
+     "odds": 3.63,
+     "p": 0.3142,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47275,8 +47284,8 @@
      "label": "Victoire Leeds",
      "market": "Résultat du match (t. rég)",
      "sel": "Leeds",
-     "odds": 1.79,
-     "p": 0.4506,
+     "odds": 1.75,
+     "p": 0.4524,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47293,8 +47302,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.43,
-     "p": 0.3791,
+     "odds": 3.47,
+     "p": 0.3788,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47323,7 +47332,7 @@
      "label": "Victoire Everton",
      "market": "Résultat du match (t. rég)",
      "sel": "Everton",
-     "odds": 3.37,
+     "odds": 3.43,
      "p": 0.3555,
      "cond": {
       "k": "diff",
@@ -47341,7 +47350,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.2,
+     "odds": 3.25,
      "p": 0.3436,
      "cond": {
       "k": "diff",
@@ -47356,7 +47365,7 @@
      "label": "Victoire Nottingham Forest",
      "market": "Résultat du match (t. rég)",
      "sel": "Nottingham Forest",
-     "odds": 1.96,
+     "odds": 2.0,
      "p": 0.3009,
      "cond": {
       "k": "diff",
@@ -47389,8 +47398,8 @@
      "label": "Victoire Brighton",
      "market": "Résultat du match (t. rég)",
      "sel": "Brighton",
-     "odds": 1.33,
-     "p": 0.6324,
+     "odds": 1.35,
+     "p": 0.633,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49357,8 +49366,8 @@
      "label": "Victoire Arsenal",
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
-     "odds": 1.41,
-     "p": 0.6102,
+     "odds": 1.43,
+     "p": 0.6103,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49741,8 +49750,8 @@
      "label": "Victoire La Gantoise",
      "market": "Résultat du match (t. rég)",
      "sel": "La Gantoise",
-     "odds": 1.72,
-     "p": 0.5288,
+     "odds": 1.7,
+     "p": 0.5336,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49924,8 +49933,8 @@
      "label": "Victoire Lugano",
      "market": "Résultat du match (t. rég)",
      "sel": "Lugano",
-     "odds": 2.12,
-     "p": 0.4662,
+     "odds": 2.07,
+     "p": 0.4692,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49942,8 +49951,8 @@
      "label": "Victoire Sint-Truidense VV",
      "market": "Résultat du match (t. rég)",
      "sel": "Sint-Truidense VV",
-     "odds": 3.05,
-     "p": 0.3117,
+     "odds": 3.12,
+     "p": 0.3096,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -50008,8 +50017,8 @@
      "label": "Victoire AS Monaco",
      "market": "Résultat du match (t. rég)",
      "sel": "AS Monaco",
-     "odds": 1.02,
-     "p": 0.8909,
+     "odds": 1.03,
+     "p": 0.89,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50443,8 +50452,8 @@
      "label": "Victoire Chelsea",
      "market": "Résultat du match (t. rég)",
      "sel": "Chelsea",
-     "odds": 1.84,
-     "p": 0.4221,
+     "odds": 1.81,
+     "p": 0.423,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50461,8 +50470,8 @@
      "label": "Victoire Aston Villa",
      "market": "Résultat du match (t. rég)",
      "sel": "Aston Villa",
-     "odds": 3.35,
-     "p": 0.3051,
+     "odds": 3.42,
+     "p": 0.3045,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -50495,7 +50504,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Twente",
      "odds": 1.18,
-     "p": 0.7709,
+     "p": 0.7697,
      "cond": {
       "k": "diff",
       "side": "home",
