@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:29:52.944965+00:00",
+ "generated": "2026-12-13T18:23:25.711895+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -137,7 +137,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T17:29:52.944965+00:00",
+   "created": "2026-12-13T18:23:25.711895+00:00",
    "name": "Semi-safe"
   },
   {
@@ -273,7 +273,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T17:29:52.944965+00:00",
+   "created": "2026-12-13T18:23:25.711895+00:00",
    "name": "Safe"
   },
   {
@@ -413,7 +413,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T17:29:52.944965+00:00",
+   "created": "2026-12-13T18:23:25.711895+00:00",
    "name": "Hard"
   },
   {
@@ -482,8 +482,8 @@
      },
      "kind": "player",
      "why": "Bayern Munich 2e vs Hoffenheim 15e · forme 9/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 50 %) · Nathaniel Brown : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 1) · Luis Díaz : 4 but(s)/passe(s) déc. sur 6 matchs joués (5 derniers : 4) · Lennart Karl : 3 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 2)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 0 passe(s), 2 tirs (1 cadrés) | 0 but(s), 0 passe(s), 3 tirs (1 cadrés) | 0 but(s), 1 passe(s), 1 tirs (0 cadrés)",
      "surprise": true,
      "lg": "ger.1",
      "espn": {
@@ -514,8 +514,8 @@
      },
      "kind": "small_bet",
      "why": "Fenerbahçe 6e vs Trabzonspor 2e · forme 8/15 vs 15/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 46 %) · historique compatible : Trabzonspor 13/15, Fenerbahce 7/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "surprise": true,
      "lg": "tur.1",
      "espn": {
@@ -523,8 +523,7 @@
       "id": "401888223",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "3-1 · 67'"
+     }
     },
     {
      "event_id": "bc-1294192507641856",
@@ -1423,8 +1422,8 @@
      },
      "kind": "small_cap",
      "why": "AZ 5e vs NEC Nimègue 13e · forme 7/15 vs 6/15 · écart moyen en défaite 1.71 · 2 confrontations · proba 81 % · historique compatible : NEC Nijmegen 13/15, AZ Alkmaar 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "NEC Nimègue ne perd pas ou perd de 3 buts ou moins",
      "lg": "ned.1",
@@ -1433,8 +1432,7 @@
       "id": "401875519",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-1 · 87'"
+     }
     },
     {
      "event_id": "bc-1299858409418756",
@@ -1457,8 +1455,8 @@
      },
      "kind": "small_cap",
      "why": "Fenerbahçe 6e vs Trabzonspor 2e · forme 8/15 vs 15/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 76 % · cote sous-estimée (Betclic 68 %) · historique compatible : Trabzonspor 15/15, Fenerbahce 8/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Trabzonspor ne perd pas ou perd de 3 buts ou moins",
      "lg": "tur.1",
@@ -1467,8 +1465,7 @@
       "id": "401888223",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "3-1 · 67'"
+     }
     },
     {
      "event_id": "bc-1303892872658944",
@@ -1516,8 +1513,8 @@
      },
      "kind": "other",
      "why": "AS Monaco 5e vs Rennes 10e · forme 8/15 vs 4/15 · écart moyen en défaite 1.89 · 2 confrontations · proba 86 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-2",
      "evo": "modifié",
      "prev": "AS Monaco ne perd pas ou perd de 2 buts ou moins",
      "lg": "fra.1",
@@ -1526,8 +1523,7 @@
       "id": "401876369",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · 54'"
+     }
     },
     {
      "event_id": "bc-1294350294216704",
@@ -1550,8 +1546,8 @@
      },
      "kind": "vn",
      "why": "Bayern Munich 2e vs Hoffenheim 15e · forme 9/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 86 % · cote sous-estimée (Betclic 74 %) · historique compatible : Bayern Munich 15/15, TSG Hoffenheim 11/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Bayern Munich ne perd pas ou perd de 1 but ou moins",
      "lg": "ger.1",
@@ -1560,8 +1556,7 @@
       "id": "401884707",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1294254874841088",
@@ -1592,7 +1587,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-2 · HT"
+     "live": "0-6 · 90'+2'"
     },
     {
      "event_id": "bc-1294192834801664",
@@ -1624,7 +1619,8 @@
       "id": "401882768",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1300729505513472",
@@ -1656,7 +1652,8 @@
       "id": "401883092",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1300750322921472",
@@ -1689,7 +1686,8 @@
       "id": "401885367",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · 23'"
     },
     {
      "event_id": "bc-1303892722716672",
@@ -2715,16 +2713,15 @@
      },
      "kind": "small_cap",
      "why": "AZ 5e vs NEC Nimègue 13e · forme 7/15 vs 6/15 · écart moyen en défaite 1.71 · 2 confrontations · proba 94 % · historique compatible : NEC Nijmegen 15/15, AZ Alkmaar 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
       "id": "401875519",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-1 · 87'"
+     }
     },
     {
      "event_id": "bc-1299858409418756",
@@ -2747,16 +2744,15 @@
      },
      "kind": "small_cap",
      "why": "Fenerbahçe 6e vs Trabzonspor 2e · forme 8/15 vs 15/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 94 % · historique compatible : Trabzonspor 15/15, Fenerbahce 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-1",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888223",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "3-1 · 67'"
+     }
     },
     {
      "event_id": "bc-1303892872658944",
@@ -2804,16 +2800,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "AS Monaco 5e vs Rennes 10e · forme 8/15 vs 4/15 · écart moyen en défaite 1.89 · 2 confrontations · proba 91 % · historique compatible : AS Monaco 14/15, Stade Rennais 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-2",
      "lg": "fra.1",
      "espn": {
       "lg": "fra.1",
       "id": "401876369",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · 54'"
+     }
     },
     {
      "event_id": "bc-1294350294216704",
@@ -2836,16 +2831,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Bayern Munich 2e vs Hoffenheim 15e · forme 9/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 95 % · cote sous-estimée (Betclic 88 %) · historique compatible : Bayern Munich 15/15, TSG Hoffenheim 14/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "lg": "ger.1",
      "espn": {
       "lg": "ger.1",
       "id": "401884707",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1294192834801664",
@@ -2876,7 +2870,8 @@
       "id": "401882768",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1300729505513472",
@@ -2907,7 +2902,8 @@
       "id": "401883092",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1300750322921472",
@@ -2938,7 +2934,8 @@
       "id": "401885367",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · 23'"
     },
     {
      "event_id": "bc-1303892722716672",
@@ -4066,8 +4063,8 @@
      },
      "kind": "other",
      "why": "AZ 5e vs NEC Nimègue 13e · forme 7/15 vs 6/15 · écart moyen en défaite 1.71 · 2 confrontations · proba 73 % · cote sous-estimée (Betclic 67 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
      "lg": "ned.1",
@@ -4076,8 +4073,7 @@
       "id": "401875519",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "0-1 · 87'"
+     }
     },
     {
      "event_id": "bc-1299858409418756",
@@ -4100,8 +4096,8 @@
      },
      "kind": "small_bet",
      "why": "Fenerbahçe 6e vs Trabzonspor 2e · forme 8/15 vs 15/15 · écart moyen en défaite 1.33 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 47 %) · historique compatible : Trabzonspor 13/15, Fenerbahce 7/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
      "lg": "tur.1",
@@ -4110,8 +4106,7 @@
       "id": "401888223",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "3-1 · 67'"
+     }
     },
     {
      "event_id": "bc-1303892872658944",
@@ -4157,8 +4152,8 @@
      },
      "kind": "other",
      "why": "AS Monaco 5e vs Rennes 10e · forme 8/15 vs 4/15 · écart moyen en défaite 1.89 · 2 confrontations · proba 86 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "4-2",
      "evo": "repris",
      "lg": "fra.1",
      "espn": {
@@ -4166,8 +4161,7 @@
       "id": "401876369",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · 54'"
+     }
     },
     {
      "event_id": "bc-1294350294216704",
@@ -4190,8 +4184,8 @@
      },
      "kind": "big_win",
      "why": "Bayern Munich 2e vs Hoffenheim 15e · forme 9/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 60 % · cote sous-estimée (Betclic 52 %) · historique compatible : Bayern Munich 9/15, TSG Hoffenheim 8/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "evo": "modifié",
      "prev": "Bayern Munich ou nul (VN)",
      "lg": "ger.1",
@@ -4200,8 +4194,7 @@
       "id": "401884707",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "1-1 · HT"
+     }
     },
     {
      "event_id": "bc-1294254874841088",
@@ -4232,7 +4225,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "0-2 · HT"
+     "live": "0-6 · 90'+2'"
     },
     {
      "event_id": "bc-1294192834801664",
@@ -4264,7 +4257,8 @@
       "id": "401882768",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · HT"
     },
     {
      "event_id": "bc-1300729505513472",
@@ -4295,7 +4289,8 @@
       "id": "401883092",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-1 · HT"
     },
     {
      "event_id": "bc-1300750322921472",
@@ -4328,7 +4323,8 @@
       "id": "401885367",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "1-0 · 23'"
     },
     {
      "event_id": "bc-1303892722716672",
@@ -45321,7 +45317,7 @@
    "home": "Werder Brême",
    "away": "Bayer Leverkusen",
    "lg": "ger.1",
-   "why": "Bayer Leverkusen 3e vs Werder Brême 7e · forme 12/15 vs 7/15 · Werder Brême : 1 défaites de suite · écart moyen en défaite 1.67 · 2 confrontations",
+   "why": "Bayer Leverkusen 4e vs Werder Brême 7e · forme 12/15 vs 7/15 · Werder Brême : 1 défaites de suite · écart moyen en défaite 1.67 · 2 confrontations",
    "n_markets": 242,
    "safe": {
     "label": "Bayer Leverkusen ne perd pas ou perd de 2 buts ou moins",
@@ -45710,7 +45706,7 @@
    "home": "Ajax Amsterdam",
    "away": "Cambuur Leeuwarden",
    "lg": "ned.1",
-   "why": "Ajax Amsterdam 3e vs Cambuur Leeuwarden 10e · forme 11/15 vs 7/15 · Cambuur Leeuwarden : 1 défaites de suite · écart moyen en défaite 2.67",
+   "why": "Ajax Amsterdam 3e vs Cambuur Leeuwarden 12e · forme 11/15 vs 7/15 · Cambuur Leeuwarden : 1 défaites de suite · écart moyen en défaite 2.67",
    "n_markets": 191,
    "safe": {
     "label": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou moins",
@@ -45915,7 +45911,7 @@
    "home": "Naples",
    "away": "Milan AC",
    "lg": "ita.1",
-   "why": "Naples 9e vs Milan AC 4e · forme 5/15 vs 15/15 · écart moyen en défaite 1.67 · 2 confrontations",
+   "why": "Naples 9e vs Milan AC 3e · forme 5/15 vs 15/15 · écart moyen en défaite 1.67 · 2 confrontations",
    "n_markets": 247,
    "safe": {
     "label": "Milan AC ne perd pas ou perd de 2 buts ou moins",
@@ -46315,7 +46311,7 @@
    "home": "Real Madrid",
    "away": "Osasuna",
    "lg": "esp.1",
-   "why": "Real Madrid 2e vs Osasuna 11e · forme 10/15 vs 8/15 · écart moyen en défaite 2.43 · 2 confrontations",
+   "why": "Real Madrid 2e vs Osasuna 12e · forme 10/15 vs 8/15 · écart moyen en défaite 2.43 · 2 confrontations",
    "n_markets": 104,
    "safe": {
     "label": "Osasuna ne perd pas ou perd de 4 buts ou moins",
@@ -49431,7 +49427,7 @@
    "home": "Kasimpasa",
    "away": "Fenerbahçe",
    "lg": "tur.1",
-   "why": "Fenerbahçe 6e vs Kasimpasa 5e · forme 8/15 vs 10/15 · écart moyen en défaite 1.25 · 2 confrontations",
+   "why": "Fenerbahçe 5e vs Kasimpasa 6e · forme 8/15 vs 10/15 · écart moyen en défaite 1.25 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -49441,7 +49437,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Fenerbahçe",
      "odds": 1.48,
-     "p": 0.4175,
+     "p": 0.4177,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -49459,7 +49455,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Kasimpasa",
      "odds": 5.1,
-     "p": 0.3091,
+     "p": 0.309,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49493,7 +49489,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Amed Sportif Faaliyetler",
      "odds": 2.0,
-     "p": 0.4886,
+     "p": 0.4861,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49527,7 +49523,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Lazio",
      "odds": 2.2,
-     "p": 0.4954,
+     "p": 0.5169,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -49618,7 +49614,7 @@
    "home": "Telstar",
    "away": "Willem II",
    "lg": "ned.1",
-   "why": "Telstar 16e vs Willem II 18e · forme 5/15 vs 5/15 · écart moyen en défaite 2.54",
+   "why": "Telstar 16e vs Willem II 18e · forme 2/15 vs 6/15 · écart moyen en défaite 2.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -49628,7 +49624,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Telstar",
      "odds": 1.66,
-     "p": 0.4778,
+     "p": 0.4221,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49652,7 +49648,7 @@
    "home": "Bayern Munich",
    "away": "Werder Brême",
    "lg": "ger.1",
-   "why": "Bayern Munich 2e vs Werder Brême 7e · forme 9/15 vs 7/15 · Werder Brême : 1 défaites de suite · écart moyen en défaite 1.67 · 2 confrontations",
+   "why": "Bayern Munich 3e vs Werder Brême 7e · forme 8/15 vs 7/15 · Werder Brême : 1 défaites de suite · écart moyen en défaite 1.67 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -49662,7 +49658,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Bayern Munich",
      "odds": 1.25,
-     "p": 0.5271,
+     "p": 0.5258,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49674,21 +49670,6 @@
       "semi",
       "hard"
      ]
-    },
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 6.1,
-     "p": 0.3091,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
     }
    ],
    "in": []
@@ -49701,7 +49682,7 @@
    "home": "Lecce",
    "away": "Inter Milan",
    "lg": "ita.1",
-   "why": "Inter Milan 3e vs Lecce 15e · forme 8/15 vs 4/15 · Lecce : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
+   "why": "Inter Milan 2e vs Lecce 15e · forme 9/15 vs 4/15 · Lecce : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -49711,7 +49692,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Inter Milan",
      "odds": 1.27,
-     "p": 0.7239,
+     "p": 0.7026,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -50031,7 +50012,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Konyaspor",
      "odds": 1.39,
-     "p": 0.6151,
+     "p": 0.6157,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50055,7 +50036,7 @@
    "home": "Brentford",
    "away": "Newcastle",
    "lg": "eng.1",
-   "why": "Brentford 4e vs Newcastle 9e · forme 11/15 vs 10/15 · écart moyen en défaite 1.57 · 2 confrontations",
+   "why": "Brentford 5e vs Newcastle 8e · forme 11/15 vs 10/15 · écart moyen en défaite 1.57 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50138,7 +50119,7 @@
    "home": "Istanbul Basaksehir",
    "away": "BB Erzurumspor",
    "lg": "tur.1",
-   "why": "Istanbul Basaksehir 7e vs BB Erzurumspor 13e · forme 13/15 vs 1/15 · BB Erzurumspor : 1 défaites de suite · écart moyen en défaite 2.25",
+   "why": "Istanbul Basaksehir 8e vs BB Erzurumspor 13e · forme 13/15 vs 1/15 · BB Erzurumspor : 1 défaites de suite · écart moyen en défaite 2.25",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50148,7 +50129,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Istanbul Basaksehir",
      "odds": 1.64,
-     "p": 0.5607,
+     "p": 0.558,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50429,7 +50410,7 @@
    "home": "Bayer Leverkusen",
    "away": "Eintracht Francfort",
    "lg": "ger.1",
-   "why": "Bayer Leverkusen 3e vs Eintracht Francfort 6e · forme 12/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations",
+   "why": "Bayer Leverkusen 4e vs Eintracht Francfort 6e · forme 12/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50463,7 +50444,7 @@
    "home": "Bournemouth",
    "away": "Coventry",
    "lg": "eng.1",
-   "why": "Bournemouth 8e vs Coventry 14e · forme 10/15 vs 6/15 · Coventry : 1 défaites de suite · écart moyen en défaite 2.22",
+   "why": "Bournemouth 9e vs Coventry 15e · forme 7/15 vs 6/15 · Coventry : 1 défaites de suite · écart moyen en défaite 2.22",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50473,7 +50454,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Bournemouth",
      "odds": 1.4,
-     "p": 0.5908,
+     "p": 0.5581,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50580,7 +50561,7 @@
    "home": "Valence",
    "away": "Espanyol",
    "lg": "esp.1",
-   "why": "Valence 15e vs Espanyol 14e · forme 10/15 vs 9/15 · écart moyen en défaite 1.3 · 2 confrontations",
+   "why": "Valence 15e vs Espanyol 14e · forme 8/15 vs 9/15 · écart moyen en défaite 1.3 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50590,7 +50571,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Espanyol",
      "odds": 3.2,
-     "p": 0.3539,
+     "p": 0.3549,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -50608,7 +50589,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Valence",
      "odds": 2.1,
-     "p": 0.3427,
+     "p": 0.343,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50626,7 +50607,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.23,
-     "p": 0.3034,
+     "p": 0.3021,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50691,7 +50672,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "AZ",
      "odds": 1.55,
-     "p": 0.5268,
+     "p": 0.5019,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -50699,6 +50680,24 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire SBV Excelsior",
+     "market": "Résultat du match (t. rég)",
+     "sel": "SBV Excelsior",
+     "odds": 4.65,
+     "p": 0.3174,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -50749,7 +50748,7 @@
    "home": "Milan AC",
    "away": "Côme",
    "lg": "ita.1",
-   "why": "Milan AC 4e vs Côme 5e · forme 15/15 vs 9/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "why": "Milan AC 3e vs Côme 5e · forme 15/15 vs 9/15 · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50801,7 +50800,7 @@
    "home": "Liverpool",
    "away": "Tottenham",
    "lg": "eng.1",
-   "why": "Liverpool 3e vs Tottenham 11e · forme 8/15 vs 8/15 · écart moyen en défaite 2.11 · 2 confrontations",
+   "why": "Liverpool 4e vs Tottenham 11e · forme 8/15 vs 8/15 · écart moyen en défaite 2.11 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50850,7 +50849,7 @@
    "home": "Osasuna",
    "away": "Villarreal",
    "lg": "esp.1",
-   "why": "Villarreal 6e vs Osasuna 11e · forme 12/15 vs 8/15 · écart moyen en défaite 2.43 · 2 confrontations",
+   "why": "Villarreal 7e vs Osasuna 12e · forme 12/15 vs 8/15 · écart moyen en défaite 2.43 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51126,7 +51125,7 @@
    "home": "Roma",
    "away": "Juventus",
    "lg": "ita.1",
-   "why": "Roma 2e vs Juventus 7e · forme 12/15 vs 10/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "why": "Roma 4e vs Juventus 7e · forme 9/15 vs 10/15 · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51136,7 +51135,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Roma",
      "odds": 1.89,
-     "p": 0.5264,
+     "p": 0.4952,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51194,7 +51193,7 @@
    "home": "Utrecht",
    "away": "Heerenveen",
    "lg": "ned.1",
-   "why": "Heerenveen 2e vs Utrecht 11e · forme 15/15 vs 6/15 · écart moyen en défaite 2.67 · 2 confrontations",
+   "why": "Heerenveen 2e vs Utrecht 13e · forme 15/15 vs 6/15 · écart moyen en défaite 2.67 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51272,7 +51271,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Genclerbirligi",
      "odds": 2.85,
-     "p": 0.4286,
+     "p": 0.4285,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51290,7 +51289,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Corum Belediyespor",
      "odds": 2.15,
-     "p": 0.3969,
+     "p": 0.3972,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -51314,7 +51313,7 @@
    "home": "NEC Nimègue",
    "away": "ADO La Haye",
    "lg": "ned.1",
-   "why": "NEC Nimègue 13e vs ADO La Haye 17e · forme 6/15 vs 3/15 · ADO La Haye : 2 défaites de suite · écart moyen en défaite 1.78",
+   "why": "NEC Nimègue 10e vs ADO La Haye 17e · forme 9/15 vs 4/15 · écart moyen en défaite 1.78",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51324,7 +51323,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "NEC Nimègue",
      "odds": 1.47,
-     "p": 0.5146,
+     "p": 0.5278,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51486,7 +51485,7 @@
    "home": "Feyenoord",
    "away": "Twente",
    "lg": "ned.1",
-   "why": "Feyenoord 6e vs Twente 4e · forme 2/15 vs 10/15 · Twente : 1 défaites de suite · écart moyen en défaite 1.17 · 2 confrontations",
+   "why": "Feyenoord 6e vs Twente 4e · forme 1/15 vs 10/15 · Twente : 1 défaites de suite · écart moyen en défaite 1.17 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51496,7 +51495,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Twente",
      "odds": 2.87,
-     "p": 0.3859,
+     "p": 0.4197,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -51514,7 +51513,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Feyenoord",
      "odds": 2.03,
-     "p": 0.3624,
+     "p": 0.3314,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51538,7 +51537,7 @@
    "home": "Cambuur Leeuwarden",
    "away": "Groningen",
    "lg": "ned.1",
-   "why": "Cambuur Leeuwarden 10e vs Groningen 12e · forme 7/15 vs 2/15 · écart moyen en défaite 2.12",
+   "why": "Cambuur Leeuwarden 12e vs Groningen 9e · forme 7/15 vs 5/15 · écart moyen en défaite 2.12",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51548,7 +51547,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Cambuur Leeuwarden",
      "odds": 2.7,
-     "p": 0.3943,
+     "p": 0.3875,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51566,7 +51565,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Groningen",
      "odds": 2.18,
-     "p": 0.3385,
+     "p": 0.3456,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -51590,7 +51589,7 @@
    "home": "Sunderland",
    "away": "Crystal Palace",
    "lg": "eng.1",
-   "why": "Sunderland 17e vs Crystal Palace 20e · forme 7/15 vs 1/15 · écart moyen en défaite 2.0",
+   "why": "Sunderland 17e vs Crystal Palace 20e · forme 5/15 vs 1/15 · écart moyen en défaite 2.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51600,7 +51599,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Sunderland",
      "odds": 2.05,
-     "p": 0.4491,
+     "p": 0.4414,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51618,7 +51617,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Crystal Palace",
      "odds": 3.32,
-     "p": 0.3212,
+     "p": 0.3133,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -51642,35 +51641,17 @@
    "home": "Nottingham Forest",
    "away": "Everton",
    "lg": "eng.1",
-   "why": "Nottingham Forest 15e vs Everton 13e · forme 8/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "why": "Nottingham Forest 14e vs Everton 13e · forme 6/15 vs 2/15 · Everton : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Everton",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Everton",
-     "odds": 3.43,
-     "p": 0.3555,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.25,
-     "p": 0.3436,
+     "p": 0.3642,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51685,7 +51666,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nottingham Forest",
      "odds": 2.0,
-     "p": 0.3009,
+     "p": 0.3279,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51693,6 +51674,24 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Everton",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Everton",
+     "odds": 3.43,
+     "p": 0.3079,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -51709,7 +51708,7 @@
    "home": "Brighton",
    "away": "Ipswich",
    "lg": "eng.1",
-   "why": "Brighton 5e vs Ipswich 18e · forme 5/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations",
+   "why": "Brighton 3e vs Ipswich 18e · forme 5/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51719,7 +51718,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Brighton",
      "odds": 1.35,
-     "p": 0.633,
+     "p": 0.6329,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51795,7 +51794,7 @@
    "home": "Torino",
    "away": "Cagliari",
    "lg": "ita.1",
-   "why": "Torino 13e vs Cagliari 12e · forme 2/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations",
+   "why": "Torino 13e vs Cagliari 12e · forme 3/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51805,7 +51804,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Torino",
      "odds": 2.0,
-     "p": 0.4305,
+     "p": 0.4355,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51823,7 +51822,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Cagliari",
      "odds": 3.53,
-     "p": 0.3626,
+     "p": 0.3385,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -51847,7 +51846,7 @@
    "home": "Fribourg",
    "away": "Stuttgart",
    "lg": "ger.1",
-   "why": "Fribourg 4e vs Stuttgart 10e · forme 11/15 vs 8/15 · écart moyen en défaite 1.62 · 2 confrontations",
+   "why": "Fribourg 2e vs Stuttgart 10e · forme 11/15 vs 8/15 · écart moyen en défaite 1.62 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51857,7 +51856,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Fribourg",
      "odds": 1.97,
-     "p": 0.4981,
+     "p": 0.5031,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51881,7 +51880,7 @@
    "home": "Celta Vigo",
    "away": "Atlético Madrid",
    "lg": "esp.1",
-   "why": "Atlético Madrid 3e vs Celta Vigo 16e · forme 6/15 vs 1/15 · Celta Vigo : 3 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations",
+   "why": "Atlético Madrid 3e vs Celta Vigo 16e · forme 7/15 vs 1/15 · Celta Vigo : 3 défaites de suite · écart moyen en défaite 1.62 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51891,7 +51890,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Atlético Madrid",
      "odds": 1.84,
-     "p": 0.5309,
+     "p": 0.5317,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -51915,7 +51914,7 @@
    "home": "Go Ahead Eagles",
    "away": "Ajax Amsterdam",
    "lg": "ned.1",
-   "why": "Ajax Amsterdam 3e vs Go Ahead Eagles 9e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations",
+   "why": "Ajax Amsterdam 3e vs Go Ahead Eagles 11e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51959,7 +51958,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
      "odds": 1.43,
-     "p": 0.6103,
+     "p": 0.6156,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51983,7 +51982,7 @@
    "home": "Union Berlin",
    "away": "Hoffenheim",
    "lg": "ger.1",
-   "why": "Hoffenheim 15e vs Union Berlin 17e · forme 4/15 vs 0/15 · Union Berlin : 5 défaites de suite · écart moyen en défaite 2.78 · 2 confrontations",
+   "why": "Hoffenheim 15e vs Union Berlin 17e · forme 7/15 vs 0/15 · Union Berlin : 5 défaites de suite · écart moyen en défaite 2.78 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -51993,7 +51992,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Hoffenheim",
      "odds": 1.8,
-     "p": 0.455,
+     "p": 0.4828,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -52011,7 +52010,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Union Berlin",
      "odds": 3.48,
-     "p": 0.3123,
+     "p": 0.3081,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -52250,7 +52249,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "PSV Eindhoven",
      "odds": 1.08,
-     "p": 0.6773,
+     "p": 0.6997,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -52326,7 +52325,7 @@
    "home": "Deportivo La Corogne",
    "away": "Real Madrid",
    "lg": "esp.1",
-   "why": "Real Madrid 2e vs Deportivo La Corogne 12e · forme 10/15 vs 7/15 · écart moyen en défaite 1.8",
+   "why": "Real Madrid 2e vs Deportivo La Corogne 11e · forme 10/15 vs 5/15 · écart moyen en défaite 1.8",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -52336,7 +52335,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Real Madrid",
      "odds": 1.26,
-     "p": 0.5912,
+     "p": 0.5926,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -52412,7 +52411,7 @@
    "home": "Athletic Bilbao",
    "away": "Betis",
    "lg": "esp.1",
-   "why": "Athletic Bilbao 7e vs Betis 4e · forme 8/15 vs 8/15 · écart moyen en défaite 2.5 · 2 confrontations",
+   "why": "Athletic Bilbao 6e vs Betis 4e · forme 8/15 vs 8/15 · écart moyen en défaite 2.5 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -52422,7 +52421,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Athletic Bilbao",
      "odds": 1.93,
-     "p": 0.3688,
+     "p": 0.3676,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -52440,7 +52439,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Betis",
      "odds": 3.22,
-     "p": 0.3493,
+     "p": 0.3278,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -52452,6 +52451,21 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.45,
+     "p": 0.3046,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
     }
    ],
    "in": []
@@ -52462,8 +52476,8 @@
    "played": 13,
    "won": 5,
    "rate": 38,
-   "legs": 235,
-   "legs_won": 217,
+   "legs": 239,
+   "legs_won": 220,
    "legs_rate": 92,
    "roi": -37,
    "pending": 2
@@ -52472,8 +52486,8 @@
    "played": 14,
    "won": 2,
    "rate": 14,
-   "legs": 243,
-   "legs_won": 192,
+   "legs": 247,
+   "legs_won": 194,
    "legs_rate": 79,
    "roi": -82,
    "pending": 1
@@ -52482,9 +52496,9 @@
    "played": 14,
    "won": 0,
    "rate": 0,
-   "legs": 246,
-   "legs_won": 159,
-   "legs_rate": 65,
+   "legs": 250,
+   "legs_won": 160,
+   "legs_rate": 64,
    "roi": -100,
    "pending": 1
   },
@@ -52499,19 +52513,19 @@
    "pending": 0
   },
   "shot": {
-   "played": 34,
-   "won": 13,
-   "rate": 38,
-   "pending": 3
+   "played": 36,
+   "won": 14,
+   "rate": 39,
+   "pending": 1
   }
  },
  "diag": {
   "events_received": 533,
-  "events_upcoming": 120,
-  "analysed": 120,
-  "with_stats": 111,
-  "stats_calls": 114,
-  "stats_errors": 99,
+  "events_upcoming": 113,
+  "analysed": 113,
+  "with_stats": 107,
+  "stats_calls": 231,
+  "stats_errors": 107,
   "settled": 14,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": [
@@ -52522,7 +52536,6 @@
   ]
  },
  "log": [
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
@@ -52536,6 +52549,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ]
 }
