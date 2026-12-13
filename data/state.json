@@ -26178,43 +26178,43 @@
      }
     },
     {
-     "event_id": "bc-1294235179442176",
+     "event_id": "bc-1300852927135744",
      "sport": "football",
-     "competition": "Italie Serie A • J15",
-     "start": "2026-12-13T14:00:00.000Z",
-     "home": "Inter Milan",
-     "away": "Torino",
-     "label": "M. Thuram ou F. Esposito marque (au moins un)",
-     "market": "Double Chance : le joueur marque 2 buts ou + (t. rég)",
-     "sel": "M. Thuram / F. Esposito",
-     "odds": 2.13,
-     "p": 0.6156,
-     "p_market": 0.4347,
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-13T20:30:00.000Z",
+     "home": "FC Porto",
+     "away": "Estrela",
+     "label": "Pepê A.C. ou G. Veiga buteur ou passeur décisif (au moins un)",
+     "market": "Double chance - Passeur décisif",
+     "sel": "Pepê A.C. / G. Veiga",
+     "odds": 1.81,
+     "p": 0.6273,
+     "p_market": 0.5116,
      "cond": {
       "k": "players_any",
-      "stat": "goals",
+      "stat": "ga",
       "players": [
-       "M. Thuram",
-       "F. Esposito"
+       "Pepê A.C.",
+       "G. Veiga"
       ],
       "min": 1
      },
      "kind": "player",
-     "why": "Inter Milan 3e vs Torino 13e · forme 8/15 vs 2/15 · écart moyen en défaite 1.55 · 2 confrontations · proba 62 % · cote sous-estimée (Betclic 43 %) · Marcus Thuram : 7 but(s) sur 10 matchs joués (5 derniers : 4) · Pio Esposito : 6 but(s) sur 10 matchs joués (5 derniers : 6)",
+     "why": "FC Porto 1e vs Estrela 12e · forme 13/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 51 %) · Pepê : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2) · contre cet adversaire : 0 en 2 · Gabri Veiga : 8 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4)",
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "ita.1",
+     "lg": "por.1",
      "espn": {
-      "lg": "ita.1",
-      "id": "401874766",
+      "lg": "por.1",
+      "id": "401885369",
       "swap": false,
       "day": "20261213"
      }
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T10:16:13.528776+00:00",
+   "created": "2026-12-13T10:18:44.584321+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -28882,14 +28882,45 @@
       "swap": false,
       "day": "20261214"
      }
+    },
+    {
+     "event_id": "bc-1301520676040704",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-14T20:15:00.000Z",
+     "home": "Benfica",
+     "away": "Sporting Braga",
+     "label": "Sporting Braga ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sporting Braga ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.06,
+     "p": 0.8728,
+     "p_market": 0.9018,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Benfica 2e vs Sporting Braga 3e · forme 15/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 87 % · historique compatible : Sporting CP 15/15, Benfica 11/15",
+     "result": null,
+     "score": "",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885368",
+      "swap": false,
+      "day": "20261214"
+     }
     }
    ],
-   "odds": 1.17,
-   "p": 0.7881,
+   "odds": 1.24,
+   "p": 0.6878,
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:16:13.528776+00:00"
+   "created": "2026-12-13T10:18:44.584321+00:00"
   },
   "2026-12-14-semi": {
    "cat": "semi",
@@ -28955,15 +28986,46 @@
       "swap": false,
       "day": "20261214"
      }
+    },
+    {
+     "event_id": "bc-1301520676040704",
+     "sport": "football",
+     "competition": "Liga Betclic • J14",
+     "start": "2026-12-14T20:15:00.000Z",
+     "home": "Benfica",
+     "away": "Sporting Braga",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8594,
+     "p_market": 0.8281,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Benfica 2e vs Sporting Braga 3e · forme 15/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 86 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Sporting Braga ne perd pas ou perd de 3 buts ou moins",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885368",
+      "swap": false,
+      "day": "20261214"
+     }
     }
    ],
-   "odds": 1.42,
-   "p": 0.7188,
+   "odds": 1.63,
+   "p": 0.6177,
    "based_on": "2026-12-14-safe",
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:16:13.528776+00:00"
+   "created": "2026-12-13T10:18:44.584321+00:00"
   }
  },
  "log": [
@@ -29028,7 +29090,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-13T10:16:13.528776+00:00",
+ "last_run": "2026-12-13T10:18:44.584321+00:00",
  "analysed": {
   "bc-1294192624033792": {
    "id": "bc-1294192624033792",
@@ -45724,7 +45786,7 @@
    "away": "Alverca Futebol",
    "lg": "por.1",
    "why": "Vitoria Guimaraes 15e vs Alverca Futebol 9e · forme 6/15 vs 7/15 · écart moyen en défaite 1.4",
-   "n_markets": 152,
+   "n_markets": 219,
    "safe": {
     "label": "Alverca Futebol ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -45888,18 +45950,18 @@
   "bc-1300852927135744": {
    "id": "bc-1300852927135744",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-13T20:30:00.000Z",
    "home": "FC Porto",
    "away": "Estrela",
    "lg": "por.1",
    "why": "FC Porto 1e vs Estrela 12e · forme 13/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations",
-   "n_markets": 102,
+   "n_markets": 177,
    "safe": {
     "label": "Estrela ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Estrela ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.22,
+    "odds": 1.23,
     "p": 0.8623,
     "cond": {
      "k": "diff",
@@ -45917,6 +45979,25 @@
    },
    "reason": "Retenu pour le Safe",
    "picks": [
+    {
+     "label": "Estrela ne perd pas ou perd de 5 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Estrela ne perd pas ou perd de 5 buts ou -",
+     "odds": 1.02,
+     "p": 0.9783,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -5,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Estrela ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
@@ -45958,7 +46039,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.13,
+     "odds": 1.14,
      "p": 0.8702,
      "cond": {
       "k": "total",
@@ -45974,7 +46055,7 @@
      "label": "Estrela ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Estrela ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.22,
+     "odds": 1.23,
      "p": 0.8623,
      "cond": {
       "k": "diff",
@@ -45990,48 +46071,11 @@
      ]
     },
     {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.1,
-     "p": 0.8478,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Veiga ou B. Sainz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Veiga / B. Sainz",
-     "odds": 1.15,
-     "p": 0.8429,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Veiga",
-       "B. Sainz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Samu Ag. ou A. Silva buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Samu Ag. / A. Silva",
-     "odds": 1.11,
-     "p": 0.8342,
+     "odds": 1.1,
+     "p": 0.8418,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -46048,11 +46092,32 @@
      ]
     },
     {
+     "label": "Samu Ag. ou G. Veiga buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Samu Ag. / G. Veiga",
+     "odds": 1.12,
+     "p": 0.8267,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Samu Ag.",
+       "G. Veiga"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Samu Ag. ou B. Sainz buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Samu Ag. / B. Sainz",
-     "odds": 1.11,
-     "p": 0.8342,
+     "odds": 1.12,
+     "p": 0.8267,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -46439,31 +46504,183 @@
   "bc-1301520676040704": {
    "id": "bc-1301520676040704",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-14T20:15:00.000Z",
    "home": "Benfica",
    "away": "Sporting Braga",
    "lg": "por.1",
    "why": "Benfica 2e vs Sporting Braga 3e · forme 15/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 169,
+   "safe": {
+    "label": "Sporting Braga ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Sporting Braga ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.06,
+    "p": 0.8728,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Benfica",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Benfica",
-     "odds": 1.43,
-     "p": 0.5074,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9595,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sporting Braga ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sporting Braga ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.06,
+     "p": 0.8728,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8594,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Prestianni ou V. Pavlidis buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Prestianni / V. Pavlidis",
+     "odds": 1.16,
+     "p": 0.8245,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Prestianni",
+       "V. Pavlidis"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sporting Braga ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sporting Braga ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.21,
+     "p": 0.8077,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Schjelderup ou V. Pavlidis buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Schjelderup / V. Pavlidis",
+     "odds": 1.19,
+     "p": 0.7996,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Schjelderup",
+       "V. Pavlidis"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Pavlidis ou G. Prestianni ou J. Duran marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "V. Pavlidis / G. Prestianni / J. Duran",
+     "odds": 1.16,
+     "p": 0.7927,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "V. Pavlidis",
+       "G. Prestianni",
+       "J. Duran"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Moreira ou V. Pavlidis buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Moreira / V. Pavlidis",
+     "odds": 1.17,
+     "p": 0.7914,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Moreira",
+       "V. Pavlidis"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
