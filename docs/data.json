@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:42:51.629183+00:00",
+ "generated": "2026-12-13T22:44:43.320765+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -137,7 +137,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T21:42:51.629183+00:00",
+   "created": "2026-12-13T22:44:43.320765+00:00",
    "name": "Semi-safe"
   },
   {
@@ -273,7 +273,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T21:42:51.629183+00:00",
+   "created": "2026-12-13T22:44:43.320765+00:00",
    "name": "Safe"
   },
   {
@@ -413,7 +413,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T21:42:51.629183+00:00",
+   "created": "2026-12-13T22:44:43.320765+00:00",
    "name": "Hard"
   },
   {
@@ -1893,8 +1893,8 @@
      },
      "kind": "small_cap",
      "why": "Real Valladolid 13e vs Tenerife 12e · forme 7/15 vs 8/15 · écart moyen en défaite 2.14 · proba 80 % · cote sous-estimée (Betclic 71 %) · historique compatible : Tenerife 13/15, Real Valladolid 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Tenerife ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -1903,8 +1903,7 @@
       "id": "401883087",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · 83'"
+     }
     },
     {
      "event_id": "bc-1303890683236352",
@@ -1954,8 +1953,8 @@
      },
      "kind": "small_cap",
      "why": "FC Porto 1e vs Estrela 12e · forme 13/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 87 % · cote sous-estimée (Betclic 78 %) · historique compatible : Estrela 14/15, FC Porto 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -1963,8 +1962,7 @@
       "id": "401885369",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · 52'"
+     }
     }
    ],
    "odds": 1671.15,
@@ -3137,16 +3135,15 @@
      },
      "kind": "small_cap",
      "why": "Real Valladolid 13e vs Tenerife 12e · forme 7/15 vs 8/15 · écart moyen en défaite 2.14 · proba 89 % · historique compatible : Tenerife 13/15, Real Valladolid 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883087",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · 83'"
+     }
     },
     {
      "event_id": "bc-1303890683236352",
@@ -3194,16 +3191,15 @@
      },
      "kind": "small_cap",
      "why": "FC Porto 1e vs Estrela 12e · forme 13/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 87 % · cote sous-estimée (Betclic 78 %) · historique compatible : Estrela 14/15, FC Porto 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885369",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · 52'"
+     }
     }
    ],
    "odds": 12.38,
@@ -4538,8 +4534,8 @@
      },
      "kind": "small_bet",
      "why": "Real Valladolid 13e vs Tenerife 12e · forme 7/15 vs 8/15 · écart moyen en défaite 2.14 · proba 61 % · cote sous-estimée (Betclic 47 %) · historique compatible : Tenerife 11/15, Real Valladolid 9/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Tenerife ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.2",
@@ -4548,8 +4544,7 @@
       "id": "401883087",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · 83'"
+     }
     },
     {
      "event_id": "bc-1303890683236352",
@@ -4597,8 +4592,8 @@
      },
      "kind": "small_cap",
      "why": "FC Porto 1e vs Estrela 12e · forme 13/15 vs 4/15 · écart moyen en défaite 1.6 · 2 confrontations · proba 87 % · cote sous-estimée (Betclic 78 %) · historique compatible : Estrela 14/15, FC Porto 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -4606,8 +4601,7 @@
       "id": "401885369",
       "swap": false,
       "day": "20261213"
-     },
-     "live": "2-1 · 52'"
+     }
     }
    ],
    "odds": 2580465.81,
@@ -29303,814 +29297,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1299831929700352",
-   "sport": "football",
-   "competition": "Arabie Saoudite PL • J15",
-   "start": "2026-12-12T16:00:00.000Z",
-   "home": "Al-Nassr",
-   "away": "Al-Shabab",
-   "lg": "ksa.1",
-   "why": "Al-Nassr 3e vs Al-Shabab 7e · forme 12/15 vs 13/15 · écart moyen en défaite 1.6 · 2 confrontations",
-   "n_markets": 133,
-   "safe": {
-    "label": "Al-Shabab ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Al-Shabab ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.26,
-    "p": 0.8656,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Al-Shabab ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al-Shabab ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.02,
-     "p": 0.9882,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Al-Shabab ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al-Shabab ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.08,
-     "p": 0.9473,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Al-Shabab ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Al-Shabab ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.26,
-     "p": 0.8656,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.09,
-     "p": 0.8636,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Ronaldo ou J. Félix buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Ronaldo / J. Félix",
-     "odds": 1.07,
-     "p": 0.8403,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Ronaldo",
-       "J. Félix"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Ronaldo ou J. Félix ou S. Haqawi marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "C. Ronaldo / J. Félix / S. Haqawi",
-     "odds": 1.12,
-     "p": 0.8267,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "C. Ronaldo",
-       "J. Félix",
-       "S. Haqawi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Ronaldo ou S. Haqawi buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Ronaldo / S. Haqawi",
-     "odds": 1.13,
-     "p": 0.8194,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Ronaldo",
-       "S. Haqawi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Ronaldo ou A. Al Hamdan buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Ronaldo / A. Al Hamdan",
-     "odds": 1.13,
-     "p": 0.8194,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Ronaldo",
-       "A. Al Hamdan"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-12",
-     "label": "Al-Shabab ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-12",
-     "label": "Al-Shabab ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-12",
-     "label": "Al-Shabab ne perd pas ou perd de 2 buts ou moins"
-    }
-   ]
-  },
-  {
-   "id": "bc-1299055115259904",
-   "sport": "football",
-   "competition": "Turquie Super Lig • J15",
-   "start": "2026-12-12T16:00:00.000Z",
-   "home": "Eyupspor",
-   "away": "Galatasaray",
-   "lg": "tur.1",
-   "why": "Galatasaray 1e vs Eyupspor 18e · forme 13/15 vs 1/15 · écart moyen en défaite 2.65 · 2 confrontations",
-   "n_markets": 85,
-   "safe": {
-    "label": "Galatasaray ou nul (VN)",
-    "market": "Double chance (t. rég)",
-    "sel": "Nul ou Galatasaray",
-    "odds": 1.02,
-    "p": 0.9254,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": 0,
-     "max": null
-    },
-    "kind": "vn",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Galatasaray ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Galatasaray",
-     "odds": 1.02,
-     "p": 0.9254,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.09,
-     "p": 0.9053,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Galatasaray",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Galatasaray",
-     "odds": 1.12,
-     "p": 0.835,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "B. Yılmaz ou A. Batrakov buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "B. Yılmaz / A. Batrakov",
-     "odds": 1.12,
-     "p": 0.8267,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "B. Yılmaz",
-       "A. Batrakov"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Gul ou B. Yılmaz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Gul / B. Yılmaz",
-     "odds": 1.13,
-     "p": 0.8194,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Gul",
-       "B. Yılmaz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Gul ou A. Batrakov buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Gul / A. Batrakov",
-     "odds": 1.14,
-     "p": 0.8122,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Gul",
-       "A. Batrakov"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Gul ou V. Osimhen marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "D. Gul / V. Osimhen",
-     "odds": 1.16,
-     "p": 0.7982,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "D. Gul",
-       "V. Osimhen"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "B. Yılmaz ou Y. Akgün buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "B. Yılmaz / Y. Akgün",
-     "odds": 1.16,
-     "p": 0.7982,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "B. Yılmaz",
-       "Y. Akgün"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1303889560207360",
-   "sport": "football",
-   "competition": "Maroc Botola Pro • J10",
-   "start": "2026-12-12T16:00:00.000Z",
-   "home": "Union Sportif Amal Tiznit",
-   "away": "Renaissance Ezzmamra",
-   "lg": "mar.1",
-   "why": "Renaissance Ezzmamra 16e vs Union Sportif Amal Tiznit 13e · forme 1/15 vs 5/15",
-   "n_markets": 77,
-   "safe": {
-    "label": "Renaissance Ezzmamra ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Renaissance Ezzmamra ne perd pas ou perd de 1 but exactement",
-    "odds": 1.06,
-    "p": 0.8889,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Renaissance Ezzmamra ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Renaissance Ezzmamra ne perd pas ou perd de 1 but exactement",
-     "odds": 1.06,
-     "p": 0.8889,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.12,
-     "p": 0.8566,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Renaissance Ezzmamra ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Renaissance Ezzmamra",
-     "odds": 1.33,
-     "p": 0.7001,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.4,
-     "p": 0.6713,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Essaghir ou A. Hamzaoui ou E. Obounou marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "J. Essaghir / A. Hamzaoui / E. Obounou",
-     "odds": 1.41,
-     "p": 0.6567,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "J. Essaghir",
-       "A. Hamzaoui",
-       "E. Obounou"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. Zraa ou J. Essaghir ou A. Hamzaoui marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "Y. Zraa / J. Essaghir / A. Hamzaoui",
-     "odds": 1.47,
-     "p": 0.6299,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Y. Zraa",
-       "J. Essaghir",
-       "A. Hamzaoui"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. Zraa ou J. Essaghir ou E. Obounou marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "Y. Zraa / J. Essaghir / E. Obounou",
-     "odds": 1.47,
-     "p": 0.6299,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Y. Zraa",
-       "J. Essaghir",
-       "E. Obounou"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Union Sportif Amal Tiznit ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Union Sportif Amal Tiznit ou Nul",
-     "odds": 1.47,
-     "p": 0.6271,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-12",
-     "label": "Renaissance Ezzmamra ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-12",
-     "label": "Renaissance Ezzmamra ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-12",
-     "label": "Plus de 1.5 buts"
-    }
-   ]
-  },
-  {
-   "id": "bc-1294287162601472",
-   "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
-   "start": "2026-12-12T16:15:00.000Z",
-   "home": "Paris SG",
-   "away": "Paris FC",
-   "lg": "fra.1",
-   "why": "Paris SG 3e vs Paris FC 3e · forme 10/15 vs 10/15 · écart moyen en défaite 1.0",
-   "n_markets": 120,
-   "safe": {
-    "label": "Paris FC ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Paris FC ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.21,
-    "p": 0.8976,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Paris FC ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Paris FC ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.06,
-     "p": 0.9532,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Paris FC ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Paris FC ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.21,
-     "p": 0.8976,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "O. Dembélé ou F. Torres buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "O. Dembélé / F. Torres",
-     "odds": 1.13,
-     "p": 0.8194,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "O. Dembélé",
-       "F. Torres"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Godts ou O. Dembélé buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Godts / O. Dembélé",
-     "odds": 1.15,
-     "p": 0.8052,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Godts",
-       "O. Dembélé"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Akliouche ou O. Dembélé buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Akliouche / O. Dembélé",
-     "odds": 1.19,
-     "p": 0.7781,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Akliouche",
-       "O. Dembélé"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Godts ou F. Torres buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Godts / F. Torres",
-     "odds": 1.21,
-     "p": 0.7652,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Godts",
-       "F. Torres"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Q. Ndjantou ou O. Dembélé buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Q. Ndjantou / O. Dembélé",
-     "odds": 1.22,
-     "p": 0.759,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Q. Ndjantou",
-       "O. Dembélé"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.12,
-     "p": 0.7554,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-12",
-     "label": "Paris FC ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-12",
-     "label": "Paris FC ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-12",
-     "label": "Tête ou Pénalty marque (au moins un)"
-    }
-   ]
-  },
-  {
    "id": "bc-1294234754781184",
    "sport": "football",
    "competition": "Italie Serie A • J15",
@@ -48733,8 +47919,8 @@
    "played": 13,
    "won": 5,
    "rate": 38,
-   "legs": 247,
-   "legs_won": 228,
+   "legs": 249,
+   "legs_won": 230,
    "legs_rate": 92,
    "roi": -37,
    "pending": 2
@@ -48743,8 +47929,8 @@
    "played": 14,
    "won": 2,
    "rate": 14,
-   "legs": 256,
-   "legs_won": 203,
+   "legs": 258,
+   "legs_won": 205,
    "legs_rate": 79,
    "roi": -82,
    "pending": 1
@@ -48753,8 +47939,8 @@
    "played": 14,
    "won": 0,
    "rate": 0,
-   "legs": 259,
-   "legs_won": 166,
+   "legs": 261,
+   "legs_won": 167,
    "legs_rate": 64,
    "roi": -100,
    "pending": 1
@@ -48781,9 +47967,9 @@
   "events_upcoming": 104,
   "analysed": 104,
   "with_stats": 99,
-  "stats_calls": 131,
-  "stats_errors": 118,
-  "settled": 10,
+  "stats_calls": 155,
+  "stats_errors": 115,
+  "settled": 6,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": [
    [
