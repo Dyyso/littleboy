@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:13:02.365003+00:00",
+ "generated": "2026-12-13T10:16:13.528776+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -74,7 +74,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:13:02.365003+00:00",
+   "created": "2026-12-13T10:16:13.528776+00:00",
    "name": "Semi-safe"
   },
   {
@@ -148,87 +148,8 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:13:02.365003+00:00",
+   "created": "2026-12-13T10:16:13.528776+00:00",
    "name": "Safe"
-  },
-  {
-   "cat": "hard",
-   "legs": [
-    {
-     "event_id": "bc-1294218170503168",
-     "sport": "football",
-     "competition": "Italie Serie A • J15",
-     "start": "2026-12-14T17:30:00.000Z",
-     "home": "Atalanta",
-     "away": "Genoa",
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.8448,
-     "p_market": 0.8064,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "why": "Atalanta 10e vs Genoa 11e · forme 8/15 vs 7/15 · écart moyen en défaite 1.73 · 2 confrontations · proba 84 %",
-     "result": null,
-     "score": "",
-     "evo": "repris",
-     "lg": "ita.1",
-     "espn": {
-      "lg": "ita.1",
-      "id": "401875032",
-      "swap": false,
-      "day": "20261214"
-     }
-    },
-    {
-     "event_id": "bc-1294237341605888",
-     "sport": "football",
-     "competition": "Italie Serie A • J15",
-     "start": "2026-12-14T19:45:00.000Z",
-     "home": "Juventus",
-     "away": "Monza",
-     "label": "G. Varela ou D. Luiz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Varela / D. Luiz",
-     "odds": 1.79,
-     "p": 0.613,
-     "p_market": 0.5173,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Varela",
-       "D. Luiz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "why": "Juventus 7e vs Monza 14e · forme 10/15 vs 6/15 · écart moyen en défaite 2.0 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 52 %) · Gustavo Varela : 11 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4) · Douglas Luiz : 3 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 3)",
-     "result": null,
-     "score": "",
-     "evo": "modifié",
-     "prev": "Plus de 1.5 buts",
-     "lg": "ita.1",
-     "espn": {
-      "lg": "ita.1",
-      "id": "401874783",
-      "swap": false,
-      "day": "20261214"
-     }
-    }
-   ],
-   "odds": 2.11,
-   "p": 0.5179,
-   "based_on": "2026-12-14-semi",
-   "id": "2026-12-14-hard",
-   "date": "2026-12-14",
-   "status": "pending",
-   "created": "2026-12-13T10:13:02.365003+00:00",
-   "name": "Hard"
   },
   {
    "id": "2026-12-13-shots",
@@ -412,7 +333,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T10:13:02.365003+00:00",
+   "created": "2026-12-13T10:16:13.528776+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -43272,19 +43193,19 @@
   {
    "id": "bc-1300659637878784",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-13T15:30:00.000Z",
    "home": "Casa Pia Atletico",
    "away": "Nacional Madère",
    "lg": "por.1",
    "why": "Casa Pia Atletico 16e vs Nacional Madère 13e · forme 6/15 vs 9/15 · Nacional Madère : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
-   "n_markets": 102,
+   "n_markets": 193,
    "safe": {
     "label": "Nacional Madère ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Nacional Madère ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.03,
-    "p": 0.9146,
+    "odds": 1.04,
+    "p": 0.9132,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -43305,8 +43226,8 @@
      "label": "Nacional Madère ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Nacional Madère ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9146,
+     "odds": 1.04,
+     "p": 0.9132,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43324,8 +43245,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.05,
-     "p": 0.8991,
+     "odds": 1.06,
+     "p": 0.8992,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -43340,8 +43261,8 @@
      "label": "Nacional Madère ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Nacional Madère ne perd pas ou perd de 1 but exactement",
-     "odds": 1.17,
-     "p": 0.812,
+     "odds": 1.19,
+     "p": 0.8094,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43358,7 +43279,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.35,
+     "odds": 1.36,
      "p": 0.7023,
      "cond": {
       "k": "total",
@@ -43374,8 +43295,8 @@
      "label": "Casa Pia Atletico ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Casa Pia Atletico ou Nul",
-     "odds": 1.31,
-     "p": 0.6195,
+     "odds": 1.29,
+     "p": 0.6228,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43392,8 +43313,8 @@
      "label": "Nacional Madère ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Nacional Madère",
-     "odds": 1.58,
-     "p": 0.6119,
+     "odds": 1.63,
+     "p": 0.6082,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43407,10 +43328,30 @@
      ]
     },
     {
+     "label": "A. Jatta ou A. K. Njoya buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Jatta / A. K. Njoya",
+     "odds": 1.58,
+     "p": 0.586,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Jatta",
+       "A. K. Njoya"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
-     "odds": 1.66,
+     "odds": 1.67,
      "p": 0.5691,
      "cond": {
       "k": "total",
@@ -43419,26 +43360,6 @@
      "kind": "other",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Jatta ou H. Araujo buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Jatta / H. Araujo",
-     "odds": 1.55,
-     "p": 0.5554,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Jatta",
-       "H. Araujo"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
@@ -43464,13 +43385,13 @@
   {
    "id": "bc-1300660981100544",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J14",
    "start": "2026-12-13T15:30:00.000Z",
    "home": "Moreirense",
    "away": "Famalicao",
    "lg": "por.1",
    "why": "Famalicao 10e vs Moreirense 11e · forme 9/15 vs 6/15 · Moreirense : 3 défaites de suite · écart moyen en défaite 2.1 · 2 confrontations",
-   "n_markets": 102,
+   "n_markets": 217,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -43478,8 +43399,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.06,
-     "p": 0.9203,
+     "odds": 1.07,
+     "p": 0.9192,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -43494,8 +43415,8 @@
      "label": "Famalicao ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Famalicao ne perd pas ou perd de 1 but exactement",
-     "odds": 1.07,
-     "p": 0.8284,
+     "odds": 1.1,
+     "p": 0.8239,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43512,8 +43433,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.37,
-     "p": 0.7571,
+     "odds": 1.38,
+     "p": 0.7548,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -43528,8 +43449,8 @@
      "label": "Famalicao ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Famalicao",
-     "odds": 1.3,
-     "p": 0.6631,
+     "odds": 1.39,
+     "p": 0.6555,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43543,11 +43464,32 @@
      ]
     },
     {
+     "label": "G. Koutsias ou O. Aranda ou U. Abubakar marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "G. Koutsias / O. Aranda / U. Abubakar",
+     "odds": 1.58,
+     "p": 0.6225,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "G. Koutsias",
+       "O. Aranda",
+       "U. Abubakar"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "G. Koutsias ou O. Aranda buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "G. Koutsias / O. Aranda",
-     "odds": 1.65,
-     "p": 0.6062,
+     "odds": 1.64,
+     "p": 0.6083,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -43566,8 +43508,8 @@
      "label": "G. Koutsias ou M. V. 'Sorriso' buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "G. Koutsias / M. V. 'Sorriso'",
-     "odds": 1.62,
-     "p": 0.6055,
+     "odds": 1.64,
+     "p": 0.6013,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -43583,40 +43525,23 @@
      ]
     },
     {
-     "label": "G. Koutsias ou U. Abubakar buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Koutsias / U. Abubakar",
-     "odds": 1.55,
-     "p": 0.5935,
+     "label": "G. Koutsias ou Leonardo Vonic ou U. Abubakar marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "G. Koutsias / Leonardo Vonic / U. Abubakar",
+     "odds": 1.54,
+     "p": 0.5974,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
        "G. Koutsias",
+       "Leonardo Vonic",
        "U. Abubakar"
       ],
       "min": 1
      },
      "kind": "player",
      "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Moreirense ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Moreirense ou Nul",
-     "odds": 1.55,
-     "p": 0.5834,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -45596,13 +45521,13 @@
    "away": "Alverca Futebol",
    "lg": "por.1",
    "why": "Vitoria Guimaraes 15e vs Alverca Futebol 9e · forme 6/15 vs 7/15 · écart moyen en défaite 1.4",
-   "n_markets": 104,
+   "n_markets": 152,
    "safe": {
     "label": "Alverca Futebol ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Alverca Futebol ne perd pas ou perd de 2 buts ou -",
     "odds": 1.06,
-    "p": 0.949,
+    "p": 0.9487,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -45620,11 +45545,27 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.03,
+     "p": 0.9613,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Alverca Futebol ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Alverca Futebol ne perd pas ou perd de 2 buts ou -",
      "odds": 1.06,
-     "p": 0.949,
+     "p": 0.9487,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45639,11 +45580,27 @@
      ]
     },
     {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.12,
+     "p": 0.8995,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.04,
-     "p": 0.8987,
+     "p": 0.8979,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -45659,7 +45616,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Alverca Futebol ne perd pas ou perd de 1 but exactement",
      "odds": 1.25,
-     "p": 0.8572,
+     "p": 0.8567,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45674,11 +45631,27 @@
      ]
     },
     {
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.33,
+     "p": 0.7736,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.27,
-     "p": 0.7035,
+     "odds": 1.28,
+     "p": 0.7015,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -45693,8 +45666,8 @@
      "label": "Alverca Futebol ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Alverca Futebol",
-     "odds": 1.75,
-     "p": 0.6875,
+     "odds": 1.76,
+     "p": 0.6866,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45702,60 +45675,6 @@
       "max": null
      },
      "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Vitoria Guimaraes ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Vitoria Guimaraes ou Nul",
-     "odds": 1.23,
-     "p": 0.6001,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Gus. Silva ou A. Jakupovic buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Gus. Silva / A. Jakupovic",
-     "odds": 1.51,
-     "p": 0.5903,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Gus. Silva",
-       "A. Jakupovic"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.84,
-     "p": 0.5639,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -47616,7 +47535,7 @@
   {
    "id": "bc-1300852927135744",
    "sport": "football",
-   "competition": "Liga Betclic • J14",
+   "competition": "Liga Betclic",
    "start": "2026-12-13T20:30:00.000Z",
    "home": "FC Porto",
    "away": "Estrela",
@@ -47628,7 +47547,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Estrela ne perd pas ou perd de 3 buts ou -",
     "odds": 1.22,
-    "p": 0.8657,
+    "p": 0.8623,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -47650,7 +47569,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Estrela ne perd pas ou perd de 4 buts ou -",
      "odds": 1.07,
-     "p": 0.954,
+     "p": 0.952,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -47669,7 +47588,7 @@
      "market": "Double chance (t. rég)",
      "sel": "FC Porto ou Nul",
      "odds": 1.02,
-     "p": 0.9201,
+     "p": 0.9217,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47687,7 +47606,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.13,
-     "p": 0.8705,
+     "p": 0.8702,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -47703,7 +47622,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Estrela ne perd pas ou perd de 3 buts ou -",
      "odds": 1.22,
-     "p": 0.8657,
+     "p": 0.8623,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -48191,11 +48110,6 @@
      "cat": "semi",
      "date": "2026-12-14",
      "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-14",
-     "label": "Plus de 1.5 buts"
     }
    ]
   },
@@ -48260,7 +48174,7 @@
    "away": "Monza",
    "lg": "ita.1",
    "why": "Juventus 7e vs Monza 14e · forme 10/15 vs 6/15 · écart moyen en défaite 2.0 · 2 confrontations",
-   "n_markets": 51,
+   "n_markets": 190,
    "safe": {
     "label": "Monza ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -48319,22 +48233,6 @@
      ]
     },
     {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.06,
-     "p": 0.8618,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
@@ -48383,6 +48281,27 @@
      "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Woltemade ou J. Boga ou K. Alajbegovic marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "N. Woltemade / J. Boga / K. Alajbegovic",
+     "odds": 1.25,
+     "p": 0.7814,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "N. Woltemade",
+       "J. Boga",
+       "K. Alajbegovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     },
@@ -48437,11 +48356,6 @@
      "cat": "semi",
      "date": "2026-12-14",
      "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-14",
-     "label": "G. Varela ou D. Luiz buteur ou passeur décisif (au moins un)"
     }
    ]
   },
@@ -48633,8 +48547,8 @@
      "label": "Victoire Benfica",
      "market": "Résultat du match (t. rég)",
      "sel": "Benfica",
-     "odds": 1.39,
-     "p": 0.5091,
+     "odds": 1.43,
+     "p": 0.5074,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51337,6 +51251,58 @@
    "in": []
   },
   {
+   "id": "bc-1306184364593152",
+   "sport": "football",
+   "competition": "Liga Betclic",
+   "start": "2026-12-19T18:00:00.000Z",
+   "home": "Alverca Futebol",
+   "away": "Gil Vicente",
+   "lg": "por.1",
+   "why": "Alverca Futebol 9e vs Gil Vicente 6e · forme 7/15 vs 7/15 · Gil Vicente : 2 défaites de suite · écart moyen en défaite 1.57",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Alverca Futebol",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Alverca Futebol",
+     "odds": 2.38,
+     "p": 0.3754,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Gil Vicente",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Gil Vicente",
+     "odds": 2.77,
+     "p": 0.3587,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1300878920253440",
    "sport": "football",
    "competition": "Italie Serie A",
@@ -51426,6 +51392,40 @@
      "cond": {
       "k": "diff",
       "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1306276709531655",
+   "sport": "football",
+   "competition": "Liga Betclic",
+   "start": "2026-12-19T20:30:00.000Z",
+   "home": "Arouca",
+   "away": "Casa Pia Atletico",
+   "lg": "por.1",
+   "why": "Arouca 5e vs Casa Pia Atletico 16e · forme 5/15 vs 6/15 · écart moyen en défaite 2.1 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Arouca",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Arouca",
+     "odds": 1.59,
+     "p": 0.5273,
+     "cond": {
+      "k": "diff",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -52670,7 +52670,7 @@
    "legs_won": 146,
    "legs_rate": 64,
    "roi": -100,
-   "pending": 1
+   "pending": 0
   },
   "long": {
    "played": 3,
@@ -52690,14 +52690,14 @@
   }
  },
  "diag": {
-  "events_received": 531,
-  "events_upcoming": 146,
-  "analysed": 146,
-  "with_stats": 135,
-  "stats_calls": 96,
+  "events_received": 533,
+  "events_upcoming": 148,
+  "analysed": 148,
+  "with_stats": 137,
+  "stats_calls": 101,
   "stats_errors": 91,
   "settled": 0,
-  "last_odds": "2026-12-13T10:12:46.892Z",
+  "last_odds": "2026-12-13T10:15:48.474Z",
   "skipped": [
    [
     "Matchs Amicaux",
