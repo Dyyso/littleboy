@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:40:50.284023+00:00",
+ "generated": "2026-12-13T11:30:03.440992+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -137,7 +137,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:40:50.284023+00:00",
+   "created": "2026-12-13T11:30:03.440992+00:00",
    "name": "Semi-safe"
   },
   {
@@ -273,7 +273,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:40:50.284023+00:00",
+   "created": "2026-12-13T11:30:03.440992+00:00",
    "name": "Safe"
   },
   {
@@ -413,7 +413,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:40:50.284023+00:00",
+   "created": "2026-12-13T11:30:03.440992+00:00",
    "name": "Hard"
   },
   {
@@ -599,7 +599,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T10:40:50.284023+00:00",
+   "created": "2026-12-13T11:30:03.440992+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -860,7 +860,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "1-0 · 7'"
+     "live": "2-1 · HT"
     },
     {
      "event_id": "bc-1294133309239296",
@@ -891,7 +891,8 @@
       "id": "401875514",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1294258440015872",
@@ -2192,7 +2193,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "1-0 · 7'"
+     "live": "2-1 · HT"
     },
     {
      "event_id": "bc-1294133309239296",
@@ -2223,7 +2224,8 @@
       "id": "401875514",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1294192443686912",
@@ -3460,7 +3462,7 @@
       "swap": false,
       "day": "20261213"
      },
-     "live": "1-0 · 7'"
+     "live": "2-1 · HT"
     },
     {
      "event_id": "bc-1294133309239296",
@@ -3490,7 +3492,8 @@
       "id": "401875514",
       "swap": false,
       "day": "20261213"
-     }
+     },
+     "live": "0-0 · 14'"
     },
     {
      "event_id": "bc-1294258440015872",
@@ -29294,566 +29297,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1303261510389760",
-   "sport": "football",
-   "competition": "Corée du Sud K-League",
-   "start": "2026-12-12T05:00:00.000Z",
-   "home": "Gwangju FC",
-   "away": "Seoul E-Land FC",
-   "lg": "kor.1",
-   "why": "proba 89 %",
-   "n_markets": 83,
-   "safe": {
-    "label": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.07,
-    "p": 0.8863,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.04,
-     "p": 0.9416,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9248,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Gwangju FC ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Gwangju FC ne perd pas ou perd de 1 but exactement",
-     "odds": 1.05,
-     "p": 0.9055,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.07,
-     "p": 0.8863,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.12,
-     "p": 0.8599,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. W. Iredale ou S. Chang-moo ou H. Fridjonsson marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "J. W. Iredale / S. Chang-moo / H. Fridjonsson",
-     "odds": 1.18,
-     "p": 0.7847,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "J. W. Iredale",
-       "S. Chang-moo",
-       "H. Fridjonsson"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.25,
-     "p": 0.7643,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Gwangju FC ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Gwangju FC ou Nul",
-     "odds": 1.22,
-     "p": 0.7591,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-12",
-     "label": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-12",
-     "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-12",
-     "label": "Moins de 3.5 buts"
-    }
-   ]
-  },
-  {
-   "id": "bc-1300266408235010",
-   "sport": "football",
-   "competition": "Japon J-League • J19",
-   "start": "2026-12-12T05:00:00.000Z",
-   "home": "Shimizu S-Pulse",
-   "away": "Vissel Kobe",
-   "lg": "jpn.1",
-   "why": "Vissel Kobe 4e vs Shimizu S-Pulse 15e · forme 10/15 vs 5/15 · écart moyen en défaite 2.2 · 2 confrontations",
-   "n_markets": 87,
-   "safe": {
-    "label": "Vissel Kobe ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Vissel Kobe ne perd pas ou perd de 1 but exactement",
-    "odds": 1.04,
-    "p": 0.9565,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Vissel Kobe ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Vissel Kobe ne perd pas ou perd de 1 but exactement",
-     "odds": 1.04,
-     "p": 0.9565,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9025,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Vissel Kobe ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Vissel Kobe",
-     "odds": 1.24,
-     "p": 0.7603,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.29,
-     "p": 0.7063,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. Osako ou E. Lima buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Y. Osako / E. Lima",
-     "odds": 1.46,
-     "p": 0.6342,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Y. Osako",
-       "E. Lima"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. Osako ou R. Komatsu buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Y. Osako / R. Komatsu",
-     "odds": 1.42,
-     "p": 0.631,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Y. Osako",
-       "R. Komatsu"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. Osako ou H. Kawabata buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Y. Osako / H. Kawabata",
-     "odds": 1.47,
-     "p": 0.6299,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Y. Osako",
-       "H. Kawabata"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. Osako ou N. Tominaga buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Y. Osako / N. Tominaga",
-     "odds": 1.47,
-     "p": 0.6299,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Y. Osako",
-       "N. Tominaga"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1300340570882048",
-   "sport": "football",
-   "competition": "Japon J-League • J19",
-   "start": "2026-12-12T05:00:00.000Z",
-   "home": "Cerezo Osaka",
-   "away": "Machida Zelvia",
-   "lg": "jpn.1",
-   "why": "Machida Zelvia 3e vs Cerezo Osaka 16e · forme 7/15 vs 5/15 · écart moyen en défaite 2.86 · 2 confrontations",
-   "n_markets": 86,
-   "safe": {
-    "label": "Machida Zelvia ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Machida Zelvia ne perd pas ou perd de 1 but exactement",
-    "odds": 1.04,
-    "p": 0.9361,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9361,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Machida Zelvia ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Machida Zelvia ne perd pas ou perd de 1 but exactement",
-     "odds": 1.04,
-     "p": 0.9361,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Machida Zelvia ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Machida Zelvia",
-     "odds": 1.23,
-     "p": 0.8799,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.21,
-     "p": 0.7908,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. Soma ou T. Yengi buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Y. Soma / T. Yengi",
-     "odds": 1.45,
-     "p": 0.6661,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Y. Soma",
-       "T. Yengi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Duke ou T. Yengi buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Duke / T. Yengi",
-     "odds": 1.44,
-     "p": 0.6423,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Duke",
-       "T. Yengi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. Matsuo ou M. Duke buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Y. Matsuo / M. Duke",
-     "odds": 1.47,
-     "p": 0.6299,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Y. Matsuo",
-       "M. Duke"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Y. Soma ou M. Duke buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Y. Soma / M. Duke",
-     "odds": 1.4,
-     "p": 0.6154,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Y. Soma",
-       "M. Duke"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1300304506146816",
    "sport": "football",
    "competition": "Japon J-League • J19",
@@ -49406,7 +48849,7 @@
    "home": "Gamba Osaka",
    "away": "Kashiwa Reysol",
    "lg": "jpn.1",
-   "why": "Kashiwa Reysol 3e vs Gamba Osaka 14e · forme 12/15 vs 7/15 · écart moyen en défaite 1.57 · 2 confrontations",
+   "why": "Kashiwa Reysol 2e vs Gamba Osaka 16e · forme 12/15 vs 7/15 · écart moyen en défaite 1.57 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -49416,7 +48859,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Kashiwa Reysol",
      "odds": 1.73,
-     "p": 0.5312,
+     "p": 0.5302,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -49440,7 +48883,7 @@
    "home": "Kashima Antlers",
    "away": "Machida Zelvia",
    "lg": "jpn.1",
-   "why": "Machida Zelvia 2e vs Kashima Antlers 8e · forme 9/15 vs 5/15 · Kashima Antlers : 1 défaites de suite · écart moyen en défaite 1.86 · 4 confrontations",
+   "why": "Machida Zelvia 3e vs Kashima Antlers 9e · forme 9/15 vs 2/15 · Kashima Antlers : 2 défaites de suite · écart moyen en défaite 1.88 · 4 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -49450,7 +48893,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Machida Zelvia",
      "odds": 2.58,
-     "p": 0.4429,
+     "p": 0.4729,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -49468,7 +48911,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.18,
-     "p": 0.3272,
+     "p": 0.3246,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50685,7 +50128,7 @@
    "home": "JEF United Chiba",
    "away": "Cerezo Osaka",
    "lg": "jpn.1",
-   "why": "JEF United Chiba 15e vs Cerezo Osaka 17e · forme 9/15 vs 2/15 · Cerezo Osaka : 1 défaites de suite · écart moyen en défaite 2.62 · 1 confrontations",
+   "why": "JEF United Chiba 13e vs Cerezo Osaka 17e · forme 9/15 vs 2/15 · Cerezo Osaka : 1 défaites de suite · écart moyen en défaite 2.62 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50695,7 +50138,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "JEF United Chiba",
      "odds": 2.35,
-     "p": 0.4041,
+     "p": 0.4313,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50713,7 +50156,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.28,
-     "p": 0.3261,
+     "p": 0.3241,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50734,7 +50177,7 @@
    "home": "Kyoto",
    "away": "Fagiano Okayama",
    "lg": "jpn.1",
-   "why": "Kyoto 11e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71 · 3 confrontations",
+   "why": "Kyoto 12e vs Fagiano Okayama 8e · forme 9/15 vs 9/15 · écart moyen en défaite 1.71 · 3 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50744,7 +50187,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Kyoto",
      "odds": 2.15,
-     "p": 0.4261,
+     "p": 0.4179,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50762,7 +50205,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Fagiano Okayama",
      "odds": 3.05,
-     "p": 0.3507,
+     "p": 0.356,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -50786,7 +50229,7 @@
    "home": "Nagoya Grampus",
    "away": "Sanfrecce Hiroshima",
    "lg": "jpn.1",
-   "why": "Sanfrecce Hiroshima 5e vs Nagoya Grampus 12e · forme 3/15 vs 8/15 · écart moyen en défaite 1.67 · 5 confrontations",
+   "why": "Sanfrecce Hiroshima 4e vs Nagoya Grampus 11e · forme 5/15 vs 9/15 · écart moyen en défaite 1.67 · 5 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50796,7 +50239,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Sanfrecce Hiroshima",
      "odds": 1.75,
-     "p": 0.4655,
+     "p": 0.4899,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -50820,7 +50263,7 @@
    "home": "Mito Hollyhock",
    "away": "FC Tokyo",
    "lg": "jpn.1",
-   "why": "FC Tokyo 1e vs Mito Hollyhock 16e · forme 11/15 vs 10/15 · écart moyen en défaite 1.82 · 3 confrontations",
+   "why": "FC Tokyo 1e vs Mito Hollyhock 15e · forme 11/15 vs 11/15 · écart moyen en défaite 1.9 · 3 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50830,7 +50273,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "FC Tokyo",
      "odds": 1.35,
-     "p": 0.6703,
+     "p": 0.6686,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -50854,7 +50297,7 @@
    "home": "Avispa Fukuoka",
    "away": "Shimizu S-Pulse",
    "lg": "jpn.1",
-   "why": "Avispa Fukuoka 20e vs Shimizu S-Pulse 13e · forme 1/15 vs 8/15 · écart moyen en défaite 2.2 · 3 confrontations",
+   "why": "Shimizu S-Pulse 14e vs Avispa Fukuoka 20e · forme 8/15 vs 0/15 · Avispa Fukuoka : 5 défaites de suite · écart moyen en défaite 1.4 · 3 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50864,14 +50307,14 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Shimizu S-Pulse",
      "odds": 2.78,
-     "p": 0.4897,
+     "p": 0.4924,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": 1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
@@ -50888,7 +50331,7 @@
    "home": "V-Varen Nagasaki",
    "away": "Urawa Red Diamonds",
    "lg": "jpn.1",
-   "why": "Urawa Red Diamonds 10e vs V-Varen Nagasaki 19e · forme 3/15 vs 3/15 · écart moyen en défaite 1.56 · 1 confrontations",
+   "why": "Urawa Red Diamonds 10e vs V-Varen Nagasaki 19e · forme 2/15 vs 2/15 · V-Varen Nagasaki : 1 défaites de suite · écart moyen en défaite 1.5 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -50898,7 +50341,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Urawa Red Diamonds",
      "odds": 1.65,
-     "p": 0.4585,
+     "p": 0.4341,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -50922,17 +50365,32 @@
    "home": "Vissel Kobe",
    "away": "Yokohama Marinos",
    "lg": "jpn.1",
-   "why": "Vissel Kobe 4e vs Yokohama Marinos 6e · forme 7/15 vs 7/15 · écart moyen en défaite 1.0 · 3 confrontations",
+   "why": "Vissel Kobe 5e vs Yokohama Marinos 6e · forme 7/15 vs 9/15 · écart moyen en défaite 1.0 · 3 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.45,
+     "p": 0.3583,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    },
+    {
      "label": "Victoire Vissel Kobe",
      "market": "Résultat du match (t. rég)",
      "sel": "Vissel Kobe",
      "odds": 1.84,
-     "p": 0.3747,
+     "p": 0.348,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50944,21 +50402,6 @@
       "semi",
       "hard"
      ]
-    },
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.45,
-     "p": 0.3571,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
     }
    ],
    "in": []
@@ -53457,13 +52900,13 @@
  },
  "diag": {
   "events_received": 533,
-  "events_upcoming": 147,
-  "analysed": 147,
-  "with_stats": 136,
-  "stats_calls": 91,
+  "events_upcoming": 145,
+  "analysed": 145,
+  "with_stats": 134,
+  "stats_calls": 196,
   "stats_errors": 91,
   "settled": 0,
-  "last_odds": "2026-12-13T10:40:33.907Z",
+  "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": [
    [
     "Matchs Amicaux",
