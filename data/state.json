@@ -26145,7 +26145,7 @@
     {
      "event_id": "bc-1294192507641856",
      "sport": "football",
-     "competition": "Espagne LaLiga • J16",
+     "competition": "Espagne LaLiga",
      "start": "2026-12-13T15:15:00.000Z",
      "home": "Deportivo La Corogne",
      "away": "Athletic Bilbao",
@@ -34934,13 +34934,13 @@
    "away": "Valence",
    "lg": "esp.1",
    "why": "Atlético Madrid 3e vs Valence 15e · forme 6/15 vs 10/15 · écart moyen en défaite 1.78 · 2 confrontations",
-   "n_markets": 174,
+   "n_markets": 175,
    "safe": {
     "label": "Valence ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Valence ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.08,
-    "p": 0.9094,
+    "odds": 1.05,
+    "p": 0.914,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -34958,30 +34958,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Valence ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Valence ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.02,
-     "p": 0.959,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9441,
+     "odds": 1.03,
+     "p": 0.9369,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -34996,8 +34977,8 @@
      "label": "Valence ne perd pas ou perd de 3 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Valence ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.08,
-     "p": 0.9094,
+     "odds": 1.05,
+     "p": 0.914,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35015,8 +34996,8 @@
      "label": "J. David ou J. Álvarez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. David / J. Álvarez",
-     "odds": 1.18,
-     "p": 0.814,
+     "odds": 1.21,
+     "p": 0.8023,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -35033,45 +35014,11 @@
      ]
     },
     {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.8077,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Atlético Madrid ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Atlético Madrid ou Nul",
-     "odds": 1.07,
-     "p": 0.793,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Valence ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Valence ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.27,
-     "p": 0.7924,
+     "odds": 1.2,
+     "p": 0.7996,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35085,11 +35032,45 @@
      ]
     },
     {
+     "label": "Atlético Madrid ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Atlético Madrid ou Nul",
+     "odds": 1.09,
+     "p": 0.7907,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.26,
+     "p": 0.7884,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Á. Grimaldo ou J. Álvarez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Á. Grimaldo / J. Álvarez",
-     "odds": 1.27,
-     "p": 0.7825,
+     "odds": 1.3,
+     "p": 0.7724,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -35103,13 +35084,34 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "J. Álvarez ou Á. Grimaldo ou J. David marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "J. Álvarez / Á. Grimaldo / J. David",
+     "odds": 1.24,
+     "p": 0.7692,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "J. Álvarez",
+       "Á. Grimaldo",
+       "J. David"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ]
   },
   "bc-1294192507641856": {
    "id": "bc-1294192507641856",
    "sport": "football",
-   "competition": "Espagne LaLiga • J16",
+   "competition": "Espagne LaLiga",
    "start": "2026-12-13T15:15:00.000Z",
    "home": "Deportivo La Corogne",
    "away": "Athletic Bilbao",
@@ -35121,7 +35123,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Athletic Bilbao ne perd pas ou perd de 1 but exactement",
     "odds": 1.07,
-    "p": 0.8735,
+    "p": 0.8745,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -35159,7 +35161,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Athletic Bilbao ne perd pas ou perd de 1 but exactement",
      "odds": 1.07,
-     "p": 0.8735,
+     "p": 0.8745,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35178,7 +35180,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.25,
-     "p": 0.7735,
+     "p": 0.7734,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -35194,7 +35196,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Athletic Bilbao",
      "odds": 1.3,
-     "p": 0.732,
+     "p": 0.7335,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35293,7 +35295,7 @@
   "bc-1294192708976640": {
    "id": "bc-1294192708976640",
    "sport": "football",
-   "competition": "Espagne LaLiga • J16",
+   "competition": "Espagne LaLiga",
    "start": "2026-12-13T20:00:00.000Z",
    "home": "Real Madrid",
    "away": "Osasuna",
@@ -35305,7 +35307,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Osasuna ne perd pas ou perd de 4 buts ou -",
     "odds": 1.12,
-    "p": 0.9478,
+    "p": 0.9457,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -35327,7 +35329,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Osasuna ne perd pas ou perd de 5 buts ou -",
      "odds": 1.03,
-     "p": 0.9759,
+     "p": 0.9747,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35346,7 +35348,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Osasuna ne perd pas ou perd de 4 buts ou -",
      "odds": 1.12,
-     "p": 0.9478,
+     "p": 0.9457,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35365,7 +35367,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.06,
-     "p": 0.8963,
+     "p": 0.8971,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -35423,7 +35425,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Osasuna ne perd pas ou perd de 3 buts ou -",
      "odds": 1.32,
-     "p": 0.8344,
+     "p": 0.8313,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35484,7 +35486,7 @@
   "bc-1294192834801664": {
    "id": "bc-1294192834801664",
    "sport": "football",
-   "competition": "Espagne LaLiga • J16",
+   "competition": "Espagne LaLiga",
    "start": "2026-12-13T17:30:00.000Z",
    "home": "Real Sociedad",
    "away": "Getafe",
@@ -35496,7 +35498,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Getafe ne perd pas ou perd de 3 buts ou -",
     "odds": 1.03,
-    "p": 0.9542,
+    "p": 0.9541,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -35518,7 +35520,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Getafe ne perd pas ou perd de 3 buts ou -",
      "odds": 1.03,
-     "p": 0.9542,
+     "p": 0.9541,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35537,7 +35539,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9316,
+     "p": 0.931,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -35553,7 +35555,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Getafe ne perd pas ou perd de 2 buts ou -",
      "odds": 1.15,
-     "p": 0.8079,
+     "p": 0.8075,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35571,7 +35573,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.22,
-     "p": 0.7792,
+     "p": 0.7773,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -35607,7 +35609,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Real Sociedad ou Nul",
      "odds": 1.13,
-     "p": 0.7233,
+     "p": 0.7241,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35625,7 +35627,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Getafe ne perd pas ou perd de 1 but exactement",
      "odds": 1.47,
-     "p": 0.723,
+     "p": 0.7223,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39501,7 +39503,7 @@
      "label": "Victoire Espanyol",
      "market": "Résultat du match (t. rég)",
      "sel": "Espanyol",
-     "odds": 2.4,
+     "odds": 2.47,
      "p": 0.3812,
      "cond": {
       "k": "diff",
@@ -39519,7 +39521,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.1,
+     "odds": 3.15,
      "p": 0.3653,
      "cond": {
       "k": "diff",
@@ -47519,8 +47521,8 @@
      "label": "Victoire Rayo Vallecano",
      "market": "Résultat du match (t. rég)",
      "sel": "Rayo Vallecano",
-     "odds": 1.57,
-     "p": 0.5414,
+     "odds": 1.59,
+     "p": 0.5398,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47619,7 +47621,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Villarreal",
      "odds": 2.25,
-     "p": 0.45,
+     "p": 0.4496,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -47636,8 +47638,8 @@
      "label": "Victoire Osasuna",
      "market": "Résultat du match (t. rég)",
      "sel": "Osasuna",
-     "odds": 2.73,
-     "p": 0.3331,
+     "odds": 2.77,
+     "p": 0.3326,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47669,8 +47671,8 @@
      "label": "Victoire Barcelone",
      "market": "Résultat du match (t. rég)",
      "sel": "Barcelone",
-     "odds": 1.11,
-     "p": 0.7649,
+     "odds": 1.1,
+     "p": 0.7659,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49487,7 +49489,7 @@
      "label": "Victoire Atlético Madrid",
      "market": "Résultat du match (t. rég)",
      "sel": "Atlético Madrid",
-     "odds": 1.81,
+     "odds": 1.84,
      "p": 0.5309,
      "cond": {
       "k": "diff",
@@ -50255,7 +50257,7 @@
      "label": "Victoire Alaves",
      "market": "Résultat du match (t. rég)",
      "sel": "Alaves",
-     "odds": 1.69,
+     "odds": 1.72,
      "p": 0.4609,
      "cond": {
       "k": "diff",
@@ -50273,7 +50275,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.47,
+     "odds": 3.53,
      "p": 0.322,
      "cond": {
       "k": "diff",
@@ -50303,7 +50305,7 @@
      "label": "Victoire Levante",
      "market": "Résultat du match (t. rég)",
      "sel": "Levante",
-     "odds": 2.97,
+     "odds": 3.02,
      "p": 0.3528,
      "cond": {
       "k": "diff",
@@ -50321,7 +50323,7 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.12,
+     "odds": 3.18,
      "p": 0.3403,
      "cond": {
       "k": "diff",
@@ -50339,7 +50341,7 @@
      "label": "Victoire Getafe",
      "market": "Résultat du match (t. rég)",
      "sel": "Getafe",
-     "odds": 2.15,
+     "odds": 2.2,
      "p": 0.3069,
      "cond": {
       "k": "diff",
@@ -50372,8 +50374,8 @@
      "label": "Victoire Real Madrid",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Madrid",
-     "odds": 1.24,
-     "p": 0.5902,
+     "odds": 1.26,
+     "p": 0.5912,
      "cond": {
       "k": "diff",
       "side": "away",
