@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:23:07.212945+00:00",
+ "generated": "2026-12-13T10:26:11.918723+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -137,7 +137,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:23:07.212945+00:00",
+   "created": "2026-12-13T10:26:11.918723+00:00",
    "name": "Semi-safe"
   },
   {
@@ -273,7 +273,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:23:07.212945+00:00",
+   "created": "2026-12-13T10:26:11.918723+00:00",
    "name": "Safe"
   },
   {
@@ -286,20 +286,24 @@
      "start": "2026-12-14T17:00:00.000Z",
      "home": "Gazisehir Gaziantep FK",
      "away": "Besiktas",
-     "label": "Victoire Besiktas",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Besiktas",
-     "odds": 1.46,
-     "p": 0.6801,
-     "p_market": 0.6331,
+     "label": "E. Poku ou O. Kökçü ou A. Maxim buteur ou passeur décisif (au moins un)",
+     "market": "Triple chance - Passeur décisif",
+     "sel": "E. Poku / O. Kökçü / A. Maxim",
+     "odds": 1.72,
+     "p": 0.6178,
+     "p_market": 0.5383,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Poku",
+       "O. Kökçü",
+       "A. Maxim"
+      ],
+      "min": 1
      },
-     "kind": "big_win",
-     "why": "Besiktas 4e vs Gazisehir Gaziantep FK 17e · forme 11/15 vs 0/15 · Gazisehir Gaziantep FK : 9 défaites de suite · écart moyen en défaite 1.69 · 2 confrontations · proba 68 % · cote sous-estimée (Betclic 63 %) · historique compatible : Besiktas 10/15, Gaziantep FK 10/15",
+     "kind": "player",
+     "why": "Besiktas 4e vs Gazisehir Gaziantep FK 17e · forme 11/15 vs 0/15 · Gazisehir Gaziantep FK : 9 défaites de suite · écart moyen en défaite 1.69 · 2 confrontations · proba 62 % · cote sous-estimée (Betclic 54 %) · Ernest Poku : 2 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 2) · Orkun Kökçü : 4 but(s)/passe(s) déc. sur 6 matchs joués (5 derniers : 3) · Alexandru Maxim : 0 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 0) · contre cet adversaire : 2 en 2",
      "result": null,
      "score": "",
      "evo": "modifié",
@@ -403,13 +407,13 @@
      }
     }
    ],
-   "odds": 2.38,
-   "p": 0.4201,
+   "odds": 2.8,
+   "p": 0.3816,
    "based_on": "2026-12-14-semi",
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:23:07.212945+00:00",
+   "created": "2026-12-13T10:26:11.918723+00:00",
    "name": "Hard"
   },
   {
@@ -595,7 +599,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T10:23:07.212945+00:00",
+   "created": "2026-12-13T10:26:11.918723+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -40202,17 +40206,17 @@
    "away": "Telstar",
    "lg": "ned.1",
    "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62",
-   "n_markets": 85,
+   "n_markets": 171,
    "safe": {
-    "label": "Telstar ne perd pas ou perd de 5 buts ou moins",
+    "label": "Telstar ne perd pas ou perd de 4 buts ou moins",
     "market": "Écart de buts (t. rég)",
-    "sel": "Telstar ne perd pas ou perd de 5 buts ou -",
-    "odds": 1.06,
-    "p": 0.9095,
+    "sel": "Telstar ne perd pas ou perd de 4 buts ou -",
+    "odds": 1.11,
+    "p": 0.8502,
     "cond": {
      "k": "diff",
      "side": "away",
-     "min": -5,
+     "min": -4,
      "max": null
     },
     "kind": "small_cap",
@@ -40221,16 +40225,35 @@
      "semi",
      "hard"
     ],
-    "ok": true
+    "ok": false
    },
-   "reason": "Retenu pour le Safe",
+   "reason": "Sous le seuil du Safe (85 % < 86 %)",
    "picks": [
+    {
+     "label": "Telstar ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Telstar ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.11,
+     "p": 0.8502,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
     {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.03,
-     "p": 0.9578,
+     "odds": 1.04,
+     "p": 0.9524,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40242,30 +40265,11 @@
      ]
     },
     {
-     "label": "Telstar ne perd pas ou perd de 5 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Telstar ne perd pas ou perd de 5 buts ou -",
-     "odds": 1.06,
-     "p": 0.9095,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -5,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "PSV Eindhoven ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "PSV Eindhoven ou Nul",
-     "odds": 1.02,
-     "p": 0.8994,
+     "odds": 1.04,
+     "p": 0.8993,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40300,27 +40304,11 @@
      ]
     },
     {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.16,
-     "p": 0.8742,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "S. Lammers ou M. Bro Hansen buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Lammers / M. Bro Hansen",
-     "odds": 1.06,
-     "p": 0.8735,
+     "odds": 1.07,
+     "p": 0.8654,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -40358,16 +40346,53 @@
      ]
     },
     {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.2,
+     "p": 0.8626,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "S. Lammers ou R. Pepi buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "S. Lammers / R. Pepi",
-     "odds": 1.07,
-     "p": 0.8654,
+     "odds": 1.08,
+     "p": 0.8573,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "S. Lammers",
+       "R. Pepi"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Til ou R. Pepi buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Til / R. Pepi",
+     "odds": 1.08,
+     "p": 0.8573,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Til",
        "R. Pepi"
       ],
       "min": 1
@@ -41452,13 +41477,13 @@
    "away": "Feyenoord",
    "lg": "ned.1",
    "why": "Feyenoord 6e vs Groningen 12e · forme 2/15 vs 2/15 · écart moyen en défaite 2.12 · 2 confrontations",
-   "n_markets": 112,
+   "n_markets": 191,
    "safe": {
     "label": "Feyenoord ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Feyenoord ne perd pas ou perd de 1 but exactement",
-    "odds": 1.09,
-    "p": 0.865,
+    "odds": 1.1,
+    "p": 0.8644,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -41479,8 +41504,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.1,
-     "p": 0.9165,
+     "odds": 1.11,
+     "p": 0.9177,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -41496,7 +41521,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Feyenoord ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.914,
+     "p": 0.9137,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41514,8 +41539,8 @@
      "label": "Feyenoord ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Feyenoord ne perd pas ou perd de 1 but exactement",
-     "odds": 1.09,
-     "p": 0.865,
+     "odds": 1.1,
+     "p": 0.8644,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41533,8 +41558,8 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.39,
-     "p": 0.7856,
+     "odds": 1.41,
+     "p": 0.7877,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -41549,8 +41574,8 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.4,
-     "p": 0.7674,
+     "odds": 1.41,
+     "p": 0.7694,
      "cond": {
       "k": "btts",
       "yes": true
@@ -41562,32 +41587,11 @@
      ]
     },
     {
-     "label": "A. H. Moussa ou N. Ferri ou B. Willumsson marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "A. H. Moussa / N. Ferri / B. Willumsson",
-     "odds": 1.31,
-     "p": 0.7639,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "A. H. Moussa",
-       "N. Ferri",
-       "B. Willumsson"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "T. Van Bergen ou N. Ferri ou B. Willumsson marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "T. Van Bergen / N. Ferri / B. Willumsson",
-     "odds": 1.32,
-     "p": 0.7612,
+     "odds": 1.33,
+     "p": 0.7581,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -41622,6 +41626,24 @@
      "cats": [
       "hard"
      ]
+    },
+    {
+     "label": "Feyenoord ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Feyenoord",
+     "odds": 1.32,
+     "p": 0.7522,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
    "in": [
@@ -41651,13 +41673,13 @@
    "away": "ADO La Haye",
    "lg": "ned.1",
    "why": "ADO La Haye 17e vs Willem II 18e · forme 3/15 vs 5/15 · écart moyen en défaite 2.54",
-   "n_markets": 90,
+   "n_markets": 123,
    "safe": {
     "label": "ADO La Haye ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "ADO La Haye ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.03,
-    "p": 0.9328,
+    "odds": 1.02,
+    "p": 0.9361,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -41679,7 +41701,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.02,
-     "p": 0.961,
+     "p": 0.9599,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -41694,8 +41716,8 @@
      "label": "ADO La Haye ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "ADO La Haye ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9328,
+     "odds": 1.02,
+     "p": 0.9361,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41713,8 +41735,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.17,
-     "p": 0.8701,
+     "odds": 1.18,
+     "p": 0.8668,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -41729,8 +41751,8 @@
      "label": "ADO La Haye ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "ADO La Haye ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.8318,
+     "odds": 1.09,
+     "p": 0.8384,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41744,11 +41766,31 @@
      ]
     },
     {
+     "label": "Y. Eduardo ou E. Rottier buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Y. Eduardo / E. Rottier",
+     "odds": 1.43,
+     "p": 0.7204,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Y. Eduardo",
+       "E. Rottier"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "Y. Eduardo ou D. Haen buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Y. Eduardo / D. Haen",
-     "odds": 1.42,
-     "p": 0.7087,
+     "odds": 1.41,
+     "p": 0.7115,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -41764,49 +41806,39 @@
      ]
     },
     {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.52,
-     "p": 0.6918,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.58,
-     "p": 0.6871,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Haen ou N. Thomas buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Haen / N. Thomas",
-     "odds": 1.47,
-     "p": 0.6818,
+     "label": "D. Haen ou D. Barany ou J. Bal marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "D. Haen / D. Barany / J. Bal",
+     "odds": 1.32,
+     "p": 0.7015,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
        "D. Haen",
-       "N. Thomas"
+       "D. Barany",
+       "J. Bal"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Haen ou Y. Eduardo ou J. Bal marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "D. Haen / Y. Eduardo / J. Bal",
+     "odds": 1.32,
+     "p": 0.7015,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "D. Haen",
+       "Y. Eduardo",
+       "J. Bal"
       ],
       "min": 1
      },
@@ -43835,7 +43867,7 @@
   {
    "id": "bc-1294133250510848",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie • J16",
+   "competition": "Pays-Bas Eredivisie",
    "start": "2026-12-13T15:45:00.000Z",
    "home": "AZ",
    "away": "NEC Nimègue",
@@ -43847,7 +43879,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "NEC Nimègue ne perd pas ou perd de 3 buts ou -",
     "odds": 1.04,
-    "p": 0.9393,
+    "p": 0.9387,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -43869,7 +43901,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "NEC Nimègue ne perd pas ou perd de 3 buts ou -",
      "odds": 1.04,
-     "p": 0.9393,
+     "p": 0.9387,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43904,7 +43936,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "NEC Nimègue ne perd pas ou perd de 2 buts ou -",
      "odds": 1.16,
-     "p": 0.8104,
+     "p": 0.8094,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43942,7 +43974,7 @@
      "market": "Double chance (t. rég)",
      "sel": "AZ ou Nul",
      "odds": 1.18,
-     "p": 0.7602,
+     "p": 0.7614,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -46615,7 +46647,7 @@
   {
    "id": "bc-1294133547257856",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie • J16",
+   "competition": "Pays-Bas Eredivisie",
    "start": "2026-12-13T19:00:00.000Z",
    "home": "Ajax Amsterdam",
    "away": "Cambuur Leeuwarden",
@@ -48174,7 +48206,7 @@
    "away": "Besiktas",
    "lg": "tur.1",
    "why": "Besiktas 4e vs Gazisehir Gaziantep FK 17e · forme 11/15 vs 0/15 · Gazisehir Gaziantep FK : 9 défaites de suite · écart moyen en défaite 1.69 · 2 confrontations",
-   "n_markets": 51,
+   "n_markets": 132,
    "safe": {
     "label": "Besiktas ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -48272,6 +48304,27 @@
      ]
     },
     {
+     "label": "O. Hyeon-gyu ou S. Kilicsoy ou L. Trossard marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "O. Hyeon-gyu / S. Kilicsoy / L. Trossard",
+     "odds": 1.24,
+     "p": 0.7467,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "O. Hyeon-gyu",
+       "S. Kilicsoy",
+       "L. Trossard"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "O. Kökçü ou S. Kilicsoy buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "O. Kökçü / S. Kilicsoy",
@@ -48292,17 +48345,18 @@
      ]
     },
     {
-     "label": "O. Kökçü ou M. Hekimoglu buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "O. Kökçü / M. Hekimoglu",
-     "odds": 1.3,
-     "p": 0.7123,
+     "label": "A.O. Kalın ou O. Hyeon-gyu ou S. Kilicsoy marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "A.O. Kalın / O. Hyeon-gyu / S. Kilicsoy",
+     "odds": 1.27,
+     "p": 0.7291,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
-       "O. Kökçü",
-       "M. Hekimoglu"
+       "A.O. Kalın",
+       "O. Hyeon-gyu",
+       "S. Kilicsoy"
       ],
       "min": 1
      },
@@ -48312,34 +48366,17 @@
      ]
     },
     {
-     "label": "Victoire Besiktas",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Besiktas",
-     "odds": 1.46,
-     "p": 0.6801,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A.O. Kalın ou S. Kilicsoy buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A.O. Kalın / S. Kilicsoy",
-     "odds": 1.37,
-     "p": 0.6759,
+     "label": "F. Bavuk ou O. Hyeon-gyu ou S. Kilicsoy marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "F. Bavuk / O. Hyeon-gyu / S. Kilicsoy",
+     "odds": 1.28,
+     "p": 0.7234,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
-       "A.O. Kalın",
+       "F. Bavuk",
+       "O. Hyeon-gyu",
        "S. Kilicsoy"
       ],
       "min": 1
@@ -48364,7 +48401,7 @@
     {
      "cat": "hard",
      "date": "2026-12-14",
-     "label": "Victoire Besiktas"
+     "label": "E. Poku ou O. Kökçü ou A. Maxim buteur ou passeur décisif (au moins un)"
     }
    ]
   },
@@ -51861,8 +51898,8 @@
      "label": "Victoire Fortuna Sittard",
      "market": "Résultat du match (t. rég)",
      "sel": "Fortuna Sittard",
-     "odds": 2.12,
-     "p": 0.4785,
+     "odds": 2.3,
+     "p": 0.4725,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -52307,7 +52344,7 @@
      "label": "Victoire Twente",
      "market": "Résultat du match (t. rég)",
      "sel": "Twente",
-     "odds": 2.82,
+     "odds": 2.87,
      "p": 0.3859,
      "cond": {
       "k": "diff",
@@ -52325,7 +52362,7 @@
      "label": "Victoire Feyenoord",
      "market": "Résultat du match (t. rég)",
      "sel": "Feyenoord",
-     "odds": 2.0,
+     "odds": 2.03,
      "p": 0.3624,
      "cond": {
       "k": "diff",
@@ -52359,8 +52396,8 @@
      "label": "Victoire Cambuur Leeuwarden",
      "market": "Résultat du match (t. rég)",
      "sel": "Cambuur Leeuwarden",
-     "odds": 2.65,
-     "p": 0.3941,
+     "odds": 2.7,
+     "p": 0.3943,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -52377,8 +52414,8 @@
      "label": "Victoire Groningen",
      "market": "Résultat du match (t. rég)",
      "sel": "Groningen",
-     "odds": 2.15,
-     "p": 0.3384,
+     "odds": 2.18,
+     "p": 0.3385,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -52736,8 +52773,8 @@
      "label": "Victoire Ajax Amsterdam",
      "market": "Résultat du match (t. rég)",
      "sel": "Ajax Amsterdam",
-     "odds": 1.58,
-     "p": 0.5625,
+     "odds": 1.6,
+     "p": 0.5632,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -53061,8 +53098,8 @@
      "label": "Victoire PSV Eindhoven",
      "market": "Résultat du match (t. rég)",
      "sel": "PSV Eindhoven",
-     "odds": 1.07,
-     "p": 0.6755,
+     "odds": 1.08,
+     "p": 0.6773,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -53322,10 +53359,10 @@
   "events_upcoming": 148,
   "analysed": 148,
   "with_stats": 137,
-  "stats_calls": 101,
+  "stats_calls": 93,
   "stats_errors": 91,
   "settled": 0,
-  "last_odds": "2026-12-13T10:22:49.541Z",
+  "last_odds": "2026-12-13T10:25:49.545Z",
   "skipped": [
    [
     "Matchs Amicaux",
