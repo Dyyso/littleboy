@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:38:13.652169+00:00",
+ "generated": "2026-12-13T10:40:50.284023+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -137,7 +137,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:38:13.652169+00:00",
+   "created": "2026-12-13T10:40:50.284023+00:00",
    "name": "Semi-safe"
   },
   {
@@ -273,7 +273,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:38:13.652169+00:00",
+   "created": "2026-12-13T10:40:50.284023+00:00",
    "name": "Safe"
   },
   {
@@ -413,7 +413,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:38:13.652169+00:00",
+   "created": "2026-12-13T10:40:50.284023+00:00",
    "name": "Hard"
   },
   {
@@ -424,16 +424,16 @@
     {
      "event_id": "bc-1294254853881856",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J15",
      "start": "2026-12-13T19:00:00.000Z",
      "home": "Crystal Palace",
      "away": "Manchester United",
      "label": "M. Cunha ou Y. Pino ou B. Fernandes buteur ou passeur décisif (au moins un)",
      "market": "Triple chance - Passeur décisif",
      "sel": "M. Cunha / Y. Pino / B. Fernandes",
-     "odds": 1.89,
-     "p": 0.67,
-     "p_market": 0.4899,
+     "odds": 1.87,
+     "p": 0.6732,
+     "p_market": 0.4951,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -445,7 +445,7 @@
       "min": 1
      },
      "kind": "player",
-     "why": "Manchester United 19e vs Crystal Palace 20e · forme 4/15 vs 1/15 · écart moyen en défaite 2.0 · 2 confrontations · proba 67 % · cote sous-estimée (Betclic 49 %) · Matheus Cunha : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2) · Yéremy Pino : 5 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 4) · Bruno Fernandes : 5 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 5) · contre cet adversaire : 0 en 2",
+     "why": "Manchester United 19e vs Crystal Palace 20e · forme 4/15 vs 1/15 · écart moyen en défaite 2.0 · 2 confrontations · proba 67 % · cote sous-estimée (Betclic 50 %) · Matheus Cunha : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 2) · Yéremy Pino : 5 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 4) · Bruno Fernandes : 5 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 5) · contre cet adversaire : 0 en 2",
      "result": null,
      "score": "",
      "surprise": true,
@@ -599,7 +599,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T10:38:13.652169+00:00",
+   "created": "2026-12-13T10:40:50.284023+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -44882,7 +44882,7 @@
    "away": "Aston Villa",
    "lg": "eng.1",
    "why": "Aston Villa 12e vs Coventry 14e · forme 7/15 vs 6/15 · Coventry : 1 défaites de suite · écart moyen en défaite 2.22",
-   "n_markets": 188,
+   "n_markets": 240,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
@@ -44995,6 +44995,27 @@
      ]
     },
     {
+     "label": "Alysson da R. ou N. Jackson ou E. Buendia marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "Alysson da R. / N. Jackson / E. Buendia",
+     "odds": 1.36,
+     "p": 0.6811,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Alysson da R.",
+       "N. Jackson",
+       "E. Buendia"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "J. Manzambi ou N. Jackson buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Manzambi / N. Jackson",
@@ -45006,26 +45027,6 @@
       "players": [
        "J. Manzambi",
        "N. Jackson"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Abraham ou E. Buendia buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Abraham / E. Buendia",
-     "odds": 1.37,
-     "p": 0.6759,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Abraham",
-       "E. Buendia"
       ],
       "min": 1
      },
@@ -46445,19 +46446,19 @@
   {
    "id": "bc-1294254853881856",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-13T19:00:00.000Z",
    "home": "Crystal Palace",
    "away": "Manchester United",
    "lg": "eng.1",
    "why": "Manchester United 19e vs Crystal Palace 20e · forme 4/15 vs 1/15 · écart moyen en défaite 2.0 · 2 confrontations",
-   "n_markets": 190,
+   "n_markets": 243,
    "safe": {
     "label": "Manchester United ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Manchester United ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9048,
+    "p": 0.9049,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -46475,11 +46476,27 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9659,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Manchester United ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Manchester United ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9048,
+     "p": 0.9049,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -46497,8 +46514,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.13,
-     "p": 0.8827,
+     "odds": 1.14,
+     "p": 0.8841,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -46514,7 +46531,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Manchester United ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.8024,
+     "p": 0.8027,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -46531,8 +46548,8 @@
      "label": "J. S. Larsen ou J. Mateta ou M. Cunha marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "J. S. Larsen / J. Mateta / M. Cunha",
-     "odds": 1.28,
-     "p": 0.7651,
+     "odds": 1.27,
+     "p": 0.7693,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -46569,31 +46586,11 @@
      ]
     },
     {
-     "label": "B. Fernandes ou J. Mateta buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "B. Fernandes / J. Mateta",
-     "odds": 1.29,
-     "p": 0.7589,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "B. Fernandes",
-       "J. Mateta"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "B. Mbeumo ou J. Mateta ou M. Cunha marque (au moins un)",
      "market": "Triple chance buteur (t. rég)",
      "sel": "B. Mbeumo / J. Mateta / M. Cunha",
-     "odds": 1.27,
-     "p": 0.7552,
+     "odds": 1.26,
+     "p": 0.7595,
      "cond": {
       "k": "players_any",
       "stat": "goals",
@@ -46610,17 +46607,16 @@
      ]
     },
     {
-     "label": "J. Zirkzee ou B. Mbeumo ou J. Mateta marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "J. Zirkzee / B. Mbeumo / J. Mateta",
-     "odds": 1.27,
-     "p": 0.7368,
+     "label": "B. Fernandes ou J. Mateta buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Fernandes / J. Mateta",
+     "odds": 1.29,
+     "p": 0.7589,
      "cond": {
       "k": "players_any",
-      "stat": "goals",
+      "stat": "ga",
       "players": [
-       "J. Zirkzee",
-       "B. Mbeumo",
+       "B. Fernandes",
        "J. Mateta"
       ],
       "min": 1
@@ -48971,67 +48967,159 @@
   {
    "id": "bc-1294254156578816",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J15",
    "start": "2026-12-14T20:00:00.000Z",
    "home": "Hull",
    "away": "Tottenham",
    "lg": "eng.1",
    "why": "Tottenham 11e vs Hull 10e · forme 8/15 vs 10/15 · écart moyen en défaite 1.0",
-   "n_markets": 1,
+   "n_markets": 188,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.55,
-     "p": 0.35,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.8831,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "small_bet",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Hull",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Hull",
-     "odds": 4.25,
-     "p": 0.3327,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Tottenham",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Tottenham",
-     "odds": 1.77,
-     "p": 0.3173,
+     "label": "Tottenham ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tottenham ne perd pas ou perd de 1 but exactement",
+     "odds": 1.03,
+     "p": 0.8211,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.27,
+     "p": 0.6718,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tottenham ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Tottenham",
+     "odds": 1.19,
+     "p": 0.6676,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Solanke ou O. Marmoush ou O. McBurnie marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "D. Solanke / O. Marmoush / O. McBurnie",
+     "odds": 1.38,
+     "p": 0.635,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "D. Solanke",
+       "O. Marmoush",
+       "O. McBurnie"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.55,
+     "p": 0.5974,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.85,
+     "p": 0.5947,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Solanke ou O. Marmoush ou J. Maddison marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "D. Solanke / O. Marmoush / J. Maddison",
+     "odds": 1.39,
+     "p": 0.5632,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "D. Solanke",
+       "O. Marmoush",
+       "J. Maddison"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -53370,10 +53458,10 @@
   "events_upcoming": 147,
   "analysed": 147,
   "with_stats": 136,
-  "stats_calls": 101,
+  "stats_calls": 91,
   "stats_errors": 91,
   "settled": 0,
-  "last_odds": "2026-12-13T10:37:52.733Z",
+  "last_odds": "2026-12-13T10:40:33.907Z",
   "skipped": [
    [
     "Matchs Amicaux",
