@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T22:44:43.320765+00:00",
+ "generated": "2026-12-13T23:42:33.638995+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -137,7 +137,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T22:44:43.320765+00:00",
+   "created": "2026-12-13T23:42:33.638995+00:00",
    "name": "Semi-safe"
   },
   {
@@ -273,7 +273,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T22:44:43.320765+00:00",
+   "created": "2026-12-13T23:42:33.638995+00:00",
    "name": "Safe"
   },
   {
@@ -413,7 +413,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T22:44:43.320765+00:00",
+   "created": "2026-12-13T23:42:33.638995+00:00",
    "name": "Hard"
   },
   {
@@ -1930,7 +1930,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "FAR Rabat ne perd pas ou perd de 1 but ou moins",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1300852927135744",
@@ -3168,7 +3169,8 @@
      "why": "FAR Rabat 10e vs Union Touarga 9e · forme 6/15 vs 4/15 · Union Touarga : 1 défaites de suite · proba 93 %",
      "result": null,
      "score": "",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1300852927135744",
@@ -4569,7 +4571,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "FAR Rabat ou nul (VN)",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1300852927135744",
@@ -29297,1080 +29300,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1294234754781184",
-   "sport": "football",
-   "competition": "Italie Serie A • J15",
-   "start": "2026-12-12T17:00:00.000Z",
-   "home": "Lecce",
-   "away": "Sassuolo",
-   "lg": "ita.1",
-   "why": "Lecce 15e vs Sassuolo 18e · forme 4/15 vs 1/15 · Sassuolo : 1 défaites de suite · écart moyen en défaite 2.0",
-   "n_markets": 107,
-   "safe": {
-    "label": "Sassuolo ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Sassuolo ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9015,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.04,
-     "p": 0.9418,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sassuolo ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sassuolo ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9015,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.25,
-     "p": 0.813,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sassuolo ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sassuolo ne perd pas ou perd de 1 but exactement",
-     "odds": 1.12,
-     "p": 0.7464,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Esposito ou A.Lauriente buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Esposito / A.Lauriente",
-     "odds": 1.44,
-     "p": 0.643,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Esposito",
-       "A.Lauriente"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Berardi ou A.Lauriente buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Berardi / A.Lauriente",
-     "odds": 1.44,
-     "p": 0.643,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Berardi",
-       "A.Lauriente"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "A.Lauriente ou N. Stulic buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A.Lauriente / N. Stulic",
-     "odds": 1.46,
-     "p": 0.6342,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A.Lauriente",
-       "N. Stulic"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Lecce ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Lecce ou Nul",
-     "odds": 1.48,
-     "p": 0.6338,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-12",
-     "label": "Sassuolo ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-12",
-     "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-12",
-     "label": "Plus de 1.5 buts"
-    }
-   ]
-  },
-  {
-   "id": "bc-1295045664722944",
-   "sport": "football",
-   "competition": "Belgique Division 1A",
-   "start": "2026-12-12T17:15:00.000Z",
-   "home": "Raal La Louviere",
-   "away": "Anvers",
-   "lg": "bel.1",
-   "why": "Raal La Louviere 17e vs Anvers 15e · forme 6/15 vs 5/15 · Anvers : 1 défaites de suite",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Raal La Louviere",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Raal La Louviere",
-     "odds": 2.43,
-     "p": 0.3721,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Anvers",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Anvers",
-     "odds": 2.58,
-     "p": 0.3538,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1294192760348672",
-   "sport": "football",
-   "competition": "Espagne LaLiga • J16",
-   "start": "2026-12-12T17:30:00.000Z",
-   "home": "Malaga",
-   "away": "Barcelone",
-   "lg": "esp.1",
-   "why": "Barcelone 1e vs Malaga 20e · forme 15/15 vs 0/15 · Malaga : 5 défaites de suite · écart moyen en défaite 2.1",
-   "n_markets": 240,
-   "safe": {
-    "label": "Barcelone ou nul (VN)",
-    "market": "Double chance (t. rég)",
-    "sel": "Nul ou Barcelone",
-    "odds": 1.03,
-    "p": 0.9652,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": 0,
-     "max": null
-    },
-    "kind": "vn",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Barcelone ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Barcelone",
-     "odds": 1.03,
-     "p": 0.9652,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.05,
-     "p": 0.9518,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Jesus ou Raphinha buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Jesus / Raphinha",
-     "odds": 1.02,
-     "p": 0.9152,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Jesus",
-       "Raphinha"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Gordon ou Raphinha buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Gordon / Raphinha",
-     "odds": 1.03,
-     "p": 0.9094,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Gordon",
-       "Raphinha"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Olmo ou Raphinha buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Olmo / Raphinha",
-     "odds": 1.05,
-     "p": 0.9047,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Olmo",
-       "Raphinha"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Gordon ou Raphinha ou G. Jesus marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "A. Gordon / Raphinha / G. Jesus",
-     "odds": 1.06,
-     "p": 0.8974,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "A. Gordon",
-       "Raphinha",
-       "G. Jesus"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "K.Adeyemi ou Raphinha buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "K.Adeyemi / Raphinha",
-     "odds": 1.04,
-     "p": 0.8903,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "K.Adeyemi",
-       "Raphinha"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "F. Lopez ou Raphinha buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "F. Lopez / Raphinha",
-     "odds": 1.04,
-     "p": 0.8903,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "F. Lopez",
-       "Raphinha"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-12",
-     "label": "Barcelone ou nul (VN)"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-12",
-     "label": "Plus de 2.5 buts"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-12",
-     "label": "G. Jesus ou Raphinha marque (au moins un)"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-12",
-     "label": "Plus de 2.5 buts"
-    }
-   ]
-  },
-  {
-   "id": "bc-1294349692329984",
-   "sport": "football",
-   "competition": "Allemagne Bundesliga • J13",
-   "start": "2026-12-12T17:30:00.000Z",
-   "home": "Borussia M'gladbach",
-   "away": "Eintracht Francfort",
-   "lg": "ger.1",
-   "why": "Eintracht Francfort 8e vs Borussia M'gladbach 18e · forme 11/15 vs 2/15 · Borussia M'gladbach : 1 défaites de suite · écart moyen en défaite 1.64 · 2 confrontations",
-   "n_markets": 109,
-   "safe": {
-    "label": "Eintracht Francfort ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Eintracht Francfort ne perd pas ou perd de 1 but exactement",
-    "odds": 1.14,
-    "p": 0.907,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Eintracht Francfort ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Eintracht Francfort ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9354,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.08,
-     "p": 0.9219,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Eintracht Francfort ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Eintracht Francfort ne perd pas ou perd de 1 but exactement",
-     "odds": 1.14,
-     "p": 0.907,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Eintracht Francfort ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Eintracht Francfort",
-     "odds": 1.4,
-     "p": 0.8155,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Burkardt ou Y. Ebnoutalib buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Burkardt / Y. Ebnoutalib",
-     "odds": 1.23,
-     "p": 0.8033,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Burkardt",
-       "Y. Ebnoutalib"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.31,
-     "p": 0.7845,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.32,
-     "p": 0.7596,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Burkardt ou I. Danfa buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Burkardt / I. Danfa",
-     "odds": 1.23,
-     "p": 0.7528,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Burkardt",
-       "I. Danfa"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-12",
-     "label": "Eintracht Francfort ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-12",
-     "label": "Eintracht Francfort ou nul (VN)"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-12",
-     "label": "Eintracht Francfort ou nul (VN)"
-    }
-   ]
-  },
-  {
-   "id": "bc-1294255255490560",
-   "sport": "football",
-   "competition": "Angl. Premier League • J15",
-   "start": "2026-12-12T17:30:00.000Z",
-   "home": "Manchester City",
-   "away": "Chelsea",
-   "lg": "eng.1",
-   "why": "Manchester City 2e vs Chelsea 7e · forme 6/15 vs 6/15 · écart moyen en défaite 1.86 · 2 confrontations",
-   "n_markets": 245,
-   "safe": {
-    "label": "Chelsea ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Chelsea ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.04,
-    "p": 0.9661,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Chelsea ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Chelsea ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.04,
-     "p": 0.9661,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.14,
-     "p": 0.8773,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Chelsea ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Chelsea ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.15,
-     "p": 0.839,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Cherki ou E. Haaland buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Cherki / E. Haaland",
-     "odds": 1.14,
-     "p": 0.8067,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Cherki",
-       "E. Haaland"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Haaland ou E. Emegha ou A. Semenyo marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "E. Haaland / E. Emegha / A. Semenyo",
-     "odds": 1.19,
-     "p": 0.8056,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "E. Haaland",
-       "E. Emegha",
-       "A. Semenyo"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Haaland ou R. Cherki ou A. Semenyo marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "E. Haaland / R. Cherki / A. Semenyo",
-     "odds": 1.18,
-     "p": 0.8055,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "E. Haaland",
-       "R. Cherki",
-       "A. Semenyo"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Haaland ou A. Semenyo buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Haaland / A. Semenyo",
-     "odds": 1.19,
-     "p": 0.8009,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Haaland",
-       "A. Semenyo"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Haaland ou D. Welbeck ou A. Semenyo marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "E. Haaland / D. Welbeck / A. Semenyo",
-     "odds": 1.2,
-     "p": 0.7794,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "E. Haaland",
-       "D. Welbeck",
-       "A. Semenyo"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-12",
-     "label": "Chelsea ne perd pas ou perd de 3 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-12",
-     "label": "Chelsea ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-12",
-     "label": "Chelsea ne perd pas ou perd de 1 but ou moins"
-    }
-   ]
-  },
-  {
-   "id": "bc-1299824947265536",
-   "sport": "football",
-   "competition": "Espagne LaLiga 2 • J18",
-   "start": "2026-12-12T17:30:00.000Z",
-   "home": "Real Oviedo",
-   "away": "Real Sociedad B",
-   "lg": "esp.2",
-   "why": "Real Oviedo 13e vs Real Sociedad B 19e · forme 4/15 vs 5/15 · écart moyen en défaite 1.78",
-   "n_markets": 88,
-   "safe": {
-    "label": "Real Sociedad B ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Real Sociedad B ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.04,
-    "p": 0.8959,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9315,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Real Sociedad B ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Real Sociedad B ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.04,
-     "p": 0.8959,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.7825,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Real Sociedad B ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Real Sociedad B ne perd pas ou perd de 1 but exactement",
-     "odds": 1.19,
-     "p": 0.7351,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Real Oviedo ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Real Oviedo ou Nul",
-     "odds": 1.3,
-     "p": 0.714,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Morales ou A. Isfan buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Morales / A. Isfan",
-     "odds": 1.41,
-     "p": 0.6006,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Morales",
-       "A. Isfan"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Fernandez ou A. Isfan buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Fernandez / A. Isfan",
-     "odds": 1.43,
-     "p": 0.5937,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Fernandez",
-       "A. Isfan"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Chris Ramos ou Morales marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "Chris Ramos / Morales",
-     "odds": 1.56,
-     "p": 0.5935,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Chris Ramos",
-       "Morales"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "safe",
-     "date": "2026-12-12",
-     "label": "Real Sociedad B ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-12",
-     "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-12",
-     "label": "S. Javier ou Morales marque (au moins un)"
-    }
-   ]
-  },
-  {
    "id": "bc-1294133699309568",
    "sport": "football",
    "competition": "Pays-Bas Eredivisie • J16",
@@ -46396,7 +45325,7 @@
    "home": "Real Sociedad B",
    "away": "Cordoue",
    "lg": "esp.2",
-   "why": "Cordoue 6e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7",
+   "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -46406,7 +45335,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Cordoue",
      "odds": 2.3,
-     "p": 0.5402,
+     "p": 0.5352,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -46430,7 +45359,7 @@
    "home": "Real Burgos CF",
    "away": "Gérone",
    "lg": "esp.2",
-   "why": "Gérone 4e vs Real Burgos CF 5e · forme 10/15 vs 6/15 · Real Burgos CF : 1 défaites de suite · écart moyen en défaite 1.43",
+   "why": "Gérone 4e vs Real Burgos CF 6e · forme 10/15 vs 6/15 · Real Burgos CF : 1 défaites de suite · écart moyen en défaite 1.43",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -46440,7 +45369,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Gérone",
      "odds": 2.4,
-     "p": 0.4333,
+     "p": 0.4329,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -46458,7 +45387,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Real Burgos CF",
      "odds": 2.8,
-     "p": 0.3646,
+     "p": 0.3631,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -46526,7 +45455,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Alverca Futebol",
      "odds": 2.38,
-     "p": 0.3754,
+     "p": 0.3736,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -46544,7 +45473,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Gil Vicente",
      "odds": 2.77,
-     "p": 0.3587,
+     "p": 0.3602,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -46680,7 +45609,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Arouca",
      "odds": 1.59,
-     "p": 0.5525,
+     "p": 0.552,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47967,16 +46896,11 @@
   "events_upcoming": 104,
   "analysed": 104,
   "with_stats": 99,
-  "stats_calls": 155,
-  "stats_errors": 115,
-  "settled": 6,
+  "stats_calls": 129,
+  "stats_errors": 118,
+  "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
-  "skipped": [
-   [
-    "Matchs Amicaux",
-    1
-   ]
-  ]
+  "skipped": []
  },
  "log": [
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
