@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:05:00.964487+00:00",
+ "generated": "2026-12-13T10:07:53.950789+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -39,6 +39,42 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879207",
+      "swap": false,
+      "day": "20261213"
+     }
+    },
+    {
+     "event_id": "bc-1294350294216704",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga • J13",
+     "start": "2026-12-13T16:30:00.000Z",
+     "home": "Hoffenheim",
+     "away": "Bayern Munich",
+     "label": "N. Brown ou L. Díaz ou L. Karl buteur ou passeur décisif (au moins un)",
+     "market": "Triple chance - Passeur décisif",
+     "sel": "N. Brown / L. Díaz / L. Karl",
+     "odds": 1.84,
+     "p": 0.6343,
+     "p_market": 0.5032,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Brown",
+       "L. Díaz",
+       "L. Karl"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Bayern Munich 2e vs Hoffenheim 15e · forme 9/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 63 % · cote sous-estimée (Betclic 50 %) · Nathaniel Brown : 4 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 1) · Luis Díaz : 4 but(s)/passe(s) déc. sur 6 matchs joués (5 derniers : 4) · Lennart Karl : 3 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 2)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884707",
       "swap": false,
       "day": "20261213"
      }
@@ -143,43 +179,10 @@
       "swap": false,
       "day": "20261213"
      }
-    },
-    {
-     "event_id": "bc-1294235179442176",
-     "sport": "football",
-     "competition": "Italie Serie A • J15",
-     "start": "2026-12-13T14:00:00.000Z",
-     "home": "Inter Milan",
-     "away": "Torino",
-     "label": "Francesco Esposito marque (ou son remplaçant)",
-     "market": "Buteur ou son remplaçant (t. rég)",
-     "sel": "Francesco Esposito",
-     "odds": 1.82,
-     "p": 0.6076,
-     "p_market": 0.5088,
-     "cond": {
-      "k": "player",
-      "stat": "goals",
-      "player": "Francesco Esposito",
-      "min": 1,
-      "sub": true
-     },
-     "kind": "player",
-     "why": "Inter Milan 3e vs Torino 13e · forme 8/15 vs 2/15 · écart moyen en défaite 1.55 · 2 confrontations · proba 61 % · cote sous-estimée (Betclic 51 %) · Pio Esposito : 6 but(s) sur 10 matchs joués (5 derniers : 6)",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "ita.1",
-     "espn": {
-      "lg": "ita.1",
-      "id": "401874766",
-      "swap": false,
-      "day": "20261213"
-     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T10:05:00.964487+00:00",
+   "created": "2026-12-13T10:07:53.950789+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -41575,11 +41578,6 @@
      "label": "Torino ne perd pas ou perd de 2 buts ou moins"
     },
     {
-     "cat": "shot",
-     "date": "2026-12-13",
-     "label": "Francesco Esposito marque (ou son remplaçant)"
-    },
-    {
      "cat": "safe",
      "date": "2026-12-13",
      "label": "Torino ne perd pas ou perd de 3 buts ou moins"
@@ -42387,7 +42385,7 @@
    "away": "Fribourg",
    "lg": "ger.1",
    "why": "Mayence 12e vs Fribourg 4e · forme 6/15 vs 11/15",
-   "n_markets": 162,
+   "n_markets": 242,
    "safe": {
     "label": "Fribourg ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -44175,19 +44173,19 @@
   {
    "id": "bc-1294350294216704",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-13T16:30:00.000Z",
    "home": "Hoffenheim",
    "away": "Bayern Munich",
    "lg": "ger.1",
    "why": "Bayern Munich 2e vs Hoffenheim 15e · forme 9/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations",
-   "n_markets": 106,
+   "n_markets": 246,
    "safe": {
     "label": "Bayern Munich ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Bayern Munich ne perd pas ou perd de 1 but exactement",
-    "odds": 1.07,
-    "p": 0.9503,
+    "odds": 1.1,
+    "p": 0.9501,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -44205,11 +44203,30 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
+     "label": "Bayern Munich ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bayern Munich ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9673,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Bayern Munich ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Bayern Munich ne perd pas ou perd de 1 but exactement",
-     "odds": 1.07,
-     "p": 0.9503,
+     "odds": 1.1,
+     "p": 0.9501,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -44227,8 +44244,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.07,
-     "p": 0.9025,
+     "odds": 1.06,
+     "p": 0.9071,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -44243,8 +44260,8 @@
      "label": "Bayern Munich ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Bayern Munich",
-     "odds": 1.25,
-     "p": 0.8513,
+     "odds": 1.3,
+     "p": 0.8514,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -44278,31 +44295,11 @@
      ]
     },
     {
-     "label": "N. Evora ou L. Díaz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Evora / L. Díaz",
-     "odds": 1.25,
-     "p": 0.7407,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Evora",
-       "L. Díaz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.29,
-     "p": 0.7405,
+     "odds": 1.27,
+     "p": 0.7495,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -44317,8 +44314,8 @@
      "label": "L. Karl ou L. Díaz buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "L. Karl / L. Díaz",
-     "odds": 1.28,
-     "p": 0.7375,
+     "odds": 1.27,
+     "p": 0.741,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -44334,17 +44331,17 @@
      ]
     },
     {
-     "label": "L. Karl ou N. Evora buteur ou passeur décisif (au moins un)",
+     "label": "N. Evora ou L. Díaz buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Karl / N. Evora",
-     "odds": 1.27,
-     "p": 0.7291,
+     "sel": "N. Evora / L. Díaz",
+     "odds": 1.26,
+     "p": 0.7349,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "L. Karl",
-       "N. Evora"
+       "N. Evora",
+       "L. Díaz"
       ],
       "min": 1
      },
@@ -44359,6 +44356,11 @@
      "cat": "hard",
      "date": "2026-12-13",
      "label": "Victoire Bayern Munich"
+    },
+    {
+     "cat": "shot",
+     "date": "2026-12-13",
+     "label": "N. Brown ou L. Díaz ou L. Karl buteur ou passeur décisif (au moins un)"
     },
     {
      "cat": "safe",
@@ -45763,21 +45765,40 @@
   {
    "id": "bc-1294350285819904",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J13",
    "start": "2026-12-13T18:30:00.000Z",
    "home": "Werder Brême",
    "away": "Bayer Leverkusen",
    "lg": "ger.1",
    "why": "Bayer Leverkusen 3e vs Werder Brême 7e · forme 12/15 vs 7/15 · Werder Brême : 1 défaites de suite · écart moyen en défaite 1.67 · 2 confrontations",
-   "n_markets": 105,
-   "safe": null,
-   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
+   "n_markets": 242,
+   "safe": {
+    "label": "Bayer Leverkusen ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Bayer Leverkusen ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9045,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.08,
+     "odds": 1.09,
      "p": 0.9195,
      "cond": {
       "k": "total",
@@ -45790,10 +45811,29 @@
      ]
     },
     {
+     "label": "Bayer Leverkusen ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Bayer Leverkusen ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9045,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Bayer Leverkusen ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Bayer Leverkusen ne perd pas ou perd de 1 but exactement",
-     "odds": 1.07,
+     "odds": 1.08,
      "p": 0.783,
      "cond": {
       "k": "diff",
@@ -45827,7 +45867,7 @@
      "label": "Les deux équipes marquent",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
-     "odds": 1.38,
+     "odds": 1.37,
      "p": 0.7646,
      "cond": {
       "k": "btts",
@@ -45840,17 +45880,18 @@
      ]
     },
     {
-     "label": "N. Fullkrug ou A. Moreira buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Fullkrug / A. Moreira",
-     "odds": 1.32,
-     "p": 0.7487,
+     "label": "N. Fullkrug ou A. Moreira ou Christian Kofane marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "N. Fullkrug / A. Moreira / Christian Kofane",
+     "odds": 1.22,
+     "p": 0.764,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
        "N. Fullkrug",
-       "A. Moreira"
+       "A. Moreira",
+       "Christian Kofane"
       ],
       "min": 1
      },
@@ -45880,37 +45921,18 @@
      ]
     },
     {
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.28,
-     "p": 0.7234,
+     "label": "N. Fullkrug ou Christian Kofane ou Mo. Diaby marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "N. Fullkrug / Christian Kofane / Mo. Diaby",
+     "odds": 1.22,
+     "p": 0.7456,
      "cond": {
       "k": "players_any",
       "stat": "goals",
       "players": [
-       "Tête",
-       "Pénalty"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Mo. Diaby ou N. Fullkrug buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Mo. Diaby / N. Fullkrug",
-     "odds": 1.3,
-     "p": 0.7081,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Mo. Diaby",
-       "N. Fullkrug"
+       "N. Fullkrug",
+       "Christian Kofane",
+       "Mo. Diaby"
       ],
       "min": 1
      },
@@ -52104,10 +52126,10 @@
   "events_upcoming": 146,
   "analysed": 146,
   "with_stats": 135,
-  "stats_calls": 96,
+  "stats_calls": 99,
   "stats_errors": 91,
   "settled": 0,
-  "last_odds": "2026-12-13T10:04:46.476Z",
+  "last_odds": "2026-12-13T10:07:38.936Z",
   "skipped": [
    [
     "Matchs Amicaux",
