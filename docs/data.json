@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:00:12.198971+00:00",
+ "generated": "2026-12-13T10:05:00.964487+00:00",
  "today": "2026-12-13",
  "coupons": [
   {
@@ -179,7 +179,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T10:00:12.198971+00:00",
+   "created": "2026-12-13T10:05:00.964487+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -42386,14 +42386,14 @@
    "home": "Mayence",
    "away": "Fribourg",
    "lg": "ger.1",
-   "why": "Mayence 9e vs Fribourg 4e · forme 6/15 vs 11/15",
-   "n_markets": 105,
+   "why": "Mayence 12e vs Fribourg 4e · forme 6/15 vs 11/15",
+   "n_markets": 162,
    "safe": {
     "label": "Fribourg ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Fribourg ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.04,
-    "p": 0.9217,
+    "odds": 1.03,
+    "p": 0.9333,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -42411,27 +42411,11 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9357,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Fribourg ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Fribourg ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.04,
-     "p": 0.9217,
+     "odds": 1.03,
+     "p": 0.9333,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -42446,11 +42430,27 @@
      ]
     },
     {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.04,
+     "p": 0.9202,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Fribourg ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Fribourg ne perd pas ou perd de 1 but exactement",
-     "odds": 1.16,
-     "p": 0.8003,
+     "odds": 1.14,
+     "p": 0.8178,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -42468,8 +42468,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.7946,
+     "odds": 1.27,
+     "p": 0.7539,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -42484,8 +42484,8 @@
      "label": "Mayence ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Mayence ou Nul",
-     "odds": 1.39,
-     "p": 0.664,
+     "odds": 1.4,
+     "p": 0.6631,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -42499,17 +42499,39 @@
      ]
     },
     {
-     "label": "I. Matanovic ou P. Tietz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Matanovic / P. Tietz",
-     "odds": 1.43,
-     "p": 0.6475,
+     "label": "I. Matanovic ou S. Becker ou P. Tietz marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "I. Matanovic / S. Becker / P. Tietz",
+     "odds": 1.44,
+     "p": 0.643,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
        "I. Matanovic",
+       "S. Becker",
        "P. Tietz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Matanovic ou P. Tietz ou R. Konigsdorffer marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "I. Matanovic / P. Tietz / R. Konigsdorffer",
+     "odds": 1.44,
+     "p": 0.643,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "I. Matanovic",
+       "P. Tietz",
+       "R. Konigsdorffer"
       ],
       "min": 1
      },
@@ -42530,26 +42552,6 @@
       "players": [
        "Tête",
        "Pénalty"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Becker ou P. Tietz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Becker / P. Tietz",
-     "odds": 1.47,
-     "p": 0.6299,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Becker",
-       "P. Tietz"
       ],
       "min": 1
      },
@@ -43791,13 +43793,13 @@
    "away": "RSB Berkane",
    "lg": "mar.1",
    "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 11/15 vs 7/15",
-   "n_markets": 68,
+   "n_markets": 69,
    "safe": {
     "label": "RSB Berkane ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "RSB Berkane ne perd pas ou perd de 1 but exactement",
-    "odds": 1.03,
-    "p": 0.9261,
+    "odds": 1.04,
+    "p": 0.9137,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -43818,8 +43820,8 @@
      "label": "RSB Berkane ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "RSB Berkane ne perd pas ou perd de 1 but exactement",
-     "odds": 1.03,
-     "p": 0.9261,
+     "odds": 1.04,
+     "p": 0.9137,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43837,8 +43839,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.08,
-     "p": 0.8877,
+     "odds": 1.09,
+     "p": 0.8811,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -43853,8 +43855,8 @@
      "label": "RSB Berkane ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou RSB Berkane",
-     "odds": 1.19,
-     "p": 0.7823,
+     "odds": 1.24,
+     "p": 0.7555,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43871,8 +43873,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.42,
-     "p": 0.6745,
+     "odds": 1.47,
+     "p": 0.6606,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -43887,8 +43889,8 @@
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
-     "odds": 1.54,
-     "p": 0.6013,
+     "odds": 1.51,
+     "p": 0.6174,
      "cond": {
       "k": "total",
       "under": 2.5
@@ -43904,7 +43906,7 @@
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Non",
      "odds": 1.64,
-     "p": 0.5526,
+     "p": 0.5548,
      "cond": {
       "k": "btts",
       "yes": false
@@ -43919,8 +43921,8 @@
      "label": "Ittihad Tanger ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Ittihad Tanger ou Nul",
-     "odds": 1.79,
-     "p": 0.5086,
+     "odds": 1.67,
+     "p": 0.5466,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43937,8 +43939,8 @@
      "label": "Victoire RSB Berkane",
      "market": "Résultat du match (t. rég)",
      "sel": "RSB Berkane",
-     "odds": 1.88,
-     "p": 0.4914,
+     "odds": 2.1,
+     "p": 0.4534,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -44173,7 +44175,7 @@
   {
    "id": "bc-1294350294216704",
    "sport": "football",
-   "competition": "Allemagne Bundesliga • J13",
+   "competition": "Allemagne Bundesliga",
    "start": "2026-12-13T16:30:00.000Z",
    "home": "Hoffenheim",
    "away": "Bayern Munich",
@@ -44185,7 +44187,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Bayern Munich ne perd pas ou perd de 1 but exactement",
     "odds": 1.07,
-    "p": 0.9537,
+    "p": 0.9503,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -44207,7 +44209,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Bayern Munich ne perd pas ou perd de 1 but exactement",
      "odds": 1.07,
-     "p": 0.9537,
+     "p": 0.9503,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -44226,7 +44228,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.07,
-     "p": 0.9024,
+     "p": 0.9025,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -44242,7 +44244,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Bayern Munich",
      "odds": 1.25,
-     "p": 0.8565,
+     "p": 0.8513,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45525,14 +45527,14 @@
    "home": "Wydad Casablanca",
    "away": "Mas Maghrib A Fes",
    "lg": "mar.1",
-   "why": "Wydad Casablanca 2e vs Mas Maghrib A Fes 8e · forme 10/15 vs 5/15",
+   "why": "Wydad Casablanca 3e vs Mas Maghrib A Fes 10e · forme 10/15 vs 5/15",
    "n_markets": 69,
    "safe": {
     "label": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9447,
+    "odds": 1.03,
+    "p": 0.9348,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -45553,8 +45555,8 @@
      "label": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9447,
+     "odds": 1.03,
+     "p": 0.9348,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45573,7 +45575,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.1,
-     "p": 0.8693,
+     "p": 0.8694,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -45588,8 +45590,8 @@
      "label": "Mas Maghrib A Fes ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Mas Maghrib A Fes ne perd pas ou perd de 1 but exactement",
-     "odds": 1.12,
-     "p": 0.8295,
+     "odds": 1.15,
+     "p": 0.8079,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45607,8 +45609,8 @@
      "label": "Wydad Casablanca ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Wydad Casablanca ou Nul",
-     "odds": 1.31,
-     "p": 0.7097,
+     "odds": 1.27,
+     "p": 0.7383,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -45641,8 +45643,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.51,
-     "p": 0.6362,
+     "odds": 1.52,
+     "p": 0.636,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -45657,8 +45659,8 @@
      "label": "Mas Maghrib A Fes ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Mas Maghrib A Fes",
-     "odds": 1.49,
-     "p": 0.6076,
+     "odds": 1.59,
+     "p": 0.5755,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45675,8 +45677,8 @@
      "label": "Les deux équipes ne marquent pas toutes les deux",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Non",
-     "odds": 1.62,
-     "p": 0.5657,
+     "odds": 1.61,
+     "p": 0.5712,
      "cond": {
       "k": "btts",
       "yes": false
@@ -45761,7 +45763,7 @@
   {
    "id": "bc-1294350285819904",
    "sport": "football",
-   "competition": "Allemagne Bundesliga • J13",
+   "competition": "Allemagne Bundesliga",
    "start": "2026-12-13T18:30:00.000Z",
    "home": "Werder Brême",
    "away": "Bayer Leverkusen",
@@ -45776,7 +45778,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.08,
-     "p": 0.9184,
+     "p": 0.9195,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -45792,7 +45794,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Bayer Leverkusen ne perd pas ou perd de 1 but exactement",
      "odds": 1.07,
-     "p": 0.7844,
+     "p": 0.783,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45810,7 +45812,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
      "odds": 1.34,
-     "p": 0.7805,
+     "p": 0.7824,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -45826,7 +45828,7 @@
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Oui",
      "odds": 1.38,
-     "p": 0.7612,
+     "p": 0.7646,
      "cond": {
       "k": "btts",
       "yes": true
@@ -47149,14 +47151,14 @@
    "home": "Union Touarga",
    "away": "FAR Rabat",
    "lg": "mar.1",
-   "why": "FAR Rabat 10e vs Union Touarga 9e · forme 6/15 vs 4/15 · Union Touarga : 1 défaites de suite",
+   "why": "FAR Rabat 8e vs Union Touarga 9e · forme 6/15 vs 4/15 · Union Touarga : 1 défaites de suite",
    "n_markets": 69,
    "safe": {
     "label": "FAR Rabat ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "FAR Rabat ne perd pas ou perd de 1 but exactement",
     "odds": 1.03,
-    "p": 0.9275,
+    "p": 0.9353,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -47178,7 +47180,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "FAR Rabat ne perd pas ou perd de 1 but exactement",
      "odds": 1.03,
-     "p": 0.9275,
+     "p": 0.9353,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -47197,7 +47199,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.06,
-     "p": 0.8977,
+     "p": 0.8979,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -47213,7 +47215,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou FAR Rabat",
      "odds": 1.19,
-     "p": 0.7889,
+     "p": 0.8048,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -47231,7 +47233,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.38,
-     "p": 0.697,
+     "p": 0.6968,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -47246,7 +47248,7 @@
      "label": "Moins de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "- de 2,5",
-     "odds": 1.61,
+     "odds": 1.64,
      "p": 0.5749,
      "cond": {
       "k": "total",
@@ -47262,8 +47264,8 @@
      "label": "Les deux équipes ne marquent pas toutes les deux",
      "market": "Les 2 équipes marquent (t. rég)",
      "sel": "Non",
-     "odds": 1.69,
-     "p": 0.5356,
+     "odds": 1.72,
+     "p": 0.544,
      "cond": {
       "k": "btts",
       "yes": false
@@ -47278,8 +47280,8 @@
      "label": "Victoire FAR Rabat",
      "market": "Résultat du match (t. rég)",
      "sel": "FAR Rabat",
-     "odds": 1.83,
-     "p": 0.5078,
+     "odds": 1.8,
+     "p": 0.5286,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -47296,8 +47298,8 @@
      "label": "Union Touarga ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Union Touarga ou Nul",
-     "odds": 1.84,
-     "p": 0.4922,
+     "odds": 1.86,
+     "p": 0.4714,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -47530,6 +47532,156 @@
      "label": "Estrela ne perd pas ou perd de 3 buts ou moins"
     }
    ]
+  },
+  {
+   "id": "bc-1305125079502848",
+   "sport": "football",
+   "competition": "Algérie Ligue 1 • J13",
+   "start": "2026-12-14T14:00:00.000Z",
+   "home": "ES Ben Aknoun",
+   "away": "MC Alger",
+   "lg": "alg.1",
+   "why": "MC Alger 6e vs ES Ben Aknoun 11e · forme 5/15 vs 3/15 · ES Ben Aknoun : 1 défaites de suite",
+   "n_markets": 71,
+   "safe": null,
+   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
+   "picks": [
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.11,
+     "p": 0.8373,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "MC Alger ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou MC Alger",
+     "odds": 1.19,
+     "p": 0.7911,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.27,
+     "p": 0.7091,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.39,
+     "p": 0.6412,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.62,
+     "p": 0.5706,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "ES Ben Aknoun ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "ES Ben Aknoun ou Nul",
+     "odds": 1.6,
+     "p": 0.5362,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire MC Alger",
+     "market": "Résultat du match (t. rég)",
+     "sel": "MC Alger",
+     "odds": 1.98,
+     "p": 0.4638,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 1,5",
+     "odds": 1.98,
+     "p": 0.4294,
+     "cond": {
+      "k": "total",
+      "under": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
   },
   {
    "id": "bc-1295067248619520",
@@ -47968,6 +48120,92 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1304973817151488",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-16T10:00:00.000Z",
+   "home": "Gamba Osaka",
+   "away": "Kashiwa Reysol",
+   "lg": "jpn.1",
+   "why": "Kashiwa Reysol 3e vs Gamba Osaka 14e · forme 12/15 vs 7/15 · écart moyen en défaite 1.57 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Kashiwa Reysol",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Kashiwa Reysol",
+     "odds": 1.73,
+     "p": 0.5312,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1304973819252736",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-16T10:00:00.000Z",
+   "home": "Kashima Antlers",
+   "away": "Machida Zelvia",
+   "lg": "jpn.1",
+   "why": "Machida Zelvia 2e vs Kashima Antlers 8e · forme 9/15 vs 5/15 · Kashima Antlers : 1 défaites de suite · écart moyen en défaite 1.86 · 4 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Machida Zelvia",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Machida Zelvia",
+     "odds": 2.58,
+     "p": 0.4429,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.18,
+     "p": 0.3272,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -49104,7 +49342,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Bayern Munich",
      "odds": 1.25,
-     "p": 0.5266,
+     "p": 0.5271,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49122,7 +49360,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 6.1,
-     "p": 0.3089,
+     "p": 0.3091,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49165,6 +49403,292 @@
       "semi",
       "hard"
      ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1306606808616960",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-19T04:00:00.000Z",
+   "home": "JEF United Chiba",
+   "away": "Cerezo Osaka",
+   "lg": "jpn.1",
+   "why": "JEF United Chiba 15e vs Cerezo Osaka 17e · forme 9/15 vs 2/15 · Cerezo Osaka : 1 défaites de suite · écart moyen en défaite 2.62 · 1 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire JEF United Chiba",
+     "market": "Résultat du match (t. rég)",
+     "sel": "JEF United Chiba",
+     "odds": 2.35,
+     "p": 0.4041,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.28,
+     "p": 0.3261,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1306606975320064",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-19T04:00:00.000Z",
+   "home": "Kyoto",
+   "away": "Fagiano Okayama",
+   "lg": "jpn.1",
+   "why": "Kyoto 11e vs Fagiano Okayama 9e · forme 12/15 vs 9/15 · écart moyen en défaite 1.71 · 3 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Kyoto",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Kyoto",
+     "odds": 2.15,
+     "p": 0.4261,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Fagiano Okayama",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Fagiano Okayama",
+     "odds": 3.05,
+     "p": 0.3507,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1306645882753024",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-19T05:00:00.000Z",
+   "home": "Nagoya Grampus",
+   "away": "Sanfrecce Hiroshima",
+   "lg": "jpn.1",
+   "why": "Sanfrecce Hiroshima 5e vs Nagoya Grampus 12e · forme 3/15 vs 8/15 · écart moyen en défaite 1.67 · 5 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Sanfrecce Hiroshima",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Sanfrecce Hiroshima",
+     "odds": 1.75,
+     "p": 0.4655,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1306646028484608",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-19T05:00:00.000Z",
+   "home": "Mito Hollyhock",
+   "away": "FC Tokyo",
+   "lg": "jpn.1",
+   "why": "FC Tokyo 1e vs Mito Hollyhock 16e · forme 11/15 vs 10/15 · écart moyen en défaite 1.82 · 3 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire FC Tokyo",
+     "market": "Résultat du match (t. rég)",
+     "sel": "FC Tokyo",
+     "odds": 1.35,
+     "p": 0.6703,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1306645892173824",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-19T05:30:00.000Z",
+   "home": "Avispa Fukuoka",
+   "away": "Shimizu S-Pulse",
+   "lg": "jpn.1",
+   "why": "Avispa Fukuoka 20e vs Shimizu S-Pulse 13e · forme 1/15 vs 8/15 · écart moyen en défaite 2.2 · 3 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Shimizu S-Pulse",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Shimizu S-Pulse",
+     "odds": 2.78,
+     "p": 0.4897,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1306645972910080",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-19T05:30:00.000Z",
+   "home": "V-Varen Nagasaki",
+   "away": "Urawa Red Diamonds",
+   "lg": "jpn.1",
+   "why": "Urawa Red Diamonds 10e vs V-Varen Nagasaki 19e · forme 3/15 vs 3/15 · écart moyen en défaite 1.56 · 1 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Urawa Red Diamonds",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Urawa Red Diamonds",
+     "odds": 1.65,
+     "p": 0.4585,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1306570582392832",
+   "sport": "football",
+   "competition": "Japon J-League",
+   "start": "2026-12-19T06:00:00.000Z",
+   "home": "Vissel Kobe",
+   "away": "Yokohama Marinos",
+   "lg": "jpn.1",
+   "why": "Vissel Kobe 4e vs Yokohama Marinos 6e · forme 7/15 vs 7/15 · écart moyen en défaite 1.0 · 3 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Vissel Kobe",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Vissel Kobe",
+     "odds": 1.84,
+     "p": 0.3747,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.45,
+     "p": 0.3571,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
     }
    ],
    "in": []
@@ -49447,7 +49971,7 @@
    "home": "Mayence",
    "away": "Cologne",
    "lg": "ger.1",
-   "why": "Mayence 9e vs Cologne 14e · forme 6/15 vs 4/15 · Cologne : 2 défaites de suite",
+   "why": "Mayence 12e vs Cologne 11e · forme 6/15 vs 7/15",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -49490,8 +50014,8 @@
      "label": "Victoire Augsbourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Augsbourg",
-     "odds": 1.73,
-     "p": 0.466,
+     "odds": 1.64,
+     "p": 0.4717,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49508,8 +50032,8 @@
      "label": "Victoire SC Paderborn 07",
      "market": "Résultat du match (t. rég)",
      "sel": "SC Paderborn 07",
-     "odds": 3.7,
-     "p": 0.3038,
+     "odds": 4.0,
+     "p": 0.3001,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -49542,8 +50066,8 @@
      "label": "Victoire Elversberg",
      "market": "Résultat du match (t. rég)",
      "sel": "Elversberg",
-     "odds": 1.82,
-     "p": 0.5383,
+     "odds": 1.8,
+     "p": 0.5402,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -49560,8 +50084,8 @@
      "label": "Victoire Hamburger SV",
      "market": "Résultat du match (t. rég)",
      "sel": "Hamburger SV",
-     "odds": 3.53,
-     "p": 0.3407,
+     "odds": 3.58,
+     "p": 0.3398,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -49594,8 +50118,8 @@
      "label": "Victoire Bayer Leverkusen",
      "market": "Résultat du match (t. rég)",
      "sel": "Bayer Leverkusen",
-     "odds": 1.45,
-     "p": 0.476,
+     "odds": 1.49,
+     "p": 0.4728,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50064,11 +50588,29 @@
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
+     "label": "Victoire Borussia Dortmund",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Borussia Dortmund",
+     "odds": 2.72,
+     "p": 0.5009,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Victoire RB Leipzig",
      "market": "Résultat du match (t. rég)",
      "sel": "RB Leipzig",
-     "odds": 2.02,
-     "p": 0.3158,
+     "odds": 2.12,
+     "p": 0.312,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -50908,8 +51450,8 @@
      "label": "Victoire Fribourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Fribourg",
-     "odds": 1.95,
-     "p": 0.4973,
+     "odds": 1.97,
+     "p": 0.4981,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51044,8 +51586,8 @@
      "label": "Victoire Hoffenheim",
      "market": "Résultat du match (t. rég)",
      "sel": "Hoffenheim",
-     "odds": 1.83,
-     "p": 0.4525,
+     "odds": 1.8,
+     "p": 0.455,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -51062,8 +51604,8 @@
      "label": "Victoire Union Berlin",
      "market": "Résultat du match (t. rég)",
      "sel": "Union Berlin",
-     "odds": 3.27,
-     "p": 0.314,
+     "odds": 3.48,
+     "p": 0.3123,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51249,8 +51791,8 @@
      "label": "Victoire Schalke 04",
      "market": "Résultat du match (t. rég)",
      "sel": "Schalke 04",
-     "odds": 2.07,
-     "p": 0.4463,
+     "odds": 2.12,
+     "p": 0.4454,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -51267,8 +51809,8 @@
      "label": "Victoire Borussia M'gladbach",
      "market": "Résultat du match (t. rég)",
      "sel": "Borussia M'gladbach",
-     "odds": 2.85,
-     "p": 0.3009,
+     "odds": 2.9,
+     "p": 0.3016,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -51558,14 +52100,14 @@
   }
  },
  "diag": {
-  "events_received": 523,
-  "events_upcoming": 136,
-  "analysed": 136,
-  "with_stats": 126,
-  "stats_calls": 98,
-  "stats_errors": 90,
+  "events_received": 533,
+  "events_upcoming": 146,
+  "analysed": 146,
+  "with_stats": 135,
+  "stats_calls": 96,
+  "stats_errors": 91,
   "settled": 0,
-  "last_odds": "2026-12-13T09:59:54.645Z",
+  "last_odds": "2026-12-13T10:04:46.476Z",
   "skipped": [
    [
     "Matchs Amicaux",
@@ -51577,6 +52119,7 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
@@ -51587,7 +52130,6 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261209 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request"
  ]
 }
