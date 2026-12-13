@@ -26215,7 +26215,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-13T10:26:11.918723+00:00",
+   "created": "2026-12-13T10:28:58.335657+00:00",
    "single": true
   },
   "2026-12-13-safe": {
@@ -28952,7 +28952,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:26:11.918723+00:00"
+   "created": "2026-12-13T10:28:58.335657+00:00"
   },
   "2026-12-14-semi": {
    "cat": "semi",
@@ -29089,7 +29089,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:26:11.918723+00:00"
+   "created": "2026-12-13T10:28:58.335657+00:00"
   },
   "2026-12-14-hard": {
    "cat": "hard",
@@ -29228,7 +29228,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T10:26:11.918723+00:00"
+   "created": "2026-12-13T10:28:58.335657+00:00"
   }
  },
  "log": [
@@ -29293,7 +29293,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-13T10:26:11.918723+00:00",
+ "last_run": "2026-12-13T10:28:58.335657+00:00",
  "analysed": {
   "bc-1294192624033792": {
    "id": "bc-1294192624033792",
@@ -37813,19 +37813,19 @@
   "bc-1294133250510848": {
    "id": "bc-1294133250510848",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-13T15:45:00.000Z",
    "home": "AZ",
    "away": "NEC Nimègue",
    "lg": "ned.1",
    "why": "AZ 5e vs NEC Nimègue 13e · forme 7/15 vs 6/15 · écart moyen en défaite 1.71 · 2 confrontations",
-   "n_markets": 91,
+   "n_markets": 191,
    "safe": {
     "label": "NEC Nimègue ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "NEC Nimègue ne perd pas ou perd de 3 buts ou -",
     "odds": 1.04,
-    "p": 0.9387,
+    "p": 0.9391,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -37847,7 +37847,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "NEC Nimègue ne perd pas ou perd de 3 buts ou -",
      "odds": 1.04,
-     "p": 0.9387,
+     "p": 0.9391,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37865,8 +37865,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.1,
-     "p": 0.8953,
+     "odds": 1.12,
+     "p": 0.8904,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -37881,8 +37881,8 @@
      "label": "NEC Nimègue ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "NEC Nimègue ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.16,
-     "p": 0.8094,
+     "odds": 1.17,
+     "p": 0.8099,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37896,11 +37896,32 @@
      ]
     },
     {
+     "label": "M. Meerdink ou Bendegúz Kovács ou J. Bergraaf marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "M. Meerdink / Bendegúz Kovács / J. Bergraaf",
+     "odds": 1.18,
+     "p": 0.7847,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "M. Meerdink",
+       "Bendegúz Kovács",
+       "J. Bergraaf"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "M. Meerdink ou Ro-Zangelo Daal buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Meerdink / Ro-Zangelo Daal",
-     "odds": 1.24,
-     "p": 0.7816,
+     "odds": 1.25,
+     "p": 0.778,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37920,7 +37941,7 @@
      "market": "Double chance (t. rég)",
      "sel": "AZ ou Nul",
      "odds": 1.18,
-     "p": 0.7614,
+     "p": 0.762,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -37937,8 +37958,8 @@
      "label": "M. Meerdink ou J. Bergraaf buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "M. Meerdink / J. Bergraaf",
-     "odds": 1.23,
-     "p": 0.7528,
+     "odds": 1.24,
+     "p": 0.7467,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37957,8 +37978,8 @@
      "label": "Plus de 2.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 2,5",
-     "odds": 1.39,
-     "p": 0.7288,
+     "odds": 1.43,
+     "p": 0.7203,
      "cond": {
       "k": "total",
       "over": 2.5
@@ -37966,26 +37987,6 @@
      "kind": "other",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Meerdink ou A. Oufkir buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Meerdink / A. Oufkir",
-     "odds": 1.26,
-     "p": 0.7046,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Meerdink",
-       "A. Oufkir"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
@@ -38560,19 +38561,19 @@
   "bc-1294133547257856": {
    "id": "bc-1294133547257856",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J16",
    "start": "2026-12-13T19:00:00.000Z",
    "home": "Ajax Amsterdam",
    "away": "Cambuur Leeuwarden",
    "lg": "ned.1",
    "why": "Ajax Amsterdam 3e vs Cambuur Leeuwarden 10e · forme 11/15 vs 7/15 · Cambuur Leeuwarden : 1 défaites de suite · écart moyen en défaite 2.67",
-   "n_markets": 91,
+   "n_markets": 191,
    "safe": {
     "label": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou -",
-    "odds": 1.03,
-    "p": 0.9415,
+    "odds": 1.04,
+    "p": 0.9413,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -38593,8 +38594,8 @@
      "label": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Cambuur Leeuwarden ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.03,
-     "p": 0.9415,
+     "odds": 1.04,
+     "p": 0.9413,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38613,7 +38614,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.06,
-     "p": 0.9394,
+     "p": 0.9412,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -38625,16 +38626,17 @@
      ]
     },
     {
-     "label": "J. Monserrate ou D. Pugno buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Monserrate / D. Pugno",
-     "odds": 1.1,
-     "p": 0.8418,
+     "label": "T. Arokodare ou M. Leonardo ou D. Pugno marque (au moins un)",
+     "market": "Triple chance buteur (t. rég)",
+     "sel": "T. Arokodare / M. Leonardo / D. Pugno",
+     "odds": 1.09,
+     "p": 0.8495,
      "cond": {
       "k": "players_any",
-      "stat": "ga",
+      "stat": "goals",
       "players": [
-       "J. Monserrate",
+       "T. Arokodare",
+       "M. Leonardo",
        "D. Pugno"
       ],
       "min": 1
@@ -38646,11 +38648,27 @@
      ]
     },
     {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.26,
+     "p": 0.8355,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Ajax Amsterdam ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Ajax Amsterdam ou Nul",
-     "odds": 1.09,
-     "p": 0.8344,
+     "odds": 1.1,
+     "p": 0.8341,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38658,22 +38676,6 @@
       "max": null
      },
      "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.26,
-     "p": 0.832,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
      "cats": [
       "semi",
       "hard"
@@ -38701,16 +38703,16 @@
      ]
     },
     {
-     "label": "M. Leonardo ou D. Pugno buteur ou passeur décisif (au moins un)",
+     "label": "J. Monserrate ou D. Pugno buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Leonardo / D. Pugno",
-     "odds": 1.12,
-     "p": 0.8267,
+     "sel": "J. Monserrate / D. Pugno",
+     "odds": 1.13,
+     "p": 0.8194,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "M. Leonardo",
+       "J. Monserrate",
        "D. Pugno"
       ],
       "min": 1
@@ -38722,16 +38724,16 @@
      ]
     },
     {
-     "label": "D. Pugno ou V. Tsygankov buteur ou passeur décisif (au moins un)",
+     "label": "J. Monserrate ou V. Tsygankov buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Pugno / V. Tsygankov",
-     "odds": 1.12,
-     "p": 0.8267,
+     "sel": "J. Monserrate / V. Tsygankov",
+     "odds": 1.13,
+     "p": 0.8194,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "D. Pugno",
+       "J. Monserrate",
        "V. Tsygankov"
       ],
       "min": 1
@@ -38753,7 +38755,7 @@
    "away": "ADO La Haye",
    "lg": "ned.1",
    "why": "ADO La Haye 17e vs Willem II 18e · forme 3/15 vs 5/15 · écart moyen en défaite 2.54",
-   "n_markets": 123,
+   "n_markets": 190,
    "safe": {
     "label": "ADO La Haye ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
