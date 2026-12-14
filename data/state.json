@@ -28961,7 +28961,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T23:42:33.638995+00:00"
+   "created": "2026-12-14T00:45:25.857746+00:00"
   },
   "2026-12-14-semi": {
    "cat": "semi",
@@ -29098,7 +29098,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T23:42:33.638995+00:00"
+   "created": "2026-12-14T00:45:25.857746+00:00"
   },
   "2026-12-14-hard": {
    "cat": "hard",
@@ -29237,7 +29237,115 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-13T23:42:33.638995+00:00"
+   "created": "2026-12-14T00:45:25.857746+00:00"
+  },
+  "week-2026-12-18": {
+   "cat": "long",
+   "legs": [
+    {
+     "event_id": "bc-1295067248619520",
+     "sport": "football",
+     "competition": "Turquie Super Lig • J15",
+     "start": "2026-12-14T17:00:00.000Z",
+     "home": "Gazisehir Gaziantep FK",
+     "away": "Besiktas",
+     "label": "Besiktas ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Besiktas ne perd pas ou perd de 1 but exactement",
+     "odds": 1.02,
+     "p": 0.9419,
+     "p_market": 0.9405,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Besiktas 4e vs Gazisehir Gaziantep FK 17e · forme 11/15 vs 0/15 · Gazisehir Gaziantep FK : 9 défaites de suite · écart moyen en défaite 1.69 · 2 confrontations · proba 94 % · historique compatible : Besiktas 14/15, Gaziantep FK 14/15",
+     "result": null,
+     "score": "",
+     "lg": "tur.1",
+     "espn": {
+      "lg": "tur.1",
+      "id": "401888228",
+      "swap": false,
+      "day": "20261214"
+     }
+    },
+    {
+     "event_id": "bc-1294218170503168",
+     "sport": "football",
+     "competition": "Italie Serie A • J15",
+     "start": "2026-12-14T17:30:00.000Z",
+     "home": "Atalanta",
+     "away": "Genoa",
+     "label": "Genoa ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Genoa ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.1,
+     "p": 0.8914,
+     "p_market": 0.8642,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Atalanta 10e vs Genoa 11e · forme 8/15 vs 7/15 · écart moyen en défaite 1.73 · 2 confrontations · proba 89 % · historique compatible : Genoa 13/15, Atalanta 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875032",
+      "swap": false,
+      "day": "20261214"
+     }
+    },
+    {
+     "event_id": "bc-1294237341605888",
+     "sport": "football",
+     "competition": "Italie Serie A • J15",
+     "start": "2026-12-14T19:45:00.000Z",
+     "home": "Juventus",
+     "away": "Monza",
+     "label": "Monza ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Monza ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.06,
+     "p": 0.8841,
+     "p_market": 0.8981,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Juventus 7e vs Monza 14e · forme 10/15 vs 6/15 · écart moyen en défaite 2.0 · 2 confrontations · proba 88 % · historique compatible : Monza 14/15, Juventus 13/15",
+     "result": null,
+     "score": "",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874783",
+      "swap": false,
+      "day": "20261214"
+     }
+    }
+   ],
+   "odds": 1.19,
+   "p": 0.7423,
+   "id": "week-2026-12-18",
+   "date": "2026-12-18",
+   "window": [
+    "2026-12-18",
+    "2026-12-27"
+   ],
+   "status": "pending",
+   "created": "2026-12-14T00:45:25.857746+00:00"
   }
  },
  "log": [
@@ -29302,7 +29410,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261214 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-13T23:42:33.638995+00:00",
+ "last_run": "2026-12-14T00:45:25.857746+00:00",
  "analysed": {
   "bc-1294192624033792": {
    "id": "bc-1294192624033792",
@@ -30793,188 +30901,6 @@
      },
      "kind": "player",
      "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294133699309568": {
-   "id": "bc-1294133699309568",
-   "sport": "football",
-   "competition": "Pays-Bas Eredivisie • J16",
-   "start": "2026-12-12T17:45:00.000Z",
-   "home": "Heerenveen",
-   "away": "Go Ahead Eagles",
-   "lg": "ned.1",
-   "why": "Heerenveen 4e vs Go Ahead Eagles 8e · forme 15/15 vs 6/15 · écart moyen en défaite 2.86 · 2 confrontations",
-   "n_markets": 88,
-   "safe": {
-    "label": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.05,
-    "p": 0.8387,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": false
-   },
-   "reason": "Sous le seuil du Safe (84 % < 86 %)",
-   "picks": [
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.1,
-     "p": 0.9221,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Go Ahead Eagles ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.05,
-     "p": 0.8387,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Trenskow ou D. Vente buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Trenskow / D. Vente",
-     "odds": 1.22,
-     "p": 0.8073,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Trenskow",
-       "D. Vente"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.37,
-     "p": 0.7937,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Heerenveen ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Heerenveen ou Nul",
-     "odds": 1.18,
-     "p": 0.7738,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Trenskow ou M. Rivera buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Trenskow / M. Rivera",
-     "odds": 1.24,
-     "p": 0.7625,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Trenskow",
-       "M. Rivera"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Trenskow ou L. Machine buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Trenskow / L. Machine",
-     "odds": 1.22,
-     "p": 0.759,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Trenskow",
-       "L. Machine"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Go Ahead Eagles ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Go Ahead Eagles ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.17,
-     "p": 0.7493,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -39117,186 +39043,6 @@
     }
    ]
   },
-  "bc-1299843757666304": {
-   "id": "bc-1299843757666304",
-   "sport": "football",
-   "competition": "Liga Betclic • J14",
-   "start": "2026-12-12T18:00:00.000Z",
-   "home": "Maritimo",
-   "away": "Rio Ave FC",
-   "lg": "por.1",
-   "why": "Maritimo 17e vs Rio Ave FC 16e · forme 0/15 vs 2/15 · écart moyen en défaite 2.3",
-   "n_markets": 104,
-   "safe": {
-    "label": "Rio Ave FC ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Rio Ave FC ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.05,
-    "p": 0.8958,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.06,
-     "p": 0.9145,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Rio Ave FC ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Rio Ave FC ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.05,
-     "p": 0.8958,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Rio Ave FC ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Rio Ave FC ne perd pas ou perd de 1 but exactement",
-     "odds": 1.22,
-     "p": 0.8219,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.38,
-     "p": 0.7399,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Maritimo ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Maritimo ou Nul",
-     "odds": 1.25,
-     "p": 0.6664,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Rio Ave FC ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Rio Ave FC",
-     "odds": 1.74,
-     "p": 0.5994,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Bouzaidi ou M.Bassouamina buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Bouzaidi / M.Bassouamina",
-     "odds": 1.55,
-     "p": 0.5974,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Bouzaidi",
-       "M.Bassouamina"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Bouzaidi ou M. Boakye buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Bouzaidi / M. Boakye",
-     "odds": 1.56,
-     "p": 0.5935,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Bouzaidi",
-       "M. Boakye"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1299855928487936": {
    "id": "bc-1299855928487936",
    "sport": "football",
@@ -41930,191 +41676,6 @@
        "Z. Eddib",
        "A. Bettaieb",
        "M. Oyewusi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1303890043600896": {
-   "id": "bc-1303890043600896",
-   "sport": "football",
-   "competition": "Maroc Botola Pro • J10",
-   "start": "2026-12-12T18:00:00.000Z",
-   "home": "Difaa Hassani El Jadidi",
-   "away": "Hassania Agadir",
-   "lg": "mar.1",
-   "why": "Difaa Hassani El Jadidi 12e vs Hassania Agadir 5e · forme 8/15 vs 5/15",
-   "n_markets": 77,
-   "safe": {
-    "label": "Hassania Agadir ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Hassania Agadir ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9411,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Hassania Agadir ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Hassania Agadir ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9411,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.06,
-     "p": 0.906,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Hassania Agadir ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Hassania Agadir ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.8299,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.33,
-     "p": 0.7189,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Difaa Hassani El Jadidi ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Difaa Hassani El Jadidi ou Nul",
-     "odds": 1.39,
-     "p": 0.6649,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Dacosta ou M. Sahd ou Imad Riahi marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "R. Dacosta / M. Sahd / Imad Riahi",
-     "odds": 1.45,
-     "p": 0.6386,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "R. Dacosta",
-       "M. Sahd",
-       "Imad Riahi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Dacosta ou A. Kanou ou M. Sahd marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "R. Dacosta / A. Kanou / M. Sahd",
-     "odds": 1.47,
-     "p": 0.6299,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "R. Dacosta",
-       "A. Kanou",
-       "M. Sahd"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Dacosta ou A. Kanou ou Imad Riahi marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "R. Dacosta / A. Kanou / Imad Riahi",
-     "odds": 1.47,
-     "p": 0.6299,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "R. Dacosta",
-       "A. Kanou",
-       "Imad Riahi"
       ],
       "min": 1
      },
