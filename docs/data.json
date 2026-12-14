@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:47:05.346277+00:00",
+ "generated": "2026-12-14T22:58:08.215385+00:00",
  "today": "2026-12-14",
  "coupons": [
   {
@@ -227,8 +227,8 @@
      },
      "kind": "other",
      "why": "Benfica 2e vs Sporting Braga 3e · forme 15/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 86 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "modifié",
      "prev": "Sporting Braga ne perd pas ou perd de 3 buts ou moins",
      "lg": "por.1",
@@ -237,8 +237,7 @@
       "id": "401885368",
       "swap": false,
       "day": "20261214"
-     },
-     "live": "2-2 · 73'"
+     }
     }
    ],
    "odds": 1.66,
@@ -246,7 +245,7 @@
    "based_on": "2026-12-14-safe",
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
-   "status": "pending",
+   "status": "won",
    "created": "2026-12-14T16:18:38.343930+00:00",
    "name": "Semi-safe"
   },
@@ -367,16 +366,15 @@
      },
      "kind": "small_cap",
      "why": "Benfica 2e vs Sporting Braga 3e · forme 15/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 87 % · historique compatible : Sporting CP 15/15, Benfica 11/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885368",
       "swap": false,
       "day": "20261214"
-     },
-     "live": "2-2 · 73'"
+     }
     }
    ],
    "odds": 1.26,
@@ -506,8 +504,8 @@
      },
      "kind": "other",
      "why": "Benfica 2e vs Sporting Braga 3e · forme 15/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations · proba 86 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-2",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -515,8 +513,7 @@
       "id": "401885368",
       "swap": false,
       "day": "20261214"
-     },
-     "live": "2-2 · 73'"
+     }
     }
    ],
    "odds": 2.8,
@@ -524,7 +521,7 @@
    "based_on": "2026-12-14-semi",
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
-   "status": "pending",
+   "status": "won",
    "created": "2026-12-14T16:18:38.343930+00:00",
    "name": "Hard"
   },
@@ -29412,983 +29409,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1299858409418756",
-   "sport": "football",
-   "competition": "Turquie Super Lig • J15",
-   "start": "2026-12-13T16:00:00.000Z",
-   "home": "Fenerbahçe",
-   "away": "Trabzonspor",
-   "lg": "tur.1",
-   "why": "Fenerbahçe 6e vs Trabzonspor 2e · forme 8/15 vs 15/15 · écart moyen en défaite 1.33 · 2 confrontations",
-   "n_markets": 185,
-   "safe": {
-    "label": "Trabzonspor ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Trabzonspor ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.03,
-    "p": 0.9406,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Trabzonspor ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Trabzonspor ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.03,
-     "p": 0.9406,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Trabzonspor ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Trabzonspor ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.13,
-     "p": 0.8503,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Ekici ou M. Greenwood buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Ekici / M. Greenwood",
-     "odds": 1.13,
-     "p": 0.8194,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Ekici",
-       "M. Greenwood"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.12,
-     "p": 0.8186,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Ekici ou V. Muriqi buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Ekici / V. Muriqi",
-     "odds": 1.15,
-     "p": 0.8052,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Ekici",
-       "V. Muriqi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Ekici ou R. Lukaku buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Ekici / R. Lukaku",
-     "odds": 1.17,
-     "p": 0.7914,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Ekici",
-       "R. Lukaku"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Trabzonspor ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Trabzonspor ne perd pas ou perd de 1 but exactement",
-     "odds": 1.39,
-     "p": 0.7596,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Ekici ou V. Muriqi marque (au moins un)",
-     "market": "Double chance buteur (remplaçants inclus - t. rég)",
-     "sel": "A. Ekici / V. Muriqi",
-     "odds": 1.24,
-     "p": 0.7467,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "A. Ekici",
-       "V. Muriqi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-13",
-     "label": "Trabzonspor ou nul (VN)"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-13",
-     "label": "Trabzonspor ou nul (VN)"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-13",
-     "label": "Trabzonspor ne perd pas ou perd de 3 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-13",
-     "label": "Trabzonspor ne perd pas ou perd de 1 but ou moins"
-    }
-   ]
-  },
-  {
-   "id": "bc-1303892872658944",
-   "sport": "football",
-   "competition": "Maroc Botola Pro • J10",
-   "start": "2026-12-13T16:00:00.000Z",
-   "home": "Ittihad Tanger",
-   "away": "RSB Berkane",
-   "lg": "mar.1",
-   "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 11/15 vs 7/15",
-   "n_markets": 69,
-   "safe": {
-    "label": "RSB Berkane ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "RSB Berkane ne perd pas ou perd de 1 but exactement",
-    "odds": 1.04,
-    "p": 0.9137,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "RSB Berkane ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "RSB Berkane ne perd pas ou perd de 1 but exactement",
-     "odds": 1.04,
-     "p": 0.9137,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.09,
-     "p": 0.8811,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "RSB Berkane ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou RSB Berkane",
-     "odds": 1.24,
-     "p": 0.7555,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.47,
-     "p": 0.6606,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.51,
-     "p": 0.6174,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.64,
-     "p": 0.5548,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Ittihad Tanger ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Ittihad Tanger ou Nul",
-     "odds": 1.67,
-     "p": 0.5466,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire RSB Berkane",
-     "market": "Résultat du match (t. rég)",
-     "sel": "RSB Berkane",
-     "odds": 2.1,
-     "p": 0.4534,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-13",
-     "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-13",
-     "label": "RSB Berkane ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-13",
-     "label": "RSB Berkane ou nul (VN)"
-    }
-   ]
-  },
-  {
-   "id": "bc-1294286765187072",
-   "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
-   "start": "2026-12-13T16:15:00.000Z",
-   "home": "Rennes",
-   "away": "AS Monaco",
-   "lg": "fra.1",
-   "why": "AS Monaco 5e vs Rennes 10e · forme 8/15 vs 4/15 · écart moyen en défaite 1.89 · 2 confrontations",
-   "n_markets": 119,
-   "safe": {
-    "label": "AS Monaco ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "AS Monaco ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.04,
-    "p": 0.9079,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9584,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "AS Monaco ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "AS Monaco ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.04,
-     "p": 0.9079,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.8605,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "AS Monaco ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "AS Monaco ne perd pas ou perd de 1 but exactement",
-     "odds": 1.18,
-     "p": 0.827,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Lepaul ou M. Abline buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Lepaul / M. Abline",
-     "odds": 1.33,
-     "p": 0.7686,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Lepaul",
-       "M. Abline"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Lepaul ou F. Balogun buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Lepaul / F. Balogun",
-     "odds": 1.31,
-     "p": 0.7549,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Lepaul",
-       "F. Balogun"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "B. Dia ou E. Lepaul buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "B. Dia / E. Lepaul",
-     "odds": 1.3,
-     "p": 0.7123,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "B. Dia",
-       "E. Lepaul"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Lepaul ou M. Abline marque (au moins un)",
-     "market": "Double chance buteur (remplaçants inclus - t. rég)",
-     "sel": "E. Lepaul / M. Abline",
-     "odds": 1.5,
-     "p": 0.7104,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "E. Lepaul",
-       "M. Abline"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-13",
-     "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-13",
-     "label": "AS Monaco ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-13",
-     "label": "Plus de 1.5 buts"
-    }
-   ]
-  },
-  {
-   "id": "bc-1294350294216704",
-   "sport": "football",
-   "competition": "Allemagne Bundesliga • J13",
-   "start": "2026-12-13T16:30:00.000Z",
-   "home": "Hoffenheim",
-   "away": "Bayern Munich",
-   "lg": "ger.1",
-   "why": "Bayern Munich 2e vs Hoffenheim 15e · forme 9/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations",
-   "n_markets": 246,
-   "safe": {
-    "label": "Bayern Munich ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Bayern Munich ne perd pas ou perd de 1 but exactement",
-    "odds": 1.1,
-    "p": 0.9501,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Bayern Munich ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Bayern Munich ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9673,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Bayern Munich ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Bayern Munich ne perd pas ou perd de 1 but exactement",
-     "odds": 1.1,
-     "p": 0.9501,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.06,
-     "p": 0.9071,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Bayern Munich ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Bayern Munich",
-     "odds": 1.3,
-     "p": 0.8514,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.2,
-     "p": 0.7716,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Tête",
-       "Pénalty"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.27,
-     "p": 0.7495,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Karl ou L. Díaz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Karl / L. Díaz",
-     "odds": 1.27,
-     "p": 0.741,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "L. Karl",
-       "L. Díaz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "N. Evora ou L. Díaz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Evora / L. Díaz",
-     "odds": 1.26,
-     "p": 0.7349,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Evora",
-       "L. Díaz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-13",
-     "label": "Victoire Bayern Munich"
-    },
-    {
-     "cat": "shot",
-     "date": "2026-12-13",
-     "label": "N. Brown ou L. Díaz ou L. Karl buteur ou passeur décisif (au moins un)"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-13",
-     "label": "Bayern Munich ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-13",
-     "label": "Bayern Munich ou nul (VN)"
-    }
-   ]
-  },
-  {
-   "id": "bc-1294254874841088",
-   "sport": "football",
-   "competition": "Angl. Premier League • J15",
-   "start": "2026-12-13T16:30:00.000Z",
-   "home": "Coventry",
-   "away": "Aston Villa",
-   "lg": "eng.1",
-   "why": "Aston Villa 12e vs Coventry 14e · forme 7/15 vs 6/15 · Coventry : 1 défaites de suite · écart moyen en défaite 2.22",
-   "n_markets": 240,
-   "safe": null,
-   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9501,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Aston Villa ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Aston Villa ne perd pas ou perd de 1 but exactement",
-     "odds": 1.05,
-     "p": 0.8442,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.8347,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "N. Jackson ou T. Abraham buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Jackson / T. Abraham",
-     "odds": 1.28,
-     "p": 0.7234,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Jackson",
-       "T. Abraham"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Aston Villa ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Aston Villa",
-     "odds": 1.23,
-     "p": 0.702,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Alysson da R. ou N. Jackson buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Alysson da R. / N. Jackson",
-     "odds": 1.36,
-     "p": 0.6977,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Alysson da R.",
-       "N. Jackson"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Alysson da R. ou N. Jackson ou E. Buendia marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "Alysson da R. / N. Jackson / E. Buendia",
-     "odds": 1.36,
-     "p": 0.6811,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Alysson da R.",
-       "N. Jackson",
-       "E. Buendia"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Manzambi ou N. Jackson buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Manzambi / N. Jackson",
-     "odds": 1.35,
-     "p": 0.6803,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Manzambi",
-       "N. Jackson"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-13",
-     "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-13",
-     "label": "Plus de 1.5 buts"
-    }
-   ]
-  },
-  {
    "id": "bc-1294237224161284",
    "sport": "football",
    "competition": "Italie Serie A • J15",
@@ -38764,31 +37784,31 @@
    "played": 14,
    "won": 5,
    "rate": 36,
-   "legs": 252,
-   "legs_won": 232,
+   "legs": 253,
+   "legs_won": 233,
    "legs_rate": 92,
    "roi": -42,
    "pending": 1
   },
   "semi": {
-   "played": 14,
-   "won": 2,
-   "rate": 14,
-   "legs": 261,
-   "legs_won": 208,
+   "played": 15,
+   "won": 3,
+   "rate": 20,
+   "legs": 262,
+   "legs_won": 209,
    "legs_rate": 80,
-   "roi": -82,
-   "pending": 1
+   "roi": -72,
+   "pending": 0
   },
   "hard": {
-   "played": 14,
-   "won": 0,
-   "rate": 0,
-   "legs": 264,
-   "legs_won": 170,
-   "legs_rate": 64,
-   "roi": -100,
-   "pending": 1
+   "played": 15,
+   "won": 1,
+   "rate": 7,
+   "legs": 265,
+   "legs_won": 171,
+   "legs_rate": 65,
+   "roi": -81,
+   "pending": 0
   },
   "long": {
    "played": 4,
@@ -38812,9 +37832,9 @@
   "events_upcoming": 95,
   "analysed": 95,
   "with_stats": 91,
-  "stats_calls": 107,
+  "stats_calls": 112,
   "stats_errors": 102,
-  "settled": 4,
+  "settled": 3,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": []
  },
