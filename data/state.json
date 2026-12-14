@@ -28961,7 +28961,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T02:42:29.721855+00:00"
+   "created": "2026-12-14T04:27:59.794570+00:00"
   },
   "2026-12-14-semi": {
    "cat": "semi",
@@ -29098,7 +29098,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T02:42:29.721855+00:00"
+   "created": "2026-12-14T04:27:59.794570+00:00"
   },
   "2026-12-14-hard": {
    "cat": "hard",
@@ -29237,7 +29237,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T02:42:29.721855+00:00"
+   "created": "2026-12-14T04:27:59.794570+00:00"
   },
   "week-2026-12-18": {
    "cat": "long",
@@ -29345,7 +29345,7 @@
     "2026-12-27"
    ],
    "status": "pending",
-   "created": "2026-12-14T02:42:29.721855+00:00"
+   "created": "2026-12-14T04:27:59.794570+00:00"
   }
  },
  "log": [
@@ -29410,7 +29410,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261214 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-14T02:42:29.721855+00:00",
+ "last_run": "2026-12-14T04:27:59.794570+00:00",
  "analysed": {
   "bc-1294235179442176": {
    "id": "bc-1294235179442176",
@@ -43155,29 +43155,11 @@
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Alverca Futebol",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Alverca Futebol",
-     "odds": 2.38,
-     "p": 0.3736,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Victoire Gil Vicente",
      "market": "Résultat du match (t. rég)",
      "sel": "Gil Vicente",
      "odds": 2.77,
-     "p": 0.3602,
+     "p": 0.3748,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43185,6 +43167,24 @@
       "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Alverca Futebol",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Alverca Futebol",
+     "odds": 2.38,
+     "p": 0.3651,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"

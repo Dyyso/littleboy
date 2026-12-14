@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T02:42:29.721855+00:00",
+ "generated": "2026-12-14T04:27:59.794570+00:00",
  "today": "2026-12-14",
  "coupons": [
   {
@@ -108,7 +108,7 @@
     "2026-12-27"
    ],
    "status": "pending",
-   "created": "2026-12-14T02:42:29.721855+00:00",
+   "created": "2026-12-14T04:27:59.794570+00:00",
    "name": "Long safe"
   },
   {
@@ -246,7 +246,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T02:42:29.721855+00:00",
+   "created": "2026-12-14T04:27:59.794570+00:00",
    "name": "Semi-safe"
   },
   {
@@ -382,7 +382,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T02:42:29.721855+00:00",
+   "created": "2026-12-14T04:27:59.794570+00:00",
    "name": "Safe"
   },
   {
@@ -522,7 +522,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T02:42:29.721855+00:00",
+   "created": "2026-12-14T04:27:59.794570+00:00",
    "name": "Hard"
   },
   {
@@ -42786,29 +42786,11 @@
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Alverca Futebol",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Alverca Futebol",
-     "odds": 2.38,
-     "p": 0.3736,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Victoire Gil Vicente",
      "market": "Résultat du match (t. rég)",
      "sel": "Gil Vicente",
      "odds": 2.77,
-     "p": 0.3602,
+     "p": 0.3748,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -42816,6 +42798,24 @@
       "max": null
      },
      "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Alverca Futebol",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Alverca Futebol",
+     "odds": 2.38,
+     "p": 0.3651,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
@@ -44213,7 +44213,7 @@
   "events_upcoming": 104,
   "analysed": 104,
   "with_stats": 99,
-  "stats_calls": 228,
+  "stats_calls": 204,
   "stats_errors": 115,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
