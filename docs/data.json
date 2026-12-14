@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:07:44.303201+00:00",
+ "generated": "2026-12-14T10:57:57.047201+00:00",
  "today": "2026-12-14",
  "coupons": [
   {
@@ -108,7 +108,7 @@
     "2026-12-27"
    ],
    "status": "pending",
-   "created": "2026-12-14T09:07:44.303201+00:00",
+   "created": "2026-12-14T10:57:57.047201+00:00",
    "name": "Long safe"
   },
   {
@@ -246,7 +246,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T09:07:44.303201+00:00",
+   "created": "2026-12-14T10:57:57.047201+00:00",
    "name": "Semi-safe"
   },
   {
@@ -382,7 +382,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T09:07:44.303201+00:00",
+   "created": "2026-12-14T10:57:57.047201+00:00",
    "name": "Safe"
   },
   {
@@ -522,7 +522,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T09:07:44.303201+00:00",
+   "created": "2026-12-14T10:57:57.047201+00:00",
    "name": "Hard"
   },
   {
@@ -29409,199 +29409,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1300304556486656",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-13T04:00:00.000Z",
-   "home": "Yokohama Marinos",
-   "away": "V-Varen Nagasaki",
-   "lg": "jpn.1",
-   "why": "Yokohama Marinos 6e vs V-Varen Nagasaki 19e · forme 7/15 vs 3/15 · écart moyen en défaite 1.56",
-   "n_markets": 98,
-   "safe": {
-    "label": "V-Varen Nagasaki ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "V-Varen Nagasaki ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.08,
-    "p": 0.9253,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.05,
-     "p": 0.9395,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Yokohama Marinos ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Yokohama Marinos ne perd pas ou perd de 1 but exactement",
-     "odds": 1.03,
-     "p": 0.9347,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "V-Varen Nagasaki ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "V-Varen Nagasaki ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.08,
-     "p": 0.9253,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Yokohama Marinos ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Yokohama Marinos ou Nul",
-     "odds": 1.19,
-     "p": 0.8739,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.11,
-     "p": 0.8566,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.7649,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "V-Varen Nagasaki ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "V-Varen Nagasaki ne perd pas ou perd de 1 but exactement",
-     "odds": 1.31,
-     "p": 0.7539,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Nitta ou D. David buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Nitta / D. David",
-     "odds": 1.31,
-     "p": 0.7068,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Nitta",
-       "D. David"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-13",
-     "label": "Yokohama Marinos ou nul (VN)"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-13",
-     "label": "V-Varen Nagasaki ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-13",
-     "label": "Yokohama Marinos ou nul (VN)"
-    }
-   ]
-  },
-  {
    "id": "bc-1300291485990912",
    "sport": "football",
    "competition": "Japon J-League",
@@ -44213,7 +44020,7 @@
   "events_upcoming": 104,
   "analysed": 104,
   "with_stats": 99,
-  "stats_calls": 126,
+  "stats_calls": 301,
   "stats_errors": 115,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
