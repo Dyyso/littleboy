@@ -28961,7 +28961,7 @@
    "id": "2026-12-14-safe",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T00:45:25.857746+00:00"
+   "created": "2026-12-14T02:42:29.721855+00:00"
   },
   "2026-12-14-semi": {
    "cat": "semi",
@@ -29098,7 +29098,7 @@
    "id": "2026-12-14-semi",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T00:45:25.857746+00:00"
+   "created": "2026-12-14T02:42:29.721855+00:00"
   },
   "2026-12-14-hard": {
    "cat": "hard",
@@ -29237,7 +29237,7 @@
    "id": "2026-12-14-hard",
    "date": "2026-12-14",
    "status": "pending",
-   "created": "2026-12-14T00:45:25.857746+00:00"
+   "created": "2026-12-14T02:42:29.721855+00:00"
   },
   "week-2026-12-18": {
    "cat": "long",
@@ -29345,7 +29345,7 @@
     "2026-12-27"
    ],
    "status": "pending",
-   "created": "2026-12-14T00:45:25.857746+00:00"
+   "created": "2026-12-14T02:42:29.721855+00:00"
   }
  },
  "log": [
@@ -29410,1502 +29410,8 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261214 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-14T00:45:25.857746+00:00",
+ "last_run": "2026-12-14T02:42:29.721855+00:00",
  "analysed": {
-  "bc-1294192624033792": {
-   "id": "bc-1294192624033792",
-   "sport": "football",
-   "competition": "Espagne LaLiga • J16",
-   "start": "2026-12-12T20:00:00.000Z",
-   "home": "Betis",
-   "away": "Racing Santander",
-   "lg": "esp.1",
-   "why": "Betis 4e vs Racing Santander 10e · forme 10/15 vs 9/15 · Racing Santander : 1 défaites de suite · écart moyen en défaite 2.57",
-   "n_markets": 241,
-   "safe": {
-    "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.09,
-    "p": 0.9013,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.06,
-     "p": 0.9305,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Racing Santander ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Racing Santander ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.02,
-     "p": 0.9295,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.09,
-     "p": 0.9013,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Isco ou Cucho Hernandez buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Isco / Cucho Hernandez",
-     "odds": 1.12,
-     "p": 0.8317,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Isco",
-       "Cucho Hernandez"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Cucho Hernandez ou Y. Zabiri ou T. Parrott marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "Cucho Hernandez / Y. Zabiri / T. Parrott",
-     "odds": 1.1,
-     "p": 0.8274,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Cucho Hernandez",
-       "Y. Zabiri",
-       "T. Parrott"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Cucho Hernandez ou A. Ezzalzouli ou T. Parrott marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "Cucho Hernandez / A. Ezzalzouli / T. Parrott",
-     "odds": 1.1,
-     "p": 0.8214,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Cucho Hernandez",
-       "A. Ezzalzouli",
-       "T. Parrott"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Racing Santander ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Racing Santander ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.27,
-     "p": 0.8113,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Ezzalzouli ou Cucho Hernandez buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Ezzalzouli / Cucho Hernandez",
-     "odds": 1.14,
-     "p": 0.8066,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Ezzalzouli",
-       "Cucho Hernandez"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294234513592324": {
-   "id": "bc-1294234513592324",
-   "sport": "football",
-   "competition": "Italie Serie A • J15",
-   "start": "2026-12-12T19:45:00.000Z",
-   "home": "Côme",
-   "away": "Bologne",
-   "lg": "ita.1",
-   "why": "Côme 5e vs Bologne 8e · forme 9/15 vs 11/15 · écart moyen en défaite 1.43 · 2 confrontations",
-   "n_markets": 106,
-   "safe": {
-    "label": "Bologne ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Bologne ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.15,
-    "p": 0.9108,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Bologne ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Bologne ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.04,
-     "p": 0.9831,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Bologne ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Bologne ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.15,
-     "p": 0.9108,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.91,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Douvikas ou N. Paz buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Douvikas / N. Paz",
-     "odds": 1.24,
-     "p": 0.7467,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Douvikas",
-       "N. Paz"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.21,
-     "p": 0.73,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Bologne ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Bologne ne perd pas ou perd de 1 but exactement",
-     "odds": 1.47,
-     "p": 0.7225,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Côme ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Côme ou Nul",
-     "odds": 1.13,
-     "p": 0.7108,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "N. Paz ou M. Baturina buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Paz / M. Baturina",
-     "odds": 1.32,
-     "p": 0.7015,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Paz",
-       "M. Baturina"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294286907797504": {
-   "id": "bc-1294286907797504",
-   "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
-   "start": "2026-12-12T19:45:00.000Z",
-   "home": "OGC Nice",
-   "away": "RC Lens",
-   "lg": "fra.1",
-   "why": "OGC Nice 8e vs RC Lens 12e · forme 9/15 vs 4/15 · RC Lens : 1 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 166,
-   "safe": {
-    "label": "RC Lens ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "RC Lens ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.04,
-    "p": 0.8925,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9527,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "RC Lens ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "RC Lens ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.04,
-     "p": 0.8925,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.17,
-     "p": 0.8421,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "RC Lens ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "RC Lens ne perd pas ou perd de 1 but exactement",
-     "odds": 1.18,
-     "p": 0.8226,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Wahi ou M. Amoura buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Wahi / M. Amoura",
-     "odds": 1.38,
-     "p": 0.772,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Wahi",
-       "M. Amoura"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Wahi ou F. Thauvin buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Wahi / F. Thauvin",
-     "odds": 1.32,
-     "p": 0.7712,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Wahi",
-       "F. Thauvin"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Wahi ou M. Amoura ou A. Sima marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "E. Wahi / M. Amoura / A. Sima",
-     "odds": 1.32,
-     "p": 0.7602,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "E. Wahi",
-       "M. Amoura",
-       "A. Sima"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "F. Thauvin ou E. Wahi ou A. Sima marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "F. Thauvin / E. Wahi / A. Sima",
-     "odds": 1.31,
-     "p": 0.7582,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "F. Thauvin",
-       "E. Wahi",
-       "A. Sima"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294286969659392": {
-   "id": "bc-1294286969659392",
-   "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
-   "start": "2026-12-12T19:45:00.000Z",
-   "home": "Angers SCO",
-   "away": "Strasbourg",
-   "lg": "fra.1",
-   "why": "Strasbourg 14e vs Angers SCO 17e · forme 6/15 vs 0/15 · Angers SCO : 5 défaites de suite · écart moyen en défaite 2.15 · 2 confrontations",
-   "n_markets": 119,
-   "safe": null,
-   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9557,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.2,
-     "p": 0.8522,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Strasbourg ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Strasbourg ne perd pas ou perd de 1 but exactement",
-     "odds": 1.06,
-     "p": 0.8103,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Yassine ou C. Harder buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Yassine / C. Harder",
-     "odds": 1.38,
-     "p": 0.7226,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Yassine",
-       "C. Harder"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "C. Harder ou O. Kellyman buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "C. Harder / O. Kellyman",
-     "odds": 1.35,
-     "p": 0.6859,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "C. Harder",
-       "O. Kellyman"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Ortega ou C. Harder buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Ortega / C. Harder",
-     "odds": 1.35,
-     "p": 0.6859,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Ortega",
-       "C. Harder"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Nanasi ou C. Harder buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Nanasi / C. Harder",
-     "odds": 1.38,
-     "p": 0.676,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Nanasi",
-       "C. Harder"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Godo ou J. Ortega buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Godo / J. Ortega",
-     "odds": 1.39,
-     "p": 0.6661,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Godo",
-       "J. Ortega"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294287414251520": {
-   "id": "bc-1294287414251520",
-   "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
-   "start": "2026-12-12T19:45:00.000Z",
-   "home": "Brest",
-   "away": "Troyes",
-   "lg": "fra.1",
-   "why": "Brest 7e vs Troyes 16e · forme 12/15 vs 6/15 · Troyes : 2 défaites de suite · écart moyen en défaite 2.12",
-   "n_markets": 107,
-   "safe": {
-    "label": "Troyes ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.02,
-    "p": 0.9106,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9508,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Troyes ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Troyes ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.02,
-     "p": 0.9106,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Troyes ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Troyes ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.11,
-     "p": 0.8431,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.21,
-     "p": 0.8328,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Brest ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Brest ou Nul",
-     "odds": 1.19,
-     "p": 0.7619,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "N. Edjouma ou L. Ajorque buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Edjouma / L. Ajorque",
-     "odds": 1.36,
-     "p": 0.7567,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Edjouma",
-       "L. Ajorque"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Versini ou L. Ajorque buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Versini / L. Ajorque",
-     "odds": 1.34,
-     "p": 0.746,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Versini",
-       "L. Ajorque"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "K. Doumbia ou L. Ajorque buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "K. Doumbia / L. Ajorque",
-     "odds": 1.34,
-     "p": 0.7432,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "K. Doumbia",
-       "L. Ajorque"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294287487655936": {
-   "id": "bc-1294287487655936",
-   "sport": "football",
-   "competition": "Ligue 1 McDonald’s® • J14",
-   "start": "2026-12-12T19:45:00.000Z",
-   "home": "Havre AC",
-   "away": "Le Mans",
-   "lg": "fra.1",
-   "why": "Le Mans 13e vs Havre AC 18e · forme 8/15 vs 3/15 · écart moyen en défaite 1.85",
-   "n_markets": 107,
-   "safe": {
-    "label": "Le Mans ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Le Mans ne perd pas ou perd de 1 but exactement",
-    "odds": 1.13,
-    "p": 0.8802,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Le Mans ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Le Mans ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9592,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.04,
-     "p": 0.9345,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Le Mans ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Le Mans ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.8802,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.27,
-     "p": 0.7923,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Le Mans ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Le Mans",
-     "odds": 1.45,
-     "p": 0.7504,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Mafouta ou J. Maja buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Mafouta / J. Maja",
-     "odds": 1.52,
-     "p": 0.6389,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "L. Mafouta",
-       "J. Maja"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Mafouta ou E. Colas buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Mafouta / E. Colas",
-     "odds": 1.52,
-     "p": 0.6357,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "L. Mafouta",
-       "E. Colas"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Tête ou Pénalty marque (au moins un)",
-     "market": "Double Chance Types de buts",
-     "sel": "Tête / Pénalty",
-     "odds": 1.5,
-     "p": 0.6173,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Tête",
-       "Pénalty"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1295045726593024": {
-   "id": "bc-1295045726593024",
-   "sport": "football",
-   "competition": "Belgique Division 1A",
-   "start": "2026-12-12T19:45:00.000Z",
-   "home": "Zulte Waregem",
-   "away": "Standard Liège",
-   "lg": "bel.1",
-   "why": "Standard Liège 6e vs Zulte Waregem 11e · forme 10/15 vs 4/15 · écart moyen en défaite 2.33",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Standard Liège",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Standard Liège",
-     "odds": 2.7,
-     "p": 0.4276,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1295047589916672": {
-   "id": "bc-1295047589916672",
-   "sport": "football",
-   "competition": "Belgique Division 1A",
-   "start": "2026-12-12T19:45:00.000Z",
-   "home": "SK Beveren",
-   "away": "Cercle Bruges",
-   "lg": "bel.1",
-   "why": "Cercle Bruges 2e vs SK Beveren 13e · forme 10/15 vs 5/15 · écart moyen en défaite 2.29",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": []
-  },
-  "bc-1294288363212832": {
-   "id": "bc-1294288363212832",
-   "sport": "football",
-   "competition": "Ligue 2 BKT® • J15",
-   "start": "2026-12-12T19:00:00.000Z",
-   "home": "FC Metz",
-   "away": "Reims",
-   "lg": "fra.2",
-   "why": "FC Metz 6e vs Reims 4e · forme 10/15 vs 7/15 · écart moyen en défaite 1.0",
-   "n_markets": 96,
-   "safe": {
-    "label": "Reims ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Reims ne perd pas ou perd de 1 but exactement",
-    "odds": 1.13,
-    "p": 0.8892,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9411,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Reims ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Reims ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9285,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Reims ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Reims ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.8892,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.24,
-     "p": 0.811,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "P.M. Fall ou Y. K. Fofana buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "P.M. Fall / Y. K. Fofana",
-     "odds": 1.38,
-     "p": 0.7258,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "P.M. Fall",
-       "Y. K. Fofana"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Savanier ou Y. K. Fofana buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Savanier / Y. K. Fofana",
-     "odds": 1.41,
-     "p": 0.7196,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Savanier",
-       "Y. K. Fofana"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "P.M. Fall ou T. Savanier buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "P.M. Fall / T. Savanier",
-     "odds": 1.37,
-     "p": 0.7124,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "P.M. Fall",
-       "T. Savanier"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "FC Metz ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "FC Metz ou Nul",
-     "odds": 1.47,
-     "p": 0.673,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1294133508476931": {
-   "id": "bc-1294133508476931",
-   "sport": "football",
-   "competition": "Pays-Bas Eredivisie • J16",
-   "start": "2026-12-12T20:00:00.000Z",
-   "home": "Zwolle",
-   "away": "SBV Excelsior",
-   "lg": "ned.1",
-   "why": "Zwolle 13e vs SBV Excelsior 10e · forme 9/15 vs 6/15 · écart moyen en défaite 3.0",
-   "n_markets": 87,
-   "safe": {
-    "label": "SBV Excelsior ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "SBV Excelsior ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.04,
-    "p": 0.87,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9505,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "SBV Excelsior ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "SBV Excelsior ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.04,
-     "p": 0.87,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.8383,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "SBV Excelsior ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "SBV Excelsior ne perd pas ou perd de 1 but exactement",
-     "odds": 1.16,
-     "p": 0.7782,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Hooijdonk ou K. Kostons buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Hooijdonk / K. Kostons",
-     "odds": 1.43,
-     "p": 0.6566,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Hooijdonk",
-       "K. Kostons"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Zwolle ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Zwolle ou Nul",
-     "odds": 1.39,
-     "p": 0.6458,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes marquent",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Oui",
-     "odds": 1.61,
-     "p": 0.6448,
-     "cond": {
-      "k": "btts",
-      "yes": true
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Hooijdonk ou E. Sorensen buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Hooijdonk / E. Sorensen",
-     "odds": 1.48,
-     "p": 0.6402,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Hooijdonk",
-       "E. Sorensen"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1294235179442176": {
    "id": "bc-1294235179442176",
    "sport": "football",
@@ -36069,7 +34575,7 @@
    "home": "Brentford",
    "away": "Newcastle",
    "lg": "eng.1",
-   "why": "Brentford 5e vs Newcastle 8e · forme 11/15 vs 10/15 · écart moyen en défaite 1.57 · 2 confrontations",
+   "why": "Brentford 5e vs Newcastle 9e · forme 11/15 vs 10/15 · écart moyen en défaite 1.57 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -36117,7 +34623,7 @@
    "home": "Hull",
    "away": "Tottenham",
    "lg": "eng.1",
-   "why": "Tottenham 11e vs Hull 10e · forme 8/15 vs 10/15 · écart moyen en défaite 1.0",
+   "why": "Tottenham 12e vs Hull 11e · forme 8/15 vs 10/15 · écart moyen en défaite 1.0",
    "n_markets": 188,
    "safe": null,
    "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
@@ -36298,186 +34804,6 @@
      "kind": "big_win",
      "cats": [
       "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1299925491019776": {
-   "id": "bc-1299925491019776",
-   "sport": "football",
-   "competition": "Espagne LaLiga 2 • J18",
-   "start": "2026-12-12T20:00:00.000Z",
-   "home": "Las Palmas",
-   "away": "Celta Fortuna",
-   "lg": "esp.2",
-   "why": "Las Palmas 9e vs Celta Fortuna 20e · forme 9/15 vs 2/15 · Celta Fortuna : 1 défaites de suite · écart moyen en défaite 1.88",
-   "n_markets": 88,
-   "safe": {
-    "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.12,
-    "p": 0.8685,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.95,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Celta Fortuna ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Celta Fortuna ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.03,
-     "p": 0.9275,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Celta Fortuna ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Celta Fortuna ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.12,
-     "p": 0.8685,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.8329,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Jefte Betancor ou R. Suarez buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Jefte Betancor / R. Suarez",
-     "odds": 1.23,
-     "p": 0.7528,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Jefte Betancor",
-       "R. Suarez"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Celta Fortuna ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Celta Fortuna ne perd pas ou perd de 1 but exactement",
-     "odds": 1.41,
-     "p": 0.7406,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Las Palmas ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Las Palmas ou Nul",
-     "odds": 1.17,
-     "p": 0.7404,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Suarez ou Jesé buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Suarez / Jesé",
-     "odds": 1.28,
-     "p": 0.7234,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Suarez",
-       "Jesé"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
@@ -39603,181 +37929,6 @@
     }
    ]
   },
-  "bc-1299938835197958": {
-   "id": "bc-1299938835197958",
-   "sport": "football",
-   "competition": "Liga Betclic • J14",
-   "start": "2026-12-12T20:30:00.000Z",
-   "home": "Gil Vicente",
-   "away": "Sporting Portugal",
-   "lg": "por.1",
-   "why": "Sporting Portugal 3e vs Gil Vicente 6e · forme 9/15 vs 7/15 · Gil Vicente : 1 défaites de suite · écart moyen en défaite 1.14 · 2 confrontations",
-   "n_markets": 104,
-   "safe": {
-    "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Sporting Portugal ne perd pas ou perd de 1 but exactement",
-    "odds": 1.04,
-    "p": 0.9004,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Sporting Portugal ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Sporting Portugal ne perd pas ou perd de 1 but exactement",
-     "odds": 1.04,
-     "p": 0.9004,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.04,
-     "p": 0.8981,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Rodrigo Rodrigues buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
-     "sel": "Rodrigo Rodrigues – 1 fois ou +",
-     "odds": 1.25,
-     "p": 0.7407,
-     "cond": {
-      "k": "player",
-      "stat": "ga",
-      "player": "Rodrigo Rodrigues",
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Sporting Portugal ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Sporting Portugal",
-     "odds": 1.2,
-     "p": 0.7356,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Luis Suárez ou R. Nel buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Luis Suárez / R. Nel",
-     "odds": 1.3,
-     "p": 0.7123,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Luis Suárez",
-       "R. Nel"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Rodrigo Rodrigues buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
-     "sel": "Rodrigo Rodrigues – 1 fois ou +",
-     "odds": 1.3,
-     "p": 0.7123,
-     "cond": {
-      "k": "player",
-      "stat": "ga",
-      "player": "Rodrigo Rodrigues",
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.27,
-     "p": 0.702,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Rodrigo Rodrigues marque (ou son remplaçant)",
-     "market": "Buteur ou son remplaçant (t. rég)",
-     "sel": "Rodrigo Rodrigues",
-     "odds": 1.35,
-     "p": 0.6859,
-     "cond": {
-      "k": "player",
-      "stat": "goals",
-      "player": "Rodrigo Rodrigues",
-      "min": 1,
-      "sub": true
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1300659637878784": {
    "id": "bc-1300659637878784",
    "sport": "football",
@@ -40550,7 +38701,7 @@
    "home": "Augsbourg",
    "away": "SC Paderborn 07",
    "lg": "ger.1",
-   "why": "Augsbourg 9e vs SC Paderborn 07 14e · forme 9/15 vs 4/15 · SC Paderborn 07 : 2 défaites de suite · écart moyen en défaite 2.33",
+   "why": "Augsbourg 9e vs SC Paderborn 07 15e · forme 9/15 vs 4/15 · SC Paderborn 07 : 2 défaites de suite · écart moyen en défaite 2.33",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -40601,7 +38752,7 @@
    "home": "Bayern Munich",
    "away": "Werder Brême",
    "lg": "ger.1",
-   "why": "Bayern Munich 3e vs Werder Brême 7e · forme 8/15 vs 7/15 · Werder Brême : 1 défaites de suite · écart moyen en défaite 1.67 · 2 confrontations",
+   "why": "Bayern Munich 4e vs Werder Brême 7e · forme 8/15 vs 4/15 · Werder Brême : 2 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -40611,7 +38762,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Bayern Munich",
      "odds": 1.25,
-     "p": 0.5258,
+     "p": 0.5506,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40634,7 +38785,7 @@
    "home": "Elversberg",
    "away": "Hamburger SV",
    "lg": "ger.1",
-   "why": "Elversberg 8e vs Hamburger SV 13e · forme 6/15 vs 7/15 · Hamburger SV : 1 défaites de suite · écart moyen en défaite 3.0",
+   "why": "Elversberg 8e vs Hamburger SV 14e · forme 6/15 vs 7/15 · Hamburger SV : 1 défaites de suite · écart moyen en défaite 3.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -40718,7 +38869,7 @@
    "home": "Sassuolo",
    "away": "Parme",
    "lg": "ita.1",
-   "why": "Sassuolo 17e vs Parme 20e · forme 4/15 vs 3/15 · Parme : 4 défaites de suite · écart moyen en défaite 1.83",
+   "why": "Sassuolo 17e vs Parme 18e · forme 4/15 vs 3/15 · écart moyen en défaite 1.83",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -40728,7 +38879,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Sassuolo",
      "odds": 1.72,
-     "p": 0.4682,
+     "p": 0.4643,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -40746,7 +38897,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Parme",
      "odds": 4.15,
-     "p": 0.3384,
+     "p": 0.3407,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40769,7 +38920,7 @@
    "home": "Bayer Leverkusen",
    "away": "Eintracht Francfort",
    "lg": "ger.1",
-   "why": "Bayer Leverkusen 4e vs Eintracht Francfort 6e · forme 12/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations",
+   "why": "Bayer Leverkusen 2e vs Eintracht Francfort 6e · forme 15/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -40779,7 +38930,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Bayer Leverkusen",
      "odds": 1.49,
-     "p": 0.4728,
+     "p": 0.5032,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41020,7 +39171,7 @@
    "home": "Bournemouth",
    "away": "Coventry",
    "lg": "eng.1",
-   "why": "Bournemouth 9e vs Coventry 15e · forme 7/15 vs 6/15 · Coventry : 1 défaites de suite · écart moyen en défaite 2.22",
+   "why": "Bournemouth 10e vs Coventry 15e · forme 7/15 vs 6/15 · Coventry : 2 défaites de suite · écart moyen en défaite 2.6",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -41030,7 +39181,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Bournemouth",
      "odds": 1.4,
-     "p": 0.5581,
+     "p": 0.5789,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41053,7 +39204,7 @@
    "home": "Sunderland",
    "away": "Crystal Palace",
    "lg": "eng.1",
-   "why": "Sunderland 17e vs Crystal Palace 20e · forme 5/15 vs 1/15 · écart moyen en défaite 2.0",
+   "why": "Sunderland 17e vs Crystal Palace 20e · forme 5/15 vs 4/15 · écart moyen en défaite 2.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -41063,7 +39214,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Sunderland",
      "odds": 2.05,
-     "p": 0.4414,
+     "p": 0.4339,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41081,7 +39232,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Crystal Palace",
      "odds": 3.32,
-     "p": 0.3133,
+     "p": 0.3422,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41104,7 +39255,7 @@
    "home": "Manchester City",
    "away": "Hull",
    "lg": "eng.1",
-   "why": "Manchester City 2e vs Hull 10e · forme 7/15 vs 10/15 · écart moyen en défaite 1.0",
+   "why": "Manchester City 2e vs Hull 11e · forme 7/15 vs 10/15 · écart moyen en défaite 1.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -41137,7 +39288,7 @@
    "home": "Liverpool",
    "away": "Tottenham",
    "lg": "eng.1",
-   "why": "Liverpool 4e vs Tottenham 11e · forme 8/15 vs 8/15 · écart moyen en défaite 2.11 · 2 confrontations",
+   "why": "Liverpool 4e vs Tottenham 12e · forme 8/15 vs 8/15 · écart moyen en défaite 2.11 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -41431,7 +39582,7 @@
    "home": "Osasuna",
    "away": "Villarreal",
    "lg": "esp.1",
-   "why": "Villarreal 7e vs Osasuna 12e · forme 12/15 vs 8/15 · écart moyen en défaite 2.43 · 2 confrontations",
+   "why": "Villarreal 8e vs Osasuna 12e · forme 12/15 vs 8/15 · Osasuna : 1 défaites de suite · écart moyen en défaite 2.86 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -41441,7 +39592,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Villarreal",
      "odds": 2.25,
-     "p": 0.4496,
+     "p": 0.4815,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41459,7 +39610,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Osasuna",
      "odds": 2.77,
-     "p": 0.3326,
+     "p": 0.3268,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41482,7 +39633,7 @@
    "home": "Barcelone",
    "away": "Real Sociedad",
    "lg": "esp.1",
-   "why": "Barcelone 1e vs Real Sociedad 8e · forme 15/15 vs 3/15 · Real Sociedad : 4 défaites de suite · écart moyen en défaite 2.18 · 2 confrontations",
+   "why": "Barcelone 1e vs Real Sociedad 6e · forme 15/15 vs 3/15 · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -41492,7 +39643,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Barcelone",
      "odds": 1.1,
-     "p": 0.7659,
+     "p": 0.7431,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41502,185 +39653,6 @@
      "kind": "big_win",
      "cats": [
       "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1303890038378496": {
-   "id": "bc-1303890038378496",
-   "sport": "football",
-   "competition": "Maroc Botola Pro • J10",
-   "start": "2026-12-12T20:00:00.000Z",
-   "home": "CODM Meknes",
-   "away": "Raja Casablanca",
-   "lg": "mar.1",
-   "why": "CODM Meknes 3e vs Raja Casablanca 6e · forme 13/15 vs 7/15 · Raja Casablanca : 1 défaites de suite",
-   "n_markets": 77,
-   "safe": {
-    "label": "Raja Casablanca ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Raja Casablanca ne perd pas ou perd de 1 but exactement",
-    "odds": 1.1,
-    "p": 0.8494,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -1,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": false
-   },
-   "reason": "Sous le seuil du Safe (85 % < 86 %)",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.1,
-     "p": 0.8762,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Raja Casablanca ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Raja Casablanca ne perd pas ou perd de 1 but exactement",
-     "odds": 1.1,
-     "p": 0.8494,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "CODM Meknes ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "CODM Meknes ou Nul",
-     "odds": 1.38,
-     "p": 0.6723,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.49,
-     "p": 0.6513,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Raja Casablanca ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Raja Casablanca",
-     "odds": 1.43,
-     "p": 0.6419,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.48,
-     "p": 0.6281,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Z. Bahrou ou A. Bettaieb ou M. Oyewusi marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "Z. Bahrou / A. Bettaieb / M. Oyewusi",
-     "odds": 1.5,
-     "p": 0.6173,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Z. Bahrou",
-       "A. Bettaieb",
-       "M. Oyewusi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Z. Eddib ou A. Bettaieb ou M. Oyewusi marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "Z. Eddib / A. Bettaieb / M. Oyewusi",
-     "odds": 1.5,
-     "p": 0.6173,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "Z. Eddib",
-       "A. Bettaieb",
-       "M. Oyewusi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     }
@@ -42259,7 +40231,7 @@
    "home": "Fribourg",
    "away": "Stuttgart",
    "lg": "ger.1",
-   "why": "Fribourg 2e vs Stuttgart 10e · forme 11/15 vs 8/15 · écart moyen en défaite 1.62 · 2 confrontations",
+   "why": "Fribourg 3e vs Stuttgart 10e · forme 11/15 vs 8/15 · écart moyen en défaite 1.62 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42325,7 +40297,7 @@
    "home": "Milan AC",
    "away": "Côme",
    "lg": "ita.1",
-   "why": "Milan AC 3e vs Côme 5e · forme 15/15 vs 9/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "why": "Milan AC 3e vs Côme 5e · forme 13/15 vs 9/15 · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42335,7 +40307,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Milan AC",
      "odds": 2.38,
-     "p": 0.4641,
+     "p": 0.4374,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -42353,7 +40325,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Côme",
      "odds": 2.6,
-     "p": 0.3379,
+     "p": 0.3406,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -42376,7 +40348,7 @@
    "home": "Fiorentina",
    "away": "Bologne",
    "lg": "ita.1",
-   "why": "Bologne 8e vs Fiorentina 16e · forme 8/15 vs 7/15 · écart moyen en défaite 1.8 · 2 confrontations",
+   "why": "Bologne 8e vs Fiorentina 16e · forme 8/15 vs 4/15 · Fiorentina : 1 défaites de suite · écart moyen en défaite 1.73 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42386,7 +40358,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Bologne",
      "odds": 2.98,
-     "p": 0.4355,
+     "p": 0.4627,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -42394,24 +40366,6 @@
       "max": null
      },
      "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Fiorentina",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fiorentina",
-     "odds": 2.18,
-     "p": 0.3211,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -42427,7 +40381,7 @@
    "home": "Venezia",
    "away": "Monza",
    "lg": "ita.1",
-   "why": "Monza 14e vs Venezia 18e · forme 6/15 vs 8/15 · écart moyen en défaite 1.92 · 2 confrontations",
+   "why": "Monza 14e vs Venezia 19e · forme 6/15 vs 8/15 · écart moyen en défaite 1.92 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42664,7 +40618,7 @@
    "home": "Utrecht",
    "away": "Heerenveen",
    "lg": "ned.1",
-   "why": "Heerenveen 2e vs Utrecht 13e · forme 15/15 vs 6/15 · écart moyen en défaite 2.67 · 2 confrontations",
+   "why": "Heerenveen 3e vs Utrecht 13e · forme 15/15 vs 6/15 · écart moyen en défaite 2.67 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42865,7 +40819,7 @@
    "home": "Cambuur Leeuwarden",
    "away": "Groningen",
    "lg": "ned.1",
-   "why": "Cambuur Leeuwarden 12e vs Groningen 9e · forme 7/15 vs 5/15 · écart moyen en défaite 2.12",
+   "why": "Cambuur Leeuwarden 12e vs Groningen 9e · forme 4/15 vs 5/15 · écart moyen en défaite 2.12",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42875,7 +40829,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Cambuur Leeuwarden",
      "odds": 2.7,
-     "p": 0.3875,
+     "p": 0.3786,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -42893,7 +40847,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Groningen",
      "odds": 2.18,
-     "p": 0.3456,
+     "p": 0.3534,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -42916,7 +40870,7 @@
    "home": "Arsenal",
    "away": "Manchester United",
    "lg": "eng.1",
-   "why": "Arsenal 1e vs Manchester United 19e · forme 7/15 vs 4/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "why": "Arsenal 1e vs Manchester United 19e · forme 7/15 vs 3/15 · Manchester United : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42926,7 +40880,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
      "odds": 1.43,
-     "p": 0.6156,
+     "p": 0.6392,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -42982,7 +40936,7 @@
    "home": "Union Berlin",
    "away": "Hoffenheim",
    "lg": "ger.1",
-   "why": "Hoffenheim 15e vs Union Berlin 17e · forme 7/15 vs 0/15 · Union Berlin : 5 défaites de suite · écart moyen en défaite 2.78 · 2 confrontations",
+   "why": "Hoffenheim 13e vs Union Berlin 17e · forme 7/15 vs 0/15 · Union Berlin : 5 défaites de suite · écart moyen en défaite 2.78 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42992,7 +40946,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Hoffenheim",
      "odds": 1.8,
-     "p": 0.4828,
+     "p": 0.4894,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43010,7 +40964,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Union Berlin",
      "odds": 3.48,
-     "p": 0.3081,
+     "p": 0.3034,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43033,7 +40987,7 @@
    "home": "Genoa",
    "away": "Udinese",
    "lg": "ita.1",
-   "why": "Genoa 11e vs Udinese 19e · forme 7/15 vs 4/15 · Udinese : 2 défaites de suite · écart moyen en défaite 1.77 · 2 confrontations",
+   "why": "Genoa 11e vs Udinese 20e · forme 7/15 vs 4/15 · Udinese : 2 défaites de suite · écart moyen en défaite 1.77 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43066,7 +41020,7 @@
    "home": "Go Ahead Eagles",
    "away": "Ajax Amsterdam",
    "lg": "ned.1",
-   "why": "Ajax Amsterdam 3e vs Go Ahead Eagles 11e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations",
+   "why": "Ajax Amsterdam 2e vs Go Ahead Eagles 11e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43076,7 +41030,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Ajax Amsterdam",
      "odds": 1.6,
-     "p": 0.5632,
+     "p": 0.5621,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43765,7 +41719,7 @@
    "home": "Getafe",
    "away": "Levante",
    "lg": "esp.1",
-   "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 4/15 · Getafe : 1 défaites de suite · écart moyen en défaite 2.25",
+   "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 1/15 · Getafe : 2 défaites de suite · écart moyen en défaite 2.33",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43775,7 +41729,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Levante",
      "odds": 3.02,
-     "p": 0.3528,
+     "p": 0.3591,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43793,7 +41747,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.18,
-     "p": 0.3403,
+     "p": 0.339,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43811,7 +41765,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Getafe",
      "odds": 2.2,
-     "p": 0.3069,
+     "p": 0.3019,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43844,7 +41798,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Real Madrid",
      "odds": 1.26,
-     "p": 0.5926,
+     "p": 0.5978,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43918,7 +41872,7 @@
    "home": "Atalanta",
    "away": "Naples",
    "lg": "ita.1",
-   "why": "Naples 9e vs Atalanta 10e · forme 5/15 vs 8/15 · écart moyen en défaite 1.5 · 2 confrontations",
+   "why": "Naples 9e vs Atalanta 10e · forme 6/15 vs 8/15 · écart moyen en défaite 1.5 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43928,7 +41882,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Naples",
      "odds": 2.1,
-     "p": 0.3975,
+     "p": 0.3765,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43946,7 +41900,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Atalanta",
      "odds": 2.92,
-     "p": 0.3414,
+     "p": 0.34,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -44002,7 +41956,7 @@
    "home": "Chelsea",
    "away": "Aston Villa",
    "lg": "eng.1",
-   "why": "Chelsea 7e vs Aston Villa 12e · forme 7/15 vs 7/15 · écart moyen en défaite 1.8 · 2 confrontations",
+   "why": "Chelsea 7e vs Aston Villa 8e · forme 7/15 vs 9/15 · écart moyen en défaite 1.8 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -44012,7 +41966,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Chelsea",
      "odds": 1.81,
-     "p": 0.423,
+     "p": 0.3832,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -44030,7 +41984,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Aston Villa",
      "odds": 3.42,
-     "p": 0.3045,
+     "p": 0.3428,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -44137,7 +42091,7 @@
    "home": "Athletic Bilbao",
    "away": "Betis",
    "lg": "esp.1",
-   "why": "Athletic Bilbao 6e vs Betis 4e · forme 8/15 vs 8/15 · écart moyen en défaite 2.5 · 2 confrontations",
+   "why": "Athletic Bilbao 7e vs Betis 4e · forme 8/15 vs 8/15 · écart moyen en défaite 2.5 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
