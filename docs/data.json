@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:18:38.343930+00:00",
+ "generated": "2026-12-14T17:54:07.561429+00:00",
  "today": "2026-12-14",
  "coupons": [
   {
@@ -34,7 +34,8 @@
       "id": "401888228",
       "swap": false,
       "day": "20261214"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1294218170503168",
@@ -65,7 +66,8 @@
       "id": "401875032",
       "swap": false,
       "day": "20261214"
-     }
+     },
+     "live": "0-0 · 24'"
     },
     {
      "event_id": "bc-1294237341605888",
@@ -144,7 +146,8 @@
       "id": "401888228",
       "swap": false,
       "day": "20261214"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1294218170503168",
@@ -175,7 +178,8 @@
       "id": "401875032",
       "swap": false,
       "day": "20261214"
-     }
+     },
+     "live": "0-0 · 24'"
     },
     {
      "event_id": "bc-1294237341605888",
@@ -281,7 +285,8 @@
       "id": "401888228",
       "swap": false,
       "day": "20261214"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1294218170503168",
@@ -312,7 +317,8 @@
       "id": "401875032",
       "swap": false,
       "day": "20261214"
-     }
+     },
+     "live": "0-0 · 24'"
     },
     {
      "event_id": "bc-1294237341605888",
@@ -453,7 +459,8 @@
       "id": "401875032",
       "swap": false,
       "day": "20261214"
-     }
+     },
+     "live": "0-0 · 24'"
     },
     {
      "event_id": "bc-1294237341605888",
@@ -29409,625 +29416,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1299855928487936",
-   "sport": "football",
-   "competition": "Turquie Super Lig • J15",
-   "start": "2026-12-13T10:30:00.000Z",
-   "home": "Kocaelispor",
-   "away": "Genclerbirligi",
-   "lg": "tur.1",
-   "why": "Kocaelispor 8e vs Genclerbirligi 12e · forme 9/15 vs 7/15 · écart moyen en défaite 2.57",
-   "n_markets": 185,
-   "safe": {
-    "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.07,
-    "p": 0.8766,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.04,
-     "p": 0.9135,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Genclerbirligi ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.07,
-     "p": 0.8766,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Kocaelispor ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Kocaelispor ou Nul",
-     "odds": 1.21,
-     "p": 0.7556,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.26,
-     "p": 0.7325,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Genclerbirligi ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Genclerbirligi ne perd pas ou perd de 1 but exactement",
-     "odds": 1.27,
-     "p": 0.6964,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "F. Aye ou B. Petkovic buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "F. Aye / B. Petkovic",
-     "odds": 1.34,
-     "p": 0.691,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "F. Aye",
-       "B. Petkovic"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Agyei ou B. Petkovic ou F. Aye marque (au moins un)",
-     "market": "Triple chance buteur (t. rég)",
-     "sel": "D. Agyei / B. Petkovic / F. Aye",
-     "odds": 1.35,
-     "p": 0.6859,
-     "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "D. Agyei",
-       "B. Petkovic",
-       "F. Aye"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Altunbas ou B. Petkovic buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Altunbas / B. Petkovic",
-     "odds": 1.36,
-     "p": 0.6808,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Altunbas",
-       "B. Petkovic"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-13",
-     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-13",
-     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-13",
-     "label": "Genclerbirligi ne perd pas ou perd de 2 buts ou moins"
-    }
-   ]
-  },
-  {
-   "id": "bc-1294133309239296",
-   "sport": "football",
-   "competition": "Pays-Bas Eredivisie • J16",
-   "start": "2026-12-13T11:15:00.000Z",
-   "home": "PSV Eindhoven",
-   "away": "Telstar",
-   "lg": "ned.1",
-   "why": "PSV Eindhoven 1e vs Telstar 16e · forme 15/15 vs 5/15 · écart moyen en défaite 1.62",
-   "n_markets": 171,
-   "safe": {
-    "label": "Telstar ne perd pas ou perd de 4 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Telstar ne perd pas ou perd de 4 buts ou -",
-    "odds": 1.11,
-    "p": 0.8502,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -4,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": false
-   },
-   "reason": "Sous le seuil du Safe (85 % < 86 %)",
-   "picks": [
-    {
-     "label": "Telstar ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Telstar ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.11,
-     "p": 0.8502,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.04,
-     "p": 0.9524,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "PSV Eindhoven ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "PSV Eindhoven ou Nul",
-     "odds": 1.04,
-     "p": 0.8993,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Pepi ou M. Bro Hansen buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Pepi / M. Bro Hansen",
-     "odds": 1.05,
-     "p": 0.8818,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Pepi",
-       "M. Bro Hansen"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Lammers ou M. Bro Hansen buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Lammers / M. Bro Hansen",
-     "odds": 1.07,
-     "p": 0.8654,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Lammers",
-       "M. Bro Hansen"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Til ou M. Bro Hansen buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Til / M. Bro Hansen",
-     "odds": 1.07,
-     "p": 0.8654,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Til",
-       "M. Bro Hansen"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.2,
-     "p": 0.8626,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "S. Lammers ou R. Pepi buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "S. Lammers / R. Pepi",
-     "odds": 1.08,
-     "p": 0.8573,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "S. Lammers",
-       "R. Pepi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "G. Til ou R. Pepi buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "G. Til / R. Pepi",
-     "odds": 1.08,
-     "p": 0.8573,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "G. Til",
-       "R. Pepi"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-13",
-     "label": "Plus de 2.5 buts"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-13",
-     "label": "Telstar ne perd pas ou perd de 5 buts ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-13",
-     "label": "Plus de 2.5 buts"
-    }
-   ]
-  },
-  {
-   "id": "bc-1294258440015872",
-   "sport": "football",
-   "competition": "Italie Serie A • J15",
-   "start": "2026-12-13T11:30:00.000Z",
-   "home": "Lazio",
-   "away": "Roma",
-   "lg": "ita.1",
-   "why": "Roma 2e vs Lazio 1e · forme 12/15 vs 11/15 · écart moyen en défaite 1.0 · 2 confrontations",
-   "n_markets": 246,
-   "safe": {
-    "label": "Roma ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Roma ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.02,
-    "p": 0.9155,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9465,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Roma ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Roma ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9155,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Roma ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Roma ne perd pas ou perd de 1 but exactement",
-     "odds": 1.1,
-     "p": 0.84,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.18,
-     "p": 0.8244,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Malen ou M. Soulé buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Malen / M. Soulé",
-     "odds": 1.25,
-     "p": 0.7329,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Malen",
-       "M. Soulé"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "T. Noslin ou D. Malen buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "T. Noslin / D. Malen",
-     "odds": 1.31,
-     "p": 0.7236,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "T. Noslin",
-       "D. Malen"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "M. Zaccagni ou D. Malen buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "M. Zaccagni / D. Malen",
-     "odds": 1.33,
-     "p": 0.7233,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "M. Zaccagni",
-       "D. Malen"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Malen ou Rod. Mora buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Malen / Rod. Mora",
-     "odds": 1.31,
-     "p": 0.7159,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Malen",
-       "Rod. Mora"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-13",
-     "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-13",
-     "label": "Plus de 1.5 buts"
-    }
-   ]
-  },
-  {
    "id": "bc-1295048165576704",
    "sport": "football",
    "competition": "Belgique Division 1A",
@@ -42879,10 +42267,10 @@
  },
  "diag": {
   "events_received": 533,
-  "events_upcoming": 103,
-  "analysed": 103,
-  "with_stats": 99,
-  "stats_calls": 122,
+  "events_upcoming": 101,
+  "analysed": 101,
+  "with_stats": 97,
+  "stats_calls": 124,
   "stats_errors": 114,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
