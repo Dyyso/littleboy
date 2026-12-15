@@ -19736,8 +19736,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "FUS Rabat 11e vs Wydad Temara 15e · forme 8/15 vs 7/15 · Wydad Temara : 1 défaites de suite · proba 91 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "mar.1",
      "warned": true
     },
@@ -19777,7 +19777,7 @@
    "p": 0.248,
    "id": "2026-12-11-safe",
    "date": "2026-12-11",
-   "status": "pending",
+   "status": "won",
    "created": "2026-12-11T10:58:51.683072+00:00"
   },
   "2026-12-11-semi": {
@@ -20219,8 +20219,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "FUS Rabat 11e vs Wydad Temara 15e · forme 8/15 vs 7/15 · Wydad Temara : 1 défaites de suite · proba 91 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "repris",
      "lg": "mar.1",
      "warned": true
@@ -20696,8 +20696,8 @@
      },
      "kind": "other",
      "why": "FUS Rabat 11e vs Wydad Temara 15e · forme 8/15 vs 7/15 · Wydad Temara : 1 défaites de suite · proba 62 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "FUS Rabat ne perd pas ou perd de 1 but ou moins",
      "lg": "mar.1",
@@ -29410,7 +29410,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261214 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-15T19:50:41.232558+00:00",
+ "last_run": "2026-12-15T20:55:28.054581+00:00",
  "analysed": {
   "bc-1294218170503168": {
    "id": "bc-1294218170503168",
@@ -34093,155 +34093,6 @@
       "max": 0
      },
      "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1305125079502848": {
-   "id": "bc-1305125079502848",
-   "sport": "football",
-   "competition": "Algérie Ligue 1 • J13",
-   "start": "2026-12-14T14:00:00.000Z",
-   "home": "ES Ben Aknoun",
-   "away": "MC Alger",
-   "lg": "alg.1",
-   "why": "MC Alger 6e vs ES Ben Aknoun 11e · forme 5/15 vs 3/15 · ES Ben Aknoun : 1 défaites de suite",
-   "n_markets": 71,
-   "safe": null,
-   "reason": "Pari Safe possible, mais cote trop basse (< 1,02)",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.11,
-     "p": 0.8373,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "MC Alger ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou MC Alger",
-     "odds": 1.19,
-     "p": 0.7911,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.27,
-     "p": 0.7091,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.39,
-     "p": 0.6412,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.62,
-     "p": 0.5706,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "ES Ben Aknoun ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "ES Ben Aknoun ou Nul",
-     "odds": 1.6,
-     "p": 0.5362,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire MC Alger",
-     "market": "Résultat du match (t. rég)",
-     "sel": "MC Alger",
-     "odds": 1.98,
-     "p": 0.4638,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 1,5",
-     "odds": 1.98,
-     "p": 0.4294,
-     "cond": {
-      "k": "total",
-      "under": 1.5
-     },
-     "kind": "other",
      "cats": [
       "semi",
       "hard"
