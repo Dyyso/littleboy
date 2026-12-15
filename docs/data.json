@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:13:42.213537+00:00",
+ "generated": "2026-12-15T19:50:41.232558+00:00",
  "today": "2026-12-15",
  "coupons": [
   {
@@ -34845,8 +34845,8 @@
   "events_upcoming": 93,
   "analysed": 93,
   "with_stats": 89,
-  "stats_calls": 102,
-  "stats_errors": 99,
+  "stats_calls": 93,
+  "stats_errors": 90,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": []
@@ -34861,11 +34861,11 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261210 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ]
 }
