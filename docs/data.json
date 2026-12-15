@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T03:21:53.989717+00:00",
+ "generated": "2026-12-15T05:04:55.032813+00:00",
  "today": "2026-12-15",
  "coupons": [
   {
@@ -32799,7 +32799,7 @@
    "home": "Manchester City",
    "away": "Hull",
    "lg": "eng.1",
-   "why": "Manchester City 2e vs Hull 6e · forme 7/15 vs 10/15 · écart moyen en défaite 1.0",
+   "why": "Manchester City 2e vs Hull 6e · forme 7/15 vs 13/15 · écart moyen en défaite 1.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -32809,7 +32809,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Manchester City",
      "odds": 1.17,
-     "p": 0.4557,
+     "p": 0.4417,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32882,35 +32882,17 @@
    "home": "Valence",
    "away": "Espanyol",
    "lg": "esp.1",
-   "why": "Valence 15e vs Espanyol 13e · forme 8/15 vs 9/15 · écart moyen en défaite 1.3 · 2 confrontations",
+   "why": "Valence 15e vs Espanyol 13e · forme 8/15 vs 7/15 · écart moyen en défaite 1.33 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Espanyol",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Espanyol",
-     "odds": 3.2,
-     "p": 0.3549,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Victoire Valence",
      "market": "Résultat du match (t. rég)",
      "sel": "Valence",
      "odds": 2.1,
-     "p": 0.3429,
+     "p": 0.3448,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32924,11 +32906,29 @@
      ]
     },
     {
+     "label": "Victoire Espanyol",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Espanyol",
+     "odds": 3.2,
+     "p": 0.3302,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.23,
-     "p": 0.3022,
+     "p": 0.325,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33121,7 +33121,7 @@
    "home": "Liverpool",
    "away": "Tottenham",
    "lg": "eng.1",
-   "why": "Liverpool 4e vs Tottenham 12e · forme 8/15 vs 8/15 · écart moyen en défaite 2.11 · 2 confrontations",
+   "why": "Liverpool 4e vs Tottenham 12e · forme 8/15 vs 8/15 · Tottenham : 1 défaites de suite · écart moyen en défaite 2.22 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -34845,7 +34845,7 @@
   "events_upcoming": 95,
   "analysed": 95,
   "with_stats": 91,
-  "stats_calls": 215,
+  "stats_calls": 182,
   "stats_errors": 102,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
