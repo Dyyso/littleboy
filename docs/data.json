@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:29:28.998439+00:00",
+ "generated": "2026-12-16T05:12:09.186260+00:00",
  "today": "2026-12-16",
  "coupons": [
   {
@@ -4928,8 +4928,8 @@
      },
      "kind": "other",
      "why": "proba 76 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Seoul E-Land FC ne perd pas ou perd de 2 buts ou moins",
      "lg": "kor.1",
@@ -6176,8 +6176,8 @@
      },
      "kind": "small_cap",
      "why": "proba 89 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "kor.1",
      "warned": true
     },
@@ -7344,8 +7344,8 @@
      },
      "kind": "other",
      "why": "proba 71 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Plus de 1.5 buts",
      "lg": "kor.1",
@@ -33556,8 +33556,8 @@
   "events_upcoming": 93,
   "analysed": 93,
   "with_stats": 89,
-  "stats_calls": 81,
-  "stats_errors": 78,
+  "stats_calls": 187,
+  "stats_errors": 75,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": []
