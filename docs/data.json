@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T00:34:27.447498+00:00",
+ "generated": "2026-12-16T01:44:56.075332+00:00",
  "today": "2026-12-16",
  "coupons": [
   {
@@ -29409,58 +29409,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1301522633732096",
-   "sport": "football",
-   "competition": "Espagne LaLiga 2",
-   "start": "2026-12-14T19:30:00.000Z",
-   "home": "Club Deportivo Eldense",
-   "away": "FC Andorra",
-   "lg": "esp.2",
-   "why": "Club Deportivo Eldense 15e vs FC Andorra 18e · forme 7/15 vs 6/15 · écart moyen en défaite 1.7",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Club Deportivo Eldense",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Club Deportivo Eldense",
-     "odds": 2.3,
-     "p": 0.4752,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire FC Andorra",
-     "market": "Résultat du match (t. rég)",
-     "sel": "FC Andorra",
-     "odds": 2.73,
-     "p": 0.345,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1294237341605888",
    "sport": "football",
    "competition": "Italie Serie A • J15",
@@ -34277,7 +34225,7 @@
   "events_upcoming": 93,
   "analysed": 93,
   "with_stats": 89,
-  "stats_calls": 81,
+  "stats_calls": 87,
   "stats_errors": 78,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",

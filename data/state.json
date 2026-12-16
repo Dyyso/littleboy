@@ -29410,7 +29410,7 @@
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/kor.1/scoreboard?dates=20261211 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-16T00:34:27.447498+00:00",
+ "last_run": "2026-12-16T01:44:56.075332+00:00",
  "analysed": {
   "bc-1294237341605888": {
    "id": "bc-1294237341605888",
@@ -29877,57 +29877,6 @@
       "max": null
      },
      "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1301522633732096": {
-   "id": "bc-1301522633732096",
-   "sport": "football",
-   "competition": "Espagne LaLiga 2",
-   "start": "2026-12-14T19:30:00.000Z",
-   "home": "Club Deportivo Eldense",
-   "away": "FC Andorra",
-   "lg": "esp.2",
-   "why": "Club Deportivo Eldense 15e vs FC Andorra 18e · forme 7/15 vs 6/15 · écart moyen en défaite 1.7",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Club Deportivo Eldense",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Club Deportivo Eldense",
-     "odds": 2.3,
-     "p": 0.4752,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire FC Andorra",
-     "market": "Résultat du match (t. rég)",
-     "sel": "FC Andorra",
-     "odds": 2.73,
-     "p": 0.345,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
