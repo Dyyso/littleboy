@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T20:20:34.872138+00:00",
+ "generated": "2026-12-17T20:58:34.147909+00:00",
  "today": "2026-12-17",
  "coupons": [
   {
@@ -29409,40 +29409,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1305172432130048",
-   "sport": "football",
-   "competition": "Arabie Saoudite PL",
-   "start": "2026-12-16T14:30:00.000Z",
-   "home": "Al-Fateh",
-   "away": "Al Kholood",
-   "lg": "ksa.1",
-   "why": "Al Kholood 9e vs Al-Fateh 17e · forme 8/15 vs 3/15 · Al-Fateh : 2 défaites de suite · écart moyen en défaite 1.75 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Al Kholood",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al Kholood",
-     "odds": 2.2,
-     "p": 0.4947,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1305265515266048",
    "sport": "football",
    "competition": "Arabie Saoudite PL",
@@ -33402,8 +33368,8 @@
   "events_upcoming": 70,
   "analysed": 70,
   "with_stats": 69,
-  "stats_calls": 9,
-  "stats_errors": 9,
+  "stats_calls": 0,
+  "stats_errors": 0,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": []
