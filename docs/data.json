@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T15:57:33.750823+00:00",
+ "generated": "2026-12-17T16:34:35.251082+00:00",
  "today": "2026-12-17",
  "coupons": [
   {
@@ -1597,8 +1597,8 @@
      },
      "kind": "vn",
      "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 11/15 vs 7/15 · proba 78 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "RSB Berkane ne perd pas ou perd de 1 but ou moins",
      "lg": "mar.1",
@@ -2883,8 +2883,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 11/15 vs 7/15 · proba 93 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "mar.1",
      "warned": true
     },
@@ -4235,8 +4235,8 @@
      },
      "kind": "other",
      "why": "RSB Berkane 7e vs Ittihad Tanger 4e · forme 11/15 vs 7/15 · proba 67 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "RSB Berkane ou nul (VN)",
      "lg": "mar.1",
@@ -29409,92 +29409,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1304973817151488",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-16T10:00:00.000Z",
-   "home": "Gamba Osaka",
-   "away": "Kashiwa Reysol",
-   "lg": "jpn.1",
-   "why": "Kashiwa Reysol 2e vs Gamba Osaka 16e · forme 10/15 vs 7/15 · écart moyen en défaite 1.57 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Kashiwa Reysol",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kashiwa Reysol",
-     "odds": 1.73,
-     "p": 0.5046,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1304973819252736",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-16T10:00:00.000Z",
-   "home": "Kashima Antlers",
-   "away": "Machida Zelvia",
-   "lg": "jpn.1",
-   "why": "Machida Zelvia 3e vs Kashima Antlers 9e · forme 9/15 vs 2/15 · Kashima Antlers : 2 défaites de suite · écart moyen en défaite 1.88 · 4 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Machida Zelvia",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Machida Zelvia",
-     "odds": 2.58,
-     "p": 0.4729,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.18,
-     "p": 0.3246,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1305172432130048",
    "sport": "football",
    "competition": "Arabie Saoudite PL",
@@ -33488,8 +33402,8 @@
   "events_upcoming": 89,
   "analysed": 89,
   "with_stats": 85,
-  "stats_calls": 108,
-  "stats_errors": 36,
+  "stats_calls": 33,
+  "stats_errors": 33,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": []
