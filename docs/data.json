@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T17:52:44.535899+00:00",
+ "generated": "2026-12-17T18:21:46.011768+00:00",
  "today": "2026-12-17",
  "coupons": [
   {
@@ -1816,8 +1816,8 @@
      },
      "kind": "small_cap",
      "why": "Wydad Casablanca 2e vs Mas Maghrib A Fes 8e · forme 10/15 vs 5/15 · proba 94 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "repris",
      "lg": "mar.1",
      "warned": true
@@ -3064,8 +3064,8 @@
      },
      "kind": "small_cap",
      "why": "Wydad Casablanca 2e vs Mas Maghrib A Fes 8e · forme 10/15 vs 5/15 · proba 94 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "mar.1",
      "warned": true
     },
@@ -4450,8 +4450,8 @@
      },
      "kind": "other",
      "why": "Wydad Casablanca 2e vs Mas Maghrib A Fes 8e · forme 10/15 vs 5/15 · proba 64 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Mas Maghrib A Fes ne perd pas ou perd de 2 buts ou moins",
      "lg": "mar.1",
@@ -33402,8 +33402,8 @@
   "events_upcoming": 88,
   "analysed": 88,
   "with_stats": 84,
-  "stats_calls": 24,
-  "stats_errors": 24,
+  "stats_calls": 21,
+  "stats_errors": 21,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": []
