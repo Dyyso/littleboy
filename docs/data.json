@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:45:12.201764+00:00",
+ "generated": "2026-12-17T20:20:34.872138+00:00",
  "today": "2026-12-17",
  "coupons": [
   {
@@ -2035,8 +2035,8 @@
      },
      "kind": "vn",
      "why": "FAR Rabat 10e vs Union Touarga 9e · forme 6/15 vs 4/15 · Union Touarga : 1 défaites de suite · proba 79 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "FAR Rabat ne perd pas ou perd de 1 but ou moins",
      "lg": "mar.1",
@@ -3276,8 +3276,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "FAR Rabat 10e vs Union Touarga 9e · forme 6/15 vs 4/15 · Union Touarga : 1 défaites de suite · proba 93 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "mar.1",
      "warned": true
     },
@@ -4676,8 +4676,8 @@
      },
      "kind": "other",
      "why": "FAR Rabat 10e vs Union Touarga 9e · forme 6/15 vs 4/15 · Union Touarga : 1 défaites de suite · proba 70 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "FAR Rabat ou nul (VN)",
      "lg": "mar.1",
@@ -33399,11 +33399,11 @@
  },
  "diag": {
   "events_received": 533,
-  "events_upcoming": 88,
-  "analysed": 88,
-  "with_stats": 84,
-  "stats_calls": 17,
-  "stats_errors": 12,
+  "events_upcoming": 70,
+  "analysed": 70,
+  "with_stats": 69,
+  "stats_calls": 9,
+  "stats_errors": 9,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
   "skipped": []
