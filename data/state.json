@@ -29353,6 +29353,38 @@
    "date": "2026-12-19",
    "legs": [
     {
+     "event_id": "bc-1306165391654930",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T17:30:00.000Z",
+     "home": "Real Sociedad B",
+     "away": "Cordoue",
+     "label": "Diego Percan buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif dans le t. rég)",
+     "sel": "Diego Percan – 1 fois ou +",
+     "odds": 1.8,
+     "p": 0.6033,
+     "p_market": 0.5144,
+     "cond": {
+      "k": "player",
+      "stat": "ga",
+      "player": "Diego Percan",
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7 · proba 60 % · cote sous-estimée (Betclic 51 %) · Percan : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6)",
+     "result": null,
+     "score": "",
+     "surprise": true,
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401882285",
+      "swap": false,
+      "day": "20261219"
+     }
+    },
+    {
      "event_id": "bc-1301390345388032",
      "sport": "football",
      "competition": "Pays-Bas Eredivisie",
@@ -29385,50 +29417,18 @@
      }
     },
     {
-     "event_id": "bc-1306165391654930",
-     "sport": "football",
-     "competition": "Espagne LaLiga 2",
-     "start": "2026-12-19T17:30:00.000Z",
-     "home": "Real Sociedad B",
-     "away": "Cordoue",
-     "label": "Victoire Cordoue",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Cordoue",
-     "odds": 2.3,
-     "p": 0.5352,
-     "p_market": 0.4012,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7 · proba 54 % · cote sous-estimée (Betclic 40 %) · historique compatible : Córdoba 8/15, Real Sociedad II 9/15",
-     "result": null,
-     "score": "",
-     "surprise": true,
-     "lg": "esp.2",
-     "espn": {
-      "lg": "esp.2",
-      "id": "401882285",
-      "swap": false,
-      "day": "20261219"
-     }
-    },
-    {
      "event_id": "bc-1306089854357504",
      "sport": "football",
-     "competition": "Espagne LaLiga 2",
+     "competition": "Espagne LaLiga 2 • J19",
      "start": "2026-12-19T15:15:00.000Z",
      "home": "Ceuta",
      "away": "Eibar",
      "label": "Victoire Eibar",
      "market": "Résultat du match (t. rég)",
      "sel": "Eibar",
-     "odds": 2.08,
-     "p": 0.5362,
-     "p_market": 0.4471,
+     "odds": 2.0,
+     "p": 0.5378,
+     "p_market": 0.4561,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -29436,7 +29436,7 @@
       "max": null
      },
      "kind": "big_win",
-     "why": "Eibar 7e vs Ceuta 22e · forme 5/15 vs 2/15 · écart moyen en défaite 2.08 · proba 54 % · cote sous-estimée (Betclic 45 %) · historique compatible : Eibar 6/15, Ceuta 10/15",
+     "why": "Eibar 7e vs Ceuta 22e · forme 5/15 vs 2/15 · écart moyen en défaite 2.08 · proba 54 % · cote sous-estimée (Betclic 46 %) · historique compatible : Eibar 6/15, Ceuta 10/15",
      "result": null,
      "score": "",
      "surprise": true,
@@ -29482,8 +29482,342 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-18T23:14:19.364057+00:00",
+   "created": "2026-12-18T23:30:20.800342+00:00",
    "single": true
+  },
+  "2026-12-19-safe": {
+   "cat": "safe",
+   "legs": [
+    {
+     "event_id": "bc-1305999201816576",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T13:00:00.000Z",
+     "home": "Sabadell",
+     "away": "Las Palmas",
+     "label": "Las Palmas ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Las Palmas ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.927,
+     "p_market": 0.8803,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0 · proba 93 % · cote sous-estimée (Betclic 88 %) · historique compatible : Las Palmas 13/15, CD Sabadell 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883082",
+      "swap": false,
+      "day": "20261219"
+     }
+    },
+    {
+     "event_id": "bc-1306089854357504",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T15:15:00.000Z",
+     "home": "Ceuta",
+     "away": "Eibar",
+     "label": "Eibar ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eibar ne perd pas ou perd de 1 but exactement",
+     "odds": 1.06,
+     "p": 0.8843,
+     "p_market": 0.8867,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Eibar 7e vs Ceuta 22e · forme 5/15 vs 2/15 · écart moyen en défaite 2.08 · proba 88 % · historique compatible : Eibar 12/15, Ceuta 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883083",
+      "swap": false,
+      "day": "20261219"
+     }
+    },
+    {
+     "event_id": "bc-1306165391654930",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T17:30:00.000Z",
+     "home": "Real Sociedad B",
+     "away": "Cordoue",
+     "label": "Cordoue ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cordoue ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9603,
+     "p_market": 0.9404,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7 · proba 96 % · historique compatible : Córdoba 14/15, Real Sociedad II 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401882285",
+      "swap": false,
+      "day": "20261219"
+     }
+    }
+   ],
+   "odds": 1.15,
+   "p": 0.7872,
+   "id": "2026-12-19-safe",
+   "date": "2026-12-19",
+   "status": "pending",
+   "created": "2026-12-18T23:30:20.800342+00:00"
+  },
+  "2026-12-19-semi": {
+   "cat": "semi",
+   "legs": [
+    {
+     "event_id": "bc-1305999201816576",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T13:00:00.000Z",
+     "home": "Sabadell",
+     "away": "Las Palmas",
+     "label": "Las Palmas ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Las Palmas ne perd pas ou perd de 1 but exactement",
+     "odds": 1.25,
+     "p": 0.8372,
+     "p_market": 0.7182,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0 · proba 84 % · cote sous-estimée (Betclic 72 %) · historique compatible : Las Palmas 12/15, CD Sabadell 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Las Palmas ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883082",
+      "swap": false,
+      "day": "20261219"
+     }
+    },
+    {
+     "event_id": "bc-1306089854357504",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T15:15:00.000Z",
+     "home": "Ceuta",
+     "away": "Eibar",
+     "label": "Eibar ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Eibar",
+     "odds": 1.27,
+     "p": 0.8195,
+     "p_market": 0.7264,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Eibar 7e vs Ceuta 22e · forme 5/15 vs 2/15 · écart moyen en défaite 2.08 · proba 82 % · cote sous-estimée (Betclic 73 %) · historique compatible : Eibar 11/15, Ceuta 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Eibar ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883083",
+      "swap": false,
+      "day": "20261219"
+     }
+    },
+    {
+     "event_id": "bc-1306165391654930",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T17:30:00.000Z",
+     "home": "Real Sociedad B",
+     "away": "Cordoue",
+     "label": "Diego Percan ou C. Carracedo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Diego Percan / C. Carracedo",
+     "odds": 1.24,
+     "p": 0.8151,
+     "p_market": 0.7467,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Diego Percan",
+       "C. Carracedo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7 · proba 82 % · cote sous-estimée (Betclic 75 %) · Percan : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6) · Cristian Carracedo : 6 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 5)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Cordoue ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401882285",
+      "swap": false,
+      "day": "20261219"
+     }
+    }
+   ],
+   "odds": 1.97,
+   "p": 0.5592,
+   "based_on": "2026-12-19-safe",
+   "id": "2026-12-19-semi",
+   "date": "2026-12-19",
+   "status": "pending",
+   "created": "2026-12-18T23:30:20.800342+00:00"
+  },
+  "2026-12-19-hard": {
+   "cat": "hard",
+   "legs": [
+    {
+     "event_id": "bc-1305999201816576",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T13:00:00.000Z",
+     "home": "Sabadell",
+     "away": "Las Palmas",
+     "label": "Las Palmas ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Las Palmas",
+     "odds": 1.75,
+     "p": 0.6496,
+     "p_market": 0.4812,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0 · proba 65 % · cote sous-estimée (Betclic 48 %) · historique compatible : Las Palmas 9/15, CD Sabadell 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Las Palmas ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883082",
+      "swap": false,
+      "day": "20261219"
+     }
+    },
+    {
+     "event_id": "bc-1306089854357504",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T15:15:00.000Z",
+     "home": "Ceuta",
+     "away": "Eibar",
+     "label": "J. Bautista ou C. Solano buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Bautista / C. Solano",
+     "odds": 1.38,
+     "p": 0.671,
+     "p_market": 0.671,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Bautista",
+       "C. Solano"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Eibar 7e vs Ceuta 22e · forme 5/15 vs 2/15 · écart moyen en défaite 2.08 · proba 67 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Eibar ou nul (VN)",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883083",
+      "swap": false,
+      "day": "20261219"
+     }
+    },
+    {
+     "event_id": "bc-1306165391654930",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T17:30:00.000Z",
+     "home": "Real Sociedad B",
+     "away": "Cordoue",
+     "label": "Diego Percan ou C. Carracedo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Diego Percan / C. Carracedo",
+     "odds": 1.24,
+     "p": 0.8151,
+     "p_market": 0.7467,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Diego Percan",
+       "C. Carracedo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7 · proba 82 % · cote sous-estimée (Betclic 75 %) · Percan : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6) · Cristian Carracedo : 6 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 5)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401882285",
+      "swap": false,
+      "day": "20261219"
+     }
+    }
+   ],
+   "odds": 2.99,
+   "p": 0.3553,
+   "based_on": "2026-12-19-semi",
+   "id": "2026-12-19-hard",
+   "date": "2026-12-19",
+   "status": "pending",
+   "created": "2026-12-18T23:30:20.800342+00:00"
   }
  },
  "log": [
@@ -29548,7 +29882,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261214 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-18T23:14:19.364057+00:00",
+ "last_run": "2026-12-18T23:30:20.800342+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
@@ -30074,7 +30408,7 @@
    "home": "Bayer Leverkusen",
    "away": "Eintracht Francfort",
    "lg": "ger.1",
-   "why": "Bayer Leverkusen 2e vs Eintracht Francfort 6e · forme 15/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations",
+   "why": "Bayer Leverkusen 3e vs Eintracht Francfort 6e · forme 15/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -30686,7 +31020,7 @@
    "home": "Fribourg",
    "away": "Stuttgart",
    "lg": "ger.1",
-   "why": "Fribourg 3e vs Stuttgart 10e · forme 11/15 vs 8/15 · écart moyen en défaite 1.62 · 2 confrontations",
+   "why": "Fribourg 4e vs Stuttgart 10e · forme 11/15 vs 8/15 · écart moyen en défaite 1.62 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -31106,7 +31440,7 @@
    "home": "Fortuna Sittard",
    "away": "Sparta Rotterdam",
    "lg": "ned.1",
-   "why": "Fortuna Sittard 7e vs Sparta Rotterdam 15e · forme 5/15 vs 4/15 · Sparta Rotterdam : 1 défaites de suite · écart moyen en défaite 2.3 · 2 confrontations",
+   "why": "Fortuna Sittard 7e vs Sparta Rotterdam 16e · forme 5/15 vs 4/15 · Sparta Rotterdam : 1 défaites de suite · écart moyen en défaite 2.3 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -32688,39 +33022,6 @@
     }
    ]
   },
-  "bc-1305172455198720": {
-   "id": "bc-1305172455198720",
-   "sport": "football",
-   "competition": "Arabie Saoudite PL",
-   "start": "2026-12-17T17:30:00.000Z",
-   "home": "Al-Hilal",
-   "away": "Abha",
-   "lg": "ksa.1",
-   "why": "Al-Hilal 2e vs Abha 18e · forme 13/15 vs 3/15 · écart moyen en défaite 1.4",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Al-Hilal",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al-Hilal",
-     "odds": 1.04,
-     "p": 0.8104,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1305983433330688": {
    "id": "bc-1305983433330688",
    "sport": "football",
@@ -32790,64 +33091,178 @@
   "bc-1305999201816576": {
    "id": "bc-1305999201816576",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J19",
    "start": "2026-12-19T13:00:00.000Z",
    "home": "Sabadell",
    "away": "Las Palmas",
    "lg": "esp.2",
    "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 88,
+   "safe": {
+    "label": "Las Palmas ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Las Palmas ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.06,
+    "p": 0.927,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.33,
-     "p": 0.3459,
+     "label": "Las Palmas ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Las Palmas ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.927,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    },
-    {
-     "label": "Victoire Sabadell",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Sabadell",
-     "odds": 1.95,
-     "p": 0.342,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.8833,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Las Palmas",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Las Palmas",
-     "odds": 3.73,
-     "p": 0.312,
+     "label": "Las Palmas ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Las Palmas ne perd pas ou perd de 1 but exactement",
+     "odds": 1.25,
+     "p": 0.8372,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Sabadell ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Sabadell ou Nul",
+     "odds": 1.2,
+     "p": 0.6941,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.26,
+     "p": 0.67,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Obolskiy ou G. Valles buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Obolskiy / G. Valles",
+     "odds": 1.41,
+     "p": 0.6567,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Obolskiy",
+       "G. Valles"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Las Palmas ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Las Palmas",
+     "odds": 1.75,
+     "p": 0.6496,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Baena ou N. Obolskiy buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Baena / N. Obolskiy",
+     "odds": 1.43,
+     "p": 0.6475,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Baena",
+       "N. Obolskiy"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -32856,31 +33271,181 @@
   "bc-1306089854357504": {
    "id": "bc-1306089854357504",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J19",
    "start": "2026-12-19T15:15:00.000Z",
    "home": "Ceuta",
    "away": "Eibar",
    "lg": "esp.2",
    "why": "Eibar 7e vs Ceuta 22e · forme 5/15 vs 2/15 · écart moyen en défaite 2.08",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 88,
+   "safe": {
+    "label": "Eibar ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Eibar ne perd pas ou perd de 1 but exactement",
+    "odds": 1.06,
+    "p": 0.8843,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Eibar",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Eibar",
-     "odds": 2.08,
-     "p": 0.5362,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9294,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Eibar ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eibar ne perd pas ou perd de 1 but exactement",
+     "odds": 1.06,
+     "p": 0.8843,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Eibar ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Eibar",
+     "odds": 1.27,
+     "p": 0.8195,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.19,
+     "p": 0.7746,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Martón ou C. Solano buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Martón / C. Solano",
+     "odds": 1.36,
+     "p": 0.6808,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Martón",
+       "C. Solano"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Bautista ou C. Solano buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Bautista / C. Solano",
+     "odds": 1.38,
+     "p": 0.671,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Bautista",
+       "C. Solano"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Martón ou E. Gift buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Martón / E. Gift",
+     "odds": 1.38,
+     "p": 0.671,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Martón",
+       "E. Gift"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Martón ou J. Guruzeta buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Martón / J. Guruzeta",
+     "odds": 1.36,
+     "p": 0.5852,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Martón",
+       "J. Guruzeta"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -32889,31 +33454,186 @@
   "bc-1306165391654930": {
    "id": "bc-1306165391654930",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J19",
    "start": "2026-12-19T17:30:00.000Z",
    "home": "Real Sociedad B",
    "away": "Cordoue",
    "lg": "esp.2",
    "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 53,
+   "safe": {
+    "label": "Cordoue ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Cordoue ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9603,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Cordoue",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Cordoue",
-     "odds": 2.3,
-     "p": 0.5352,
+     "label": "Cordoue ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cordoue ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9603,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.1,
+     "p": 0.8814,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Cordoue ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cordoue ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.8431,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Diego Percan ou C. Carracedo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Diego Percan / C. Carracedo",
+     "odds": 1.24,
+     "p": 0.8151,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Diego Percan",
+       "C. Carracedo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Diego Percan ou Enol Rodríguez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Diego Percan / Enol Rodríguez",
+     "odds": 1.26,
+     "p": 0.7572,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Diego Percan",
+       "Enol Rodríguez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Diego Percan ou G. Carrera buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Diego Percan / G. Carrera",
+     "odds": 1.27,
+     "p": 0.7542,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Diego Percan",
+       "G. Carrera"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Diego Percan ou I. Bancalero buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Diego Percan / I. Bancalero",
+     "odds": 1.27,
+     "p": 0.7291,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Diego Percan",
+       "I. Bancalero"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Diego Percan ou S. Javier buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Diego Percan / S. Javier",
+     "odds": 1.27,
+     "p": 0.7291,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Diego Percan",
+       "S. Javier"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -32936,8 +33656,8 @@
      "label": "Victoire Gérone",
      "market": "Résultat du match (t. rég)",
      "sel": "Gérone",
-     "odds": 2.4,
-     "p": 0.4329,
+     "odds": 2.35,
+     "p": 0.4317,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32954,8 +33674,8 @@
      "label": "Victoire Real Burgos CF",
      "market": "Résultat du match (t. rég)",
      "sel": "Real Burgos CF",
-     "odds": 2.8,
-     "p": 0.3631,
+     "odds": 2.68,
+     "p": 0.3635,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33319,6 +34039,342 @@
      "sel": "Arouca",
      "odds": 1.59,
      "p": 0.552,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1306262197260288": {
+   "id": "bc-1306262197260288",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-19T20:00:00.000Z",
+   "home": "Almeria",
+   "away": "Real Valladolid",
+   "lg": "esp.2",
+   "why": "Almeria 2e vs Real Valladolid 10e · forme 10/15 vs 7/15 · écart moyen en défaite 1.57",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Almeria",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Almeria",
+     "odds": 1.69,
+     "p": 0.5472,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1306912765247488": {
+   "id": "bc-1306912765247488",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-20T13:00:00.000Z",
+   "home": "Albacete Balompie",
+   "away": "Majorque",
+   "lg": "esp.2",
+   "why": "Albacete Balompie 18e vs Majorque 5e · forme 8/15 vs 7/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Albacete Balompie",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Albacete Balompie",
+     "odds": 2.42,
+     "p": 0.3733,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Majorque",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Majorque",
+     "odds": 2.73,
+     "p": 0.3351,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1306986410934272": {
+   "id": "bc-1306986410934272",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-20T15:15:00.000Z",
+   "home": "Tenerife",
+   "away": "Real Oviedo",
+   "lg": "esp.2",
+   "why": "Tenerife 13e vs Real Oviedo 11e · forme 5/15 vs 4/15 · écart moyen en défaite 1.62 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 3.0,
+     "p": 0.3441,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    },
+    {
+     "label": "Victoire Real Oviedo",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Real Oviedo",
+     "odds": 3.22,
+     "p": 0.3281,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Tenerife",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Tenerife",
+     "odds": 2.2,
+     "p": 0.3278,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1307070657728512": {
+   "id": "bc-1307070657728512",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-20T17:30:00.000Z",
+   "home": "FC Andorra",
+   "away": "Cadix",
+   "lg": "esp.2",
+   "why": "FC Andorra 16e vs Cadix 21e · forme 9/15 vs 5/15 · écart moyen en défaite 1.2",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire FC Andorra",
+     "market": "Résultat du match (t. rég)",
+     "sel": "FC Andorra",
+     "odds": 1.5,
+     "p": 0.4817,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Cadix",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Cadix",
+     "odds": 5.25,
+     "p": 0.3287,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1307080720928768": {
+   "id": "bc-1307080720928768",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-20T17:30:00.000Z",
+   "home": "Sporting Gijon",
+   "away": "Leganes",
+   "lg": "esp.2",
+   "why": "Sporting Gijon 12e vs Leganes 17e · forme 3/15 vs 8/15 · écart moyen en défaite 2.12",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Sporting Gijon",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Sporting Gijon",
+     "odds": 1.84,
+     "p": 0.4367,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Leganes",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Leganes",
+     "odds": 3.9,
+     "p": 0.3063,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1307166977822720": {
+   "id": "bc-1307166977822720",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-20T20:00:00.000Z",
+   "home": "CD Castellon",
+   "away": "Grenade",
+   "lg": "esp.2",
+   "why": "CD Castellon 1e vs Grenade 3e · forme 13/15 vs 6/15 · écart moyen en défaite 1.6 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire CD Castellon",
+     "market": "Résultat du match (t. rég)",
+     "sel": "CD Castellon",
+     "odds": 1.31,
+     "p": 0.5611,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1307684101963776": {
+   "id": "bc-1307684101963776",
+   "sport": "football",
+   "competition": "Espagne LaLiga 2",
+   "start": "2026-12-21T19:30:00.000Z",
+   "home": "Celta Fortuna",
+   "away": "Club Deportivo Eldense",
+   "lg": "esp.2",
+   "why": "Celta Fortuna 19e vs Club Deportivo Eldense 15e · forme 3/15 vs 7/15 · Club Deportivo Eldense : 1 défaites de suite · écart moyen en défaite 1.6",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Club Deportivo Eldense",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Club Deportivo Eldense",
+     "odds": 2.45,
+     "p": 0.4051,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Celta Fortuna",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Celta Fortuna",
+     "odds": 2.47,
+     "p": 0.3261,
      "cond": {
       "k": "diff",
       "side": "home",
