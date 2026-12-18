@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:42:31.315886+00:00",
+ "generated": "2026-12-18T17:17:40.305549+00:00",
  "today": "2026-12-18",
  "coupons": [
   {
@@ -137,7 +137,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-18T16:42:31.315886+00:00",
+   "created": "2026-12-18T17:17:40.305549+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -30530,17 +30530,35 @@
    "home": "Al-Taawoun",
    "away": "Al Faisaly FC",
    "lg": "ksa.1",
-   "why": "Al-Taawoun 16e vs Al Faisaly FC 13e · forme 5/15 vs 7/15 · écart moyen en défaite 2.0",
+   "why": "Al-Taawoun 16e vs Al Faisaly FC 13e · forme 8/15 vs 4/15 · Al Faisaly FC : 1 défaites de suite · écart moyen en défaite 2.0 · 1 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
+     "label": "Victoire Al-Taawoun",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Al-Taawoun",
+     "odds": 1.92,
+     "p": 0.3431,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Victoire Al Faisaly FC",
      "market": "Résultat du match (t. rég)",
      "sel": "Al Faisaly FC",
      "odds": 3.43,
-     "p": 0.3611,
+     "p": 0.3413,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -30558,7 +30576,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.48,
-     "p": 0.3364,
+     "p": 0.3156,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -30567,24 +30585,6 @@
      },
      "kind": "other",
      "cats": []
-    },
-    {
-     "label": "Victoire Al-Taawoun",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al-Taawoun",
-     "odds": 1.92,
-     "p": 0.3025,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
     }
    ],
    "in": []
@@ -33528,10 +33528,10 @@
  },
  "diag": {
   "events_received": 533,
-  "events_upcoming": 69,
-  "analysed": 69,
-  "with_stats": 68,
-  "stats_calls": 3,
+  "events_upcoming": 67,
+  "analysed": 67,
+  "with_stats": 66,
+  "stats_calls": 35,
   "stats_errors": 0,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
