@@ -29482,7 +29482,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-18T23:30:20.800342+00:00",
+   "created": "2026-12-18T23:33:10.028332+00:00",
    "single": true
   },
   "2026-12-19-safe": {
@@ -29580,14 +29580,45 @@
       "swap": false,
       "day": "20261219"
      }
+    },
+    {
+     "event_id": "bc-1306176051482624",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T17:30:00.000Z",
+     "home": "Real Burgos CF",
+     "away": "Gérone",
+     "label": "Gérone ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Gérone ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.9375,
+     "p_market": 0.8547,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Gérone 4e vs Real Burgos CF 6e · forme 10/15 vs 6/15 · Real Burgos CF : 1 défaites de suite · écart moyen en défaite 1.43 · proba 94 % · cote sous-estimée (Betclic 85 %) · historique compatible : Girona 15/15, Burgos 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883084",
+      "swap": false,
+      "day": "20261219"
+     }
     }
    ],
-   "odds": 1.15,
-   "p": 0.7872,
+   "odds": 1.24,
+   "p": 0.738,
    "id": "2026-12-19-safe",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-18T23:30:20.800342+00:00"
+   "created": "2026-12-18T23:33:10.028332+00:00"
   },
   "2026-12-19-semi": {
    "cat": "semi",
@@ -29693,15 +29724,47 @@
       "swap": false,
       "day": "20261219"
      }
+    },
+    {
+     "event_id": "bc-1306176051482624",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T17:30:00.000Z",
+     "home": "Real Burgos CF",
+     "away": "Gérone",
+     "label": "Gérone ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Gérone ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.9375,
+     "p_market": 0.8547,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Gérone 4e vs Real Burgos CF 6e · forme 10/15 vs 6/15 · Real Burgos CF : 1 défaites de suite · écart moyen en défaite 1.43 · proba 94 % · cote sous-estimée (Betclic 85 %) · historique compatible : Girona 15/15, Burgos 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883084",
+      "swap": false,
+      "day": "20261219"
+     }
     }
    ],
-   "odds": 1.97,
-   "p": 0.5592,
+   "odds": 2.13,
+   "p": 0.5243,
    "based_on": "2026-12-19-safe",
    "id": "2026-12-19-semi",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-18T23:30:20.800342+00:00"
+   "created": "2026-12-18T23:33:10.028332+00:00"
   },
   "2026-12-19-hard": {
    "cat": "hard",
@@ -29809,15 +29872,51 @@
       "swap": false,
       "day": "20261219"
      }
+    },
+    {
+     "event_id": "bc-1306176051482624",
+     "sport": "football",
+     "competition": "Espagne LaLiga 2 • J19",
+     "start": "2026-12-19T17:30:00.000Z",
+     "home": "Real Burgos CF",
+     "away": "Gérone",
+     "label": "V. Vanat ou O. Pyshchur buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Vanat / O. Pyshchur",
+     "odds": 1.45,
+     "p": 0.6386,
+     "p_market": 0.6386,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Vanat",
+       "O. Pyshchur"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Gérone 4e vs Real Burgos CF 6e · forme 10/15 vs 6/15 · Real Burgos CF : 1 défaites de suite · écart moyen en défaite 1.43 · proba 64 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Gérone ne perd pas ou perd de 1 but ou moins",
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401883084",
+      "swap": false,
+      "day": "20261219"
+     }
     }
    ],
-   "odds": 2.99,
-   "p": 0.3553,
+   "odds": 4.34,
+   "p": 0.2269,
    "based_on": "2026-12-19-semi",
    "id": "2026-12-19-hard",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-18T23:30:20.800342+00:00"
+   "created": "2026-12-18T23:33:10.028332+00:00"
   }
  },
  "log": [
@@ -29882,7 +29981,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261214 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-18T23:30:20.800342+00:00",
+ "last_run": "2026-12-18T23:33:10.028332+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
@@ -33460,7 +33559,7 @@
    "away": "Cordoue",
    "lg": "esp.2",
    "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7",
-   "n_markets": 53,
+   "n_markets": 89,
    "safe": {
     "label": "Cordoue ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -33642,49 +33741,181 @@
   "bc-1306176051482624": {
    "id": "bc-1306176051482624",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J19",
    "start": "2026-12-19T17:30:00.000Z",
    "home": "Real Burgos CF",
    "away": "Gérone",
    "lg": "esp.2",
    "why": "Gérone 4e vs Real Burgos CF 6e · forme 10/15 vs 6/15 · Real Burgos CF : 1 défaites de suite · écart moyen en défaite 1.43",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 87,
+   "safe": {
+    "label": "Gérone ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Gérone ne perd pas ou perd de 1 but exactement",
+    "odds": 1.08,
+    "p": 0.9375,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Gérone",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Gérone",
-     "odds": 2.35,
-     "p": 0.4317,
+     "label": "Gérone ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Gérone ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.9375,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9127,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Real Burgos CF",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Real Burgos CF",
-     "odds": 2.68,
-     "p": 0.3635,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.26,
+     "p": 0.7346,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "small_bet",
+     "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Vanat ou O. Pyshchur buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Vanat / O. Pyshchur",
+     "odds": 1.45,
+     "p": 0.6386,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Vanat",
+       "O. Pyshchur"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Gérone ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Gérone",
+     "odds": 1.34,
+     "p": 0.6365,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Stuani ou O. Pyshchur buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Stuani / O. Pyshchur",
+     "odds": 1.48,
+     "p": 0.6256,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Stuani",
+       "O. Pyshchur"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Vanat ou J. Karrikaburu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Vanat / J. Karrikaburu",
+     "odds": 1.43,
+     "p": 0.6244,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Vanat",
+       "J. Karrikaburu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Karrikaburu ou O. Pyshchur buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Karrikaburu / O. Pyshchur",
+     "odds": 1.49,
+     "p": 0.6214,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Karrikaburu",
+       "O. Pyshchur"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
