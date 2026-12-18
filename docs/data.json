@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:28:02.888348+00:00",
+ "generated": "2026-12-18T06:08:03.669515+00:00",
  "today": "2026-12-18",
  "coupons": [
   {
@@ -57,7 +57,13 @@
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "esp.2"
+     "lg": "esp.2",
+     "espn": {
+      "lg": "esp.2",
+      "id": "401882285",
+      "swap": false,
+      "day": "20261219"
+     }
     },
     {
      "event_id": "bc-1306089854357504",
@@ -115,11 +121,17 @@
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "ger.1"
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884699",
+      "swap": false,
+      "day": "20261219"
+     }
     }
    ],
    "status": "pending",
-   "created": "2026-12-18T05:28:02.888348+00:00",
+   "created": "2026-12-18T06:08:03.669515+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -33513,7 +33525,7 @@
   "events_upcoming": 70,
   "analysed": 70,
   "with_stats": 69,
-  "stats_calls": 1,
+  "stats_calls": 2,
   "stats_errors": 0,
   "settled": 0,
   "last_odds": "2026-12-13T10:40:53.332Z",
