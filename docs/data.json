@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:25:52.265108+00:00",
+ "generated": "2026-12-19T10:58:03.946454+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T10:25:52.265108+00:00",
+   "created": "2026-12-19T10:58:03.946454+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T10:25:52.265108+00:00",
+   "created": "2026-12-19T10:58:03.946454+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T10:25:52.265108+00:00",
+   "created": "2026-12-19T10:58:03.946454+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T10:25:52.265108+00:00",
+   "created": "2026-12-19T10:58:03.946454+00:00",
    "name": "Hard"
   },
   {
@@ -45341,9 +45341,9 @@
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 88,
-  "analysed": 88,
-  "with_stats": 81,
+  "events_upcoming": 87,
+  "analysed": 87,
+  "with_stats": 80,
   "stats_calls": 22,
   "stats_errors": 14,
   "settled": 0,
