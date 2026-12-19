@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:55:21.904469+00:00",
+ "generated": "2026-12-19T14:25:49.945988+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T13:55:21.904469+00:00",
+   "created": "2026-12-19T14:25:49.945988+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T13:55:21.904469+00:00",
+   "created": "2026-12-19T14:25:49.945988+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T13:55:21.904469+00:00",
+   "created": "2026-12-19T14:25:49.945988+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T13:55:21.904469+00:00",
+   "created": "2026-12-19T14:25:49.945988+00:00",
    "name": "Hard"
   },
   {
@@ -2411,7 +2411,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-0 · HT"
+     "live": "0-1 · 64'"
     },
     {
      "event_id": "bc-1309617236758528",
@@ -2728,7 +2728,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-0 · HT"
+     "live": "0-1 · 64'"
     },
     {
      "event_id": "bc-1309617236758528",
@@ -3069,7 +3069,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-0 · HT"
+     "live": "0-1 · 64'"
     },
     {
      "event_id": "bc-1309617236758528",
@@ -45344,10 +45344,10 @@
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 81,
-  "analysed": 81,
-  "with_stats": 76,
-  "stats_calls": 55,
+  "events_upcoming": 80,
+  "analysed": 80,
+  "with_stats": 75,
+  "stats_calls": 39,
   "stats_errors": 30,
   "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
