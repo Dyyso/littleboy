@@ -29575,16 +29575,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Sanfrecce Hiroshima 4e vs Nagoya Grampus 11e · forme 5/15 vs 9/15 · écart moyen en défaite 1.67 · 5 confrontations · proba 90 % · historique compatible : Sanfrecce Hiroshima 13/15, Nagoya Grampus 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-4",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877499",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "0-4 · 84'"
+     }
     },
     {
      "event_id": "bc-1305999201816576",
@@ -29879,8 +29878,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Sanfrecce Hiroshima 4e vs Nagoya Grampus 11e · forme 5/15 vs 9/15 · écart moyen en défaite 1.67 · 5 confrontations · proba 90 % · historique compatible : Sanfrecce Hiroshima 13/15, Nagoya Grampus 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-4",
      "evo": "repris",
      "lg": "jpn.1",
      "espn": {
@@ -29888,8 +29887,7 @@
       "id": "401877499",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "0-4 · 84'"
+     }
     },
     {
      "event_id": "bc-1305999201816576",
@@ -30230,8 +30228,8 @@
      },
      "kind": "player",
      "why": "Sanfrecce Hiroshima 4e vs Nagoya Grampus 11e · forme 5/15 vs 9/15 · écart moyen en défaite 1.67 · 5 confrontations · proba 71 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 1 passe(s), 2 tirs (2 cadrés) | absent",
      "evo": "modifié",
      "prev": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but ou moins",
      "lg": "jpn.1",
@@ -30665,7 +30663,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T06:52:07.131458+00:00",
+   "created": "2026-12-19T07:00:21.826248+00:00",
    "single": true
   },
   "2026-12-20-safe": {
@@ -31204,7 +31202,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:52:07.131458+00:00"
+   "created": "2026-12-19T07:00:21.826248+00:00"
   },
   "2026-12-20-hard": {
    "cat": "hard",
@@ -31771,7 +31769,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:52:07.131458+00:00"
+   "created": "2026-12-19T07:00:21.826248+00:00"
   },
   "2026-12-20-semi": {
    "cat": "semi",
@@ -32337,7 +32335,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:52:07.131458+00:00"
+   "created": "2026-12-19T07:00:21.826248+00:00"
   }
  },
  "log": [
@@ -32402,7 +32400,7 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-19T06:52:07.131458+00:00",
+ "last_run": "2026-12-19T07:00:21.826248+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
@@ -39787,13 +39785,13 @@
    "away": "Las Palmas",
    "lg": "esp.2",
    "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0",
-   "n_markets": 88,
+   "n_markets": 89,
    "safe": {
     "label": "Las Palmas ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Las Palmas ne perd pas ou perd de 2 buts ou -",
     "odds": 1.06,
-    "p": 0.927,
+    "p": 0.9282,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -39815,7 +39813,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Las Palmas ne perd pas ou perd de 2 buts ou -",
      "odds": 1.06,
-     "p": 0.927,
+     "p": 0.9282,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39834,7 +39832,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.8833,
+     "p": 0.8815,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -39850,7 +39848,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Las Palmas ne perd pas ou perd de 1 but exactement",
      "odds": 1.25,
-     "p": 0.8372,
+     "p": 0.839,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39868,8 +39866,8 @@
      "label": "Sabadell ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Sabadell ou Nul",
-     "odds": 1.2,
-     "p": 0.6941,
+     "odds": 1.22,
+     "p": 0.693,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -39887,7 +39885,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.26,
-     "p": 0.67,
+     "p": 0.6657,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -39902,8 +39900,8 @@
      "label": "N. Obolskiy ou G. Valles buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "N. Obolskiy / G. Valles",
-     "odds": 1.41,
-     "p": 0.6567,
+     "odds": 1.42,
+     "p": 0.6521,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -39922,8 +39920,8 @@
      "label": "Las Palmas ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Las Palmas",
-     "odds": 1.75,
-     "p": 0.6496,
+     "odds": 1.78,
+     "p": 0.6515,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -39973,7 +39971,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Eibar ne perd pas ou perd de 1 but exactement",
     "odds": 1.06,
-    "p": 0.8843,
+    "p": 0.8841,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -39994,8 +39992,8 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9294,
+     "odds": 1.03,
+     "p": 0.9286,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -40011,7 +40009,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Eibar ne perd pas ou perd de 1 but exactement",
      "odds": 1.06,
-     "p": 0.8843,
+     "p": 0.8841,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40029,8 +40027,8 @@
      "label": "Eibar ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Eibar",
-     "odds": 1.27,
-     "p": 0.8195,
+     "odds": 1.3,
+     "p": 0.8188,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40047,8 +40045,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.19,
-     "p": 0.7746,
+     "odds": 1.24,
+     "p": 0.7726,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40056,26 +40054,6 @@
      "kind": "other",
      "cats": [
       "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Martón ou C. Solano buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Martón / C. Solano",
-     "odds": 1.36,
-     "p": 0.6808,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Martón",
-       "C. Solano"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
       "hard"
      ]
     },
@@ -40100,17 +40078,37 @@
      ]
     },
     {
-     "label": "J. Martón ou E. Gift buteur ou passeur décisif (au moins un)",
+     "label": "J. Bautista ou E. Gift buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Martón / E. Gift",
+     "sel": "J. Bautista / E. Gift",
      "odds": 1.38,
      "p": 0.671,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "J. Martón",
+       "J. Bautista",
        "E. Gift"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "J. Martón ou C. Solano buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "J. Martón / C. Solano",
+     "odds": 1.39,
+     "p": 0.6661,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "J. Martón",
+       "C. Solano"
       ],
       "min": 1
      },
@@ -40123,8 +40121,8 @@
      "label": "J. Martón ou J. Guruzeta buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "J. Martón / J. Guruzeta",
-     "odds": 1.36,
-     "p": 0.5852,
+     "odds": 1.39,
+     "p": 0.5764,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -40144,7 +40142,7 @@
   "bc-1306165391654930": {
    "id": "bc-1306165391654930",
    "sport": "football",
-   "competition": "Espagne LaLiga 2 • J19",
+   "competition": "Espagne LaLiga 2",
    "start": "2026-12-19T17:30:00.000Z",
    "home": "Real Sociedad B",
    "away": "Cordoue",
@@ -40156,7 +40154,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Cordoue ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9603,
+    "p": 0.9599,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -40178,7 +40176,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Cordoue ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9603,
+     "p": 0.9599,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40197,7 +40195,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.1,
-     "p": 0.8814,
+     "p": 0.8827,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40213,7 +40211,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Cordoue ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.8431,
+     "p": 0.8425,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40332,7 +40330,7 @@
   "bc-1306176051482624": {
    "id": "bc-1306176051482624",
    "sport": "football",
-   "competition": "Espagne LaLiga 2 • J19",
+   "competition": "Espagne LaLiga 2",
    "start": "2026-12-19T17:30:00.000Z",
    "home": "Real Burgos CF",
    "away": "Gérone",
@@ -40344,7 +40342,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Gérone ne perd pas ou perd de 1 but exactement",
     "odds": 1.08,
-    "p": 0.9375,
+    "p": 0.9372,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -40366,7 +40364,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Gérone ne perd pas ou perd de 1 but exactement",
      "odds": 1.08,
-     "p": 0.9375,
+     "p": 0.9372,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -40385,7 +40383,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
      "odds": 1.03,
-     "p": 0.9127,
+     "p": 0.9118,
      "cond": {
       "k": "total",
       "over": 0.5
@@ -40401,7 +40399,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.26,
-     "p": 0.7346,
+     "p": 0.7324,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -40437,7 +40435,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Gérone",
      "odds": 1.34,
-     "p": 0.6365,
+     "p": 0.6358,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41534,7 +41532,7 @@
   "bc-1306262197260288": {
    "id": "bc-1306262197260288",
    "sport": "football",
-   "competition": "Espagne LaLiga 2 • J19",
+   "competition": "Espagne LaLiga 2",
    "start": "2026-12-19T20:00:00.000Z",
    "home": "Almeria",
    "away": "Real Valladolid",
@@ -41546,7 +41544,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Real Valladolid ne perd pas ou perd de 2 buts ou -",
     "odds": 1.08,
-    "p": 0.8981,
+    "p": 0.8987,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -41568,7 +41566,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Real Valladolid ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9763,
+     "p": 0.9766,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41587,7 +41585,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Real Valladolid ne perd pas ou perd de 2 buts ou -",
      "odds": 1.08,
-     "p": 0.8981,
+     "p": 0.8987,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41606,7 +41604,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.17,
-     "p": 0.8168,
+     "p": 0.8151,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -41642,7 +41640,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Almeria ou Nul",
      "odds": 1.2,
-     "p": 0.7575,
+     "p": 0.757,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41660,7 +41658,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Real Valladolid ne perd pas ou perd de 1 but exactement",
      "odds": 1.3,
-     "p": 0.7502,
+     "p": 0.751,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41733,7 +41731,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Albacete Balompie",
      "odds": 2.42,
-     "p": 0.3733,
+     "p": 0.378,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41750,8 +41748,8 @@
      "label": "Victoire Majorque",
      "market": "Résultat du match (t. rég)",
      "sel": "Majorque",
-     "odds": 2.73,
-     "p": 0.3351,
+     "odds": 2.65,
+     "p": 0.3408,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41783,8 +41781,8 @@
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
-     "odds": 3.0,
-     "p": 0.3441,
+     "odds": 3.02,
+     "p": 0.3437,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41795,29 +41793,11 @@
      "cats": []
     },
     {
-     "label": "Victoire Real Oviedo",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Real Oviedo",
-     "odds": 3.22,
-     "p": 0.3281,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Victoire Tenerife",
      "market": "Résultat du match (t. rég)",
      "sel": "Tenerife",
-     "odds": 2.2,
-     "p": 0.3278,
+     "odds": 2.17,
+     "p": 0.3289,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41825,6 +41805,24 @@
       "max": null
      },
      "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Real Oviedo",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Real Oviedo",
+     "odds": 3.27,
+     "p": 0.3274,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -41849,8 +41847,8 @@
      "label": "Victoire FC Andorra",
      "market": "Résultat du match (t. rég)",
      "sel": "FC Andorra",
-     "odds": 1.5,
-     "p": 0.4817,
+     "odds": 1.52,
+     "p": 0.4816,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41868,7 +41866,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Cadix",
      "odds": 5.25,
-     "p": 0.3287,
+     "p": 0.3291,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41900,8 +41898,8 @@
      "label": "Victoire Sporting Gijon",
      "market": "Résultat du match (t. rég)",
      "sel": "Sporting Gijon",
-     "odds": 1.84,
-     "p": 0.4367,
+     "odds": 1.86,
+     "p": 0.4368,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -41918,8 +41916,8 @@
      "label": "Victoire Leganes",
      "market": "Résultat du match (t. rég)",
      "sel": "Leganes",
-     "odds": 3.9,
-     "p": 0.3063,
+     "odds": 3.98,
+     "p": 0.3067,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -41951,8 +41949,8 @@
      "label": "Victoire CD Castellon",
      "market": "Résultat du match (t. rég)",
      "sel": "CD Castellon",
-     "odds": 1.31,
-     "p": 0.5611,
+     "odds": 1.33,
+     "p": 0.559,
      "cond": {
       "k": "diff",
       "side": "home",
