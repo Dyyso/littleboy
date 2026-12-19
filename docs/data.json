@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:43:34.045285+00:00",
+ "generated": "2026-12-19T20:13:22.076161+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T19:43:34.045285+00:00",
+   "created": "2026-12-19T20:13:22.076161+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T19:43:34.045285+00:00",
+   "created": "2026-12-19T20:13:22.076161+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T19:43:34.045285+00:00",
+   "created": "2026-12-19T20:13:22.076161+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T19:43:34.045285+00:00",
+   "created": "2026-12-19T20:13:22.076161+00:00",
    "name": "Hard"
   },
   {
@@ -2273,7 +2273,8 @@
       "id": "401875510",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-0 · 11'"
     },
     {
      "event_id": "bc-1306089854357504",
@@ -2623,7 +2624,8 @@
       "id": "401883086",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-2 · 12'"
     }
    ],
    "odds": 4.62,
@@ -2931,7 +2933,8 @@
       "id": "401883086",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-2 · 12'"
     }
    ],
    "odds": 1.8,
@@ -3287,7 +3290,8 @@
       "id": "401883086",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-2 · 12'"
     }
    ],
    "odds": 32.91,
@@ -45283,12 +45287,12 @@
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 60,
-  "analysed": 60,
-  "with_stats": 57,
-  "stats_calls": 49,
+  "events_upcoming": 56,
+  "analysed": 56,
+  "with_stats": 53,
+  "stats_calls": 48,
   "stats_errors": 38,
-  "settled": 7,
+  "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
@@ -45296,16 +45300,16 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request"
  ]
