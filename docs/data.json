@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:58:12.193272+00:00",
+ "generated": "2026-12-19T15:26:38.240533+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T14:58:12.193272+00:00",
+   "created": "2026-12-19T15:26:38.240533+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T14:58:12.193272+00:00",
+   "created": "2026-12-19T15:26:38.240533+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T14:58:12.193272+00:00",
+   "created": "2026-12-19T15:26:38.240533+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T14:58:12.193272+00:00",
+   "created": "2026-12-19T15:26:38.240533+00:00",
    "name": "Hard"
   },
   {
@@ -2305,7 +2305,8 @@
       "id": "401883083",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-0 · 11'"
     }
    ],
    "status": "pending",
@@ -2400,8 +2401,8 @@
      },
      "kind": "small_cap",
      "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0 · proba 84 % · cote sous-estimée (Betclic 72 %) · historique compatible : Las Palmas 12/15, CD Sabadell 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Las Palmas ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -2410,8 +2411,7 @@
       "id": "401883082",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "2-1 · 90'+6'"
+     }
     },
     {
      "event_id": "bc-1309617236758528",
@@ -2497,7 +2497,8 @@
       "id": "401883083",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-0 · 11'"
     },
     {
      "event_id": "bc-1310577266806784",
@@ -2719,16 +2720,15 @@
      },
      "kind": "small_cap",
      "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0 · proba 93 % · cote sous-estimée (Betclic 88 %) · historique compatible : Las Palmas 13/15, CD Sabadell 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883082",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "2-1 · 90'+6'"
+     }
     },
     {
      "event_id": "bc-1309617236758528",
@@ -2809,7 +2809,8 @@
       "id": "401883083",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-0 · 11'"
     },
     {
      "event_id": "bc-1310577266806784",
@@ -3058,8 +3059,8 @@
      },
      "kind": "small_bet",
      "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0 · proba 65 % · cote sous-estimée (Betclic 48 %) · historique compatible : Las Palmas 9/15, CD Sabadell 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Las Palmas ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.2",
@@ -3068,8 +3069,7 @@
       "id": "401883082",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "2-1 · 90'+6'"
+     }
     },
     {
      "event_id": "bc-1309617236758528",
@@ -45299,8 +45299,8 @@
    "played": 15,
    "won": 6,
    "rate": 40,
-   "legs": 255,
-   "legs_won": 235,
+   "legs": 256,
+   "legs_won": 236,
    "legs_rate": 92,
    "roi": -28,
    "pending": 2
@@ -45309,8 +45309,8 @@
    "played": 16,
    "won": 3,
    "rate": 19,
-   "legs": 264,
-   "legs_won": 210,
+   "legs": 265,
+   "legs_won": 211,
    "legs_rate": 80,
    "roi": -74,
    "pending": 1
@@ -45319,9 +45319,9 @@
    "played": 16,
    "won": 1,
    "rate": 6,
-   "legs": 268,
+   "legs": 269,
    "legs_won": 173,
-   "legs_rate": 65,
+   "legs_rate": 64,
    "roi": -82,
    "pending": 1
   },
@@ -45344,12 +45344,12 @@
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 76,
-  "analysed": 76,
-  "with_stats": 72,
-  "stats_calls": 44,
+  "events_upcoming": 71,
+  "analysed": 71,
+  "with_stats": 67,
+  "stats_calls": 39,
   "stats_errors": 30,
-  "settled": 0,
+  "settled": 3,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },

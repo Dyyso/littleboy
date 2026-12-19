@@ -29513,7 +29513,8 @@
       "id": "401883083",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-0 · 11'"
     }
    ],
    "status": "pending",
@@ -29606,16 +29607,15 @@
      },
      "kind": "small_cap",
      "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0 · proba 93 % · cote sous-estimée (Betclic 88 %) · historique compatible : Las Palmas 13/15, CD Sabadell 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883082",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "2-1 · 90'+6'"
+     }
     },
     {
      "event_id": "bc-1309617236758528",
@@ -29696,7 +29696,8 @@
       "id": "401883083",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-0 · 11'"
     },
     {
      "event_id": "bc-1310577266806784",
@@ -29911,8 +29912,8 @@
      },
      "kind": "small_cap",
      "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0 · proba 84 % · cote sous-estimée (Betclic 72 %) · historique compatible : Las Palmas 12/15, CD Sabadell 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Las Palmas ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -29921,8 +29922,7 @@
       "id": "401883082",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "2-1 · 90'+6'"
+     }
     },
     {
      "event_id": "bc-1309617236758528",
@@ -30008,7 +30008,8 @@
       "id": "401883083",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-0 · 11'"
     },
     {
      "event_id": "bc-1310577266806784",
@@ -30263,8 +30264,8 @@
      },
      "kind": "small_bet",
      "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0 · proba 65 % · cote sous-estimée (Betclic 48 %) · historique compatible : Las Palmas 9/15, CD Sabadell 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Las Palmas ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.2",
@@ -30273,8 +30274,7 @@
       "id": "401883082",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "2-1 · 90'+6'"
+     }
     },
     {
      "event_id": "bc-1309617236758528",
@@ -30666,7 +30666,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T14:58:12.193272+00:00",
+   "created": "2026-12-19T15:26:38.240533+00:00",
    "single": true
   },
   "2026-12-20-safe": {
@@ -31298,7 +31298,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T14:58:12.193272+00:00"
+   "created": "2026-12-19T15:26:38.240533+00:00"
   },
   "2026-12-20-hard": {
    "cat": "hard",
@@ -31965,7 +31965,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T14:58:12.193272+00:00"
+   "created": "2026-12-19T15:26:38.240533+00:00"
   },
   "2026-12-20-semi": {
    "cat": "semi",
@@ -32628,7 +32628,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T14:58:12.193272+00:00"
+   "created": "2026-12-19T15:26:38.240533+00:00"
   }
  },
  "log": [
@@ -32693,7 +32693,7 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-19T14:58:12.193272+00:00",
+ "last_run": "2026-12-19T15:26:38.240533+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
