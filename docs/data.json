@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T03:25:00.214352+00:00",
+ "generated": "2026-12-19T04:09:38.036198+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -73,7 +73,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T03:25:00.214352+00:00",
+   "created": "2026-12-19T04:09:38.036198+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -935,7 +935,8 @@
       "id": "401877498",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-0 · 6'"
     },
     {
      "event_id": "bc-1306645882753024",
@@ -36211,10 +36212,10 @@
  },
  "diag": {
   "events_received": 548,
-  "events_upcoming": 77,
-  "analysed": 77,
-  "with_stats": 70,
-  "stats_calls": 21,
+  "events_upcoming": 75,
+  "analysed": 75,
+  "with_stats": 68,
+  "stats_calls": 19,
   "stats_errors": 14,
   "settled": 0,
   "last_odds": "2026-12-19T03:17:48.190Z",
