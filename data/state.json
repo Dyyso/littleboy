@@ -29584,7 +29584,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-4 · 59'"
+     "live": "0-4 · 65'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -29889,7 +29889,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-4 · 59'"
+     "live": "0-4 · 65'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -30666,7 +30666,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T06:26:50.804980+00:00",
+   "created": "2026-12-19T06:30:24.810648+00:00",
    "single": true
   },
   "2026-12-20-safe": {
@@ -30957,7 +30957,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:26:50.804980+00:00"
+   "created": "2026-12-19T06:30:24.810648+00:00"
   },
   "2026-12-20-hard": {
    "cat": "hard",
@@ -31262,7 +31262,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:26:50.804980+00:00"
+   "created": "2026-12-19T06:30:24.810648+00:00"
   },
   "2026-12-20-semi": {
    "cat": "semi",
@@ -31568,7 +31568,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:26:50.804980+00:00"
+   "created": "2026-12-19T06:30:24.810648+00:00"
   }
  },
  "log": [
@@ -31633,7 +31633,7 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-19T06:26:50.804980+00:00",
+ "last_run": "2026-12-19T06:30:24.810648+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
@@ -33277,31 +33277,187 @@
   "bc-1299816528216064": {
    "id": "bc-1299816528216064",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J16",
    "start": "2026-12-19T15:00:00.000Z",
    "home": "Manchester City",
    "away": "Hull",
    "lg": "eng.1",
    "why": "Manchester City 2e vs Hull 6e · forme 7/15 vs 13/15 · écart moyen en défaite 1.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 104,
+   "safe": {
+    "label": "Hull ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Hull ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.18,
+    "p": 0.9601,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Manchester City",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Manchester City",
-     "odds": 1.21,
-     "p": 0.4441,
+     "label": "Hull ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hull ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.06,
+     "p": 0.9821,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -4,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Hull ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hull ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.18,
+     "p": 0.9601,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Allan E. ou E. Haaland buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Allan E. / E. Haaland",
+     "odds": 1.1,
+     "p": 0.8418,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Allan E.",
+       "E. Haaland"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.11,
+     "p": 0.8267,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Haaland ou A. Semenyo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Haaland / A. Semenyo",
+     "odds": 1.08,
+     "p": 0.7522,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Haaland",
+       "A. Semenyo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Ndiaye ou E. Haaland buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Ndiaye / E. Haaland",
+     "odds": 1.09,
+     "p": 0.738,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Ndiaye",
+       "E. Haaland"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Haaland ou J. Doku buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Haaland / J. Doku",
+     "odds": 1.09,
+     "p": 0.738,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Haaland",
+       "J. Doku"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "R. Cherki ou E. Haaland buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "R. Cherki / E. Haaland",
+     "odds": 1.05,
+     "p": 0.7362,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "R. Cherki",
+       "E. Haaland"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -33310,96 +33466,370 @@
   "bc-1299816600596480": {
    "id": "bc-1299816600596480",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J16",
    "start": "2026-12-19T17:30:00.000Z",
    "home": "Liverpool",
    "away": "Tottenham",
    "lg": "eng.1",
    "why": "Liverpool 4e vs Tottenham 12e · forme 8/15 vs 8/15 · Tottenham : 1 défaites de suite · écart moyen en défaite 2.22 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 53,
+   "safe": {
+    "label": "Tottenham ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Tottenham ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.1,
+    "p": 0.9125,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Liverpool",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Liverpool",
-     "odds": 1.88,
-     "p": 0.4473,
+     "label": "Tottenham ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tottenham ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9623,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Tottenham ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tottenham ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.1,
+     "p": 0.9125,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Liverpool ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Liverpool ou Nul",
+     "odds": 1.25,
+     "p": 0.7569,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.98,
-     "p": 0.3102,
+     "label": "Tottenham ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Tottenham ne perd pas ou perd de 1 but exactement",
+     "odds": 1.32,
+     "p": 0.7453,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.13,
+     "p": 0.7199,
+     "cond": {
+      "k": "total",
+      "over": 1.5
      },
      "kind": "other",
-     "cats": []
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Wirtz ou A. Isak buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Wirtz / A. Isak",
+     "odds": 1.25,
+     "p": 0.6786,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Wirtz",
+       "A. Isak"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Szoboszlai ou A. Isak buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Szoboszlai / A. Isak",
+     "odds": 1.31,
+     "p": 0.6502,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Szoboszlai",
+       "A. Isak"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Barcola ou A. Isak buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Barcola / A. Isak",
+     "odds": 1.28,
+     "p": 0.6365,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Barcola",
+       "A. Isak"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ]
   },
   "bc-1299816662462464": {
    "id": "bc-1299816662462464",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J16",
    "start": "2026-12-19T15:00:00.000Z",
    "home": "Leeds",
    "away": "Fulham",
    "lg": "eng.1",
    "why": "Leeds 7e vs Fulham 16e · forme 10/15 vs 3/15 · Fulham : 1 défaites de suite · écart moyen en défaite 1.33",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 53,
+   "safe": {
+    "label": "Fulham ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Fulham ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.07,
+    "p": 0.8928,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Leeds",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Leeds",
-     "odds": 1.87,
-     "p": 0.4505,
+     "label": "Fulham ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fulham ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.07,
+     "p": 0.8928,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.8859,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.53,
-     "p": 0.3799,
+     "label": "Leeds ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Leeds ou Nul",
+     "odds": 1.2,
+     "p": 0.8308,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
      },
-     "kind": "other",
-     "cats": []
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Fulham ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Fulham ne perd pas ou perd de 1 but exactement",
+     "odds": 1.28,
+     "p": 0.8128,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Calvert-Lewin ou S. Longstaff buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Calvert-Lewin / S. Longstaff",
+     "odds": 1.46,
+     "p": 0.6963,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Calvert-Lewin",
+       "S. Longstaff"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Calvert-Lewin ou R. Muniz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Calvert-Lewin / R. Muniz",
+     "odds": 1.44,
+     "p": 0.6874,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Calvert-Lewin",
+       "R. Muniz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "H. Wilson ou D. Calvert-Lewin buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "H. Wilson / D. Calvert-Lewin",
+     "odds": 1.36,
+     "p": 0.6848,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "H. Wilson",
+       "D. Calvert-Lewin"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Nmecha ou D. Calvert-Lewin buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Nmecha / D. Calvert-Lewin",
+     "odds": 1.37,
+     "p": 0.6818,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Nmecha",
+       "D. Calvert-Lewin"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ]
   },
