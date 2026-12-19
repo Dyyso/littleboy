@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:46:33.383284+00:00",
+ "generated": "2026-12-19T09:19:45.313390+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T08:46:33.383284+00:00",
+   "created": "2026-12-19T09:19:45.313390+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T08:46:33.383284+00:00",
+   "created": "2026-12-19T09:19:45.313390+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T08:46:33.383284+00:00",
+   "created": "2026-12-19T09:19:45.313390+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T08:46:33.383284+00:00",
+   "created": "2026-12-19T09:19:45.313390+00:00",
    "name": "Hard"
   },
   {
@@ -2232,8 +2232,8 @@
      },
      "kind": "player",
      "why": "JEF United Chiba 14e vs Cerezo Osaka 17e · forme 9/15 vs 2/15 · Cerezo Osaka : 1 défaites de suite · écart moyen en défaite 2.62 · 1 confrontations · proba 57 % · cote sous-estimée (Betclic 49 %) · Hiroto Goya : 2 but(s) sur 7 matchs joués (5 derniers : 2) · Leonardo Rocha : 2 but(s) sur 6 matchs joués (5 derniers : 2)",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "joueur absent (remboursé)",
      "surprise": true,
      "lg": "jpn.1",
      "espn": {
@@ -2335,8 +2335,8 @@
      },
      "kind": "other",
      "why": "JEF United Chiba 14e vs Cerezo Osaka 17e · forme 9/15 vs 2/15 · Cerezo Osaka : 1 défaites de suite · écart moyen en défaite 2.62 · 1 confrontations · proba 81 % · cote sous-estimée (Betclic 77 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "modifié",
      "prev": "JEF United Chiba ne perd pas ou perd de 1 but ou moins",
      "lg": "jpn.1",
@@ -2345,8 +2345,7 @@
       "id": "401877494",
       "swap": true,
       "day": "20261219"
-     },
-     "live": "0-0 · 87'"
+     }
     },
     {
      "event_id": "bc-1306645882753024",
@@ -2629,7 +2628,7 @@
    "based_on": "2026-12-19-safe",
    "id": "2026-12-19-semi",
    "date": "2026-12-19",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-19T03:25:00.214352+00:00",
    "name": "Semi-safe"
   },
@@ -2657,16 +2656,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "JEF United Chiba 14e vs Cerezo Osaka 17e · forme 9/15 vs 2/15 · Cerezo Osaka : 1 défaites de suite · écart moyen en défaite 2.62 · 1 confrontations · proba 92 % · cote sous-estimée (Betclic 84 %) · historique compatible : JEF United Ichihara-Chiba 14/15, Cerezo Osaka 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-1",
      "lg": "jpn.1",
      "espn": {
       "lg": "jpn.1",
       "id": "401877494",
       "swap": true,
       "day": "20261219"
-     },
-     "live": "0-0 · 87'"
+     }
     },
     {
      "event_id": "bc-1306645882753024",
@@ -2960,8 +2958,8 @@
      },
      "kind": "other",
      "why": "JEF United Chiba 14e vs Cerezo Osaka 17e · forme 9/15 vs 2/15 · Cerezo Osaka : 1 défaites de suite · écart moyen en défaite 2.62 · 1 confrontations · proba 81 % · cote sous-estimée (Betclic 77 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-1",
      "evo": "repris",
      "lg": "jpn.1",
      "espn": {
@@ -2969,8 +2967,7 @@
       "id": "401877494",
       "swap": true,
       "day": "20261219"
-     },
-     "live": "0-0 · 87'"
+     }
     },
     {
      "event_id": "bc-1306606975320064",
@@ -3289,7 +3286,7 @@
    "based_on": "2026-12-19-semi",
    "id": "2026-12-19-hard",
    "date": "2026-12-19",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-19T03:25:00.214352+00:00",
    "name": "Hard"
   },
@@ -45299,31 +45296,31 @@
    "played": 15,
    "won": 6,
    "rate": 40,
-   "legs": 254,
-   "legs_won": 234,
+   "legs": 255,
+   "legs_won": 235,
    "legs_rate": 92,
    "roi": -28,
    "pending": 2
   },
   "semi": {
-   "played": 15,
+   "played": 16,
    "won": 3,
-   "rate": 20,
-   "legs": 263,
+   "rate": 19,
+   "legs": 264,
    "legs_won": 210,
    "legs_rate": 80,
-   "roi": -72,
-   "pending": 2
+   "roi": -74,
+   "pending": 1
   },
   "hard": {
-   "played": 15,
+   "played": 16,
    "won": 1,
-   "rate": 7,
-   "legs": 267,
+   "rate": 6,
+   "legs": 268,
    "legs_won": 173,
    "legs_rate": 65,
-   "roi": -81,
-   "pending": 2
+   "roi": -82,
+   "pending": 1
   },
   "long": {
    "played": 4,
@@ -45339,7 +45336,7 @@
    "played": 37,
    "won": 14,
    "rate": 38,
-   "pending": 10
+   "pending": 9
   }
  },
  "diag": {
@@ -45347,9 +45344,9 @@
   "events_upcoming": 88,
   "analysed": 88,
   "with_stats": 81,
-  "stats_calls": 23,
+  "stats_calls": 24,
   "stats_errors": 14,
-  "settled": 0,
+  "settled": 3,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
