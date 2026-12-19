@@ -29584,7 +29584,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-2 · 25'"
+     "live": "0-3 · 32'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -29889,7 +29889,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-2 · 25'"
+     "live": "0-3 · 32'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -30205,7 +30205,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "2-0 · 63'"
+     "live": "3-0 · 70'"
     },
     {
      "event_id": "bc-1306645882753024",
@@ -30503,6 +30503,36 @@
    "date": "2026-12-20",
    "legs": [
     {
+     "event_id": "bc-1306997919076352",
+     "sport": "football",
+     "competition": "Liga Betclic • J15",
+     "start": "2026-12-20T15:30:00.000Z",
+     "home": "Nacional Madère",
+     "away": "Moreirense",
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.93,
+     "p": 0.5424,
+     "p_market": 0.4983,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "why": "Nacional Madère 11e vs Moreirense 12e · forme 9/15 vs 4/15 · écart moyen en défaite 2.1 · 2 confrontations · proba 54 % · cote sous-estimée (Betclic 50 %)",
+     "result": null,
+     "score": "",
+     "surprise": false,
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885361",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
      "event_id": "bc-1300880385114112",
      "sport": "football",
      "competition": "Allemagne Bundesliga",
@@ -30544,9 +30574,9 @@
      "label": "Victoire Samsunspor",
      "market": "Résultat du match (t. rég)",
      "sel": "Samsunspor",
-     "odds": 2.1,
-     "p": 0.5089,
-     "p_market": 0.4307,
+     "odds": 2.0,
+     "p": 0.5158,
+     "p_market": 0.4681,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -30554,10 +30584,10 @@
       "max": null
      },
      "kind": "big_win",
-     "why": "Samsunspor 16e vs Gazisehir Gaziantep FK 17e · forme 9/15 vs 0/15 · Gazisehir Gaziantep FK : 10 défaites de suite · écart moyen en défaite 1.69 · 2 confrontations · proba 51 % · cote sous-estimée (Betclic 43 %) · historique compatible : Samsunspor 4/15, Gaziantep FK 11/15",
+     "why": "Samsunspor 16e vs Gazisehir Gaziantep FK 17e · forme 9/15 vs 0/15 · Gazisehir Gaziantep FK : 10 défaites de suite · écart moyen en défaite 1.69 · 2 confrontations · proba 52 % · cote sous-estimée (Betclic 47 %) · historique compatible : Samsunspor 4/15, Gaziantep FK 11/15",
      "result": null,
      "score": "",
-     "surprise": true,
+     "surprise": false,
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
@@ -30568,7 +30598,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T05:30:25.184722+00:00",
+   "created": "2026-12-19T05:34:17.370829+00:00",
    "single": true
   },
   "2026-12-20-safe": {
@@ -30637,6 +30667,37 @@
      }
     },
     {
+     "event_id": "bc-1306997919076352",
+     "sport": "football",
+     "competition": "Liga Betclic • J15",
+     "start": "2026-12-20T15:30:00.000Z",
+     "home": "Nacional Madère",
+     "away": "Moreirense",
+     "label": "Moreirense ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Moreirense ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9287,
+     "p_market": 0.9439,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Nacional Madère 11e vs Moreirense 12e · forme 9/15 vs 4/15 · écart moyen en défaite 2.1 · 2 confrontations · proba 93 % · historique compatible : Moreirense 13/15, C.D. Nacional 15/15",
+     "result": null,
+     "score": "",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885361",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
      "event_id": "bc-1300880458547200",
      "sport": "football",
      "competition": "Allemagne Bundesliga",
@@ -30668,12 +30729,12 @@
      }
     }
    ],
-   "odds": 1.17,
-   "p": 0.7356,
+   "odds": 1.19,
+   "p": 0.6832,
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:30:25.184722+00:00"
+   "created": "2026-12-19T05:34:17.370829+00:00"
   },
   "2026-12-20-hard": {
    "cat": "hard",
@@ -30744,6 +30805,37 @@
      }
     },
     {
+     "event_id": "bc-1306997919076352",
+     "sport": "football",
+     "competition": "Liga Betclic • J15",
+     "start": "2026-12-20T15:30:00.000Z",
+     "home": "Nacional Madère",
+     "away": "Moreirense",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.38,
+     "p": 0.7486,
+     "p_market": 0.702,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Nacional Madère 11e vs Moreirense 12e · forme 9/15 vs 4/15 · écart moyen en défaite 2.1 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 70 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Moreirense ne perd pas ou perd de 2 buts ou moins",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885361",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
      "event_id": "bc-1300880458547200",
      "sport": "football",
      "competition": "Allemagne Bundesliga",
@@ -30780,13 +30872,13 @@
      }
     }
    ],
-   "odds": 2.9,
-   "p": 0.3174,
+   "odds": 4.0,
+   "p": 0.2376,
    "based_on": "2026-12-20-semi",
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:30:25.184722+00:00"
+   "created": "2026-12-19T05:34:17.370829+00:00"
   },
   "2026-12-20-semi": {
    "cat": "semi",
@@ -30858,6 +30950,38 @@
      }
     },
     {
+     "event_id": "bc-1306997919076352",
+     "sport": "football",
+     "competition": "Liga Betclic • J15",
+     "start": "2026-12-20T15:30:00.000Z",
+     "home": "Nacional Madère",
+     "away": "Moreirense",
+     "label": "Moreirense ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Moreirense ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9287,
+     "p_market": 0.9439,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Nacional Madère 11e vs Moreirense 12e · forme 9/15 vs 4/15 · écart moyen en défaite 2.1 · 2 confrontations · proba 93 % · historique compatible : Moreirense 13/15, C.D. Nacional 15/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "por.1",
+     "espn": {
+      "lg": "por.1",
+      "id": "401885361",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
      "event_id": "bc-1300880458547200",
      "sport": "football",
      "competition": "Allemagne Bundesliga",
@@ -30890,13 +31014,13 @@
      }
     }
    ],
-   "odds": 1.54,
-   "p": 0.5834,
+   "odds": 1.57,
+   "p": 0.5418,
    "based_on": "2026-12-20-safe",
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:30:25.184722+00:00"
+   "created": "2026-12-19T05:34:17.370829+00:00"
   }
  },
  "log": [
@@ -30961,7 +31085,7 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-19T05:30:25.184722+00:00",
+ "last_run": "2026-12-19T05:34:17.370829+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
@@ -31047,31 +31171,179 @@
   "bc-1295067416383488": {
    "id": "bc-1295067416383488",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J16",
    "start": "2026-12-19T13:00:00.000Z",
    "home": "Istanbul Basaksehir",
    "away": "BB Erzurumspor",
    "lg": "tur.1",
    "why": "Istanbul Basaksehir 8e vs BB Erzurumspor 13e · forme 10/15 vs 1/15 · BB Erzurumspor : 1 défaites de suite · écart moyen en défaite 2.25",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "BB Erzurumspor ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "BB Erzurumspor ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.05,
+    "p": 0.8846,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Istanbul Basaksehir",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Istanbul Basaksehir",
-     "odds": 1.64,
-     "p": 0.5544,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9592,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "BB Erzurumspor ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "BB Erzurumspor ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.05,
+     "p": 0.8846,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.15,
+     "p": 0.8561,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Shomurodov ou B. Yildirim buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Shomurodov / B. Yildirim",
+     "odds": 1.19,
+     "p": 0.7721,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Shomurodov",
+       "B. Yildirim"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Visca ou B. Yildirim buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Visca / B. Yildirim",
+     "odds": 1.28,
+     "p": 0.76,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Visca",
+       "B. Yildirim"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Istanbul Basaksehir ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Istanbul Basaksehir ou Nul",
+     "odds": 1.14,
+     "p": 0.7582,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "BB Erzurumspor ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "BB Erzurumspor ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.18,
+     "p": 0.7488,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Shomurodov ou E. Visca buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Shomurodov / E. Visca",
+     "odds": 1.21,
+     "p": 0.7483,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Shomurodov",
+       "E. Visca"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -31131,31 +31403,177 @@
   "bc-1295067654414338": {
    "id": "bc-1295067654414338",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J16",
    "start": "2026-12-19T10:30:00.000Z",
    "home": "Konyaspor",
    "away": "Eyupspor",
    "lg": "tur.1",
    "why": "Konyaspor 14e vs Eyupspor 18e · forme 6/15 vs 1/15 · Eyupspor : 1 défaites de suite · écart moyen en défaite 2.82 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 86,
+   "safe": {
+    "label": "Eyupspor ne perd pas ou perd de 4 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Eyupspor ne perd pas ou perd de 4 buts ou -",
+    "odds": 1.02,
+    "p": 0.9625,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -4,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Konyaspor",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Konyaspor",
-     "odds": 1.39,
-     "p": 0.6157,
+     "label": "Eyupspor ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eyupspor ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.02,
+     "p": 0.9625,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9127,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Eyupspor ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eyupspor ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.08,
+     "p": 0.8482,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Eyupspor ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eyupspor ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.28,
+     "p": 0.7753,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Konyaspor ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Konyaspor ou Nul",
+     "odds": 1.06,
+     "p": 0.7578,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Turuc ou M. Mohamed buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Turuc / M. Mohamed",
+     "odds": 1.24,
+     "p": 0.7481,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Turuc",
+       "M. Mohamed"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.7222,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Bars ou M. Mohamed buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Bars / M. Mohamed",
+     "odds": 1.25,
+     "p": 0.6928,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Bars",
+       "M. Mohamed"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -33163,8 +33581,8 @@
      "label": "Victoire Samsunspor",
      "market": "Résultat du match (t. rég)",
      "sel": "Samsunspor",
-     "odds": 2.1,
-     "p": 0.5089,
+     "odds": 2.0,
+     "p": 0.5158,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33181,8 +33599,8 @@
      "label": "Victoire Gazisehir Gaziantep FK",
      "market": "Résultat du match (t. rég)",
      "sel": "Gazisehir Gaziantep FK",
-     "odds": 2.85,
-     "p": 0.3476,
+     "odds": 3.43,
+     "p": 0.3392,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33214,8 +33632,8 @@
      "label": "Victoire Galatasaray",
      "market": "Résultat du match (t. rég)",
      "sel": "Galatasaray",
-     "odds": 1.18,
-     "p": 0.7203,
+     "odds": 1.15,
+     "p": 0.7303,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33238,20 +33656,20 @@
    "home": "Genclerbirligi",
    "away": "Corum Belediyespor",
    "lg": "tur.1",
-   "why": "Corum Belediyespor 11e vs Genclerbirligi 12e · forme 0/15 vs 4/15 · Genclerbirligi : 1 défaites de suite · écart moyen en défaite 2.38",
+   "why": "Genclerbirligi 12e vs Corum Belediyespor 11e · forme 4/15 vs 0/15 · Corum Belediyespor : 5 défaites de suite · écart moyen en défaite 2.56",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Corum Belediyespor",
+     "label": "Victoire Genclerbirligi",
      "market": "Résultat du match (t. rég)",
-     "sel": "Corum Belediyespor",
-     "odds": 2.15,
-     "p": 0.4149,
+     "sel": "Genclerbirligi",
+     "odds": 2.72,
+     "p": 0.418,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -33262,14 +33680,14 @@
      ]
     },
     {
-     "label": "Victoire Genclerbirligi",
+     "label": "Victoire Corum Belediyespor",
      "market": "Résultat du match (t. rég)",
-     "sel": "Genclerbirligi",
-     "odds": 2.85,
-     "p": 0.4138,
+     "sel": "Corum Belediyespor",
+     "odds": 2.48,
+     "p": 0.4067,
      "cond": {
       "k": "diff",
-      "side": "home",
+      "side": "away",
       "min": 1,
       "max": null
      },
@@ -37391,26 +37809,114 @@
   "bc-1306997919076352": {
    "id": "bc-1306997919076352",
    "sport": "football",
-   "competition": "Liga Betclic",
+   "competition": "Liga Betclic • J15",
    "start": "2026-12-20T15:30:00.000Z",
    "home": "Nacional Madère",
    "away": "Moreirense",
    "lg": "por.1",
    "why": "Nacional Madère 11e vs Moreirense 12e · forme 9/15 vs 4/15 · écart moyen en défaite 2.1 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 50,
+   "safe": {
+    "label": "Moreirense ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Moreirense ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9287,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Moreirense",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Moreirense",
-     "odds": 2.83,
-     "p": 0.4129,
+     "label": "Moreirense ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Moreirense ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9287,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.06,
+     "p": 0.9174,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moreirense ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Moreirense ne perd pas ou perd de 1 but exactement",
+     "odds": 1.12,
+     "p": 0.8201,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.38,
+     "p": 0.7486,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moreirense ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Moreirense",
+     "odds": 1.46,
+     "p": 0.5949,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -37420,20 +37926,60 @@
      ]
     },
     {
-     "label": "Victoire Nacional Madère",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nacional Madère",
-     "odds": 2.52,
-     "p": 0.4048,
+     "label": "Nacional Madère ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nacional Madère ou Nul",
+     "odds": 1.38,
+     "p": 0.5868,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Leonardo Vonic ou A. K. Njoya buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Leonardo Vonic / A. K. Njoya",
+     "odds": 1.59,
+     "p": 0.5823,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Leonardo Vonic",
+       "A. K. Njoya"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Obando ou A. K. Njoya buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Obando / A. K. Njoya",
+     "odds": 1.61,
+     "p": 0.5751,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Obando",
+       "A. K. Njoya"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -37638,6 +38184,72 @@
      "sel": "Sporting Portugal",
      "odds": 1.16,
      "p": 0.6518,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1307012541452289": {
+   "id": "bc-1307012541452289",
+   "sport": "football",
+   "competition": "Turquie Super Lig",
+   "start": "2026-12-20T16:00:00.000Z",
+   "home": "Besiktas",
+   "away": "Caykur Rizespor",
+   "lg": "tur.1",
+   "why": "Besiktas 4e vs Caykur Rizespor 9e · forme 13/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Besiktas",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Besiktas",
+     "odds": 1.37,
+     "p": 0.5841,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ]
+  },
+  "bc-1307759867854848": {
+   "id": "bc-1307759867854848",
+   "sport": "football",
+   "competition": "Turquie Super Lig",
+   "start": "2026-12-21T17:00:00.000Z",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "lg": "tur.1",
+   "why": "Trabzonspor 2e vs Kocaelispor 7e · forme 12/15 vs 11/15 · écart moyen en défaite 1.25",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Trabzonspor",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Trabzonspor",
+     "odds": 1.4,
+     "p": 0.5422,
      "cond": {
       "k": "diff",
       "side": "home",
