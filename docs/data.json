@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:01:33.330374+00:00",
+ "generated": "2026-12-19T17:28:41.571193+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T17:01:33.330374+00:00",
+   "created": "2026-12-19T17:28:41.571193+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T17:01:33.330374+00:00",
+   "created": "2026-12-19T17:28:41.571193+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T17:01:33.330374+00:00",
+   "created": "2026-12-19T17:28:41.571193+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T17:01:33.330374+00:00",
+   "created": "2026-12-19T17:28:41.571193+00:00",
    "name": "Hard"
   },
   {
@@ -2296,8 +2296,8 @@
      },
      "kind": "big_win",
      "why": "Eibar 7e vs Ceuta 22e · forme 5/15 vs 2/15 · écart moyen en défaite 2.08 · proba 54 % · cote sous-estimée (Betclic 46 %) · historique compatible : Eibar 6/15, Ceuta 10/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "surprise": true,
      "lg": "esp.2",
      "espn": {
@@ -2305,8 +2305,7 @@
       "id": "401883083",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "0-2 · 83'"
+     }
     }
    ],
    "status": "pending",
@@ -2489,8 +2488,8 @@
      },
      "kind": "vn",
      "why": "Eibar 7e vs Ceuta 22e · forme 5/15 vs 2/15 · écart moyen en défaite 2.08 · proba 82 % · cote sous-estimée (Betclic 73 %) · historique compatible : Eibar 11/15, Ceuta 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "Eibar ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.2",
@@ -2499,8 +2498,7 @@
       "id": "401883083",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "0-2 · 83'"
+     }
     },
     {
      "event_id": "bc-1310577266806784",
@@ -2805,16 +2803,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Eibar 7e vs Ceuta 22e · forme 5/15 vs 2/15 · écart moyen en défaite 2.08 · proba 88 % · historique compatible : Eibar 12/15, Ceuta 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883083",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "0-2 · 83'"
+     }
     },
     {
      "event_id": "bc-1310577266806784",
@@ -3151,8 +3148,8 @@
      },
      "kind": "player",
      "why": "Eibar 7e vs Ceuta 22e · forme 5/15 vs 2/15 · écart moyen en défaite 2.08 · proba 67 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 3 tirs (0 cadrés) | absent",
      "evo": "modifié",
      "prev": "Eibar ou nul (VN)",
      "lg": "esp.2",
@@ -45323,8 +45320,8 @@
    "played": 15,
    "won": 6,
    "rate": 40,
-   "legs": 256,
-   "legs_won": 236,
+   "legs": 257,
+   "legs_won": 237,
    "legs_rate": 92,
    "roi": -28,
    "pending": 2
@@ -45333,8 +45330,8 @@
    "played": 16,
    "won": 3,
    "rate": 19,
-   "legs": 265,
-   "legs_won": 211,
+   "legs": 266,
+   "legs_won": 212,
    "legs_rate": 80,
    "roi": -74,
    "pending": 1
@@ -45343,7 +45340,7 @@
    "played": 16,
    "won": 1,
    "rate": 6,
-   "legs": 269,
+   "legs": 270,
    "legs_won": 173,
    "legs_rate": 64,
    "roi": -82,
@@ -45360,10 +45357,10 @@
    "pending": 0
   },
   "shot": {
-   "played": 37,
-   "won": 14,
-   "rate": 38,
-   "pending": 9
+   "played": 38,
+   "won": 15,
+   "rate": 39,
+   "pending": 8
   }
  },
  "diag": {
@@ -45371,9 +45368,9 @@
   "events_upcoming": 67,
   "analysed": 67,
   "with_stats": 64,
-  "stats_calls": 47,
+  "stats_calls": 48,
   "stats_errors": 38,
-  "settled": 0,
+  "settled": 4,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
@@ -45381,16 +45378,16 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request"
  ]
