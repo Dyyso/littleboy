@@ -30598,7 +30598,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T05:34:17.370829+00:00",
+   "created": "2026-12-19T05:37:05.259298+00:00",
    "single": true
   },
   "2026-12-20-safe": {
@@ -30734,7 +30734,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:34:17.370829+00:00"
+   "created": "2026-12-19T05:37:05.259298+00:00"
   },
   "2026-12-20-hard": {
    "cat": "hard",
@@ -30878,7 +30878,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:34:17.370829+00:00"
+   "created": "2026-12-19T05:37:05.259298+00:00"
   },
   "2026-12-20-semi": {
    "cat": "semi",
@@ -31020,7 +31020,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:34:17.370829+00:00"
+   "created": "2026-12-19T05:37:05.259298+00:00"
   }
  },
  "log": [
@@ -31085,7 +31085,7 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-19T05:34:17.370829+00:00",
+ "last_run": "2026-12-19T05:37:05.259298+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
@@ -31177,7 +31177,7 @@
    "away": "BB Erzurumspor",
    "lg": "tur.1",
    "why": "Istanbul Basaksehir 8e vs BB Erzurumspor 13e · forme 10/15 vs 1/15 · BB Erzurumspor : 1 défaites de suite · écart moyen en défaite 2.25",
-   "n_markets": 51,
+   "n_markets": 86,
    "safe": {
     "label": "BB Erzurumspor ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -33618,29 +33618,187 @@
   "bc-1295067809615872": {
    "id": "bc-1295067809615872",
    "sport": "football",
-   "competition": "Turquie Super Lig",
+   "competition": "Turquie Super Lig • J16",
    "start": "2026-12-19T16:00:00.000Z",
    "home": "Galatasaray",
    "away": "Alanyaspor",
    "lg": "tur.1",
    "why": "Galatasaray 1e vs Alanyaspor 15e · forme 13/15 vs 1/15 · Alanyaspor : 1 défaites de suite · écart moyen en défaite 1.88 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 51,
+   "safe": {
+    "label": "Alanyaspor ne perd pas ou perd de 4 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Alanyaspor ne perd pas ou perd de 4 buts ou -",
+    "odds": 1.07,
+    "p": 0.9227,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -4,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Galatasaray",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Galatasaray",
-     "odds": 1.15,
-     "p": 0.7303,
+     "label": "Alanyaspor ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Alanyaspor ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.07,
+     "p": 0.9227,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.09,
+     "p": 0.9002,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Galatasaray ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Galatasaray ou Nul",
+     "odds": 1.04,
+     "p": 0.8973,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Batrakov ou B. Yılmaz buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Batrakov / B. Yılmaz",
+     "odds": 1.14,
+     "p": 0.8122,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Batrakov",
+       "B. Yılmaz"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "B. Yılmaz ou D. Gul buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "B. Yılmaz / D. Gul",
+     "odds": 1.14,
+     "p": 0.8122,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "B. Yılmaz",
+       "D. Gul"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Batrakov ou D. Gul buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Batrakov / D. Gul",
+     "odds": 1.14,
+     "p": 0.8122,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Batrakov",
+       "D. Gul"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Alanyaspor ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Alanyaspor ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.21,
+     "p": 0.8096,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Batrakov ou Y. Akgün buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Batrakov / Y. Akgün",
+     "odds": 1.15,
+     "p": 0.8057,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Batrakov",
+       "Y. Akgün"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
