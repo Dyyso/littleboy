@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:50:14.169792+00:00",
+ "generated": "2026-12-19T05:53:06.709040+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -138,40 +138,41 @@
      }
     },
     {
-     "event_id": "bc-1301390608572416",
+     "event_id": "bc-1301390877011968",
      "sport": "football",
      "competition": "Pays-Bas Eredivisie • J17",
-     "start": "2026-12-20T13:30:00.000Z",
-     "home": "Feyenoord",
-     "away": "Twente",
-     "label": "Sondre Orjasaeter buteur ou passeur décisif",
-     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
-     "sel": "Sondre Orjasaeter – 1 fois ou +",
-     "odds": 2.2,
-     "p": 0.5333,
-     "p_market": 0.4209,
+     "start": "2026-12-20T15:45:00.000Z",
+     "home": "Go Ahead Eagles",
+     "away": "Ajax Amsterdam",
+     "label": "Tolu Arokodare marque",
+     "market": "Buteur (t. rég)",
+     "sel": "Tolu Arokodare",
+     "odds": 1.87,
+     "p": 0.5513,
+     "p_market": 0.4951,
      "cond": {
       "k": "player",
-      "stat": "ga",
-      "player": "Sondre Orjasaeter",
-      "min": 1
+      "stat": "goals",
+      "player": "Tolu Arokodare",
+      "min": 1,
+      "sub": false
      },
      "kind": "player",
-     "why": "Twente 4e vs Feyenoord 6e · forme 10/15 vs 1/15 · Feyenoord : 2 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations · proba 53 % · cote sous-estimée (Betclic 42 %) · Sondre Ørjasaeter : 7 but(s)/passe(s) déc. sur 9 matchs joués (5 derniers : 6)",
+     "why": "Ajax Amsterdam 2e vs Go Ahead Eagles 11e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations · proba 55 % · cote sous-estimée (Betclic 50 %) · Tolu Arokodare : 7 but(s) sur 10 matchs joués (5 derniers : 3)",
      "result": null,
      "score": "",
      "surprise": true,
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
-      "id": "401875509",
+      "id": "401875507",
       "swap": false,
       "day": "20261220"
      }
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T05:50:14.169792+00:00",
+   "created": "2026-12-19T05:53:06.709040+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -374,6 +375,37 @@
      }
     },
     {
+     "event_id": "bc-1301390877011968",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J17",
+     "start": "2026-12-20T15:45:00.000Z",
+     "home": "Go Ahead Eagles",
+     "away": "Ajax Amsterdam",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.34,
+     "p": 0.7927,
+     "p_market": 0.6937,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Ajax Amsterdam 2e vs Go Ahead Eagles 11e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 69 %)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Ajax Amsterdam ne perd pas ou perd de 1 but ou moins",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875507",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
      "event_id": "bc-1307012541452289",
      "sport": "football",
      "competition": "Turquie Super Lig • J16",
@@ -442,13 +474,13 @@
      }
     }
    ],
-   "odds": 3.56,
-   "p": 0.2402,
+   "odds": 4.77,
+   "p": 0.1904,
    "based_on": "2026-12-20-safe",
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:50:14.169792+00:00",
+   "created": "2026-12-19T05:53:06.709040+00:00",
    "name": "Semi-safe"
   },
   {
@@ -641,6 +673,37 @@
      }
     },
     {
+     "event_id": "bc-1301390877011968",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J17",
+     "start": "2026-12-20T15:45:00.000Z",
+     "home": "Go Ahead Eagles",
+     "away": "Ajax Amsterdam",
+     "label": "Ajax Amsterdam ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Ajax Amsterdam ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.935,
+     "p_market": 0.9109,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Ajax Amsterdam 2e vs Go Ahead Eagles 11e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations · proba 94 % · historique compatible : Ajax Amsterdam 14/15, Go Ahead Eagles 14/15",
+     "result": null,
+     "score": "",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875507",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
      "event_id": "bc-1307012541452289",
      "sport": "football",
      "competition": "Turquie Super Lig • J16",
@@ -703,12 +766,12 @@
      }
     }
    ],
-   "odds": 1.62,
-   "p": 0.4915,
+   "odds": 1.69,
+   "p": 0.4595,
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:50:14.169792+00:00",
+   "created": "2026-12-19T05:53:06.709040+00:00",
    "name": "Safe"
   },
   {
@@ -908,6 +971,36 @@
      }
     },
     {
+     "event_id": "bc-1301390877011968",
+     "sport": "football",
+     "competition": "Pays-Bas Eredivisie • J17",
+     "start": "2026-12-20T15:45:00.000Z",
+     "home": "Go Ahead Eagles",
+     "away": "Ajax Amsterdam",
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.34,
+     "p": 0.7927,
+     "p_market": 0.6937,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "why": "Ajax Amsterdam 2e vs Go Ahead Eagles 11e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 69 %)",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ned.1",
+     "espn": {
+      "lg": "ned.1",
+      "id": "401875507",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
      "event_id": "bc-1307012541452289",
      "sport": "football",
      "competition": "Turquie Super Lig • J16",
@@ -978,13 +1071,13 @@
      }
     }
    ],
-   "odds": 20.76,
-   "p": 0.0532,
+   "odds": 27.81,
+   "p": 0.0422,
    "based_on": "2026-12-20-semi",
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:50:14.169792+00:00",
+   "created": "2026-12-19T05:53:06.709040+00:00",
    "name": "Hard"
   },
   {
@@ -1226,7 +1319,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-3 · 44'"
+     "live": "0-3 · 45'+5'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -1545,7 +1638,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-3 · 44'"
+     "live": "0-3 · 45'+5'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -1848,7 +1941,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "4-1 · 82'"
+     "live": "4-1 · 89'"
     },
     {
      "event_id": "bc-1306645882753024",
@@ -37950,11 +38043,6 @@
    ],
    "in": [
     {
-     "cat": "shot",
-     "date": "2026-12-20",
-     "label": "Sondre Orjasaeter buteur ou passeur décisif"
-    },
-    {
      "cat": "safe",
      "date": "2026-12-20",
      "label": "Twente ne perd pas ou perd de 2 buts ou moins"
@@ -39022,36 +39110,210 @@
   {
    "id": "bc-1301390877011968",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J17",
    "start": "2026-12-20T15:45:00.000Z",
    "home": "Go Ahead Eagles",
    "away": "Ajax Amsterdam",
    "lg": "ned.1",
    "why": "Ajax Amsterdam 2e vs Go Ahead Eagles 11e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 85,
+   "safe": {
+    "label": "Ajax Amsterdam ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Ajax Amsterdam ne perd pas ou perd de 1 but exactement",
+    "odds": 1.04,
+    "p": 0.935,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Ajax Amsterdam",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Ajax Amsterdam",
-     "odds": 1.61,
-     "p": 0.5643,
+     "label": "Ajax Amsterdam ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Ajax Amsterdam ne perd pas ou perd de 1 but exactement",
+     "odds": 1.04,
+     "p": 0.935,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.08,
+     "p": 0.9227,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "T. Arokodare ou J. Brandt buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Arokodare / J. Brandt",
+     "odds": 1.15,
+     "p": 0.8467,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Arokodare",
+       "J. Brandt"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Ajax Amsterdam ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Ajax Amsterdam",
+     "odds": 1.18,
+     "p": 0.8395,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "O. Gloukh ou T. Arokodare buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "O. Gloukh / T. Arokodare",
+     "odds": 1.17,
+     "p": 0.8361,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "O. Gloukh",
+       "T. Arokodare"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Pugno ou T. Arokodare buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Pugno / T. Arokodare",
+     "odds": 1.12,
+     "p": 0.8267,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Pugno",
+       "T. Arokodare"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.34,
+     "p": 0.7927,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "D. Pugno ou M. Leonardo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "D. Pugno / M. Leonardo",
+     "odds": 1.17,
+     "p": 0.7914,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "D. Pugno",
+       "M. Leonardo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "shot",
+     "date": "2026-12-20",
+     "label": "Tolu Arokodare marque"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-20",
+     "label": "Ajax Amsterdam ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-20",
+     "label": "Plus de 2.5 buts"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-20",
+     "label": "Plus de 2.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1310577895952384",
@@ -40561,10 +40823,10 @@
   "events_upcoming": 80,
   "analysed": 80,
   "with_stats": 73,
-  "stats_calls": 20,
+  "stats_calls": 22,
   "stats_errors": 14,
   "settled": 0,
-  "last_odds": "2026-12-19T05:49:45.459Z",
+  "last_odds": "2026-12-19T05:52:47.016Z",
   "skipped": []
  },
  "log": [
