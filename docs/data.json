@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T03:13:51.916591+00:00",
+ "generated": "2026-12-19T03:17:36.920958+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -73,7 +73,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T03:13:51.916591+00:00",
+   "created": "2026-12-19T03:17:36.920958+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -247,7 +247,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T03:13:51.916591+00:00",
+   "created": "2026-12-19T03:17:36.920958+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -349,6 +349,59 @@
       "swap": false,
       "day": "20261219"
      }
+    },
+    {
+     "event_id": "bc-1309617236758528",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J13",
+     "start": "2026-12-19T13:00:00.000Z",
+     "home": "JS El Biar",
+     "away": "US Biskra",
+     "label": "US Biskra ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "US Biskra ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.8785,
+     "p_market": 0.8785,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "JS El Biar 8e vs US Biskra 16e · forme 0/15 vs 0/15 · proba 88 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "alg.1"
+    },
+    {
+     "event_id": "bc-1309617239904256",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J13",
+     "start": "2026-12-19T13:00:00.000Z",
+     "home": "USM Khenchela",
+     "away": "MB Rouissat",
+     "label": "USM Khenchela ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "USM Khenchela ou Nul",
+     "odds": 1.18,
+     "p": 0.7942,
+     "p_market": 0.7942,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "USM Khenchela 15e vs MB Rouissat 6e · forme 0/15 vs 0/15 · proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "MB Rouissat ne perd pas ou perd de 2 buts ou moins",
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1306089854357504",
@@ -508,13 +561,13 @@
      }
     }
    ],
-   "odds": 3.7,
-   "p": 0.2594,
+   "odds": 4.62,
+   "p": 0.181,
    "based_on": "2026-12-19-safe",
    "id": "2026-12-19-semi",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T03:13:51.916591+00:00",
+   "created": "2026-12-19T03:17:36.920958+00:00",
    "name": "Semi-safe"
   },
   {
@@ -612,6 +665,56 @@
       "swap": false,
       "day": "20261219"
      }
+    },
+    {
+     "event_id": "bc-1309617236758528",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J13",
+     "start": "2026-12-19T13:00:00.000Z",
+     "home": "JS El Biar",
+     "away": "US Biskra",
+     "label": "US Biskra ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "US Biskra ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.8785,
+     "p_market": 0.8785,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "JS El Biar 8e vs US Biskra 16e · forme 0/15 vs 0/15 · proba 88 %",
+     "result": null,
+     "score": "",
+     "lg": "alg.1"
+    },
+    {
+     "event_id": "bc-1309617239904256",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J13",
+     "start": "2026-12-19T13:00:00.000Z",
+     "home": "USM Khenchela",
+     "away": "MB Rouissat",
+     "label": "MB Rouissat ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "MB Rouissat ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9274,
+     "p_market": 0.9274,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "USM Khenchela 15e vs MB Rouissat 6e · forme 0/15 vs 0/15 · proba 93 %",
+     "result": null,
+     "score": "",
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1306089854357504",
@@ -763,12 +866,12 @@
      }
     }
    ],
-   "odds": 1.65,
-   "p": 0.486,
+   "odds": 1.8,
+   "p": 0.3959,
    "id": "2026-12-19-safe",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T03:13:51.916591+00:00",
+   "created": "2026-12-19T03:17:36.920958+00:00",
    "name": "Safe"
   },
   {
@@ -902,6 +1005,56 @@
       "swap": false,
       "day": "20261219"
      }
+    },
+    {
+     "event_id": "bc-1309617236758528",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J13",
+     "start": "2026-12-19T13:00:00.000Z",
+     "home": "JS El Biar",
+     "away": "US Biskra",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.45,
+     "p": 0.6346,
+     "p_market": 0.6346,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "JS El Biar 8e vs US Biskra 16e · forme 0/15 vs 0/15 · proba 63 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "US Biskra ne perd pas ou perd de 2 buts ou moins",
+     "lg": "alg.1"
+    },
+    {
+     "event_id": "bc-1309617239904256",
+     "sport": "football",
+     "competition": "Algérie Ligue 1 • J13",
+     "start": "2026-12-19T13:00:00.000Z",
+     "home": "USM Khenchela",
+     "away": "MB Rouissat",
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.43,
+     "p": 0.6382,
+     "p_market": 0.6382,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "why": "USM Khenchela 15e vs MB Rouissat 6e · forme 0/15 vs 0/15 · proba 64 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "USM Khenchela ou nul (VN)",
+     "lg": "alg.1"
     },
     {
      "event_id": "bc-1306089854357504",
@@ -1066,13 +1219,13 @@
      }
     }
    ],
-   "odds": 15.87,
-   "p": 0.0514,
+   "odds": 32.91,
+   "p": 0.0208,
    "based_on": "2026-12-19-semi",
    "id": "2026-12-19-hard",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T03:13:51.916591+00:00",
+   "created": "2026-12-19T03:17:36.920958+00:00",
    "name": "Hard"
   },
   {
@@ -32039,85 +32192,378 @@
   {
    "id": "bc-1309617236758528",
    "sport": "football",
-   "competition": "Algérie Ligue 1",
+   "competition": "Algérie Ligue 1 • J13",
    "start": "2026-12-19T13:00:00.000Z",
    "home": "JS El Biar",
    "away": "US Biskra",
    "lg": "alg.1",
-   "why": "JS El Biar 8e vs US Biskra 16e · forme 8/15 vs 5/15",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "JS El Biar 8e vs US Biskra 16e · forme 0/15 vs 0/15",
+   "n_markets": 39,
+   "safe": {
+    "label": "US Biskra ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "US Biskra ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.06,
+    "p": 0.8785,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire JS El Biar",
-     "market": "Résultat du match (t. rég)",
-     "sel": "JS El Biar",
-     "odds": 1.62,
-     "p": 0.5621,
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.02,
+     "p": 0.9359,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "under": 4.5
      },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1309617239904256",
-   "sport": "football",
-   "competition": "Algérie Ligue 1",
-   "start": "2026-12-19T13:00:00.000Z",
-   "home": "USM Khenchela",
-   "away": "MB Rouissat",
-   "lg": "alg.1",
-   "why": "USM Khenchela 15e vs MB Rouissat 6e · forme 4/15 vs 6/15 · MB Rouissat : 1 défaites de suite",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire USM Khenchela",
-     "market": "Résultat du match (t. rég)",
-     "sel": "USM Khenchela",
-     "odds": 1.95,
-     "p": 0.4676,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 2.7,
-     "p": 0.3357,
+     "label": "US Biskra ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "US Biskra ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.8785,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.08,
+     "p": 0.8709,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "JS El Biar ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "JS El Biar ou Nul",
+     "odds": 1.12,
+     "p": 0.8486,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.11,
+     "p": 0.8348,
+     "cond": {
+      "k": "total",
+      "under": 3.5
      },
      "kind": "other",
-     "cats": []
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "US Biskra ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "US Biskra ne perd pas ou perd de 1 but exactement",
+     "odds": 1.28,
+     "p": 0.7003,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.4,
+     "p": 0.6442,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.45,
+     "p": 0.6346,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-19",
+     "label": "US Biskra ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-19",
+     "label": "US Biskra ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-19",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
+  },
+  {
+   "id": "bc-1309617239904256",
+   "sport": "football",
+   "competition": "Algérie Ligue 1 • J13",
+   "start": "2026-12-19T13:00:00.000Z",
+   "home": "USM Khenchela",
+   "away": "MB Rouissat",
+   "lg": "alg.1",
+   "why": "USM Khenchela 15e vs MB Rouissat 6e · forme 0/15 vs 0/15",
+   "n_markets": 12,
+   "safe": {
+    "label": "MB Rouissat ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "MB Rouissat ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.03,
+    "p": 0.9274,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
+   "picks": [
+    {
+     "label": "MB Rouissat ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "MB Rouissat ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.03,
+     "p": 0.9274,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.1,
+     "p": 0.8404,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "USM Khenchela ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "USM Khenchela ou Nul",
+     "odds": 1.18,
+     "p": 0.7942,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "MB Rouissat ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "MB Rouissat ne perd pas ou perd de 1 but exactement",
+     "odds": 1.16,
+     "p": 0.7862,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.29,
+     "p": 0.7037,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.43,
+     "p": 0.6382,
+     "cond": {
+      "k": "btts",
+      "yes": false
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.58,
+     "p": 0.5763,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "MB Rouissat ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou MB Rouissat",
+     "odds": 1.61,
+     "p": 0.5301,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-19",
+     "label": "MB Rouissat ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-19",
+     "label": "USM Khenchela ou nul (VN)"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-19",
+     "label": "Les deux équipes ne marquent pas toutes les deux"
+    }
+   ]
   },
   {
    "id": "bc-1300879722446848",
@@ -35768,10 +36214,10 @@
   "events_upcoming": 77,
   "analysed": 77,
   "with_stats": 70,
-  "stats_calls": 8,
-  "stats_errors": 8,
+  "stats_calls": 21,
+  "stats_errors": 14,
   "settled": 0,
-  "last_odds": "2026-12-19T03:13:21.996Z",
+  "last_odds": "2026-12-19T03:17:11.695Z",
   "skipped": []
  },
  "log": [
@@ -35780,15 +36226,15 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request"
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request"
  ]
 }
