@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T02:11:40.067109+00:00",
+ "generated": "2026-12-19T02:46:38.447024+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -31,7 +31,13 @@
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "ger.1"
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884697",
+      "swap": false,
+      "day": "20261220"
+     }
     },
     {
      "event_id": "bc-1295067360813056",
@@ -67,7 +73,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T02:11:40.067109+00:00",
+   "created": "2026-12-19T02:46:38.447024+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -241,7 +247,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T02:11:40.067109+00:00",
+   "created": "2026-12-19T02:46:38.447024+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -276,6 +282,38 @@
       "lg": "jpn.1",
       "id": "401877494",
       "swap": true,
+      "day": "20261219"
+     }
+    },
+    {
+     "event_id": "bc-1306645882753024",
+     "sport": "football",
+     "competition": "Japon J-League • J20",
+     "start": "2026-12-19T05:00:00.000Z",
+     "home": "Nagoya Grampus",
+     "away": "Sanfrecce Hiroshima",
+     "label": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.9032,
+     "p_market": 0.8839,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Sanfrecce Hiroshima 4e vs Nagoya Grampus 11e · forme 5/15 vs 9/15 · écart moyen en défaite 1.67 · 5 confrontations · proba 90 % · historique compatible : Sanfrecce Hiroshima 13/15, Nagoya Grampus 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877499",
+      "swap": false,
       "day": "20261219"
      }
     },
@@ -445,13 +483,13 @@
      }
     }
    ],
-   "odds": 3.03,
-   "p": 0.3488,
+   "odds": 3.19,
+   "p": 0.315,
    "based_on": "2026-12-19-safe",
    "id": "2026-12-19-semi",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T02:11:40.067109+00:00",
+   "created": "2026-12-19T02:46:38.447024+00:00",
    "name": "Semi-safe"
   },
   {
@@ -485,6 +523,37 @@
       "lg": "jpn.1",
       "id": "401877494",
       "swap": true,
+      "day": "20261219"
+     }
+    },
+    {
+     "event_id": "bc-1306645882753024",
+     "sport": "football",
+     "competition": "Japon J-League • J20",
+     "start": "2026-12-19T05:00:00.000Z",
+     "home": "Nagoya Grampus",
+     "away": "Sanfrecce Hiroshima",
+     "label": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.9032,
+     "p_market": 0.8839,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Sanfrecce Hiroshima 4e vs Nagoya Grampus 11e · forme 5/15 vs 9/15 · écart moyen en défaite 1.67 · 5 confrontations · proba 90 % · historique compatible : Sanfrecce Hiroshima 13/15, Nagoya Grampus 14/15",
+     "result": null,
+     "score": "",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877499",
+      "swap": false,
       "day": "20261219"
      }
     },
@@ -644,12 +713,12 @@
      }
     }
    ],
-   "odds": 1.47,
-   "p": 0.6078,
+   "odds": 1.54,
+   "p": 0.549,
    "id": "2026-12-19-safe",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T02:11:40.067109+00:00",
+   "created": "2026-12-19T02:46:38.447024+00:00",
    "name": "Safe"
   },
   {
@@ -711,6 +780,42 @@
      "espn": {
       "lg": "jpn.1",
       "id": "401877498",
+      "swap": false,
+      "day": "20261219"
+     }
+    },
+    {
+     "event_id": "bc-1306645882753024",
+     "sport": "football",
+     "competition": "Japon J-League • J20",
+     "start": "2026-12-19T05:00:00.000Z",
+     "home": "Nagoya Grampus",
+     "away": "Sanfrecce Hiroshima",
+     "label": "S. Haller ou M. Vinicius buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Haller / M. Vinicius",
+     "odds": 1.3,
+     "p": 0.7123,
+     "p_market": 0.7123,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Haller",
+       "M. Vinicius"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Sanfrecce Hiroshima 4e vs Nagoya Grampus 11e · forme 5/15 vs 9/15 · écart moyen en défaite 1.67 · 5 confrontations · proba 71 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but ou moins",
+     "lg": "jpn.1",
+     "espn": {
+      "lg": "jpn.1",
+      "id": "401877499",
       "swap": false,
       "day": "20261219"
      }
@@ -886,13 +991,13 @@
      }
     }
    ],
-   "odds": 8.31,
-   "p": 0.1108,
+   "odds": 10.8,
+   "p": 0.0789,
    "based_on": "2026-12-19-semi",
    "id": "2026-12-19-hard",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T02:11:40.067109+00:00",
+   "created": "2026-12-19T02:46:38.447024+00:00",
    "name": "Hard"
   },
   {
@@ -31018,36 +31123,206 @@
   {
    "id": "bc-1306645882753024",
    "sport": "football",
-   "competition": "Japon J-League",
+   "competition": "Japon J-League • J20",
    "start": "2026-12-19T05:00:00.000Z",
    "home": "Nagoya Grampus",
    "away": "Sanfrecce Hiroshima",
    "lg": "jpn.1",
    "why": "Sanfrecce Hiroshima 4e vs Nagoya Grampus 11e · forme 5/15 vs 9/15 · écart moyen en défaite 1.67 · 5 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 28,
+   "safe": {
+    "label": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but exactement",
+    "odds": 1.05,
+    "p": 0.9032,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Sanfrecce Hiroshima",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Sanfrecce Hiroshima",
-     "odds": 1.84,
-     "p": 0.4867,
+     "label": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.9032,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.14,
+     "p": 0.7849,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Sanfrecce Hiroshima ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Sanfrecce Hiroshima",
+     "odds": 1.26,
+     "p": 0.747,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Suzuki ou M. Vinicius buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Suzuki / M. Vinicius",
+     "odds": 1.28,
+     "p": 0.7234,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Suzuki",
+       "M. Vinicius"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Haller ou M. Vinicius buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Haller / M. Vinicius",
+     "odds": 1.3,
+     "p": 0.7123,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Haller",
+       "M. Vinicius"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Kato ou A. Suzuki buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Kato / A. Suzuki",
+     "odds": 1.31,
+     "p": 0.676,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Kato",
+       "A. Suzuki"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Shun Ayukawa ou A. Suzuki buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Shun Ayukawa / A. Suzuki",
+     "odds": 1.3,
+     "p": 0.6754,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Shun Ayukawa",
+       "A. Suzuki"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Yengi ou A. Suzuki buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Yengi / A. Suzuki",
+     "odds": 1.29,
+     "p": 0.6452,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Yengi",
+       "A. Suzuki"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-19",
+     "label": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-19",
+     "label": "Sanfrecce Hiroshima ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-19",
+     "label": "S. Haller ou M. Vinicius buteur ou passeur décisif (au moins un)"
+    }
+   ]
   },
   {
    "id": "bc-1306646028484608",
@@ -35026,10 +35301,10 @@
   "events_upcoming": 72,
   "analysed": 72,
   "with_stats": 70,
-  "stats_calls": 6,
+  "stats_calls": 12,
   "stats_errors": 0,
   "settled": 0,
-  "last_odds": "2026-12-19T00:00:46.834Z",
+  "last_odds": "2026-12-19T02:45:50.645Z",
   "skipped": []
  },
  "log": [
