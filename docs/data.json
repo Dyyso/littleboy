@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T21:49:11.243729+00:00",
+ "generated": "2026-12-19T22:13:46.740179+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T21:49:11.243729+00:00",
+   "created": "2026-12-19T22:13:46.740179+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T21:49:11.243729+00:00",
+   "created": "2026-12-19T22:13:46.740179+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T21:49:11.243729+00:00",
+   "created": "2026-12-19T22:13:46.740179+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T21:49:11.243729+00:00",
+   "created": "2026-12-19T22:13:46.740179+00:00",
    "name": "Hard"
   },
   {
@@ -2197,8 +2197,8 @@
      },
      "kind": "player",
      "why": "Almeria 2e vs Real Valladolid 10e · forme 10/15 vs 7/15 · écart moyen en défaite 1.57 · proba 59 % · cote sous-estimée (Betclic 51 %) · Sergio Arribas : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 0 passe(s), 6 tirs (2 cadrés)",
      "surprise": true,
      "lg": "esp.2",
      "espn": {
@@ -2264,8 +2264,8 @@
      },
      "kind": "big_win",
      "why": "Heerenveen 3e vs Utrecht 13e · forme 15/15 vs 6/15 · écart moyen en défaite 2.67 · 2 confrontations · proba 55 % · cote sous-estimée (Betclic 44 %) · historique compatible : Heerenveen 9/15, FC Utrecht 7/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "surprise": true,
      "lg": "ned.1",
      "espn": {
@@ -2273,8 +2273,7 @@
       "id": "401875510",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "0-0 · 88'"
+     }
     },
     {
      "event_id": "bc-1306089854357504",
@@ -2309,7 +2308,7 @@
      }
     }
    ],
-   "status": "pending",
+   "status": "done",
    "created": "2026-12-19T03:25:00.214352+00:00",
    "single": true,
    "name": "Gros coup"
@@ -2614,8 +2613,8 @@
      },
      "kind": "other",
      "why": "Almeria 2e vs Real Valladolid 10e · forme 10/15 vs 7/15 · écart moyen en défaite 1.57 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-3",
      "evo": "modifié",
      "prev": "Real Valladolid ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -2624,8 +2623,7 @@
       "id": "401883086",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "1-3 · 89'"
+     }
     }
    ],
    "odds": 4.62,
@@ -2925,16 +2923,15 @@
      },
      "kind": "small_cap",
      "why": "Almeria 2e vs Real Valladolid 10e · forme 10/15 vs 7/15 · écart moyen en défaite 1.57 · proba 90 % · cote sous-estimée (Betclic 86 %) · historique compatible : Real Valladolid 14/15, Almería 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-3",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883086",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "1-3 · 89'"
+     }
     }
    ],
    "odds": 1.8,
@@ -3281,8 +3278,8 @@
      },
      "kind": "other",
      "why": "Almeria 2e vs Real Valladolid 10e · forme 10/15 vs 7/15 · écart moyen en défaite 1.57 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-3",
      "evo": "repris",
      "lg": "esp.2",
      "espn": {
@@ -3290,8 +3287,7 @@
       "id": "401883086",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "1-3 · 89'"
+     }
     }
    ],
    "odds": 32.91,
@@ -45242,8 +45238,8 @@
    "played": 16,
    "won": 6,
    "rate": 38,
-   "legs": 259,
-   "legs_won": 238,
+   "legs": 260,
+   "legs_won": 239,
    "legs_rate": 92,
    "roi": -32,
    "pending": 1
@@ -45252,9 +45248,9 @@
    "played": 16,
    "won": 3,
    "rate": 19,
-   "legs": 268,
-   "legs_won": 213,
-   "legs_rate": 79,
+   "legs": 269,
+   "legs_won": 214,
+   "legs_rate": 80,
    "roi": -74,
    "pending": 1
   },
@@ -45262,8 +45258,8 @@
    "played": 16,
    "won": 1,
    "rate": 6,
-   "legs": 272,
-   "legs_won": 174,
+   "legs": 273,
+   "legs_won": 175,
    "legs_rate": 64,
    "roi": -82,
    "pending": 1
@@ -45279,10 +45275,10 @@
    "pending": 0
   },
   "shot": {
-   "played": 39,
-   "won": 16,
+   "played": 41,
+   "won": 17,
    "rate": 41,
-   "pending": 7
+   "pending": 5
   }
  },
  "diag": {
@@ -45290,9 +45286,9 @@
   "events_upcoming": 55,
   "analysed": 55,
   "with_stats": 52,
-  "stats_calls": 48,
+  "stats_calls": 65,
   "stats_errors": 38,
-  "settled": 0,
+  "settled": 5,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
