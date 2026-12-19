@@ -30568,12 +30568,74 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T05:18:41.586150+00:00",
+   "created": "2026-12-19T05:24:13.724043+00:00",
    "single": true
   },
   "2026-12-20-safe": {
    "cat": "safe",
    "legs": [
+    {
+     "event_id": "bc-1300879847227392",
+     "sport": "football",
+     "competition": "Italie Serie A • J16",
+     "start": "2026-12-20T14:00:00.000Z",
+     "home": "Venezia",
+     "away": "Monza",
+     "label": "Monza ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Monza ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.9141,
+     "p_market": 0.9202,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Monza 14e vs Venezia 19e · forme 9/15 vs 8/15 · écart moyen en défaite 1.92 · 2 confrontations · proba 91 % · historique compatible : Monza 12/15, Venezia 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875118",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
+     "event_id": "bc-1300879932157952",
+     "sport": "football",
+     "competition": "Italie Serie A • J16",
+     "start": "2026-12-20T14:00:00.000Z",
+     "home": "Torino",
+     "away": "Cagliari",
+     "label": "Cagliari ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cagliari ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.9173,
+     "p_market": 0.9018,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Torino 13e vs Cagliari 12e · forme 3/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 92 % · historique compatible : Cagliari 14/15, Torino 14/15",
+     "result": null,
+     "score": "",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874785",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
     {
      "event_id": "bc-1300880458547200",
      "sport": "football",
@@ -30606,16 +30668,81 @@
      }
     }
    ],
-   "odds": 1.06,
-   "p": 0.8773,
+   "odds": 1.17,
+   "p": 0.7356,
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:18:41.586150+00:00"
+   "created": "2026-12-19T05:24:13.724043+00:00"
   },
   "2026-12-20-hard": {
    "cat": "hard",
    "legs": [
+    {
+     "event_id": "bc-1300879847227392",
+     "sport": "football",
+     "competition": "Italie Serie A • J16",
+     "start": "2026-12-20T14:00:00.000Z",
+     "home": "Venezia",
+     "away": "Monza",
+     "label": "Monza ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Monza",
+     "odds": 1.56,
+     "p": 0.6221,
+     "p_market": 0.5865,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Monza 14e vs Venezia 19e · forme 9/15 vs 8/15 · écart moyen en défaite 1.92 · 2 confrontations · proba 62 % · historique compatible : Monza 6/15, Venezia 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Monza ne perd pas ou perd de 1 but ou moins",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875118",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
+     "event_id": "bc-1300879932157952",
+     "sport": "football",
+     "competition": "Italie Serie A • J16",
+     "start": "2026-12-20T14:00:00.000Z",
+     "home": "Torino",
+     "away": "Cagliari",
+     "label": "Cagliari ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cagliari ne perd pas ou perd de 1 but exactement",
+     "odds": 1.23,
+     "p": 0.7744,
+     "p_market": 0.7537,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Torino 13e vs Cagliari 12e · forme 3/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 77 % · historique compatible : Cagliari 10/15, Torino 14/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874785",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
     {
      "event_id": "bc-1300880458547200",
      "sport": "football",
@@ -30653,13 +30780,123 @@
      }
     }
    ],
-   "odds": 1.51,
-   "p": 0.6588,
-   "based_on": "2026-12-20-safe",
+   "odds": 2.9,
+   "p": 0.3174,
+   "based_on": "2026-12-20-semi",
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:18:41.586150+00:00"
+   "created": "2026-12-19T05:24:13.724043+00:00"
+  },
+  "2026-12-20-semi": {
+   "cat": "semi",
+   "legs": [
+    {
+     "event_id": "bc-1300879847227392",
+     "sport": "football",
+     "competition": "Italie Serie A • J16",
+     "start": "2026-12-20T14:00:00.000Z",
+     "home": "Venezia",
+     "away": "Monza",
+     "label": "Monza ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Monza ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.8587,
+     "p_market": 0.7939,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Monza 14e vs Venezia 19e · forme 9/15 vs 8/15 · écart moyen en défaite 1.92 · 2 confrontations · proba 86 % · cote sous-estimée (Betclic 79 %) · historique compatible : Monza 11/15, Venezia 15/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Monza ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401875118",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
+     "event_id": "bc-1300879932157952",
+     "sport": "football",
+     "competition": "Italie Serie A • J16",
+     "start": "2026-12-20T14:00:00.000Z",
+     "home": "Torino",
+     "away": "Cagliari",
+     "label": "Cagliari ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cagliari ne perd pas ou perd de 1 but exactement",
+     "odds": 1.23,
+     "p": 0.7744,
+     "p_market": 0.7537,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Torino 13e vs Cagliari 12e · forme 3/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 77 % · historique compatible : Cagliari 10/15, Torino 14/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Cagliari ne perd pas ou perd de 2 buts ou moins",
+     "lg": "ita.1",
+     "espn": {
+      "lg": "ita.1",
+      "id": "401874785",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
+     "event_id": "bc-1300880458547200",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga",
+     "start": "2026-12-20T16:30:00.000Z",
+     "home": "Union Berlin",
+     "away": "Hoffenheim",
+     "label": "Hoffenheim ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hoffenheim ne perd pas ou perd de 1 but exactement",
+     "odds": 1.06,
+     "p": 0.8773,
+     "p_market": 0.8954,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Hoffenheim 13e vs Union Berlin 17e · forme 7/15 vs 0/15 · Union Berlin : 5 défaites de suite · écart moyen en défaite 2.78 · 2 confrontations · proba 88 % · historique compatible : TSG Hoffenheim 11/15, 1. FC Union Berlin 15/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884694",
+      "swap": false,
+      "day": "20261220"
+     }
+    }
+   ],
+   "odds": 1.54,
+   "p": 0.5834,
+   "based_on": "2026-12-20-safe",
+   "id": "2026-12-20-semi",
+   "date": "2026-12-20",
+   "status": "pending",
+   "created": "2026-12-19T05:24:13.724043+00:00"
   }
  },
  "log": [
@@ -30724,7 +30961,7 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-19T05:18:41.586150+00:00",
+ "last_run": "2026-12-19T05:24:13.724043+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
@@ -31462,8 +31699,8 @@
      "label": "Victoire Sassuolo",
      "market": "Résultat du match (t. rég)",
      "sel": "Sassuolo",
-     "odds": 1.72,
-     "p": 0.4643,
+     "odds": 1.84,
+     "p": 0.4625,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -31480,7 +31717,7 @@
      "label": "Victoire Parme",
      "market": "Résultat du match (t. rég)",
      "sel": "Parme",
-     "odds": 4.15,
+     "odds": 4.3,
      "p": 0.3407,
      "cond": {
       "k": "diff",
@@ -32446,8 +32683,8 @@
      "label": "Victoire Roma",
      "market": "Résultat du match (t. rég)",
      "sel": "Roma",
-     "odds": 1.89,
-     "p": 0.5256,
+     "odds": 1.96,
+     "p": 0.5257,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32479,8 +32716,8 @@
      "label": "Victoire Milan AC",
      "market": "Résultat du match (t. rég)",
      "sel": "Milan AC",
-     "odds": 2.38,
-     "p": 0.4374,
+     "odds": 2.63,
+     "p": 0.4325,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32497,8 +32734,8 @@
      "label": "Victoire Côme",
      "market": "Résultat du match (t. rég)",
      "sel": "Côme",
-     "odds": 2.6,
-     "p": 0.3406,
+     "odds": 2.57,
+     "p": 0.344,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32530,8 +32767,8 @@
      "label": "Victoire Bologne",
      "market": "Résultat du match (t. rég)",
      "sel": "Bologne",
-     "odds": 2.98,
-     "p": 0.4627,
+     "odds": 3.17,
+     "p": 0.4609,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -32549,47 +32786,178 @@
   "bc-1300879847227392": {
    "id": "bc-1300879847227392",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J16",
    "start": "2026-12-20T14:00:00.000Z",
    "home": "Venezia",
    "away": "Monza",
    "lg": "ita.1",
    "why": "Monza 14e vs Venezia 19e · forme 9/15 vs 8/15 · écart moyen en défaite 1.92 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 105,
+   "safe": {
+    "label": "Monza ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Monza ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.04,
+    "p": 0.9141,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Monza",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Monza",
-     "odds": 2.95,
-     "p": 0.4681,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9344,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Venezia",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Venezia",
-     "odds": 2.17,
-     "p": 0.3789,
+     "label": "Monza ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Monza ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.9141,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Monza ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Monza ne perd pas ou perd de 1 but exactement",
+     "odds": 1.18,
+     "p": 0.8587,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.24,
+     "p": 0.7908,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Varela ou A. Adams buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Varela / A. Adams",
+     "odds": 1.4,
+     "p": 0.6344,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Varela",
+       "A. Adams"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Varela ou J. Yeboah buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Varela / J. Yeboah",
+     "odds": 1.39,
+     "p": 0.6282,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Varela",
+       "J. Yeboah"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Alb. Rrahmani ou G. Varela buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Alb. Rrahmani / G. Varela",
+     "odds": 1.4,
+     "p": 0.6253,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Alb. Rrahmani",
+       "G. Varela"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Monza ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Monza",
+     "odds": 1.56,
+     "p": 0.6221,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
@@ -32600,49 +32968,179 @@
   "bc-1300879932157952": {
    "id": "bc-1300879932157952",
    "sport": "football",
-   "competition": "Italie Serie A",
+   "competition": "Italie Serie A • J16",
    "start": "2026-12-20T14:00:00.000Z",
    "home": "Torino",
    "away": "Cagliari",
    "lg": "ita.1",
    "why": "Torino 13e vs Cagliari 12e · forme 3/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 106,
+   "safe": {
+    "label": "Cagliari ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Cagliari ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.06,
+    "p": 0.9173,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Torino",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Torino",
-     "odds": 2.0,
-     "p": 0.4355,
+     "label": "Cagliari ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cagliari ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.06,
+     "p": 0.9173,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.9038,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Cagliari",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Cagliari",
-     "odds": 3.53,
-     "p": 0.3385,
+     "label": "Cagliari ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cagliari ne perd pas ou perd de 1 but exactement",
+     "odds": 1.23,
+     "p": 0.7744,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.31,
+     "p": 0.7111,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Torino ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Torino ou Nul",
+     "odds": 1.22,
+     "p": 0.6639,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Adams ou S. Kulenovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Adams / S. Kulenovic",
+     "odds": 1.38,
+     "p": 0.5997,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Adams",
+       "S. Kulenovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.55,
+     "p": 0.5974,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "P. Pellegri ou S. Kulenovic buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. Pellegri / S. Kulenovic",
+     "odds": 1.39,
+     "p": 0.5922,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. Pellegri",
+       "S. Kulenovic"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -33300,8 +33798,8 @@
      "label": "Victoire Genoa",
      "market": "Résultat du match (t. rég)",
      "sel": "Genoa",
-     "odds": 2.08,
-     "p": 0.4948,
+     "odds": 2.22,
+     "p": 0.4913,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33318,8 +33816,8 @@
      "label": "Victoire Udinese",
      "market": "Résultat du match (t. rég)",
      "sel": "Udinese",
-     "odds": 3.3,
-     "p": 0.3049,
+     "odds": 3.32,
+     "p": 0.3058,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33567,8 +34065,8 @@
      "label": "Victoire Atalanta",
      "market": "Résultat du match (t. rég)",
      "sel": "Atalanta",
-     "odds": 2.92,
-     "p": 0.3718,
+     "odds": 2.4,
+     "p": 0.385,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33585,8 +34083,8 @@
      "label": "Victoire Naples",
      "market": "Résultat du match (t. rég)",
      "sel": "Naples",
-     "odds": 2.1,
-     "p": 0.3455,
+     "odds": 2.53,
+     "p": 0.3333,
      "cond": {
       "k": "diff",
       "side": "away",
