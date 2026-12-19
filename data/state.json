@@ -29584,7 +29584,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-4 · 78'"
+     "live": "0-4 · 84'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -29889,7 +29889,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-4 · 78'"
+     "live": "0-4 · 84'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -30632,38 +30632,40 @@
      }
     },
     {
-     "event_id": "bc-1299816894201859",
+     "event_id": "bc-1300879493824512",
      "sport": "football",
-     "competition": "Angl. Premier League • J16",
-     "start": "2026-12-20T14:00:00.000Z",
-     "home": "Brighton",
-     "away": "Ipswich",
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.82,
-     "p": 0.5513,
-     "p_market": 0.4921,
+     "competition": "Espagne LaLiga • J17",
+     "start": "2026-12-20T17:30:00.000Z",
+     "home": "Alaves",
+     "away": "Elche",
+     "label": "Toni Martinez buteur ou passeur décisif",
+     "market": "Joueur décisif (buteur ou passeur décisif) + son remplaçant (t. rég)",
+     "sel": "Toni Martinez – 1 fois ou +",
+     "odds": 1.9,
+     "p": 0.566,
+     "p_market": 0.4873,
      "cond": {
-      "k": "btts",
-      "yes": false
+      "k": "player",
+      "stat": "ga",
+      "player": "Toni Martinez",
+      "min": 1
      },
-     "kind": "other",
-     "why": "Brighton 3e vs Ipswich 18e · forme 5/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations · proba 55 % · cote sous-estimée (Betclic 49 %)",
+     "kind": "player",
+     "why": "Alaves 9e vs Elche 19e · forme 9/15 vs 2/15 · écart moyen en défaite 1.75 · proba 57 % · cote sous-estimée (Betclic 49 %) · Toni Martínez : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 5)",
      "result": null,
      "score": "",
      "surprise": true,
-     "lg": "eng.1",
+     "lg": "esp.1",
      "espn": {
-      "lg": "eng.1",
-      "id": "401878739",
+      "lg": "esp.1",
+      "id": "401882766",
       "swap": false,
       "day": "20261220"
      }
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T06:46:02.945024+00:00",
+   "created": "2026-12-19T06:49:08.343833+00:00",
    "single": true
   },
   "2026-12-20-safe": {
@@ -31133,14 +31135,76 @@
       "swap": false,
       "day": "20261220"
      }
+    },
+    {
+     "event_id": "bc-1300879493824512",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J17",
+     "start": "2026-12-20T17:30:00.000Z",
+     "home": "Alaves",
+     "away": "Elche",
+     "label": "Elche ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Elche ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8968,
+     "p_market": 0.8672,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Alaves 9e vs Elche 19e · forme 9/15 vs 2/15 · écart moyen en défaite 1.75 · proba 90 % · historique compatible : Elche 14/15, Alavés 14/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882766",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
+     "event_id": "bc-1300879805272064",
+     "sport": "football",
+     "competition": "Espagne LaLiga",
+     "start": "2026-12-20T17:30:00.000Z",
+     "home": "Getafe",
+     "away": "Levante",
+     "label": "Levante ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Levante ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9869,
+     "p_market": 0.9376,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 1/15 · Getafe : 2 défaites de suite · écart moyen en défaite 2.33 · proba 99 % · cote sous-estimée (Betclic 94 %) · historique compatible : Levante 15/15, Getafe 15/15",
+     "result": null,
+     "score": "",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882761",
+      "swap": false,
+      "day": "20261220"
+     }
     }
    ],
-   "odds": 2.41,
-   "p": 0.2627,
+   "odds": 2.68,
+   "p": 0.2325,
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:46:02.945024+00:00"
+   "created": "2026-12-19T06:49:08.343833+00:00"
   },
   "2026-12-20-hard": {
    "cat": "hard",
@@ -31636,15 +31700,78 @@
       "swap": false,
       "day": "20261220"
      }
+    },
+    {
+     "event_id": "bc-1300879493824512",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J17",
+     "start": "2026-12-20T17:30:00.000Z",
+     "home": "Alaves",
+     "away": "Elche",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.23,
+     "p": 0.805,
+     "p_market": 0.7745,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Alaves 9e vs Elche 19e · forme 9/15 vs 2/15 · écart moyen en défaite 1.75 · proba 80 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882766",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
+     "event_id": "bc-1300879805272064",
+     "sport": "football",
+     "competition": "Espagne LaLiga",
+     "start": "2026-12-20T17:30:00.000Z",
+     "home": "Getafe",
+     "away": "Levante",
+     "label": "Levante ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Levante",
+     "odds": 1.5,
+     "p": 0.7023,
+     "p_market": 0.6094,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 1/15 · Getafe : 2 défaites de suite · écart moyen en défaite 2.33 · proba 70 % · cote sous-estimée (Betclic 61 %) · historique compatible : Levante 9/15, Getafe 12/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Moins de 3.5 buts",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882761",
+      "swap": false,
+      "day": "20261220"
+     }
     }
    ],
-   "odds": 184.46,
-   "p": 0.0064,
+   "odds": 340.33,
+   "p": 0.0036,
    "based_on": "2026-12-20-semi",
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:46:02.945024+00:00"
+   "created": "2026-12-19T06:49:08.343833+00:00"
   },
   "2026-12-20-semi": {
    "cat": "semi",
@@ -32139,15 +32266,77 @@
       "swap": false,
       "day": "20261220"
      }
+    },
+    {
+     "event_id": "bc-1300879493824512",
+     "sport": "football",
+     "competition": "Espagne LaLiga • J17",
+     "start": "2026-12-20T17:30:00.000Z",
+     "home": "Alaves",
+     "away": "Elche",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.23,
+     "p": 0.805,
+     "p_market": 0.7745,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Alaves 9e vs Elche 19e · forme 9/15 vs 2/15 · écart moyen en défaite 1.75 · proba 80 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Elche ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882766",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
+     "event_id": "bc-1300879805272064",
+     "sport": "football",
+     "competition": "Espagne LaLiga",
+     "start": "2026-12-20T17:30:00.000Z",
+     "home": "Getafe",
+     "away": "Levante",
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.24,
+     "p": 0.7932,
+     "p_market": 0.7787,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 1/15 · Getafe : 2 défaites de suite · écart moyen en défaite 2.33 · proba 79 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Levante ne perd pas ou perd de 2 buts ou moins",
+     "lg": "esp.1",
+     "espn": {
+      "lg": "esp.1",
+      "id": "401882761",
+      "swap": false,
+      "day": "20261220"
+     }
     }
    ],
-   "odds": 16.03,
-   "p": 0.0509,
+   "odds": 24.45,
+   "p": 0.0325,
    "based_on": "2026-12-20-safe",
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:46:02.945024+00:00"
+   "created": "2026-12-19T06:49:08.343833+00:00"
   }
  },
  "log": [
@@ -32212,7 +32401,7 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-19T06:46:02.945024+00:00",
+ "last_run": "2026-12-19T06:49:08.343833+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
@@ -38241,7 +38430,7 @@
    "away": "Atlético Madrid",
    "lg": "esp.1",
    "why": "Atlético Madrid 3e vs Celta Vigo 16e · forme 7/15 vs 2/15 · écart moyen en défaite 1.71 · 2 confrontations",
-   "n_markets": 52,
+   "n_markets": 106,
    "safe": {
     "label": "Atlético Madrid ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
@@ -38354,6 +38543,26 @@
      ]
     },
     {
+     "label": "Tête ou Pénalty marque (au moins un)",
+     "market": "Double Chance Types de buts",
+     "sel": "Tête / Pénalty",
+     "odds": 1.5,
+     "p": 0.6173,
+     "cond": {
+      "k": "players_any",
+      "stat": "goals",
+      "players": [
+       "Tête",
+       "Pénalty"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "L. Kang-in ou J. David buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "L. Kang-in / J. David",
@@ -38384,26 +38593,6 @@
       "stat": "ga",
       "players": [
        "A. Ortiz",
-       "J. David"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Álvarez ou J. David buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Álvarez / J. David",
-     "odds": 1.37,
-     "p": 0.5668,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Álvarez",
        "J. David"
       ],
       "min": 1
@@ -38837,48 +39026,180 @@
   "bc-1300879493824512": {
    "id": "bc-1300879493824512",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J17",
    "start": "2026-12-20T17:30:00.000Z",
    "home": "Alaves",
    "away": "Elche",
    "lg": "esp.1",
    "why": "Alaves 9e vs Elche 19e · forme 9/15 vs 2/15 · écart moyen en défaite 1.75",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 106,
+   "safe": {
+    "label": "Elche ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Elche ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.09,
+    "p": 0.8968,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Alaves",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Alaves",
-     "odds": 1.76,
-     "p": 0.4617,
+     "label": "Elche ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Elche ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.9532,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.03,
+     "p": 0.9403,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.65,
-     "p": 0.3216,
+     "label": "Elche ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Elche ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.09,
+     "p": 0.8968,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.23,
+     "p": 0.805,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Alaves ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Alaves ou Nul",
+     "odds": 1.19,
+     "p": 0.7825,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
      },
-     "kind": "other",
-     "cats": []
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Elche ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Elche ne perd pas ou perd de 1 but exactement",
+     "odds": 1.33,
+     "p": 0.7705,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "T. Martinez ou A. Manas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "T. Martinez / A. Manas",
+     "odds": 1.31,
+     "p": 0.7261,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "T. Martinez",
+       "A. Manas"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Diaz ou T. Martinez buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Diaz / T. Martinez",
+     "odds": 1.35,
+     "p": 0.7221,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Diaz",
+       "T. Martinez"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ]
   },
@@ -38891,41 +39212,161 @@
    "away": "Levante",
    "lg": "esp.1",
    "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 1/15 · Getafe : 2 défaites de suite · écart moyen en défaite 2.33",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 23,
+   "safe": {
+    "label": "Levante ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Levante ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.02,
+    "p": 0.9869,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Levante",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Levante",
-     "odds": 2.98,
-     "p": 0.3613,
+     "label": "Levante ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Levante ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9869,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.02,
+     "p": 0.9682,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.13,
-     "p": 0.3413,
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.07,
+     "p": 0.9125,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.06,
+     "p": 0.8924,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Levante ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Levante ne perd pas ou perd de 1 but exactement",
+     "odds": 1.14,
+     "p": 0.8482,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.24,
+     "p": 0.7932,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Getafe ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Getafe ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.7551,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 0,
-      "max": 0
+      "min": -1,
+      "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Levante ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Levante",
+     "odds": 1.5,
+     "p": 0.7023,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
