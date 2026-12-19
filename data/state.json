@@ -29584,7 +29584,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-4 · 72'"
+     "live": "0-4 · 78'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -29889,7 +29889,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-4 · 72'"
+     "live": "0-4 · 78'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -30663,7 +30663,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T06:39:04.991643+00:00",
+   "created": "2026-12-19T06:42:33.800418+00:00",
    "single": true
   },
   "2026-12-20-safe": {
@@ -31078,7 +31078,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:39:04.991643+00:00"
+   "created": "2026-12-19T06:42:33.800418+00:00"
   },
   "2026-12-20-hard": {
    "cat": "hard",
@@ -31513,7 +31513,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:39:04.991643+00:00"
+   "created": "2026-12-19T06:42:33.800418+00:00"
   },
   "2026-12-20-semi": {
    "cat": "semi",
@@ -31952,7 +31952,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:39:04.991643+00:00"
+   "created": "2026-12-19T06:42:33.800418+00:00"
   }
  },
  "log": [
@@ -32017,7 +32017,7 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-19T06:39:04.991643+00:00",
+ "last_run": "2026-12-19T06:42:33.800418+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
@@ -34901,44 +34901,117 @@
   "bc-1300878833221632": {
    "id": "bc-1300878833221632",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J17",
    "start": "2026-12-19T15:15:00.000Z",
    "home": "Valence",
    "away": "Espanyol",
    "lg": "esp.1",
    "why": "Valence 15e vs Espanyol 13e · forme 8/15 vs 7/15 · écart moyen en défaite 1.33 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 53,
+   "safe": {
+    "label": "Espanyol ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Espanyol ne perd pas ou perd de 1 but exactement",
+    "odds": 1.19,
+    "p": 0.901,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Valence",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Valence",
-     "odds": 2.17,
-     "p": 0.3454,
+     "label": "Espanyol ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Espanyol ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.04,
+     "p": 0.959,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Espanyol ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Espanyol ne perd pas ou perd de 1 but exactement",
+     "odds": 1.19,
+     "p": 0.901,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.05,
+     "p": 0.8757,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Espanyol",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Espanyol",
-     "odds": 3.47,
-     "p": 0.3285,
+     "label": "Valence ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Valence ou Nul",
+     "odds": 1.29,
+     "p": 0.6711,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Espanyol ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Espanyol",
+     "odds": 1.63,
+     "p": 0.6545,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": 0,
       "max": null
      },
      "kind": "small_bet",
@@ -34948,68 +35021,238 @@
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.32,
-     "p": 0.3261,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.33,
+     "p": 0.6544,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
+      "k": "total",
+      "over": 1.5
      },
      "kind": "other",
-     "cats": []
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "U. Sadiq ou R. Fernández buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "U. Sadiq / R. Fernández",
+     "odds": 1.49,
+     "p": 0.6214,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "U. Sadiq",
+       "R. Fernández"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.73,
+     "p": 0.6184,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ]
   },
   "bc-1300879233798144": {
    "id": "bc-1300879233798144",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J17",
    "start": "2026-12-19T17:30:00.000Z",
    "home": "Osasuna",
    "away": "Villarreal",
    "lg": "esp.1",
    "why": "Villarreal 8e vs Osasuna 12e · forme 12/15 vs 8/15 · Osasuna : 1 défaites de suite · écart moyen en défaite 2.86 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 53,
+   "safe": {
+    "label": "Villarreal ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Villarreal ne perd pas ou perd de 1 but exactement",
+    "odds": 1.1,
+    "p": 0.9217,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Villarreal",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Villarreal",
-     "odds": 2.18,
-     "p": 0.4878,
+     "label": "Villarreal ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Villarreal ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9886,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9476,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Osasuna",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Osasuna",
-     "odds": 3.13,
-     "p": 0.322,
+     "label": "Villarreal ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Villarreal ne perd pas ou perd de 1 but exactement",
+     "odds": 1.1,
+     "p": 0.9217,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8253,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Budimir ou G. Mikautadze buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Budimir / G. Mikautadze",
+     "odds": 1.23,
+     "p": 0.7531,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Budimir",
+       "G. Mikautadze"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Moleiro ou A. Budimir buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Moleiro / A. Budimir",
+     "odds": 1.34,
+     "p": 0.7261,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Moleiro",
+       "A. Budimir"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Mikautadze ou N. Pepe buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Mikautadze / N. Pepe",
+     "odds": 1.32,
+     "p": 0.7071,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Mikautadze",
+       "N. Pepe"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Budimir ou N. Pepe buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Budimir / N. Pepe",
+     "odds": 1.32,
+     "p": 0.6998,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Budimir",
+       "N. Pepe"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
