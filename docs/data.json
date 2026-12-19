@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T22:48:47.017371+00:00",
+ "generated": "2026-12-19T23:12:37.011051+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T22:48:47.017371+00:00",
+   "created": "2026-12-19T23:12:37.011051+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T22:48:47.017371+00:00",
+   "created": "2026-12-19T23:12:37.011051+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T22:48:47.017371+00:00",
+   "created": "2026-12-19T23:12:37.011051+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T22:48:47.017371+00:00",
+   "created": "2026-12-19T23:12:37.011051+00:00",
    "name": "Hard"
   },
   {
@@ -32706,92 +32706,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1295067600949248",
-   "sport": "football",
-   "competition": "Turquie Super Lig",
-   "start": "2026-12-18T17:00:00.000Z",
-   "home": "Kasimpasa",
-   "away": "Fenerbahçe",
-   "lg": "tur.1",
-   "why": "Fenerbahçe 5e vs Kasimpasa 6e · forme 11/15 vs 10/15 · écart moyen en défaite 1.25 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Fenerbahçe",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Fenerbahçe",
-     "odds": 1.48,
-     "p": 0.4227,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Kasimpasa",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kasimpasa",
-     "odds": 5.1,
-     "p": 0.3056,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1295067911327744",
-   "sport": "football",
-   "competition": "Turquie Super Lig",
-   "start": "2026-12-18T17:00:00.000Z",
-   "home": "Amed Sportif Faaliyetler",
-   "away": "Goztepe",
-   "lg": "tur.1",
-   "why": "Amed Sportif Faaliyetler 4e vs Goztepe 10e · forme 7/15 vs 7/15 · écart moyen en défaite 1.57",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Amed Sportif Faaliyetler",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Amed Sportif Faaliyetler",
-     "odds": 2.0,
-     "p": 0.4861,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1300879466594304",
    "sport": "football",
    "competition": "Italie Serie A",
@@ -45286,7 +45200,7 @@
   "events_upcoming": 55,
   "analysed": 55,
   "with_stats": 52,
-  "stats_calls": 46,
+  "stats_calls": 51,
   "stats_errors": 38,
   "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
