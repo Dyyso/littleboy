@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T03:08:47.904787+00:00",
+ "generated": "2026-12-19T03:13:51.916591+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -73,7 +73,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T03:08:47.904787+00:00",
+   "created": "2026-12-19T03:13:51.916591+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -247,7 +247,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T03:08:47.904787+00:00",
+   "created": "2026-12-19T03:13:51.916591+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -384,6 +384,31 @@
      }
     },
     {
+     "event_id": "bc-1310577266806784",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J11",
+     "start": "2026-12-19T16:00:00.000Z",
+     "home": "Ittihad Tanger",
+     "away": "Union Touarga",
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.16,
+     "p": 0.8233,
+     "p_market": 0.8233,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "why": "Ittihad Tanger 6e vs Union Touarga 12e · forme 0/15 vs 0/15 · proba 82 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Ittihad Tanger ne perd pas ou perd de 1 but ou moins",
+     "lg": "mar.1"
+    },
+    {
      "event_id": "bc-1306165391654930",
      "sport": "football",
      "competition": "Espagne LaLiga 2 • J19",
@@ -483,13 +508,13 @@
      }
     }
    ],
-   "odds": 3.19,
-   "p": 0.315,
+   "odds": 3.7,
+   "p": 0.2594,
    "based_on": "2026-12-19-safe",
    "id": "2026-12-19-semi",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T03:08:47.904787+00:00",
+   "created": "2026-12-19T03:13:51.916591+00:00",
    "name": "Semi-safe"
   },
   {
@@ -620,6 +645,31 @@
      }
     },
     {
+     "event_id": "bc-1310577266806784",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J11",
+     "start": "2026-12-19T16:00:00.000Z",
+     "home": "Ittihad Tanger",
+     "away": "Union Touarga",
+     "label": "Ittihad Tanger ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Ittihad Tanger ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8853,
+     "p_market": 0.8853,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Ittihad Tanger 6e vs Union Touarga 12e · forme 0/15 vs 0/15 · proba 89 %",
+     "result": null,
+     "score": "",
+     "lg": "mar.1"
+    },
+    {
      "event_id": "bc-1306165391654930",
      "sport": "football",
      "competition": "Espagne LaLiga 2 • J19",
@@ -713,12 +763,12 @@
      }
     }
    ],
-   "odds": 1.54,
-   "p": 0.549,
+   "odds": 1.65,
+   "p": 0.486,
    "id": "2026-12-19-safe",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T03:08:47.904787+00:00",
+   "created": "2026-12-19T03:13:51.916591+00:00",
    "name": "Safe"
   },
   {
@@ -890,6 +940,31 @@
      }
     },
     {
+     "event_id": "bc-1310577266806784",
+     "sport": "football",
+     "competition": "Maroc Botola Pro • J11",
+     "start": "2026-12-19T16:00:00.000Z",
+     "home": "Ittihad Tanger",
+     "away": "Union Touarga",
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.47,
+     "p": 0.6512,
+     "p_market": 0.6512,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "why": "Ittihad Tanger 6e vs Union Touarga 12e · forme 0/15 vs 0/15 · proba 65 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Moins de 3.5 buts",
+     "lg": "mar.1"
+    },
+    {
      "event_id": "bc-1306165391654930",
      "sport": "football",
      "competition": "Espagne LaLiga 2 • J19",
@@ -991,13 +1066,13 @@
      }
     }
    ],
-   "odds": 10.8,
-   "p": 0.0789,
+   "odds": 15.87,
+   "p": 0.0514,
    "based_on": "2026-12-19-semi",
    "id": "2026-12-19-hard",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T03:08:47.904787+00:00",
+   "created": "2026-12-19T03:13:51.916591+00:00",
    "name": "Hard"
   },
   {
@@ -31962,6 +32037,89 @@
    ]
   },
   {
+   "id": "bc-1309617236758528",
+   "sport": "football",
+   "competition": "Algérie Ligue 1",
+   "start": "2026-12-19T13:00:00.000Z",
+   "home": "JS El Biar",
+   "away": "US Biskra",
+   "lg": "alg.1",
+   "why": "JS El Biar 8e vs US Biskra 16e · forme 8/15 vs 5/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire JS El Biar",
+     "market": "Résultat du match (t. rég)",
+     "sel": "JS El Biar",
+     "odds": 1.62,
+     "p": 0.5621,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1309617239904256",
+   "sport": "football",
+   "competition": "Algérie Ligue 1",
+   "start": "2026-12-19T13:00:00.000Z",
+   "home": "USM Khenchela",
+   "away": "MB Rouissat",
+   "lg": "alg.1",
+   "why": "USM Khenchela 15e vs MB Rouissat 6e · forme 4/15 vs 6/15 · MB Rouissat : 1 défaites de suite",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire USM Khenchela",
+     "market": "Résultat du match (t. rég)",
+     "sel": "USM Khenchela",
+     "odds": 1.95,
+     "p": 0.4676,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 2.7,
+     "p": 0.3357,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1300879722446848",
    "sport": "football",
    "competition": "Italie Serie A",
@@ -32663,51 +32821,192 @@
   {
    "id": "bc-1310577266806784",
    "sport": "football",
-   "competition": "Maroc Botola Pro",
+   "competition": "Maroc Botola Pro • J11",
    "start": "2026-12-19T16:00:00.000Z",
    "home": "Ittihad Tanger",
    "away": "Union Touarga",
    "lg": "mar.1",
-   "why": "Ittihad Tanger 6e vs Union Touarga 12e · forme 7/15 vs 4/15 · Union Touarga : 2 défaites de suite",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "why": "Ittihad Tanger 6e vs Union Touarga 12e · forme 0/15 vs 0/15",
+   "n_markets": 13,
+   "safe": {
+    "label": "Ittihad Tanger ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Ittihad Tanger ne perd pas ou perd de 1 but exactement",
+    "odds": 1.07,
+    "p": 0.8853,
+    "cond": {
+     "k": "diff",
+     "side": "home",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Ittihad Tanger",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Ittihad Tanger",
-     "odds": 2.43,
-     "p": 0.3878,
+     "label": "Union Touarga ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Union Touarga ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.944,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -2,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.04,
+     "p": 0.9296,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 2.98,
-     "p": 0.316,
+     "label": "Ittihad Tanger ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Ittihad Tanger ne perd pas ou perd de 1 but exactement",
+     "odds": 1.07,
+     "p": 0.8853,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.09,
+     "p": 0.8763,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Union Touarga ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Union Touarga ne perd pas ou perd de 1 but exactement",
+     "odds": 1.13,
+     "p": 0.8294,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 3.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 3,5",
+     "odds": 1.16,
+     "p": 0.8233,
+     "cond": {
+      "k": "total",
+      "under": 3.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Ittihad Tanger ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Ittihad Tanger ou Nul",
+     "odds": 1.32,
+     "p": 0.7018,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
-      "max": 0
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.47,
+     "p": 0.6512,
+     "cond": {
+      "k": "total",
+      "over": 1.5
      },
      "kind": "other",
-     "cats": []
+     "cats": [
+      "semi",
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-19",
+     "label": "Ittihad Tanger ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-19",
+     "label": "Moins de 3.5 buts"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-19",
+     "label": "Plus de 1.5 buts"
+    }
+   ]
   },
   {
    "id": "bc-1300879128920064",
@@ -35465,31 +35764,31 @@
   }
  },
  "diag": {
-  "events_received": 546,
-  "events_upcoming": 75,
-  "analysed": 75,
+  "events_received": 548,
+  "events_upcoming": 77,
+  "analysed": 77,
   "with_stats": 70,
-  "stats_calls": 10,
-  "stats_errors": 3,
+  "stats_calls": 8,
+  "stats_errors": 8,
   "settled": 0,
-  "last_odds": "2026-12-19T03:08:21.565Z",
+  "last_odds": "2026-12-19T03:13:21.996Z",
   "skipped": []
  },
  "log": [
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261214 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261214 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261214 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request"
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request"
  ]
 }
