@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T06:33:26.860074+00:00",
+ "generated": "2026-12-19T06:36:32.114888+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -138,43 +138,38 @@
      }
     },
     {
-     "event_id": "bc-1299816812400751",
+     "event_id": "bc-1299816894201859",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J16",
      "start": "2026-12-20T14:00:00.000Z",
-     "home": "Nottingham Forest",
-     "away": "Everton",
-     "label": "M. Gibbs-White ou L. Delap marque (au moins un)",
-     "market": "Double chance buteur (t. rég)",
-     "sel": "M. Gibbs-White / L. Delap",
-     "odds": 1.86,
-     "p": 0.565,
-     "p_market": 0.4978,
+     "home": "Brighton",
+     "away": "Ipswich",
+     "label": "Les deux équipes ne marquent pas toutes les deux",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Non",
+     "odds": 1.82,
+     "p": 0.5513,
+     "p_market": 0.4921,
      "cond": {
-      "k": "players_any",
-      "stat": "goals",
-      "players": [
-       "M. Gibbs-White",
-       "L. Delap"
-      ],
-      "min": 1
+      "k": "btts",
+      "yes": false
      },
-     "kind": "player",
-     "why": "Nottingham Forest 14e vs Everton 13e · forme 6/15 vs 2/15 · Everton : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations · proba 56 % · cote sous-estimée (Betclic 50 %) · Morgan Gibbs-White : 2 but(s) sur 9 matchs joués (5 derniers : 2) · contre cet adversaire : 1 en 2 · Liam Delap : 3 but(s) sur 9 matchs joués (5 derniers : 3)",
+     "kind": "other",
+     "why": "Brighton 3e vs Ipswich 18e · forme 5/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations · proba 55 % · cote sous-estimée (Betclic 49 %)",
      "result": null,
      "score": "",
      "surprise": true,
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
-      "id": "401879198",
+      "id": "401878739",
       "swap": false,
       "day": "20261220"
      }
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T06:33:26.860074+00:00",
+   "created": "2026-12-19T06:36:32.114888+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -312,7 +307,7 @@
     {
      "event_id": "bc-1299816812400751",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J16",
      "start": "2026-12-20T14:00:00.000Z",
      "home": "Nottingham Forest",
      "away": "Everton",
@@ -338,6 +333,42 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879198",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
+     "event_id": "bc-1299816894201859",
+     "sport": "football",
+     "competition": "Angl. Premier League • J16",
+     "start": "2026-12-20T14:00:00.000Z",
+     "home": "Brighton",
+     "away": "Ipswich",
+     "label": "G. Rutter ou Promise David buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Rutter / Promise David",
+     "odds": 1.15,
+     "p": 0.8052,
+     "p_market": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Rutter",
+       "Promise David"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Brighton 3e vs Ipswich 18e · forme 5/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations · proba 81 %",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Ipswich ne perd pas ou perd de 3 buts ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878739",
       "swap": false,
       "day": "20261220"
      }
@@ -508,6 +539,39 @@
      }
     },
     {
+     "event_id": "bc-1299816417095680",
+     "sport": "football",
+     "competition": "Angl. Premier League • J16",
+     "start": "2026-12-20T16:30:00.000Z",
+     "home": "Arsenal",
+     "away": "Manchester United",
+     "label": "Manchester United ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Manchester United ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.28,
+     "p": 0.7802,
+     "p_market": 0.7376,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Arsenal 1e vs Manchester United 19e · forme 7/15 vs 3/15 · Manchester United : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations · proba 78 % · cote sous-estimée (Betclic 74 %) · historique compatible : Manchester United 12/15, Arsenal 13/15",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Manchester United ne perd pas ou perd de 3 buts ou moins",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879204",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
      "event_id": "bc-1300880458547200",
      "sport": "football",
      "competition": "Allemagne Bundesliga",
@@ -540,13 +604,13 @@
      }
     }
    ],
-   "odds": 7.33,
-   "p": 0.1232,
+   "odds": 10.79,
+   "p": 0.0774,
    "based_on": "2026-12-20-safe",
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:33:26.860074+00:00",
+   "created": "2026-12-19T06:36:32.114888+00:00",
    "name": "Semi-safe"
   },
   {
@@ -679,7 +743,7 @@
     {
      "event_id": "bc-1299816812400751",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J16",
      "start": "2026-12-20T14:00:00.000Z",
      "home": "Nottingham Forest",
      "away": "Everton",
@@ -703,6 +767,37 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879198",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
+     "event_id": "bc-1299816894201859",
+     "sport": "football",
+     "competition": "Angl. Premier League • J16",
+     "start": "2026-12-20T14:00:00.000Z",
+     "home": "Brighton",
+     "away": "Ipswich",
+     "label": "Ipswich ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Ipswich ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.11,
+     "p": 0.8622,
+     "p_market": 0.8576,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Brighton 3e vs Ipswich 18e · forme 5/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations · proba 86 % · historique compatible : Ipswich Town 15/15, Brighton & Hove Albion 12/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878739",
       "swap": false,
       "day": "20261220"
      }
@@ -863,6 +958,37 @@
      }
     },
     {
+     "event_id": "bc-1299816417095680",
+     "sport": "football",
+     "competition": "Angl. Premier League • J16",
+     "start": "2026-12-20T16:30:00.000Z",
+     "home": "Arsenal",
+     "away": "Manchester United",
+     "label": "Manchester United ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Manchester United ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.09,
+     "p": 0.8992,
+     "p_market": 0.8746,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Arsenal 1e vs Manchester United 19e · forme 7/15 vs 3/15 · Manchester United : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations · proba 90 % · historique compatible : Manchester United 13/15, Arsenal 15/15",
+     "result": null,
+     "score": "",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879204",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
      "event_id": "bc-1300880458547200",
      "sport": "football",
      "competition": "Allemagne Bundesliga",
@@ -894,12 +1020,12 @@
      }
     }
    ],
-   "odds": 1.81,
-   "p": 0.4059,
+   "odds": 2.19,
+   "p": 0.3147,
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:33:26.860074+00:00",
+   "created": "2026-12-19T06:36:32.114888+00:00",
    "name": "Safe"
   },
   {
@@ -1035,7 +1161,7 @@
     {
      "event_id": "bc-1299816812400751",
      "sport": "football",
-     "competition": "Angl. Premier League",
+     "competition": "Angl. Premier League • J16",
      "start": "2026-12-20T14:00:00.000Z",
      "home": "Nottingham Forest",
      "away": "Everton",
@@ -1061,6 +1187,41 @@
      "espn": {
       "lg": "eng.1",
       "id": "401879198",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
+     "event_id": "bc-1299816894201859",
+     "sport": "football",
+     "competition": "Angl. Premier League • J16",
+     "start": "2026-12-20T14:00:00.000Z",
+     "home": "Brighton",
+     "away": "Ipswich",
+     "label": "G. Rutter ou Promise David buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Rutter / Promise David",
+     "odds": 1.15,
+     "p": 0.8052,
+     "p_market": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Rutter",
+       "Promise David"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Brighton 3e vs Ipswich 18e · forme 5/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations · proba 81 %",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401878739",
       "swap": false,
       "day": "20261220"
      }
@@ -1226,6 +1387,38 @@
      }
     },
     {
+     "event_id": "bc-1299816417095680",
+     "sport": "football",
+     "competition": "Angl. Premier League • J16",
+     "start": "2026-12-20T16:30:00.000Z",
+     "home": "Arsenal",
+     "away": "Manchester United",
+     "label": "Manchester United ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Manchester United ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.28,
+     "p": 0.7802,
+     "p_market": 0.7376,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "why": "Arsenal 1e vs Manchester United 19e · forme 7/15 vs 3/15 · Manchester United : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations · proba 78 % · cote sous-estimée (Betclic 74 %) · historique compatible : Manchester United 12/15, Arsenal 13/15",
+     "result": null,
+     "score": "",
+     "evo": "repris",
+     "lg": "eng.1",
+     "espn": {
+      "lg": "eng.1",
+      "id": "401879204",
+      "swap": false,
+      "day": "20261220"
+     }
+    },
+    {
      "event_id": "bc-1300880458547200",
      "sport": "football",
      "competition": "Allemagne Bundesliga",
@@ -1262,13 +1455,13 @@
      }
     }
    ],
-   "odds": 58.39,
-   "p": 0.0219,
+   "odds": 85.95,
+   "p": 0.0138,
    "based_on": "2026-12-20-semi",
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:33:26.860074+00:00",
+   "created": "2026-12-19T06:36:32.114888+00:00",
    "name": "Hard"
   },
   {
@@ -1510,7 +1703,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-4 · 65'"
+     "live": "0-4 · 72'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -1829,7 +2022,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-4 · 65'"
+     "live": "0-4 · 72'"
     },
     {
      "event_id": "bc-1305999201816576",
@@ -39310,13 +39503,13 @@
   {
    "id": "bc-1299816812400751",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J16",
    "start": "2026-12-20T14:00:00.000Z",
    "home": "Nottingham Forest",
    "away": "Everton",
    "lg": "eng.1",
    "why": "Nottingham Forest 14e vs Everton 13e · forme 6/15 vs 2/15 · Everton : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations",
-   "n_markets": 23,
+   "n_markets": 52,
    "safe": {
     "label": "Everton ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -39340,22 +39533,6 @@
    "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.03,
-     "p": 0.9636,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Everton ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Everton ne perd pas ou perd de 2 buts ou -",
@@ -39375,22 +39552,6 @@
      ]
     },
     {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.1,
-     "p": 0.9038,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
@@ -39401,24 +39562,6 @@
       "over": 0.5
      },
      "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Nottingham Forest ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Nottingham Forest ne perd pas ou perd de 1 but exactement",
-     "odds": 1.06,
-     "p": 0.8551,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
      "cats": [
       "semi",
       "hard"
@@ -39444,22 +39587,6 @@
      ]
     },
     {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.3,
-     "p": 0.78,
-     "cond": {
-      "k": "total",
-      "under": 3.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
@@ -39474,14 +39601,85 @@
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Nottingham Forest ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nottingham Forest ou Nul",
+     "odds": 1.28,
+     "p": 0.6895,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Everton ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Everton",
+     "odds": 1.64,
+     "p": 0.6748,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Delap ou M. Gibbs-White buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Delap / M. Gibbs-White",
+     "odds": 1.46,
+     "p": 0.6726,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Delap",
+       "M. Gibbs-White"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Gibbs-White ou A.Kalimuendo buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Gibbs-White / A.Kalimuendo",
+     "odds": 1.42,
+     "p": 0.6521,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Gibbs-White",
+       "A.Kalimuendo"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
    "in": [
-    {
-     "cat": "shot",
-     "date": "2026-12-20",
-     "label": "M. Gibbs-White ou L. Delap marque (au moins un)"
-    },
     {
      "cat": "safe",
      "date": "2026-12-20",
@@ -39502,36 +39700,212 @@
   {
    "id": "bc-1299816894201859",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J16",
    "start": "2026-12-20T14:00:00.000Z",
    "home": "Brighton",
    "away": "Ipswich",
    "lg": "eng.1",
    "why": "Brighton 3e vs Ipswich 18e · forme 5/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 52,
+   "safe": {
+    "label": "Ipswich ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Ipswich ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.11,
+    "p": 0.8622,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Brighton",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Brighton",
-     "odds": 1.29,
-     "p": 0.6417,
+     "label": "Ipswich ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Ipswich ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.02,
+     "p": 0.9212,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -4,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Ipswich ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Ipswich ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.11,
+     "p": 0.8622,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.14,
+     "p": 0.8561,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Brighton ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Brighton ou Nul",
+     "odds": 1.06,
+     "p": 0.822,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "C. Kostoulas ou Promise David buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "C. Kostoulas / Promise David",
+     "odds": 1.13,
+     "p": 0.8194,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "C. Kostoulas",
+       "Promise David"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "G. Rutter ou Promise David buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "G. Rutter / Promise David",
+     "odds": 1.15,
+     "p": 0.8052,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "G. Rutter",
+       "Promise David"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Osman ou Promise David buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Osman / Promise David",
+     "odds": 1.18,
+     "p": 0.7847,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Osman",
+       "Promise David"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Osman ou C. Kostoulas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Osman / C. Kostoulas",
+     "odds": 1.2,
+     "p": 0.7716,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Osman",
+       "C. Kostoulas"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "shot",
+     "date": "2026-12-20",
+     "label": "Les deux équipes ne marquent pas toutes les deux"
+    },
+    {
+     "cat": "safe",
+     "date": "2026-12-20",
+     "label": "Ipswich ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-20",
+     "label": "G. Rutter ou Promise David buteur ou passeur décisif (au moins un)"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-20",
+     "label": "G. Rutter ou Promise David buteur ou passeur décisif (au moins un)"
+    }
+   ]
   },
   {
    "id": "bc-1300879847227392",
@@ -40734,36 +41108,203 @@
   {
    "id": "bc-1299816417095680",
    "sport": "football",
-   "competition": "Angl. Premier League",
+   "competition": "Angl. Premier League • J16",
    "start": "2026-12-20T16:30:00.000Z",
    "home": "Arsenal",
    "away": "Manchester United",
    "lg": "eng.1",
    "why": "Arsenal 1e vs Manchester United 19e · forme 7/15 vs 3/15 · Manchester United : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 52,
+   "safe": {
+    "label": "Manchester United ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Manchester United ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.09,
+    "p": 0.8992,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Arsenal",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Arsenal",
-     "odds": 1.37,
-     "p": 0.6479,
+     "label": "Manchester United ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Manchester United ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.02,
+     "p": 0.9748,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -4,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Arsenal ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Arsenal ou Nul",
+     "odds": 1.09,
+     "p": 0.9016,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": 0,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Manchester United ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Manchester United ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.09,
+     "p": 0.8992,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -3,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.11,
+     "p": 0.858,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Manchester United ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Manchester United ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.28,
+     "p": 0.7802,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Havertz ou M. Ødegaard buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Havertz / M. Ødegaard",
+     "odds": 1.22,
+     "p": 0.7659,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Havertz",
+       "M. Ødegaard"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Gyökeres ou E. Eze buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Gyökeres / E. Eze",
+     "odds": 1.21,
+     "p": 0.7652,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Gyökeres",
+       "E. Eze"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "K. Havertz ou C. Tzolis buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "K. Havertz / C. Tzolis",
+     "odds": 1.2,
+     "p": 0.7338,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "K. Havertz",
+       "C. Tzolis"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-20",
+     "label": "Manchester United ne perd pas ou perd de 3 buts ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-20",
+     "label": "Manchester United ne perd pas ou perd de 2 buts ou moins"
+    },
+    {
+     "cat": "semi",
+     "date": "2026-12-20",
+     "label": "Manchester United ne perd pas ou perd de 2 buts ou moins"
+    }
+   ]
   },
   {
    "id": "bc-1300880458547200",
@@ -42483,10 +43024,10 @@
   "events_upcoming": 88,
   "analysed": 88,
   "with_stats": 81,
-  "stats_calls": 19,
+  "stats_calls": 24,
   "stats_errors": 14,
   "settled": 0,
-  "last_odds": "2026-12-19T06:33:05.992Z",
+  "last_odds": "2026-12-19T06:36:06.998Z",
   "skipped": []
  },
  "log": [
