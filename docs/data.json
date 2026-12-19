@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T02:51:23.726117+00:00",
+ "generated": "2026-12-19T02:56:11.329175+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -73,7 +73,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T02:51:23.726117+00:00",
+   "created": "2026-12-19T02:56:11.329175+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -247,7 +247,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T02:51:23.726117+00:00",
+   "created": "2026-12-19T02:56:11.329175+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -489,7 +489,7 @@
    "id": "2026-12-19-semi",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T02:51:23.726117+00:00",
+   "created": "2026-12-19T02:56:11.329175+00:00",
    "name": "Semi-safe"
   },
   {
@@ -718,7 +718,7 @@
    "id": "2026-12-19-safe",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T02:51:23.726117+00:00",
+   "created": "2026-12-19T02:56:11.329175+00:00",
    "name": "Safe"
   },
   {
@@ -997,7 +997,7 @@
    "id": "2026-12-19-hard",
    "date": "2026-12-19",
    "status": "pending",
-   "created": "2026-12-19T02:51:23.726117+00:00",
+   "created": "2026-12-19T02:56:11.329175+00:00",
    "name": "Hard"
   },
   {
@@ -32661,6 +32661,55 @@
    "in": []
   },
   {
+   "id": "bc-1310577266806784",
+   "sport": "football",
+   "competition": "Maroc Botola Pro",
+   "start": "2026-12-19T16:00:00.000Z",
+   "home": "Ittihad Tanger",
+   "away": "Union Touarga",
+   "lg": "mar.1",
+   "why": "Ittihad Tanger 6e vs Union Touarga 12e · forme 7/15 vs 4/15 · Union Touarga : 2 défaites de suite",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Ittihad Tanger",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Ittihad Tanger",
+     "odds": 2.43,
+     "p": 0.3878,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 2.98,
+     "p": 0.316,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1300879128920064",
    "sport": "football",
    "competition": "Italie Serie A",
@@ -34510,6 +34559,58 @@
    "in": []
   },
   {
+   "id": "bc-1310577895952384",
+   "sport": "football",
+   "competition": "Maroc Botola Pro",
+   "start": "2026-12-20T16:00:00.000Z",
+   "home": "Hassania Agadir",
+   "away": "CODM Meknes",
+   "lg": "mar.1",
+   "why": "CODM Meknes 1e vs Hassania Agadir 10e · forme 13/15 vs 4/15 · Hassania Agadir : 1 défaites de suite",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire CODM Meknes",
+     "market": "Résultat du match (t. rég)",
+     "sel": "CODM Meknes",
+     "odds": 2.47,
+     "p": 0.3745,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Hassania Agadir",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Hassania Agadir",
+     "odds": 2.75,
+     "p": 0.3365,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    }
+   ],
+   "in": []
+  },
+  {
    "id": "bc-1299816417095680",
    "sport": "football",
    "competition": "Angl. Premier League",
@@ -34866,6 +34967,73 @@
       "semi",
       "hard"
      ]
+    }
+   ],
+   "in": []
+  },
+  {
+   "id": "bc-1310577925292032",
+   "sport": "football",
+   "competition": "Maroc Botola Pro",
+   "start": "2026-12-20T18:00:00.000Z",
+   "home": "Renaissance Ezzmamra",
+   "away": "Kawkab Marrakech",
+   "lg": "mar.1",
+   "why": "Renaissance Ezzmamra 16e vs Kawkab Marrakech 2e · forme 2/15 vs 10/15",
+   "n_markets": 1,
+   "safe": null,
+   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "picks": [
+    {
+     "label": "Victoire Renaissance Ezzmamra",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Renaissance Ezzmamra",
+     "odds": 2.5,
+     "p": 0.3697,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Victoire Kawkab Marrakech",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Kawkab Marrakech",
+     "odds": 2.88,
+     "p": 0.3196,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": 1,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Match nul",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Nul",
+     "odds": 2.98,
+     "p": 0.3106,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": 0
+     },
+     "kind": "other",
+     "cats": []
     }
    ],
    "in": []
@@ -35297,20 +35465,20 @@
   }
  },
  "diag": {
-  "events_received": 543,
-  "events_upcoming": 72,
-  "analysed": 72,
+  "events_received": 546,
+  "events_upcoming": 75,
+  "analysed": 75,
   "with_stats": 70,
-  "stats_calls": 0,
-  "stats_errors": 0,
+  "stats_calls": 10,
+  "stats_errors": 3,
   "settled": 0,
-  "last_odds": "2026-12-19T02:50:50.083Z",
+  "last_odds": "2026-12-19T02:55:47.192Z",
   "skipped": []
  },
  "log": [
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261214 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
+  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261213 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261214 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261212 : HTTP Error 400: Bad Request",
