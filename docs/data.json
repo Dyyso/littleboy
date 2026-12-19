@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T04:45:59.474260+00:00",
+ "generated": "2026-12-19T04:50:11.217988+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -17,9 +17,9 @@
      "label": "Victoire Fribourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Fribourg",
-     "odds": 1.97,
-     "p": 0.5254,
-     "p_market": 0.4628,
+     "odds": 2.0,
+     "p": 0.5265,
+     "p_market": 0.4693,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -27,7 +27,7 @@
       "max": null
      },
      "kind": "big_win",
-     "why": "Fribourg 4e vs Stuttgart 10e · forme 11/15 vs 8/15 · écart moyen en défaite 1.62 · 2 confrontations · proba 53 % · cote sous-estimée (Betclic 46 %) · historique compatible : SC Freiburg 9/15, VfB Stuttgart 6/15",
+     "why": "Fribourg 4e vs Stuttgart 10e · forme 11/15 vs 8/15 · écart moyen en défaite 1.62 · 2 confrontations · proba 53 % · cote sous-estimée (Betclic 47 %) · historique compatible : SC Freiburg 9/15, VfB Stuttgart 6/15",
      "result": null,
      "score": "",
      "surprise": true,
@@ -73,9 +73,101 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T04:45:59.474260+00:00",
+   "created": "2026-12-19T04:50:11.217988+00:00",
    "single": true,
    "name": "Gros coup"
+  },
+  {
+   "cat": "safe",
+   "legs": [
+    {
+     "event_id": "bc-1300880458547200",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga",
+     "start": "2026-12-20T16:30:00.000Z",
+     "home": "Union Berlin",
+     "away": "Hoffenheim",
+     "label": "Hoffenheim ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hoffenheim ne perd pas ou perd de 1 but exactement",
+     "odds": 1.06,
+     "p": 0.8773,
+     "p_market": 0.8954,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "why": "Hoffenheim 13e vs Union Berlin 17e · forme 7/15 vs 0/15 · Union Berlin : 5 défaites de suite · écart moyen en défaite 2.78 · 2 confrontations · proba 88 % · historique compatible : TSG Hoffenheim 11/15, 1. FC Union Berlin 15/15",
+     "result": null,
+     "score": "",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884694",
+      "swap": false,
+      "day": "20261220"
+     }
+    }
+   ],
+   "odds": 1.06,
+   "p": 0.8773,
+   "id": "2026-12-20-safe",
+   "date": "2026-12-20",
+   "status": "pending",
+   "created": "2026-12-19T04:50:11.217988+00:00",
+   "name": "Safe"
+  },
+  {
+   "cat": "hard",
+   "legs": [
+    {
+     "event_id": "bc-1300880458547200",
+     "sport": "football",
+     "competition": "Allemagne Bundesliga",
+     "start": "2026-12-20T16:30:00.000Z",
+     "home": "Union Berlin",
+     "away": "Hoffenheim",
+     "label": "F. Asllani ou M. Aebischer buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Asllani / M. Aebischer",
+     "odds": 1.51,
+     "p": 0.6588,
+     "p_market": 0.6132,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Asllani",
+       "M. Aebischer"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "why": "Hoffenheim 13e vs Union Berlin 17e · forme 7/15 vs 0/15 · Union Berlin : 5 défaites de suite · écart moyen en défaite 2.78 · 2 confrontations · proba 66 % · cote sous-estimée (Betclic 61 %) · Fisnik Asllani : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4) · Michel Aebischer : 1 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 1)",
+     "result": null,
+     "score": "",
+     "evo": "modifié",
+     "prev": "Hoffenheim ne perd pas ou perd de 1 but ou moins",
+     "lg": "ger.1",
+     "espn": {
+      "lg": "ger.1",
+      "id": "401884694",
+      "swap": false,
+      "day": "20261220"
+     }
+    }
+   ],
+   "odds": 1.51,
+   "p": 0.6588,
+   "based_on": "2026-12-20-safe",
+   "id": "2026-12-20-hard",
+   "date": "2026-12-20",
+   "status": "pending",
+   "created": "2026-12-19T04:50:11.217988+00:00",
+   "name": "Hard"
   },
   {
    "id": "2026-12-19-shots",
@@ -32627,23 +32719,163 @@
    "away": "Cologne",
    "lg": "ger.1",
    "why": "Mayence 12e vs Cologne 11e · forme 6/15 vs 7/15",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 29,
+   "safe": {
+    "label": "Cologne ne perd pas ou perd de 2 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Cologne ne perd pas ou perd de 2 buts ou -",
+    "odds": 1.08,
+    "p": 0.8816,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -2,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Mayence",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Mayence",
-     "odds": 1.72,
-     "p": 0.529,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9484,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.09,
+     "p": 0.9013,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Cologne ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cologne ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.08,
+     "p": 0.8816,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Mayence ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Mayence ne perd pas ou perd de 1 but exactement",
+     "odds": 1.08,
+     "p": 0.8759,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8292,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 4.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 4,5",
+     "odds": 1.23,
+     "p": 0.7912,
+     "cond": {
+      "k": "total",
+      "under": 4.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Cologne ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Cologne ne perd pas ou perd de 1 but exactement",
+     "odds": 1.26,
+     "p": 0.7351,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Mayence ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Mayence ou Nul",
+     "odds": 1.3,
+     "p": 0.7218,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "vn",
      "cats": [
       "semi",
       "hard"
@@ -32669,8 +32901,8 @@
      "label": "Victoire Augsbourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Augsbourg",
-     "odds": 1.64,
-     "p": 0.4717,
+     "odds": 1.58,
+     "p": 0.481,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -32678,24 +32910,6 @@
       "max": null
      },
      "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire SC Paderborn 07",
-     "market": "Résultat du match (t. rég)",
-     "sel": "SC Paderborn 07",
-     "odds": 4.0,
-     "p": 0.3001,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -32713,43 +32927,175 @@
    "away": "Hamburger SV",
    "lg": "ger.1",
    "why": "Elversberg 8e vs Hamburger SV 14e · forme 6/15 vs 7/15 · Hamburger SV : 1 défaites de suite · écart moyen en défaite 3.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 29,
+   "safe": {
+    "label": "Elversberg ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Elversberg ne perd pas ou perd de 1 but exactement",
+    "odds": 1.05,
+    "p": 0.9005,
+    "cond": {
+     "k": "diff",
+     "side": "home",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Elversberg",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Elversberg",
-     "odds": 1.8,
-     "p": 0.5402,
+     "label": "Elversberg ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Elversberg ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.9005,
      "cond": {
       "k": "diff",
       "side": "home",
-      "min": 1,
+      "min": -1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.14,
+     "p": 0.8933,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Hamburger SV",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Hamburger SV",
-     "odds": 3.58,
-     "p": 0.3398,
+     "label": "Hamburger SV ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hamburger SV ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.8766,
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
+      "min": -3,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "L. Petkov ou N. Futkeu buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "L. Petkov / N. Futkeu",
+     "odds": 1.28,
+     "p": 0.8021,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "L. Petkov",
+       "N. Futkeu"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Futkeu ou F. Onyeka buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Futkeu / F. Onyeka",
+     "odds": 1.29,
+     "p": 0.7987,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Futkeu",
+       "F. Onyeka"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.1,
+     "p": 0.7853,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Hamburger SV ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hamburger SV ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.14,
+     "p": 0.7582,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "N. Futkeu ou F. Vieira buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "N. Futkeu / F. Vieira",
+     "odds": 1.41,
+     "p": 0.7459,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "N. Futkeu",
+       "F. Vieira"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -32765,23 +33111,185 @@
    "away": "Eintracht Francfort",
    "lg": "ger.1",
    "why": "Bayer Leverkusen 3e vs Eintracht Francfort 6e · forme 15/15 vs 9/15 · écart moyen en défaite 3.0 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 23,
+   "safe": {
+    "label": "Eintracht Francfort ne perd pas ou perd de 4 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Eintracht Francfort ne perd pas ou perd de 4 buts ou -",
+    "odds": 1.03,
+    "p": 0.9329,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -4,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Bayer Leverkusen",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Bayer Leverkusen",
-     "odds": 1.49,
-     "p": 0.5032,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.04,
+     "p": 0.947,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Eintracht Francfort ne perd pas ou perd de 4 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Eintracht Francfort ne perd pas ou perd de 4 buts ou -",
+     "odds": 1.03,
+     "p": 0.9329,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -4,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "V. Boniface ou P. Schick buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Boniface / P. Schick",
+     "odds": 1.04,
+     "p": 0.8903,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Boniface",
+       "P. Schick"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "P. Schick ou A. Moreira buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. Schick / A. Moreira",
+     "odds": 1.09,
+     "p": 0.8887,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. Schick",
+       "A. Moreira"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "P. Schick ou Christian Kofane buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. Schick / Christian Kofane",
+     "odds": 1.05,
+     "p": 0.8831,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. Schick",
+       "Christian Kofane"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "I. Maza ou P. Schick buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "I. Maza / P. Schick",
+     "odds": 1.11,
+     "p": 0.876,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "I. Maza",
+       "P. Schick"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "P. Schick ou Mo. Diaby buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. Schick / Mo. Diaby",
+     "odds": 1.08,
+     "p": 0.8707,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. Schick",
+       "Mo. Diaby"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "P. Schick ou N. Tella buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "P. Schick / N. Tella",
+     "odds": 1.11,
+     "p": 0.8668,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "P. Schick",
+       "N. Tella"
+      ],
+      "min": 1
+     },
+     "kind": "player",
      "cats": [
       "semi",
       "hard"
@@ -33611,49 +34119,175 @@
   {
    "id": "bc-1300879623876608",
    "sport": "football",
-   "competition": "Allemagne Bundesliga",
+   "competition": "Allemagne Bundesliga • J14",
    "start": "2026-12-19T17:30:00.000Z",
    "home": "RB Leipzig",
    "away": "Borussia Dortmund",
    "lg": "ger.1",
    "why": "RB Leipzig 5e vs Borussia Dortmund 1e · forme 7/15 vs 12/15 · écart moyen en défaite 1.0 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 23,
+   "safe": {
+    "label": "Borussia Dortmund ne perd pas ou perd de 3 buts ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Borussia Dortmund ne perd pas ou perd de 3 buts ou -",
+    "odds": 1.02,
+    "p": 0.8953,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -3,
+     "max": null
+    },
+    "kind": "small_cap",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Borussia Dortmund",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Borussia Dortmund",
-     "odds": 2.72,
-     "p": 0.5009,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.07,
+     "p": 0.9002,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "small_bet",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire RB Leipzig",
-     "market": "Résultat du match (t. rég)",
-     "sel": "RB Leipzig",
-     "odds": 2.12,
-     "p": 0.312,
+     "label": "Borussia Dortmund ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Borussia Dortmund ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.02,
+     "p": 0.8953,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Borussia Dortmund ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Borussia Dortmund ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.11,
+     "p": 0.8273,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Borussia Dortmund ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Borussia Dortmund ne perd pas ou perd de 1 but exactement",
+     "odds": 1.31,
+     "p": 0.7614,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.29,
+     "p": 0.7338,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Les deux équipes marquent",
+     "market": "Les 2 équipes marquent (t. rég)",
+     "sel": "Oui",
+     "odds": 1.32,
+     "p": 0.7261,
+     "cond": {
+      "k": "btts",
+      "yes": true
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "S. Guirassy ou C. Nkunku buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "S. Guirassy / C. Nkunku",
+     "odds": 1.24,
+     "p": 0.7232,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "S. Guirassy",
+       "C. Nkunku"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "A. Nusa ou C. Nkunku buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "A. Nusa / C. Nkunku",
+     "odds": 1.23,
+     "p": 0.6998,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "A. Nusa",
+       "C. Nkunku"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -35146,8 +35780,8 @@
      "label": "Victoire Fribourg",
      "market": "Résultat du match (t. rég)",
      "sel": "Fribourg",
-     "odds": 1.97,
-     "p": 0.5254,
+     "odds": 2.0,
+     "p": 0.5265,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35399,48 +36033,190 @@
    "away": "Hoffenheim",
    "lg": "ger.1",
    "why": "Hoffenheim 13e vs Union Berlin 17e · forme 7/15 vs 0/15 · Union Berlin : 5 défaites de suite · écart moyen en défaite 2.78 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "n_markets": 23,
+   "safe": {
+    "label": "Hoffenheim ne perd pas ou perd de 1 but ou moins",
+    "market": "Écart de buts (t. rég)",
+    "sel": "Hoffenheim ne perd pas ou perd de 1 but exactement",
+    "odds": 1.06,
+    "p": 0.8773,
+    "cond": {
+     "k": "diff",
+     "side": "away",
+     "min": -1,
+     "max": null
+    },
+    "kind": "big_not_lose_by",
+    "cats": [
+     "safe",
+     "semi",
+     "hard"
+    ],
+    "ok": true
+   },
+   "reason": "Retenu pour le Safe",
    "picks": [
     {
-     "label": "Victoire Hoffenheim",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Hoffenheim",
-     "odds": 1.8,
-     "p": 0.4894,
+     "label": "Union Berlin ne perd pas ou perd de 3 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Union Berlin ne perd pas ou perd de 3 buts ou -",
+     "odds": 1.03,
+     "p": 0.9076,
      "cond": {
       "k": "diff",
-      "side": "away",
-      "min": 1,
+      "side": "home",
+      "min": -3,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_cap",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.11,
+     "p": 0.8775,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire Union Berlin",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Union Berlin",
-     "odds": 3.48,
-     "p": 0.3034,
+     "label": "Hoffenheim ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Hoffenheim ne perd pas ou perd de 1 but exactement",
+     "odds": 1.06,
+     "p": 0.8773,
      "cond": {
       "k": "diff",
-      "side": "home",
-      "min": 1,
+      "side": "away",
+      "min": -1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_not_lose_by",
+     "cats": [
+      "safe",
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 5.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 5,5",
+     "odds": 1.12,
+     "p": 0.8461,
+     "cond": {
+      "k": "total",
+      "under": 5.5
+     },
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
+    },
+    {
+     "label": "Union Berlin ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Union Berlin ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.12,
+     "p": 0.8299,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": -2,
+      "max": null
+     },
+     "kind": "small_cap",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Asllani ou A. Hlozek buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Asllani / A. Hlozek",
+     "odds": 1.22,
+     "p": 0.7648,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Asllani",
+       "A. Hlozek"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Asllani ou T. Lemperle buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Asllani / T. Lemperle",
+     "odds": 1.27,
+     "p": 0.7523,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Asllani",
+       "T. Lemperle"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "F. Asllani ou A. Kramaric buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "F. Asllani / A. Kramaric",
+     "odds": 1.21,
+     "p": 0.7314,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "F. Asllani",
+       "A. Kramaric"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
     }
    ],
-   "in": []
+   "in": [
+    {
+     "cat": "safe",
+     "date": "2026-12-20",
+     "label": "Hoffenheim ne perd pas ou perd de 1 but ou moins"
+    },
+    {
+     "cat": "hard",
+     "date": "2026-12-20",
+     "label": "F. Asllani ou M. Aebischer buteur ou passeur décisif (au moins un)"
+    }
+   ]
   },
   {
    "id": "bc-1300880288665602",
@@ -35801,8 +36577,8 @@
      "label": "Victoire Schalke 04",
      "market": "Résultat du match (t. rég)",
      "sel": "Schalke 04",
-     "odds": 2.12,
-     "p": 0.4454,
+     "odds": 2.1,
+     "p": 0.4481,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -35810,24 +36586,6 @@
       "max": null
      },
      "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Borussia M'gladbach",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Borussia M'gladbach",
-     "odds": 2.9,
-     "p": 0.3016,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -36171,7 +36929,7 @@
    "legs_won": 233,
    "legs_rate": 92,
    "roi": -28,
-   "pending": 1
+   "pending": 2
   },
   "semi": {
    "played": 15,
@@ -36191,7 +36949,7 @@
    "legs_won": 171,
    "legs_rate": 65,
    "roi": -81,
-   "pending": 1
+   "pending": 2
   },
   "long": {
    "played": 4,
@@ -36215,10 +36973,10 @@
   "events_upcoming": 75,
   "analysed": 75,
   "with_stats": 68,
-  "stats_calls": 23,
+  "stats_calls": 26,
   "stats_errors": 14,
   "settled": 0,
-  "last_odds": "2026-12-19T03:17:48.190Z",
+  "last_odds": "2026-12-19T04:49:48.798Z",
   "skipped": []
  },
  "log": [
