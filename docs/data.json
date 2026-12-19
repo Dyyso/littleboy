@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:12:54.518168+00:00",
+ "generated": "2026-12-19T19:43:34.045285+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T19:12:54.518168+00:00",
+   "created": "2026-12-19T19:43:34.045285+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T19:12:54.518168+00:00",
+   "created": "2026-12-19T19:43:34.045285+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T19:12:54.518168+00:00",
+   "created": "2026-12-19T19:43:34.045285+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T19:12:54.518168+00:00",
+   "created": "2026-12-19T19:43:34.045285+00:00",
    "name": "Hard"
   },
   {
@@ -2165,8 +2165,8 @@
      },
      "kind": "player",
      "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7 · proba 60 % · cote sous-estimée (Betclic 51 %) · Percan : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 0 passe(s), 1 tirs (1 cadrés)",
      "surprise": true,
      "lg": "esp.2",
      "espn": {
@@ -2550,8 +2550,8 @@
      },
      "kind": "player",
      "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7 · proba 82 % · cote sous-estimée (Betclic 75 %) · Percan : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6) · Cristian Carracedo : 6 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 5)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 0 passe(s), 1 tirs (1 cadrés) | 0 but(s), 0 passe(s), 2 tirs (1 cadrés)",
      "evo": "modifié",
      "prev": "Cordoue ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -2583,8 +2583,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Gérone 4e vs Real Burgos CF 6e · forme 10/15 vs 6/15 · Real Burgos CF : 1 défaites de suite · écart moyen en défaite 1.43 · proba 94 % · cote sous-estimée (Betclic 85 %) · historique compatible : Girona 15/15, Burgos 14/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "evo": "repris",
      "lg": "esp.2",
      "espn": {
@@ -2592,8 +2592,7 @@
       "id": "401883084",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "3-1 · 86'"
+     }
     },
     {
      "event_id": "bc-1306262197260288",
@@ -2862,16 +2861,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7 · proba 96 % · historique compatible : Córdoba 14/15, Real Sociedad II 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401882285",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "2-2 · 84'"
+     }
     },
     {
      "event_id": "bc-1306176051482624",
@@ -2894,16 +2892,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Gérone 4e vs Real Burgos CF 6e · forme 10/15 vs 6/15 · Real Burgos CF : 1 défaites de suite · écart moyen en défaite 1.43 · proba 94 % · cote sous-estimée (Betclic 85 %) · historique compatible : Girona 15/15, Burgos 14/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-1",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883084",
       "swap": false,
       "day": "20261219"
-     },
-     "live": "3-1 · 86'"
+     }
     },
     {
      "event_id": "bc-1306262197260288",
@@ -2941,7 +2938,7 @@
    "p": 0.3959,
    "id": "2026-12-19-safe",
    "date": "2026-12-19",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-19T03:25:00.214352+00:00",
    "name": "Safe"
   },
@@ -3215,8 +3212,8 @@
      },
      "kind": "player",
      "why": "Cordoue 8e vs Real Sociedad B 20e · forme 10/15 vs 4/15 · Real Sociedad B : 1 défaites de suite · écart moyen en défaite 1.7 · proba 82 % · cote sous-estimée (Betclic 75 %) · Percan : 9 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6) · Cristian Carracedo : 6 but(s)/passe(s) déc. sur 7 matchs joués (5 derniers : 5)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 0 passe(s), 1 tirs (1 cadrés) | 0 but(s), 0 passe(s), 2 tirs (1 cadrés)",
      "evo": "repris",
      "lg": "esp.2",
      "espn": {
@@ -3250,8 +3247,8 @@
      },
      "kind": "player",
      "why": "Gérone 4e vs Real Burgos CF 6e · forme 10/15 vs 6/15 · Real Burgos CF : 1 défaites de suite · écart moyen en défaite 1.43 · proba 64 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 1 tirs (0 cadrés) | absent",
      "evo": "modifié",
      "prev": "Gérone ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.2",
@@ -45238,22 +45235,22 @@
  ],
  "stats": {
   "safe": {
-   "played": 15,
+   "played": 16,
    "won": 6,
-   "rate": 40,
-   "legs": 257,
-   "legs_won": 237,
+   "rate": 38,
+   "legs": 259,
+   "legs_won": 238,
    "legs_rate": 92,
-   "roi": -28,
-   "pending": 2
+   "roi": -32,
+   "pending": 1
   },
   "semi": {
    "played": 16,
    "won": 3,
    "rate": 19,
-   "legs": 266,
-   "legs_won": 212,
-   "legs_rate": 80,
+   "legs": 268,
+   "legs_won": 213,
+   "legs_rate": 79,
    "roi": -74,
    "pending": 1
   },
@@ -45261,8 +45258,8 @@
    "played": 16,
    "won": 1,
    "rate": 6,
-   "legs": 270,
-   "legs_won": 173,
+   "legs": 272,
+   "legs_won": 174,
    "legs_rate": 64,
    "roi": -82,
    "pending": 1
@@ -45278,10 +45275,10 @@
    "pending": 0
   },
   "shot": {
-   "played": 38,
-   "won": 15,
-   "rate": 39,
-   "pending": 8
+   "played": 39,
+   "won": 16,
+   "rate": 41,
+   "pending": 7
   }
  },
  "diag": {
@@ -45289,9 +45286,9 @@
   "events_upcoming": 60,
   "analysed": 60,
   "with_stats": 57,
-  "stats_calls": 50,
-  "stats_errors": 41,
-  "settled": 0,
+  "stats_calls": 49,
+  "stats_errors": 38,
+  "settled": 7,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
@@ -45307,9 +45304,9 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
-  "Résultat introuvable chez ESPN : Ittihad Tanger – Union Touarga (Maroc Botola Pro • J11) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request"
  ]
 }
