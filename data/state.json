@@ -30664,7 +30664,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T05:42:04.980698+00:00",
+   "created": "2026-12-19T05:43:26.814949+00:00",
    "single": true
   },
   "2026-12-20-safe": {
@@ -30862,7 +30862,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:42:04.980698+00:00"
+   "created": "2026-12-19T05:43:26.814949+00:00"
   },
   "2026-12-20-hard": {
    "cat": "hard",
@@ -31070,7 +31070,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:42:04.980698+00:00"
+   "created": "2026-12-19T05:43:26.814949+00:00"
   },
   "2026-12-20-semi": {
    "cat": "semi",
@@ -31279,7 +31279,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T05:42:04.980698+00:00"
+   "created": "2026-12-19T05:43:26.814949+00:00"
   }
  },
  "log": [
@@ -31344,7 +31344,7 @@
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/alg.1/standings : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-19T05:42:04.980698+00:00",
+ "last_run": "2026-12-19T05:43:26.814949+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
@@ -34373,8 +34373,8 @@
      "label": "Victoire Heerenveen",
      "market": "Résultat du match (t. rég)",
      "sel": "Heerenveen",
-     "odds": 2.07,
-     "p": 0.5535,
+     "odds": 2.22,
+     "p": 0.5516,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34406,8 +34406,8 @@
      "label": "Victoire Fortuna Sittard",
      "market": "Résultat du match (t. rég)",
      "sel": "Fortuna Sittard",
-     "odds": 2.3,
-     "p": 0.4725,
+     "odds": 2.7,
+     "p": 0.4636,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34425,49 +34425,159 @@
   "bc-1301390536224768": {
    "id": "bc-1301390536224768",
    "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
+   "competition": "Pays-Bas Eredivisie • J17",
    "start": "2026-12-19T15:30:00.000Z",
    "home": "SBV Excelsior",
    "away": "AZ",
    "lg": "ned.1",
    "why": "AZ 5e vs SBV Excelsior 8e · forme 7/15 vs 9/15 · écart moyen en défaite 3.0",
-   "n_markets": 1,
+   "n_markets": 87,
    "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
+   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
    "picks": [
     {
-     "label": "Victoire AZ",
-     "market": "Résultat du match (t. rég)",
-     "sel": "AZ",
-     "odds": 1.55,
-     "p": 0.5019,
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.963,
      "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 0.5
      },
-     "kind": "big_win",
+     "kind": "other",
      "cats": [
       "semi",
       "hard"
      ]
     },
     {
-     "label": "Victoire SBV Excelsior",
-     "market": "Résultat du match (t. rég)",
-     "sel": "SBV Excelsior",
-     "odds": 4.65,
-     "p": 0.3174,
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.16,
+     "p": 0.8739,
      "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
+      "k": "total",
+      "over": 1.5
      },
-     "kind": "small_bet",
+     "kind": "other",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "AZ ne perd pas ou perd de 1 but ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "AZ ne perd pas ou perd de 1 but exactement",
+     "odds": 1.05,
+     "p": 0.8539,
+     "cond": {
+      "k": "diff",
+      "side": "away",
+      "min": -1,
+      "max": null
+     },
+     "kind": "big_not_lose_by",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Meerdink ou Ro-Zangelo Daal buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Meerdink / Ro-Zangelo Daal",
+     "odds": 1.3,
+     "p": 0.7631,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Meerdink",
+       "Ro-Zangelo Daal"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Meerdink ou Bendegúz Kovács buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Meerdink / Bendegúz Kovács",
+     "odds": 1.22,
+     "p": 0.7303,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Meerdink",
+       "Bendegúz Kovács"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Bendegúz Kovács ou Ro-Zangelo Daal buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "Bendegúz Kovács / Ro-Zangelo Daal",
+     "odds": 1.3,
+     "p": 0.6955,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "Bendegúz Kovács",
+       "Ro-Zangelo Daal"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 2,5",
+     "odds": 1.54,
+     "p": 0.6913,
+     "cond": {
+      "k": "total",
+      "over": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "M. Meerdink ou Weslley buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "M. Meerdink / Weslley",
+     "odds": 1.31,
+     "p": 0.6834,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "M. Meerdink",
+       "Weslley"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -34481,7 +34591,7 @@
    "home": "Feyenoord",
    "away": "Twente",
    "lg": "ned.1",
-   "why": "Feyenoord 6e vs Twente 4e · forme 1/15 vs 10/15 · Twente : 1 défaites de suite · écart moyen en défaite 1.17 · 2 confrontations",
+   "why": "Twente 4e vs Feyenoord 6e · forme 10/15 vs 1/15 · Feyenoord : 2 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -34490,15 +34600,15 @@
      "label": "Victoire Twente",
      "market": "Résultat du match (t. rég)",
      "sel": "Twente",
-     "odds": 2.87,
-     "p": 0.4197,
+     "odds": 2.95,
+     "p": 0.4199,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": 1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
@@ -34508,15 +34618,15 @@
      "label": "Victoire Feyenoord",
      "market": "Résultat du match (t. rég)",
      "sel": "Feyenoord",
-     "odds": 2.03,
-     "p": 0.3314,
+     "odds": 2.1,
+     "p": 0.3304,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 1,
       "max": null
      },
-     "kind": "big_win",
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -34541,8 +34651,8 @@
      "label": "Victoire NEC Nimègue",
      "market": "Résultat du match (t. rég)",
      "sel": "NEC Nimègue",
-     "odds": 1.47,
-     "p": 0.5278,
+     "odds": 1.45,
+     "p": 0.5323,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34574,8 +34684,8 @@
      "label": "Victoire Cambuur Leeuwarden",
      "market": "Résultat du match (t. rég)",
      "sel": "Cambuur Leeuwarden",
-     "odds": 2.7,
-     "p": 0.3786,
+     "odds": 2.55,
+     "p": 0.384,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -34592,8 +34702,8 @@
      "label": "Victoire Groningen",
      "market": "Résultat du match (t. rég)",
      "sel": "Groningen",
-     "odds": 2.18,
-     "p": 0.3534,
+     "odds": 2.42,
+     "p": 0.348,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -34924,8 +35034,8 @@
      "label": "Victoire Ajax Amsterdam",
      "market": "Résultat du match (t. rég)",
      "sel": "Ajax Amsterdam",
-     "odds": 1.6,
-     "p": 0.5621,
+     "odds": 1.61,
+     "p": 0.5643,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -35191,8 +35301,8 @@
      "label": "Victoire PSV Eindhoven",
      "market": "Résultat du match (t. rég)",
      "sel": "PSV Eindhoven",
-     "odds": 1.08,
-     "p": 0.6997,
+     "odds": 1.11,
+     "p": 0.6981,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38864,7 +38974,7 @@
    "away": "Caykur Rizespor",
    "lg": "tur.1",
    "why": "Besiktas 4e vs Caykur Rizespor 9e · forme 13/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations",
-   "n_markets": 50,
+   "n_markets": 85,
    "safe": {
     "label": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
     "market": "Écart de buts (t. rég)",
