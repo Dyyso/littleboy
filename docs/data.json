@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:00:21.826248+00:00",
+ "generated": "2026-12-19T07:03:25.470209+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T07:00:21.826248+00:00",
+   "created": "2026-12-19T07:03:25.470209+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -739,7 +739,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T07:00:21.826248+00:00",
+   "created": "2026-12-19T07:03:25.470209+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1278,7 +1278,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T07:00:21.826248+00:00",
+   "created": "2026-12-19T07:03:25.470209+00:00",
    "name": "Safe"
   },
   {
@@ -1846,7 +1846,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T07:00:21.826248+00:00",
+   "created": "2026-12-19T07:03:25.470209+00:00",
    "name": "Hard"
   },
   {
@@ -37624,7 +37624,7 @@
   {
    "id": "bc-1306165391654930",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J19",
    "start": "2026-12-19T17:30:00.000Z",
    "home": "Real Sociedad B",
    "away": "Cordoue",
@@ -37636,7 +37636,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Cordoue ne perd pas ou perd de 2 buts ou -",
     "odds": 1.02,
-    "p": 0.9599,
+    "p": 0.9601,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -37658,7 +37658,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Cordoue ne perd pas ou perd de 2 buts ou -",
      "odds": 1.02,
-     "p": 0.9599,
+     "p": 0.9601,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37677,7 +37677,7 @@
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
      "odds": 1.1,
-     "p": 0.8827,
+     "p": 0.8801,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -37693,7 +37693,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Cordoue ne perd pas ou perd de 1 but exactement",
      "odds": 1.1,
-     "p": 0.8425,
+     "p": 0.8428,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -37710,8 +37710,8 @@
      "label": "Diego Percan ou C. Carracedo buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Diego Percan / C. Carracedo",
-     "odds": 1.24,
-     "p": 0.8151,
+     "odds": 1.26,
+     "p": 0.808,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37731,8 +37731,8 @@
      "label": "Diego Percan ou Enol Rodríguez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Diego Percan / Enol Rodríguez",
-     "odds": 1.26,
-     "p": 0.7572,
+     "odds": 1.27,
+     "p": 0.7538,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37751,8 +37751,8 @@
      "label": "Diego Percan ou G. Carrera buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "Diego Percan / G. Carrera",
-     "odds": 1.27,
-     "p": 0.7542,
+     "odds": 1.28,
+     "p": 0.7508,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37768,17 +37768,17 @@
      ]
     },
     {
-     "label": "Diego Percan ou I. Bancalero buteur ou passeur décisif (au moins un)",
+     "label": "C. Carracedo ou Enol Rodríguez buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Diego Percan / I. Bancalero",
-     "odds": 1.27,
-     "p": 0.7291,
+     "sel": "C. Carracedo / Enol Rodríguez",
+     "odds": 1.29,
+     "p": 0.7315,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
-       "Diego Percan",
-       "I. Bancalero"
+       "C. Carracedo",
+       "Enol Rodríguez"
       ],
       "min": 1
      },
@@ -37788,22 +37788,20 @@
      ]
     },
     {
-     "label": "Diego Percan ou S. Javier buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "Diego Percan / S. Javier",
-     "odds": 1.27,
-     "p": 0.7291,
+     "label": "Cordoue ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Nul ou Cordoue",
+     "odds": 1.36,
+     "p": 0.7262,
      "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "Diego Percan",
-       "S. Javier"
-      ],
-      "min": 1
+      "k": "diff",
+      "side": "away",
+      "min": 0,
+      "max": null
      },
-     "kind": "player",
+     "kind": "vn",
      "cats": [
+      "semi",
       "hard"
      ]
     }
@@ -37834,7 +37832,7 @@
   {
    "id": "bc-1306176051482624",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J19",
    "start": "2026-12-19T17:30:00.000Z",
    "home": "Real Burgos CF",
    "away": "Gérone",
@@ -37845,7 +37843,7 @@
     "label": "Gérone ne perd pas ou perd de 1 but ou moins",
     "market": "Écart de buts (t. rég)",
     "sel": "Gérone ne perd pas ou perd de 1 but exactement",
-    "odds": 1.08,
+    "odds": 1.09,
     "p": 0.9372,
     "cond": {
      "k": "diff",
@@ -37867,7 +37865,7 @@
      "label": "Gérone ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Gérone ne perd pas ou perd de 1 but exactement",
-     "odds": 1.08,
+     "odds": 1.09,
      "p": 0.9372,
      "cond": {
       "k": "diff",
@@ -37886,7 +37884,7 @@
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
-     "odds": 1.03,
+     "odds": 1.04,
      "p": 0.9118,
      "cond": {
       "k": "total",
@@ -37902,7 +37900,7 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.26,
+     "odds": 1.29,
      "p": 0.7324,
      "cond": {
       "k": "total",
@@ -37918,8 +37916,8 @@
      "label": "V. Vanat ou O. Pyshchur buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "V. Vanat / O. Pyshchur",
-     "odds": 1.45,
-     "p": 0.6386,
+     "odds": 1.43,
+     "p": 0.6475,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37938,7 +37936,7 @@
      "label": "Gérone ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Gérone",
-     "odds": 1.34,
+     "odds": 1.4,
      "p": 0.6358,
      "cond": {
       "k": "diff",
@@ -37953,11 +37951,31 @@
      ]
     },
     {
+     "label": "V. Vanat ou I. Ribas buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "V. Vanat / I. Ribas",
+     "odds": 1.49,
+     "p": 0.6214,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "V. Vanat",
+       "I. Ribas"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
+      "hard"
+     ]
+    },
+    {
      "label": "C. Stuani ou O. Pyshchur buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "C. Stuani / O. Pyshchur",
-     "odds": 1.48,
-     "p": 0.6256,
+     "odds": 1.49,
+     "p": 0.6214,
      "cond": {
       "k": "players_any",
       "stat": "ga",
@@ -37976,34 +37994,14 @@
      "label": "V. Vanat ou J. Karrikaburu buteur ou passeur décisif (au moins un)",
      "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
      "sel": "V. Vanat / J. Karrikaburu",
-     "odds": 1.43,
-     "p": 0.6244,
+     "odds": 1.47,
+     "p": 0.6112,
      "cond": {
       "k": "players_any",
       "stat": "ga",
       "players": [
        "V. Vanat",
        "J. Karrikaburu"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "J. Karrikaburu ou O. Pyshchur buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "J. Karrikaburu / O. Pyshchur",
-     "odds": 1.49,
-     "p": 0.6214,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "J. Karrikaburu",
-       "O. Pyshchur"
       ],
       "min": 1
      },
@@ -38802,7 +38800,7 @@
   {
    "id": "bc-1306262197260288",
    "sport": "football",
-   "competition": "Espagne LaLiga 2",
+   "competition": "Espagne LaLiga 2 • J19",
    "start": "2026-12-19T20:00:00.000Z",
    "home": "Almeria",
    "away": "Real Valladolid",
@@ -38814,7 +38812,7 @@
     "market": "Écart de buts (t. rég)",
     "sel": "Real Valladolid ne perd pas ou perd de 2 buts ou -",
     "odds": 1.08,
-    "p": 0.8987,
+    "p": 0.899,
     "cond": {
      "k": "diff",
      "side": "away",
@@ -38836,7 +38834,7 @@
      "market": "Écart de buts (t. rég)",
      "sel": "Real Valladolid ne perd pas ou perd de 3 buts ou -",
      "odds": 1.02,
-     "p": 0.9766,
+     "p": 0.9768,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38851,11 +38849,27 @@
      ]
     },
     {
+     "label": "Plus de 0.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 0,5",
+     "odds": 1.02,
+     "p": 0.9428,
+     "cond": {
+      "k": "total",
+      "over": 0.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Real Valladolid ne perd pas ou perd de 2 buts ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Real Valladolid ne perd pas ou perd de 2 buts ou -",
      "odds": 1.08,
-     "p": 0.8987,
+     "p": 0.899,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38873,8 +38887,8 @@
      "label": "Plus de 1.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 1,5",
-     "odds": 1.17,
-     "p": 0.8151,
+     "odds": 1.18,
+     "p": 0.8116,
      "cond": {
       "k": "total",
       "over": 1.5
@@ -38910,7 +38924,7 @@
      "market": "Double chance (t. rég)",
      "sel": "Almeria ou Nul",
      "odds": 1.2,
-     "p": 0.757,
+     "p": 0.7573,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -38927,8 +38941,8 @@
      "label": "Real Valladolid ne perd pas ou perd de 1 but ou moins",
      "market": "Écart de buts (t. rég)",
      "sel": "Real Valladolid ne perd pas ou perd de 1 but exactement",
-     "odds": 1.3,
-     "p": 0.751,
+     "odds": 1.29,
+     "p": 0.7513,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -38953,26 +38967,6 @@
       "players": [
        "M. de la Fuente",
        "I. Koné"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "I. Koné ou Leo Baptistao buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Koné / Leo Baptistao",
-     "odds": 1.27,
-     "p": 0.7291,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "I. Koné",
-       "Leo Baptistao"
       ],
       "min": 1
      },
@@ -44638,10 +44632,10 @@
   "events_upcoming": 88,
   "analysed": 88,
   "with_stats": 81,
-  "stats_calls": 23,
+  "stats_calls": 14,
   "stats_errors": 14,
-  "settled": 3,
-  "last_odds": "2026-12-19T06:59:44.879Z",
+  "settled": 0,
+  "last_odds": "2026-12-19T07:03:05.006Z",
   "skipped": []
  },
  "log": [
