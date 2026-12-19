@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T06:49:08.343833+00:00",
+ "generated": "2026-12-19T06:50:25.571615+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T06:49:08.343833+00:00",
+   "created": "2026-12-19T06:50:25.571615+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -703,26 +703,27 @@
     {
      "event_id": "bc-1300879805272064",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J17",
      "start": "2026-12-20T17:30:00.000Z",
      "home": "Getafe",
      "away": "Levante",
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.24,
-     "p": 0.7932,
-     "p_market": 0.7787,
+     "label": "Levante ne perd pas ou perd de 2 buts ou moins",
+     "market": "Écart de buts (t. rég)",
+     "sel": "Levante ne perd pas ou perd de 2 buts ou -",
+     "odds": 1.02,
+     "p": 0.9869,
+     "p_market": 0.9376,
      "cond": {
-      "k": "total",
-      "under": 3.5
+      "k": "diff",
+      "side": "away",
+      "min": -2,
+      "max": null
      },
-     "kind": "other",
-     "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 1/15 · Getafe : 2 défaites de suite · écart moyen en défaite 2.33 · proba 79 %",
+     "kind": "big_not_lose_by",
+     "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 1/15 · Getafe : 2 défaites de suite · écart moyen en défaite 2.33 · proba 99 % · cote sous-estimée (Betclic 94 %) · historique compatible : Levante 15/15, Getafe 15/15",
      "result": null,
      "score": "",
-     "evo": "modifié",
-     "prev": "Levante ne perd pas ou perd de 2 buts ou moins",
+     "evo": "repris",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
@@ -732,13 +733,13 @@
      }
     }
    ],
-   "odds": 24.45,
-   "p": 0.0325,
+   "odds": 20.11,
+   "p": 0.0404,
    "based_on": "2026-12-20-safe",
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:49:08.343833+00:00",
+   "created": "2026-12-19T06:50:25.571615+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1243,7 +1244,7 @@
     {
      "event_id": "bc-1300879805272064",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J17",
      "start": "2026-12-20T17:30:00.000Z",
      "home": "Getafe",
      "away": "Levante",
@@ -1277,7 +1278,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:49:08.343833+00:00",
+   "created": "2026-12-19T06:50:25.571615+00:00",
    "name": "Safe"
   },
   {
@@ -1808,7 +1809,7 @@
     {
      "event_id": "bc-1300879805272064",
      "sport": "football",
-     "competition": "Espagne LaLiga",
+     "competition": "Espagne LaLiga • J17",
      "start": "2026-12-20T17:30:00.000Z",
      "home": "Getafe",
      "away": "Levante",
@@ -1829,7 +1830,7 @@
      "result": null,
      "score": "",
      "evo": "modifié",
-     "prev": "Moins de 3.5 buts",
+     "prev": "Levante ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
@@ -1845,7 +1846,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T06:49:08.343833+00:00",
+   "created": "2026-12-19T06:50:25.571615+00:00",
    "name": "Hard"
   },
   {
@@ -43019,13 +43020,13 @@
   {
    "id": "bc-1300879805272064",
    "sport": "football",
-   "competition": "Espagne LaLiga",
+   "competition": "Espagne LaLiga • J17",
    "start": "2026-12-20T17:30:00.000Z",
    "home": "Getafe",
    "away": "Levante",
    "lg": "esp.1",
    "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 1/15 · Getafe : 2 défaites de suite · écart moyen en défaite 2.33",
-   "n_markets": 23,
+   "n_markets": 52,
    "safe": {
     "label": "Levante ne perd pas ou perd de 2 buts ou moins",
     "market": "Écart de buts (t. rég)",
@@ -43068,38 +43069,6 @@
      ]
     },
     {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.02,
-     "p": 0.9682,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.07,
-     "p": 0.9125,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Plus de 0.5 buts",
      "market": "Nombre total de buts (t. rég)",
      "sel": "+ de 0,5",
@@ -43134,40 +43103,6 @@
      ]
     },
     {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.24,
-     "p": 0.7932,
-     "cond": {
-      "k": "total",
-      "under": 3.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Getafe ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Getafe ne perd pas ou perd de 1 but exactement",
-     "odds": 1.08,
-     "p": 0.7551,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Levante ou nul (VN)",
      "market": "Double chance (t. rég)",
      "sel": "Nul ou Levante",
@@ -43182,6 +43117,76 @@
      "kind": "vn",
      "cats": [
       "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Plus de 1.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "+ de 1,5",
+     "odds": 1.36,
+     "p": 0.6854,
+     "cond": {
+      "k": "total",
+      "over": 1.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Getafe ou nul (VN)",
+     "market": "Double chance (t. rég)",
+     "sel": "Getafe ou Nul",
+     "odds": 1.35,
+     "p": 0.6384,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 0,
+      "max": null
+     },
+     "kind": "small_bet",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "Moins de 2.5 buts",
+     "market": "Nombre total de buts (t. rég)",
+     "sel": "- de 2,5",
+     "odds": 1.64,
+     "p": 0.5884,
+     "cond": {
+      "k": "total",
+      "under": 2.5
+     },
+     "kind": "other",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
+     "label": "E. Unal ou K. Etta buteur ou passeur décisif (au moins un)",
+     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
+     "sel": "E. Unal / K. Etta",
+     "odds": 1.59,
+     "p": 0.5823,
+     "cond": {
+      "k": "players_any",
+      "stat": "ga",
+      "players": [
+       "E. Unal",
+       "K. Etta"
+      ],
+      "min": 1
+     },
+     "kind": "player",
+     "cats": [
       "hard"
      ]
     }
@@ -43200,7 +43205,7 @@
     {
      "cat": "semi",
      "date": "2026-12-20",
-     "label": "Moins de 3.5 buts"
+     "label": "Levante ne perd pas ou perd de 2 buts ou moins"
     }
    ]
   },
@@ -44552,10 +44557,10 @@
   "events_upcoming": 88,
   "analysed": 88,
   "with_stats": 81,
-  "stats_calls": 20,
+  "stats_calls": 14,
   "stats_errors": 14,
   "settled": 0,
-  "last_odds": "2026-12-19T06:48:46.060Z",
+  "last_odds": "2026-12-19T06:50:04.016Z",
   "skipped": []
  },
  "log": [
