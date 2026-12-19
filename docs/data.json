@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:28:41.571193+00:00",
+ "generated": "2026-12-19T17:55:19.442211+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T17:28:41.571193+00:00",
+   "created": "2026-12-19T17:55:19.442211+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T17:28:41.571193+00:00",
+   "created": "2026-12-19T17:55:19.442211+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T17:28:41.571193+00:00",
+   "created": "2026-12-19T17:55:19.442211+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T17:28:41.571193+00:00",
+   "created": "2026-12-19T17:55:19.442211+00:00",
    "name": "Hard"
   },
   {
@@ -2591,7 +2591,8 @@
       "id": "401883084",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-0 · 26'"
     },
     {
      "event_id": "bc-1306262197260288",
@@ -2867,7 +2868,8 @@
       "id": "401882285",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "1-1 · 26'"
     },
     {
      "event_id": "bc-1306176051482624",
@@ -2898,7 +2900,8 @@
       "id": "401883084",
       "swap": false,
       "day": "20261219"
-     }
+     },
+     "live": "0-0 · 26'"
     },
     {
      "event_id": "bc-1306262197260288",
@@ -45047,7 +45050,7 @@
    "home": "Hull",
    "away": "Liverpool",
    "lg": "eng.1",
-   "why": "Liverpool 4e vs Hull 7e · forme 8/15 vs 13/15 · écart moyen en défaite 1.0",
+   "why": "Liverpool 4e vs Hull 7e · forme 8/15 vs 10/15 · Hull : 1 défaites de suite · écart moyen en défaite 1.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -45057,7 +45060,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Liverpool",
      "odds": 1.52,
-     "p": 0.3654,
+     "p": 0.3904,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -45075,30 +45078,12 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 4.15,
-     "p": 0.3309,
+     "p": 0.3322,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
       "max": 0
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Hull",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Hull",
-     "odds": 4.9,
-     "p": 0.3037,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
      },
      "kind": "small_bet",
      "cats": [
@@ -45365,12 +45350,12 @@
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 67,
-  "analysed": 67,
-  "with_stats": 64,
-  "stats_calls": 48,
+  "events_upcoming": 61,
+  "analysed": 61,
+  "with_stats": 58,
+  "stats_calls": 56,
   "stats_errors": 38,
-  "settled": 4,
+  "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
