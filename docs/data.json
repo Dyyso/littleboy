@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:29:21.689798+00:00",
+ "generated": "2026-12-19T19:12:54.518168+00:00",
  "today": "2026-12-19",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-19T18:29:21.689798+00:00",
+   "created": "2026-12-19T19:12:54.518168+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T18:29:21.689798+00:00",
+   "created": "2026-12-19T19:12:54.518168+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T18:29:21.689798+00:00",
+   "created": "2026-12-19T19:12:54.518168+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-19T18:29:21.689798+00:00",
+   "created": "2026-12-19T19:12:54.518168+00:00",
    "name": "Hard"
   },
   {
@@ -2523,7 +2523,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Ittihad Tanger ne perd pas ou perd de 1 but ou moins",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1306165391654930",
@@ -2592,7 +2593,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-1 · HT"
+     "live": "3-1 · 86'"
     },
     {
      "event_id": "bc-1306262197260288",
@@ -2837,7 +2838,8 @@
      "why": "Ittihad Tanger 6e vs Union Touarga 12e · forme 0/15 vs 0/15 · proba 89 %",
      "result": null,
      "score": "",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1306165391654930",
@@ -2869,7 +2871,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "1-2 · HT"
+     "live": "2-2 · 84'"
     },
     {
      "event_id": "bc-1306176051482624",
@@ -2901,7 +2903,7 @@
       "swap": false,
       "day": "20261219"
      },
-     "live": "0-1 · HT"
+     "live": "3-1 · 86'"
     },
     {
      "event_id": "bc-1306262197260288",
@@ -3186,7 +3188,8 @@
      "score": "",
      "evo": "modifié",
      "prev": "Moins de 3.5 buts",
-     "lg": "mar.1"
+     "lg": "mar.1",
+     "warned": true
     },
     {
      "event_id": "bc-1306165391654930",
@@ -32706,73 +32709,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1305096320208899",
-   "sport": "football",
-   "competition": "Arabie Saoudite PL",
-   "start": "2026-12-18T13:00:00.000Z",
-   "home": "Al-Khaleej",
-   "away": "Diriyah Club",
-   "lg": "ksa.1",
-   "why": "Al-Khaleej 11e vs Diriyah Club 10e · forme 4/15 vs 2/15 · écart moyen en défaite 2.0",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.45,
-     "p": 0.3607,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    },
-    {
-     "label": "Victoire Al-Khaleej",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al-Khaleej",
-     "odds": 2.58,
-     "p": 0.3289,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Diriyah Club",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Diriyah Club",
-     "odds": 2.37,
-     "p": 0.3104,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1295067600949248",
    "sport": "football",
    "competition": "Turquie Super Lig",
@@ -45353,8 +45289,8 @@
   "events_upcoming": 60,
   "analysed": 60,
   "with_stats": 57,
-  "stats_calls": 47,
-  "stats_errors": 38,
+  "stats_calls": 50,
+  "stats_errors": 41,
   "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
@@ -45371,9 +45307,9 @@
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
   "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/mar.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
+  "Résultat introuvable chez ESPN : Ittihad Tanger – Union Touarga (Maroc Botola Pro • J11) · aucun match ESPN ce jour",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 504: Gateway Time-out"
  ]
 }
