@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:04:23.610740+00:00",
+ "generated": "2026-12-20T15:41:59.450966+00:00",
  "today": "2026-12-20",
  "coupons": [
   {
@@ -63,8 +63,8 @@
      },
      "kind": "player",
      "why": "Cambuur Leeuwarden 12e vs Groningen 8e · forme 4/15 vs 5/15 · écart moyen en défaite 2.12 · proba 63 % · cote sous-estimée (Betclic 51 %) · Thom Van Bergen : 11 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 6)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 1 passe(s), 5 tirs (1 cadrés)",
      "surprise": true,
      "lg": "ned.1",
      "espn": {
@@ -326,8 +326,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Twente 4e vs Feyenoord 6e · forme 10/15 vs 1/15 · Feyenoord : 2 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations · proba 82 % · cote sous-estimée (Betclic 75 %) · historique compatible : FC Twente 15/15, Feyenoord Rotterdam 10/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-4",
      "evo": "modifié",
      "prev": "Twente ne perd pas ou perd de 2 buts ou moins",
      "lg": "ned.1",
@@ -336,8 +336,7 @@
       "id": "401875509",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-3 · 74'"
+     }
     },
     {
      "event_id": "bc-1299816452718598",
@@ -369,7 +368,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-2 · HT"
+     "live": "1-2 · 82'"
     },
     {
      "event_id": "bc-1299816812400751",
@@ -403,7 +402,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-0 · HT"
+     "live": "2-1 · 78'"
     },
     {
      "event_id": "bc-1299816894201859",
@@ -473,7 +472,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-1 · 46'"
+     "live": "1-2 · 84'"
     },
     {
      "event_id": "bc-1300879932157952",
@@ -507,7 +506,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-0 · HT"
+     "live": "1-0 · 82'"
     },
     {
      "event_id": "bc-1300880057991168",
@@ -540,7 +539,8 @@
       "id": "401882764",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 27'"
     },
     {
      "event_id": "bc-1306986410934272",
@@ -572,7 +572,8 @@
       "id": "401883080",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 26'"
     },
     {
      "event_id": "bc-1306997919076352",
@@ -604,7 +605,8 @@
       "id": "401885361",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-1 · 11'"
     },
     {
      "event_id": "bc-1301390877011968",
@@ -992,16 +994,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Twente 4e vs Feyenoord 6e · forme 10/15 vs 1/15 · Feyenoord : 2 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations · proba 90 % · historique compatible : FC Twente 15/15, Feyenoord Rotterdam 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-4",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
       "id": "401875509",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-3 · 74'"
+     }
     },
     {
      "event_id": "bc-1299816452718598",
@@ -1033,7 +1034,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-2 · HT"
+     "live": "1-2 · 82'"
     },
     {
      "event_id": "bc-1299816812400751",
@@ -1065,7 +1066,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-0 · HT"
+     "live": "2-1 · 78'"
     },
     {
      "event_id": "bc-1299816894201859",
@@ -1097,7 +1098,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-0 · HT"
+     "live": "4-0 · 83'"
     },
     {
      "event_id": "bc-1300879847227392",
@@ -1129,7 +1130,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-1 · 46'"
+     "live": "1-2 · 84'"
     },
     {
      "event_id": "bc-1300879932157952",
@@ -1161,7 +1162,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-0 · HT"
+     "live": "1-0 · 82'"
     },
     {
      "event_id": "bc-1300880057991168",
@@ -1192,7 +1193,8 @@
       "id": "401882764",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 27'"
     },
     {
      "event_id": "bc-1306986410934272",
@@ -1223,7 +1225,8 @@
       "id": "401883080",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 26'"
     },
     {
      "event_id": "bc-1306997919076352",
@@ -1254,7 +1257,8 @@
       "id": "401885361",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-1 · 11'"
     },
     {
      "event_id": "bc-1301390877011968",
@@ -1639,8 +1643,8 @@
      },
      "kind": "player",
      "why": "Twente 4e vs Feyenoord 6e · forme 10/15 vs 1/15 · Feyenoord : 2 défaites de suite · écart moyen en défaite 1.33 · 2 confrontations · proba 65 % · cote sous-estimée (Betclic 54 %) · Wout Weghorst : 7 but(s) sur 10 matchs joués (5 derniers : 5) · Sem Steijn : 4 but(s) sur 6 matchs joués (5 derniers : 4) · contre cet adversaire : 3 en 2",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "joueur absent (remboursé)",
      "evo": "modifié",
      "prev": "Twente ne perd pas ou perd de 1 but ou moins",
      "lg": "ned.1",
@@ -1680,7 +1684,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-2 · HT"
+     "live": "1-2 · 82'"
     },
     {
      "event_id": "bc-1299816812400751",
@@ -1714,7 +1718,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-0 · HT"
+     "live": "2-1 · 78'"
     },
     {
      "event_id": "bc-1299816894201859",
@@ -1783,7 +1787,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-1 · 46'"
+     "live": "1-2 · 84'"
     },
     {
      "event_id": "bc-1300879932157952",
@@ -1816,7 +1820,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-0 · HT"
+     "live": "1-0 · 82'"
     },
     {
      "event_id": "bc-1300880057991168",
@@ -1885,7 +1889,8 @@
       "id": "401883080",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 26'"
     },
     {
      "event_id": "bc-1306997919076352",
@@ -1916,7 +1921,8 @@
       "id": "401885361",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-1 · 11'"
     },
     {
      "event_id": "bc-1301390877011968",
@@ -44113,8 +44119,8 @@
    "played": 16,
    "won": 6,
    "rate": 38,
-   "legs": 264,
-   "legs_won": 243,
+   "legs": 265,
+   "legs_won": 244,
    "legs_rate": 92,
    "roi": -32,
    "pending": 1
@@ -44123,9 +44129,9 @@
    "played": 17,
    "won": 3,
    "rate": 18,
-   "legs": 273,
-   "legs_won": 217,
-   "legs_rate": 79,
+   "legs": 274,
+   "legs_won": 218,
+   "legs_rate": 80,
    "roi": -75,
    "pending": 0
   },
@@ -44150,20 +44156,20 @@
    "pending": 0
   },
   "shot": {
-   "played": 43,
-   "won": 18,
-   "rate": 42,
-   "pending": 3
+   "played": 44,
+   "won": 19,
+   "rate": 43,
+   "pending": 2
   }
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 41,
-  "analysed": 41,
-  "with_stats": 39,
-  "stats_calls": 62,
+  "events_upcoming": 38,
+  "analysed": 38,
+  "with_stats": 36,
+  "stats_calls": 51,
   "stats_errors": 38,
-  "settled": 10,
+  "settled": 3,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
