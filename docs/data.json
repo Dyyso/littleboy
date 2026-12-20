@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:34:31.333461+00:00",
+ "generated": "2026-12-20T20:14:09.689432+00:00",
  "today": "2026-12-20",
  "coupons": [
   {
@@ -32706,58 +32706,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1300879722446848",
-   "sport": "football",
-   "competition": "Italie Serie A",
-   "start": "2026-12-19T14:00:00.000Z",
-   "home": "Sassuolo",
-   "away": "Parme",
-   "lg": "ita.1",
-   "why": "Sassuolo 17e vs Parme 18e · forme 4/15 vs 3/15 · écart moyen en défaite 1.83",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Sassuolo",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Sassuolo",
-     "odds": 1.84,
-     "p": 0.4625,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Parme",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Parme",
-     "odds": 4.3,
-     "p": 0.3407,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1300879077572608",
    "sport": "football",
    "competition": "Allemagne Bundesliga",
@@ -42847,12 +42795,12 @@
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 24,
-  "analysed": 24,
-  "with_stats": 24,
-  "stats_calls": 39,
+  "events_upcoming": 21,
+  "analysed": 21,
+  "with_stats": 21,
+  "stats_calls": 36,
   "stats_errors": 36,
-  "settled": 10,
+  "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
