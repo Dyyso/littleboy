@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:25:46.100402+00:00",
+ "generated": "2026-12-20T11:57:20.617698+00:00",
  "today": "2026-12-20",
  "coupons": [
   {
@@ -136,7 +136,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-1 · HT"
+     "live": "2-1 · 66'"
     },
     {
      "event_id": "bc-1300879493824512",
@@ -211,7 +211,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 9'"
+     "live": "1-0 · 41'"
     },
     {
      "event_id": "bc-1300878766141440",
@@ -874,7 +874,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 9'"
+     "live": "1-0 · 41'"
     },
     {
      "event_id": "bc-1300878766141440",
@@ -1507,7 +1507,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 9'"
+     "live": "1-0 · 41'"
     },
     {
      "event_id": "bc-1300878766141440",
@@ -32710,74 +32710,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1306645892173824",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-19T05:30:00.000Z",
-   "home": "Avispa Fukuoka",
-   "away": "Shimizu S-Pulse",
-   "lg": "jpn.1",
-   "why": "Shimizu S-Pulse 15e vs Avispa Fukuoka 20e · forme 8/15 vs 0/15 · Avispa Fukuoka : 5 défaites de suite · écart moyen en défaite 1.4 · 3 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Shimizu S-Pulse",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Shimizu S-Pulse",
-     "odds": 2.8,
-     "p": 0.4933,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1306645972910080",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-19T05:30:00.000Z",
-   "home": "V-Varen Nagasaki",
-   "away": "Urawa Red Diamonds",
-   "lg": "jpn.1",
-   "why": "Urawa Red Diamonds 10e vs V-Varen Nagasaki 19e · forme 2/15 vs 2/15 · V-Varen Nagasaki : 1 défaites de suite · écart moyen en défaite 1.5 · 1 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Urawa Red Diamonds",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Urawa Red Diamonds",
-     "odds": 1.69,
-     "p": 0.4349,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1306570582392832",
    "sport": "football",
    "competition": "Japon J-League",
@@ -44402,9 +44334,9 @@
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 53,
-  "analysed": 53,
-  "with_stats": 50,
+  "events_upcoming": 52,
+  "analysed": 52,
+  "with_stats": 49,
   "stats_calls": 40,
   "stats_errors": 38,
   "settled": 0,
