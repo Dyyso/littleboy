@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T09:54:31.241277+00:00",
+ "generated": "2026-12-20T10:26:40.904830+00:00",
  "today": "2026-12-20",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-20T09:54:31.241277+00:00",
+   "created": "2026-12-20T10:26:40.904830+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-20T09:54:31.241277+00:00",
+   "created": "2026-12-20T10:26:40.904830+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-20T09:54:31.241277+00:00",
+   "created": "2026-12-20T10:26:40.904830+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-20T09:54:31.241277+00:00",
+   "created": "2026-12-20T10:26:40.904830+00:00",
    "name": "Hard"
   },
   {
@@ -32706,364 +32706,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1306606808616960",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-19T04:00:00.000Z",
-   "home": "JEF United Chiba",
-   "away": "Cerezo Osaka",
-   "lg": "jpn.1",
-   "why": "JEF United Chiba 14e vs Cerezo Osaka 17e · forme 9/15 vs 2/15 · Cerezo Osaka : 1 défaites de suite · écart moyen en défaite 2.62 · 1 confrontations",
-   "n_markets": 23,
-   "safe": {
-    "label": "JEF United Chiba ne perd pas ou perd de 1 but ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "JEF United Chiba ne perd pas ou perd de 1 but exactement",
-    "odds": 1.1,
-    "p": 0.917,
-    "cond": {
-     "k": "diff",
-     "side": "home",
-     "min": -1,
-     "max": null
-    },
-    "kind": "big_not_lose_by",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "JEF United Chiba ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "JEF United Chiba ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.9869,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -2,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9428,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "JEF United Chiba ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "JEF United Chiba ne perd pas ou perd de 1 but exactement",
-     "odds": 1.1,
-     "p": 0.917,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": -1,
-      "max": null
-     },
-     "kind": "big_not_lose_by",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 5.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 5,5",
-     "odds": 1.05,
-     "p": 0.9041,
-     "cond": {
-      "k": "total",
-      "under": 5.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Cerezo Osaka ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Cerezo Osaka ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.02,
-     "p": 0.8419,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.22,
-     "p": 0.8145,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.1,
-     "p": 0.7991,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "JEF United Chiba ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "JEF United Chiba ou Nul",
-     "odds": 1.39,
-     "p": 0.7566,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "shot",
-     "date": "2026-12-19",
-     "label": "H. Goya ou L. Rocha marque (au moins un)"
-    },
-    {
-     "cat": "safe",
-     "date": "2026-12-19",
-     "label": "JEF United Chiba ne perd pas ou perd de 1 but ou moins"
-    },
-    {
-     "cat": "semi",
-     "date": "2026-12-19",
-     "label": "Plus de 1.5 buts"
-    },
-    {
-     "cat": "hard",
-     "date": "2026-12-19",
-     "label": "Plus de 1.5 buts"
-    }
-   ]
-  },
-  {
-   "id": "bc-1306606975320064",
-   "sport": "football",
-   "competition": "Japon J-League • J20",
-   "start": "2026-12-19T04:00:00.000Z",
-   "home": "Kyoto",
-   "away": "Fagiano Okayama",
-   "lg": "jpn.1",
-   "why": "Kyoto 12e vs Fagiano Okayama 9e · forme 9/15 vs 9/15 · écart moyen en défaite 1.71 · 3 confrontations",
-   "n_markets": 48,
-   "safe": null,
-   "reason": "Écart plafonné possible, mais l'historique réel des deux équipes n'est pas assez sûr (< 85 %)",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.05,
-     "p": 0.9121,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.05,
-     "p": 0.8807,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Fagiano Okayama ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Fagiano Okayama ne perd pas ou perd de 1 but exactement",
-     "odds": 1.13,
-     "p": 0.8138,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.19,
-     "p": 0.7425,
-     "cond": {
-      "k": "total",
-      "under": 3.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.34,
-     "p": 0.734,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Elias ou Alex Souza buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Elias / Alex Souza",
-     "odds": 1.31,
-     "p": 0.7068,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Elias",
-       "Alex Souza"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Elias ou T. Kato buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Elias / T. Kato",
-     "odds": 1.35,
-     "p": 0.6859,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Elias",
-       "T. Kato"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Elias ou M. Tulio buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Elias / M. Tulio",
-     "odds": 1.36,
-     "p": 0.6808,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Elias",
-       "M. Tulio"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": [
-    {
-     "cat": "hard",
-     "date": "2026-12-19",
-     "label": "Plus de 1.5 buts"
-    }
-   ]
-  },
-  {
    "id": "bc-1306645882753024",
    "sport": "football",
    "competition": "Japon J-League • J20",
@@ -44997,7 +44639,7 @@
   "events_upcoming": 55,
   "analysed": 55,
   "with_stats": 52,
-  "stats_calls": 46,
+  "stats_calls": 53,
   "stats_errors": 38,
   "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
