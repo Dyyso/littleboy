@@ -30672,7 +30672,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-20T01:30:17.661834+00:00",
+   "created": "2026-12-20T02:07:41.571258+00:00",
    "single": true
   },
   "2026-12-20-safe": {
@@ -31304,7 +31304,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-20T01:30:17.661834+00:00"
+   "created": "2026-12-20T02:07:41.571258+00:00"
   },
   "2026-12-20-hard": {
    "cat": "hard",
@@ -31971,7 +31971,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-20T01:30:17.661834+00:00"
+   "created": "2026-12-20T02:07:41.571258+00:00"
   },
   "2026-12-20-semi": {
    "cat": "semi",
@@ -32634,7 +32634,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-20T01:30:17.661834+00:00"
+   "created": "2026-12-20T02:07:41.571258+00:00"
   }
  },
  "log": [
@@ -32699,7 +32699,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-20T01:30:17.661834+00:00",
+ "last_run": "2026-12-20T02:07:41.571258+00:00",
  "analysed": {
   "bc-1299816728526848": {
    "id": "bc-1299816728526848",
@@ -33400,39 +33400,6 @@
      },
      "kind": "player",
      "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1300879001014272": {
-   "id": "bc-1300879001014272",
-   "sport": "football",
-   "competition": "Italie Serie A",
-   "start": "2026-12-18T19:45:00.000Z",
-   "home": "Lecce",
-   "away": "Inter Milan",
-   "lg": "ita.1",
-   "why": "Inter Milan 2e vs Lecce 15e · forme 9/15 vs 4/15 · Lecce : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Inter Milan",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Inter Milan",
-     "odds": 1.27,
-     "p": 0.7026,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
       "hard"
      ]
     }
@@ -43962,35 +43929,17 @@
    "home": "Tottenham",
    "away": "Bournemouth",
    "lg": "eng.1",
-   "why": "Tottenham 12e vs Bournemouth 10e · forme 8/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "why": "Tottenham 12e vs Bournemouth 10e · forme 5/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
    "picks": [
     {
-     "label": "Victoire Tottenham",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Tottenham",
-     "odds": 2.03,
-     "p": 0.3448,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
      "label": "Victoire Bournemouth",
      "market": "Résultat du match (t. rég)",
      "sel": "Bournemouth",
      "odds": 3.18,
-     "p": 0.3378,
+     "p": 0.3411,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -44004,11 +43953,29 @@
      ]
     },
     {
+     "label": "Victoire Tottenham",
+     "market": "Résultat du match (t. rég)",
+     "sel": "Tottenham",
+     "odds": 2.03,
+     "p": 0.3405,
+     "cond": {
+      "k": "diff",
+      "side": "home",
+      "min": 1,
+      "max": null
+     },
+     "kind": "big_win",
+     "cats": [
+      "semi",
+      "hard"
+     ]
+    },
+    {
      "label": "Match nul",
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.42,
-     "p": 0.3174,
+     "p": 0.3184,
      "cond": {
       "k": "diff",
       "side": "home",
