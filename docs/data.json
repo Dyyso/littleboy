@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:57:20.617698+00:00",
+ "generated": "2026-12-20T12:36:34.408868+00:00",
  "today": "2026-12-20",
  "coupons": [
   {
@@ -126,8 +126,8 @@
      },
      "kind": "other",
      "why": "Genclerbirligi 14e vs Corum Belediyespor 12e · forme 4/15 vs 0/15 · Corum Belediyespor : 5 défaites de suite · écart moyen en défaite 2.56 · proba 59 % · cote sous-estimée (Betclic 51 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "surprise": true,
      "lg": "tur.1",
      "espn": {
@@ -135,8 +135,7 @@
       "id": "401888362",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "2-1 · 66'"
+     }
     },
     {
      "event_id": "bc-1300879493824512",
@@ -211,7 +210,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-0 · 41'"
+     "live": "1-0 · 63'"
     },
     {
      "event_id": "bc-1300878766141440",
@@ -874,7 +873,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-0 · 41'"
+     "live": "1-0 · 63'"
     },
     {
      "event_id": "bc-1300878766141440",
@@ -1507,7 +1506,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "1-0 · 41'"
+     "live": "1-0 · 63'"
     },
     {
      "event_id": "bc-1300878766141440",
@@ -32710,89 +32709,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1306570582392832",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-19T06:00:00.000Z",
-   "home": "Vissel Kobe",
-   "away": "Yokohama Marinos",
-   "lg": "jpn.1",
-   "why": "Vissel Kobe 5e vs Yokohama Marinos 6e · forme 7/15 vs 9/15 · écart moyen en défaite 1.0 · 3 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.68,
-     "p": 0.3572,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    },
-    {
-     "label": "Victoire Vissel Kobe",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Vissel Kobe",
-     "odds": 2.0,
-     "p": 0.344,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1307540744835104",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-19T06:00:00.000Z",
-   "home": "Kashima Antlers",
-   "away": "Tokyo Verdy",
-   "lg": "jpn.1",
-   "why": "Kashima Antlers 8e vs Tokyo Verdy 18e · forme 5/15 vs 4/15 · Tokyo Verdy : 1 défaites de suite · écart moyen en défaite 2.1 · 5 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Kashima Antlers",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kashima Antlers",
-     "odds": 1.61,
-     "p": 0.4527,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1307578469453824",
    "sport": "football",
    "competition": "Japon J-League",
@@ -44326,10 +44242,10 @@
    "pending": 0
   },
   "shot": {
-   "played": 41,
-   "won": 17,
-   "rate": 41,
-   "pending": 5
+   "played": 42,
+   "won": 18,
+   "rate": 43,
+   "pending": 4
   }
  },
  "diag": {
@@ -44339,7 +44255,7 @@
   "with_stats": 49,
   "stats_calls": 40,
   "stats_errors": 38,
-  "settled": 0,
+  "settled": 1,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
