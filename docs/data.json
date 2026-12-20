@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:40:22.822175+00:00",
+ "generated": "2026-12-20T01:30:17.661834+00:00",
  "today": "2026-12-20",
  "coupons": [
   {
@@ -171,7 +171,7 @@
     }
    ],
    "status": "pending",
-   "created": "2026-12-20T00:40:22.822175+00:00",
+   "created": "2026-12-20T01:30:17.661834+00:00",
    "single": true,
    "name": "Gros coup"
   },
@@ -836,7 +836,7 @@
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-20T00:40:22.822175+00:00",
+   "created": "2026-12-20T01:30:17.661834+00:00",
    "name": "Semi-safe"
   },
   {
@@ -1468,7 +1468,7 @@
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-20T00:40:22.822175+00:00",
+   "created": "2026-12-20T01:30:17.661834+00:00",
    "name": "Safe"
   },
   {
@@ -2136,7 +2136,7 @@
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
    "status": "pending",
-   "created": "2026-12-20T00:40:22.822175+00:00",
+   "created": "2026-12-20T01:30:17.661834+00:00",
    "name": "Hard"
   },
   {
@@ -32706,74 +32706,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1301390408298496",
-   "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
-   "start": "2026-12-18T19:00:00.000Z",
-   "home": "Telstar",
-   "away": "Willem II",
-   "lg": "ned.1",
-   "why": "Telstar 16e vs Willem II 18e · forme 2/15 vs 6/15 · écart moyen en défaite 2.67",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Telstar",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Telstar",
-     "odds": 1.66,
-     "p": 0.4221,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1300879337607168",
-   "sport": "football",
-   "competition": "Allemagne Bundesliga",
-   "start": "2026-12-18T19:30:00.000Z",
-   "home": "Bayern Munich",
-   "away": "Werder Brême",
-   "lg": "ger.1",
-   "why": "Bayern Munich 4e vs Werder Brême 7e · forme 8/15 vs 4/15 · Werder Brême : 2 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Bayern Munich",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Bayern Munich",
-     "odds": 1.25,
-     "p": 0.5506,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1300879001014272",
    "sport": "football",
    "competition": "Italie Serie A",
@@ -45099,7 +45031,7 @@
   "events_upcoming": 55,
   "analysed": 55,
   "with_stats": 52,
-  "stats_calls": 119,
+  "stats_calls": 46,
   "stats_errors": 38,
   "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
