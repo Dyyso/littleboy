@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:36:34.408868+00:00",
+ "generated": "2026-12-20T13:26:46.537812+00:00",
  "today": "2026-12-20",
  "coupons": [
   {
@@ -199,8 +199,8 @@
      },
      "kind": "small_cap",
      "why": "NEC Nimègue 9e vs ADO La Haye 17e · forme 9/15 vs 4/15 · écart moyen en défaite 1.78 · proba 82 % · cote sous-estimée (Betclic 76 %) · historique compatible : ADO Den Haag 13/15, NEC Nijmegen 13/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-0",
      "evo": "modifié",
      "prev": "ADO La Haye ne perd pas ou perd de 3 buts ou moins",
      "lg": "ned.1",
@@ -209,8 +209,7 @@
       "id": "401875506",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-0 · 63'"
+     }
     },
     {
      "event_id": "bc-1300878766141440",
@@ -241,7 +240,8 @@
       "id": "401882759",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "1-1 · 26'"
     },
     {
      "event_id": "bc-1295067360813056",
@@ -272,7 +272,8 @@
       "id": "401888214",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 27'"
     },
     {
      "event_id": "bc-1306912765247488",
@@ -304,7 +305,8 @@
       "id": "401882287",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 25'"
     },
     {
      "event_id": "bc-1301390608572416",
@@ -836,7 +838,7 @@
    "based_on": "2026-12-20-safe",
    "id": "2026-12-20-semi",
    "date": "2026-12-20",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-20T10:58:35.104201+00:00",
    "name": "Semi-safe"
   },
@@ -864,16 +866,15 @@
      },
      "kind": "small_cap",
      "why": "NEC Nimègue 9e vs ADO La Haye 17e · forme 9/15 vs 4/15 · écart moyen en défaite 1.78 · proba 95 % · cote sous-estimée (Betclic 89 %) · historique compatible : ADO Den Haag 15/15, NEC Nijmegen 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-0",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
       "id": "401875506",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-0 · 63'"
+     }
     },
     {
      "event_id": "bc-1300878766141440",
@@ -904,7 +905,8 @@
       "id": "401882759",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "1-1 · 26'"
     },
     {
      "event_id": "bc-1295067360813056",
@@ -935,7 +937,8 @@
       "id": "401888214",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 27'"
     },
     {
      "event_id": "bc-1306912765247488",
@@ -966,7 +969,8 @@
       "id": "401882287",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 25'"
     },
     {
      "event_id": "bc-1301390608572416",
@@ -1495,8 +1499,8 @@
      },
      "kind": "other",
      "why": "NEC Nimègue 9e vs ADO La Haye 17e · forme 9/15 vs 4/15 · écart moyen en défaite 1.78 · proba 66 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-0",
      "evo": "modifié",
      "prev": "ADO La Haye ne perd pas ou perd de 2 buts ou moins",
      "lg": "ned.1",
@@ -1505,8 +1509,7 @@
       "id": "401875506",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-0 · 63'"
+     }
     },
     {
      "event_id": "bc-1300878766141440",
@@ -1539,7 +1542,8 @@
       "id": "401882759",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "1-1 · 26'"
     },
     {
      "event_id": "bc-1295067360813056",
@@ -1569,7 +1573,8 @@
       "id": "401888214",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 27'"
     },
     {
      "event_id": "bc-1306912765247488",
@@ -2138,7 +2143,7 @@
    "based_on": "2026-12-20-semi",
    "id": "2026-12-20-hard",
    "date": "2026-12-20",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-20T10:58:35.104201+00:00",
    "name": "Hard"
   },
@@ -32709,110 +32714,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1307578469453824",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-19T07:00:00.000Z",
-   "home": "Gamba Osaka",
-   "away": "Machida Zelvia",
-   "lg": "jpn.1",
-   "why": "Machida Zelvia 3e vs Gamba Osaka 13e · forme 8/15 vs 10/15 · écart moyen en défaite 1.57 · 3 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Machida Zelvia",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Machida Zelvia",
-     "odds": 1.95,
-     "p": 0.4672,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.45,
-     "p": 0.3302,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1307578471567360",
-   "sport": "football",
-   "competition": "Japon J-League",
-   "start": "2026-12-19T07:00:00.000Z",
-   "home": "Kawasaki Frontale",
-   "away": "Kashiwa Reysol",
-   "lg": "jpn.1",
-   "why": "Kashiwa Reysol 2e vs Kawasaki Frontale 7e · forme 7/15 vs 9/15 · écart moyen en défaite 1.14 · 5 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Kashiwa Reysol",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kashiwa Reysol",
-     "odds": 2.12,
-     "p": 0.4404,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Kawasaki Frontale",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Kawasaki Frontale",
-     "odds": 3.02,
-     "p": 0.4113,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1295067654414338",
    "sport": "football",
    "competition": "Turquie Super Lig • J16",
@@ -44205,31 +44106,31 @@
    "played": 16,
    "won": 6,
    "rate": 38,
-   "legs": 260,
-   "legs_won": 239,
+   "legs": 261,
+   "legs_won": 240,
    "legs_rate": 92,
    "roi": -32,
    "pending": 1
   },
   "semi": {
-   "played": 16,
+   "played": 17,
    "won": 3,
-   "rate": 19,
-   "legs": 269,
+   "rate": 18,
+   "legs": 270,
    "legs_won": 214,
-   "legs_rate": 80,
-   "roi": -74,
-   "pending": 1
+   "legs_rate": 79,
+   "roi": -75,
+   "pending": 0
   },
   "hard": {
-   "played": 16,
+   "played": 17,
    "won": 1,
    "rate": 6,
-   "legs": 273,
+   "legs": 274,
    "legs_won": 175,
    "legs_rate": 64,
-   "roi": -82,
-   "pending": 1
+   "roi": -84,
+   "pending": 0
   },
   "long": {
    "played": 4,
@@ -44250,12 +44151,12 @@
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 52,
-  "analysed": 52,
-  "with_stats": 49,
-  "stats_calls": 40,
+  "events_upcoming": 49,
+  "analysed": 49,
+  "with_stats": 47,
+  "stats_calls": 42,
   "stats_errors": 38,
-  "settled": 1,
+  "settled": 3,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
