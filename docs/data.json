@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:34:20.805061+00:00",
+ "generated": "2026-12-20T17:30:51.601252+00:00",
  "today": "2026-12-20",
  "coupons": [
   {
@@ -525,8 +525,8 @@
      },
      "kind": "vn",
      "why": "Atlético Madrid 3e vs Celta Vigo 16e · forme 7/15 vs 2/15 · écart moyen en défaite 1.71 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 74 %) · historique compatible : Atlético Madrid 11/15, Celta Vigo 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "evo": "modifié",
      "prev": "Atlético Madrid ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.1",
@@ -535,8 +535,7 @@
       "id": "401882764",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-1 · 61'"
+     }
     },
     {
      "event_id": "bc-1306986410934272",
@@ -559,8 +558,8 @@
      },
      "kind": "small_cap",
      "why": "Tenerife 14e vs Real Oviedo 12e · forme 5/15 vs 4/15 · écart moyen en défaite 1.62 · 2 confrontations · proba 94 % · historique compatible : Real Oviedo 13/15, Tenerife 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "repris",
      "lg": "esp.2",
      "espn": {
@@ -568,8 +567,7 @@
       "id": "401883080",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-0 · 62'"
+     }
     },
     {
      "event_id": "bc-1306997919076352",
@@ -592,8 +590,8 @@
      },
      "kind": "small_cap",
      "why": "Nacional Madère 11e vs Moreirense 12e · forme 9/15 vs 4/15 · écart moyen en défaite 2.1 · 2 confrontations · proba 93 % · historique compatible : Moreirense 13/15, C.D. Nacional 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "repris",
      "lg": "por.1",
      "espn": {
@@ -601,8 +599,7 @@
       "id": "401885361",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-1 · HT"
+     }
     },
     {
      "event_id": "bc-1301390877011968",
@@ -634,7 +631,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · HT"
+     "live": "0-0 · 87'"
     },
     {
      "event_id": "bc-1307012541452289",
@@ -704,7 +701,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 5'"
+     "live": "2-1 · HT"
     },
     {
      "event_id": "bc-1300880458547200",
@@ -737,7 +734,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 5'"
+     "live": "0-3 · HT"
     },
     {
      "event_id": "bc-1300879493824512",
@@ -1179,16 +1176,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Atlético Madrid 3e vs Celta Vigo 16e · forme 7/15 vs 2/15 · écart moyen en défaite 1.71 · 2 confrontations · proba 93 % · historique compatible : Atlético Madrid 14/15, Celta Vigo 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-2",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882764",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-1 · 61'"
+     }
     },
     {
      "event_id": "bc-1306986410934272",
@@ -1211,16 +1207,15 @@
      },
      "kind": "small_cap",
      "why": "Tenerife 14e vs Real Oviedo 12e · forme 5/15 vs 4/15 · écart moyen en défaite 1.62 · 2 confrontations · proba 94 % · historique compatible : Real Oviedo 13/15, Tenerife 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883080",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-0 · 62'"
+     }
     },
     {
      "event_id": "bc-1306997919076352",
@@ -1243,16 +1238,15 @@
      },
      "kind": "small_cap",
      "why": "Nacional Madère 11e vs Moreirense 12e · forme 9/15 vs 4/15 · écart moyen en défaite 2.1 · 2 confrontations · proba 93 % · historique compatible : Moreirense 13/15, C.D. Nacional 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "lg": "por.1",
      "espn": {
       "lg": "por.1",
       "id": "401885361",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-1 · HT"
+     }
     },
     {
      "event_id": "bc-1301390877011968",
@@ -1284,7 +1278,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · HT"
+     "live": "0-0 · 87'"
     },
     {
      "event_id": "bc-1307012541452289",
@@ -1316,7 +1310,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 34'"
+     "live": "2-0 · 73'"
     },
     {
      "event_id": "bc-1299816417095680",
@@ -1348,7 +1342,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 5'"
+     "live": "2-1 · HT"
     },
     {
      "event_id": "bc-1300880458547200",
@@ -1380,7 +1374,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 5'"
+     "live": "0-3 · HT"
     },
     {
      "event_id": "bc-1300879493824512",
@@ -1840,8 +1834,8 @@
      },
      "kind": "player",
      "why": "Atlético Madrid 3e vs Celta Vigo 16e · forme 7/15 vs 2/15 · écart moyen en défaite 1.71 · 2 confrontations · proba 63 % · Jonathan David : 4 but(s)/passe(s) déc. sur 8 matchs joués (5 derniers : 3) · Alejandro Grimaldo : 7 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 4)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0 but(s), 1 passe(s), 1 tirs (1 cadrés) | 0 but(s), 0 passe(s), 2 tirs (0 cadrés)",
      "evo": "modifié",
      "prev": "Atlético Madrid ou nul (VN)",
      "lg": "esp.1",
@@ -1873,8 +1867,8 @@
      },
      "kind": "small_bet",
      "why": "Tenerife 14e vs Real Oviedo 12e · forme 5/15 vs 4/15 · écart moyen en défaite 1.62 · 2 confrontations · proba 67 % · cote sous-estimée (Betclic 58 %) · historique compatible : Real Oviedo 9/15, Tenerife 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Real Oviedo ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -1883,8 +1877,7 @@
       "id": "401883080",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-0 · 62'"
+     }
     },
     {
      "event_id": "bc-1306997919076352",
@@ -1905,8 +1898,8 @@
      },
      "kind": "other",
      "why": "Nacional Madère 11e vs Moreirense 12e · forme 9/15 vs 4/15 · écart moyen en défaite 2.1 · 2 confrontations · proba 75 % · cote sous-estimée (Betclic 70 %)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-1",
      "evo": "modifié",
      "prev": "Moreirense ne perd pas ou perd de 2 buts ou moins",
      "lg": "por.1",
@@ -1915,8 +1908,7 @@
       "id": "401885361",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-1 · HT"
+     }
     },
     {
      "event_id": "bc-1301390877011968",
@@ -1947,7 +1939,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · HT"
+     "live": "0-0 · 87'"
     },
     {
      "event_id": "bc-1307012541452289",
@@ -2014,7 +2006,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 5'"
+     "live": "2-1 · HT"
     },
     {
      "event_id": "bc-1300880458547200",
@@ -42885,7 +42877,7 @@
    "home": "Deportivo La Corogne",
    "away": "Real Madrid",
    "lg": "esp.1",
-   "why": "Real Madrid 2e vs Deportivo La Corogne 12e · forme 10/15 vs 5/15 · écart moyen en défaite 1.8",
+   "why": "Real Madrid 2e vs Deportivo La Corogne 13e · forme 10/15 vs 5/15 · écart moyen en défaite 1.8",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -42919,7 +42911,7 @@
    "home": "CD Castellon",
    "away": "Grenade",
    "lg": "esp.2",
-   "why": "CD Castellon 1e vs Grenade 5e · forme 13/15 vs 6/15 · écart moyen en défaite 1.6 · 2 confrontations",
+   "why": "CD Castellon 1e vs Grenade 6e · forme 13/15 vs 6/15 · écart moyen en défaite 1.6 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43478,7 +43470,7 @@
    "home": "Everton",
    "away": "Sunderland",
    "lg": "eng.1",
-   "why": "Everton 13e vs Sunderland 17e · forme 2/15 vs 5/15 · écart moyen en défaite 1.75",
+   "why": "Everton 14e vs Sunderland 16e · forme 2/15 vs 5/15 · écart moyen en défaite 1.75",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43488,7 +43480,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Everton",
      "odds": 1.75,
-     "p": 0.4339,
+     "p": 0.387,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43506,7 +43498,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.38,
-     "p": 0.3174,
+     "p": 0.3388,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43527,7 +43519,7 @@
    "home": "Fulham",
    "away": "Brighton",
    "lg": "eng.1",
-   "why": "Brighton 4e vs Fulham 16e · forme 5/15 vs 2/15 · Fulham : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations",
+   "why": "Brighton 3e vs Fulham 17e · forme 8/15 vs 2/15 · Fulham : 2 défaites de suite · écart moyen en défaite 1.5 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43537,7 +43529,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Brighton",
      "odds": 1.97,
-     "p": 0.4882,
+     "p": 0.4979,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43555,7 +43547,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.42,
-     "p": 0.3096,
+     "p": 0.3045,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -43646,7 +43638,7 @@
    "home": "Ipswich",
    "away": "Brentford",
    "lg": "eng.1",
-   "why": "Brentford 6e vs Ipswich 18e · forme 8/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations",
+   "why": "Brentford 6e vs Ipswich 19e · forme 8/15 vs 1/15 · Ipswich : 4 défaites de suite · écart moyen en défaite 1.92 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43656,7 +43648,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Brentford",
      "odds": 1.71,
-     "p": 0.5199,
+     "p": 0.5471,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43680,7 +43672,7 @@
    "home": "Hull",
    "away": "Liverpool",
    "lg": "eng.1",
-   "why": "Liverpool 3e vs Hull 8e · forme 8/15 vs 10/15 · Hull : 1 défaites de suite · écart moyen en défaite 1.0",
+   "why": "Liverpool 4e vs Hull 8e · forme 8/15 vs 10/15 · Hull : 1 défaites de suite · écart moyen en défaite 1.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43784,7 +43776,7 @@
    "home": "Coventry",
    "away": "Chelsea",
    "lg": "eng.1",
-   "why": "Chelsea 9e vs Coventry 14e · forme 7/15 vs 4/15 · écart moyen en défaite 2.6",
+   "why": "Chelsea 9e vs Coventry 15e · forme 7/15 vs 4/15 · écart moyen en défaite 2.6",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43836,7 +43828,7 @@
    "home": "Manchester United",
    "away": "Nottingham Forest",
    "lg": "eng.1",
-   "why": "Manchester United 19e vs Nottingham Forest 15e · forme 3/15 vs 6/15 · écart moyen en défaite 1.5 · 2 confrontations",
+   "why": "Nottingham Forest 13e vs Manchester United 20e · forme 9/15 vs 3/15 · Manchester United : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43846,14 +43838,14 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nottingham Forest",
      "odds": 3.07,
-     "p": 0.3614,
+     "p": 0.3914,
      "cond": {
       "k": "diff",
       "side": "away",
       "min": 1,
       "max": null
      },
-     "kind": "small_bet",
+     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
@@ -43864,29 +43856,14 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.4,
-     "p": 0.3331,
+     "p": 0.3313,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
       "max": 0
      },
-     "kind": "other",
-     "cats": []
-    },
-    {
-     "label": "Victoire Manchester United",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Manchester United",
-     "odds": 2.0,
-     "p": 0.3056,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
+     "kind": "small_bet",
      "cats": [
       "semi",
       "hard"
@@ -43903,7 +43880,7 @@
    "home": "Crystal Palace",
    "away": "Arsenal",
    "lg": "eng.1",
-   "why": "Arsenal 1e vs Crystal Palace 20e · forme 7/15 vs 4/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "why": "Arsenal 1e vs Crystal Palace 18e · forme 7/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -43913,7 +43890,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Arsenal",
      "odds": 1.38,
-     "p": 0.6773,
+     "p": 0.6525,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -43935,8 +43912,8 @@
    "played": 17,
    "won": 6,
    "rate": 35,
-   "legs": 270,
-   "legs_won": 248,
+   "legs": 273,
+   "legs_won": 251,
    "legs_rate": 92,
    "roi": -36,
    "pending": 0
@@ -43945,8 +43922,8 @@
    "played": 17,
    "won": 3,
    "rate": 18,
-   "legs": 279,
-   "legs_won": 222,
+   "legs": 282,
+   "legs_won": 225,
    "legs_rate": 80,
    "roi": -75,
    "pending": 0
@@ -43955,8 +43932,8 @@
    "played": 17,
    "won": 1,
    "rate": 6,
-   "legs": 282,
-   "legs_won": 180,
+   "legs": 285,
+   "legs_won": 183,
    "legs_rate": 64,
    "roi": -84,
    "pending": 0
@@ -43980,12 +43957,12 @@
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 33,
-  "analysed": 33,
-  "with_stats": 32,
-  "stats_calls": 46,
+  "events_upcoming": 28,
+  "analysed": 28,
+  "with_stats": 27,
+  "stats_calls": 85,
   "stats_errors": 37,
-  "settled": 15,
+  "settled": 9,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
