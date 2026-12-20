@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:41:59.450966+00:00",
+ "generated": "2026-12-20T16:34:20.805061+00:00",
  "today": "2026-12-20",
  "coupons": [
   {
@@ -357,8 +357,8 @@
      },
      "kind": "other",
      "why": "Sunderland 17e vs Crystal Palace 20e · forme 5/15 vs 4/15 · écart moyen en défaite 2.0 · proba 77 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "modifié",
      "prev": "Crystal Palace ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
@@ -367,8 +367,7 @@
       "id": "401878738",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-2 · 82'"
+     }
     },
     {
      "event_id": "bc-1299816812400751",
@@ -391,8 +390,8 @@
      },
      "kind": "small_cap",
      "why": "Nottingham Forest 15e vs Everton 13e · forme 6/15 vs 2/15 · Everton : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations · proba 84 % · cote sous-estimée (Betclic 78 %) · historique compatible : Everton 12/15, Nottingham Forest 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Everton ne perd pas ou perd de 2 buts ou moins",
      "lg": "eng.1",
@@ -401,8 +400,7 @@
       "id": "401879198",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "2-1 · 78'"
+     }
     },
     {
      "event_id": "bc-1299816894201859",
@@ -428,8 +426,8 @@
      },
      "kind": "player",
      "why": "Brighton 4e vs Ipswich 18e · forme 5/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations · proba 81 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 1 tirs (0 cadrés) | absent",
      "evo": "modifié",
      "prev": "Ipswich ne perd pas ou perd de 3 buts ou moins",
      "lg": "eng.1",
@@ -461,8 +459,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Monza 14e vs Venezia 18e · forme 9/15 vs 8/15 · écart moyen en défaite 1.92 · 2 confrontations · proba 86 % · cote sous-estimée (Betclic 79 %) · historique compatible : Monza 11/15, Venezia 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "evo": "modifié",
      "prev": "Monza ne perd pas ou perd de 2 buts ou moins",
      "lg": "ita.1",
@@ -471,8 +469,7 @@
       "id": "401875118",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-2 · 84'"
+     }
     },
     {
      "event_id": "bc-1300879932157952",
@@ -495,8 +492,8 @@
      },
      "kind": "small_cap",
      "why": "Torino 13e vs Cagliari 12e · forme 3/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 77 % · historique compatible : Cagliari 10/15, Torino 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Cagliari ne perd pas ou perd de 2 buts ou moins",
      "lg": "ita.1",
@@ -505,8 +502,7 @@
       "id": "401874785",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-0 · 82'"
+     }
     },
     {
      "event_id": "bc-1300880057991168",
@@ -540,7 +536,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 27'"
+     "live": "0-1 · 61'"
     },
     {
      "event_id": "bc-1306986410934272",
@@ -573,7 +569,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 26'"
+     "live": "0-0 · 62'"
     },
     {
      "event_id": "bc-1306997919076352",
@@ -606,7 +602,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-1 · 11'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1301390877011968",
@@ -637,7 +633,8 @@
       "id": "401875507",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1307012541452289",
@@ -706,7 +703,8 @@
       "id": "401879204",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1300880458547200",
@@ -738,7 +736,8 @@
       "id": "401884694",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1300879493824512",
@@ -1025,16 +1024,15 @@
      },
      "kind": "small_cap",
      "why": "Sunderland 17e vs Crystal Palace 20e · forme 5/15 vs 4/15 · écart moyen en défaite 2.0 · proba 93 % · historique compatible : Crystal Palace 13/15, Sunderland 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401878738",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-2 · 82'"
+     }
     },
     {
      "event_id": "bc-1299816812400751",
@@ -1057,16 +1055,15 @@
      },
      "kind": "small_cap",
      "why": "Nottingham Forest 15e vs Everton 13e · forme 6/15 vs 2/15 · Everton : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations · proba 95 % · historique compatible : Everton 14/15, Nottingham Forest 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-1",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401879198",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "2-1 · 78'"
+     }
     },
     {
      "event_id": "bc-1299816894201859",
@@ -1089,16 +1086,15 @@
      },
      "kind": "small_cap",
      "why": "Brighton 4e vs Ipswich 18e · forme 5/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations · proba 86 % · historique compatible : Ipswich Town 15/15, Brighton & Hove Albion 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "4-0",
      "lg": "eng.1",
      "espn": {
       "lg": "eng.1",
       "id": "401878739",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "4-0 · 83'"
+     }
     },
     {
      "event_id": "bc-1300879847227392",
@@ -1121,16 +1117,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Monza 14e vs Venezia 18e · forme 9/15 vs 8/15 · écart moyen en défaite 1.92 · 2 confrontations · proba 91 % · historique compatible : Monza 12/15, Venezia 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "lg": "ita.1",
      "espn": {
       "lg": "ita.1",
       "id": "401875118",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-2 · 84'"
+     }
     },
     {
      "event_id": "bc-1300879932157952",
@@ -1153,16 +1148,15 @@
      },
      "kind": "small_cap",
      "why": "Torino 13e vs Cagliari 12e · forme 3/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 92 % · historique compatible : Cagliari 14/15, Torino 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "ita.1",
      "espn": {
       "lg": "ita.1",
       "id": "401874785",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-0 · 82'"
+     }
     },
     {
      "event_id": "bc-1300880057991168",
@@ -1194,7 +1188,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 27'"
+     "live": "0-1 · 61'"
     },
     {
      "event_id": "bc-1306986410934272",
@@ -1226,7 +1220,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 26'"
+     "live": "0-0 · 62'"
     },
     {
      "event_id": "bc-1306997919076352",
@@ -1258,7 +1252,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-1 · 11'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1301390877011968",
@@ -1289,7 +1283,8 @@
       "id": "401875507",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1307012541452289",
@@ -1320,7 +1315,8 @@
       "id": "401888215",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 34'"
     },
     {
      "event_id": "bc-1299816417095680",
@@ -1351,7 +1347,8 @@
       "id": "401879204",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1300880458547200",
@@ -1382,7 +1379,8 @@
       "id": "401884694",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1300879493824512",
@@ -1482,7 +1480,7 @@
    "p": 0.1899,
    "id": "2026-12-20-safe",
    "date": "2026-12-20",
-   "status": "pending",
+   "status": "lost",
    "created": "2026-12-20T10:58:35.104201+00:00",
    "name": "Safe"
   },
@@ -1674,8 +1672,8 @@
      },
      "kind": "other",
      "why": "Sunderland 17e vs Crystal Palace 20e · forme 5/15 vs 4/15 · écart moyen en défaite 2.0 · proba 77 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-2",
      "evo": "repris",
      "lg": "eng.1",
      "espn": {
@@ -1683,8 +1681,7 @@
       "id": "401878738",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-2 · 82'"
+     }
     },
     {
      "event_id": "bc-1299816812400751",
@@ -1707,8 +1704,8 @@
      },
      "kind": "small_bet",
      "why": "Nottingham Forest 15e vs Everton 13e · forme 6/15 vs 2/15 · Everton : 1 défaites de suite · écart moyen en défaite 1.83 · 2 confrontations · proba 67 % · cote sous-estimée (Betclic 56 %) · historique compatible : Everton 10/15, Nottingham Forest 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "2-1",
      "evo": "modifié",
      "prev": "Everton ne perd pas ou perd de 1 but ou moins",
      "lg": "eng.1",
@@ -1717,8 +1714,7 @@
       "id": "401879198",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "2-1 · 78'"
+     }
     },
     {
      "event_id": "bc-1299816894201859",
@@ -1744,8 +1740,8 @@
      },
      "kind": "player",
      "why": "Brighton 4e vs Ipswich 18e · forme 5/15 vs 1/15 · Ipswich : 3 défaites de suite · écart moyen en défaite 1.85 · 2 confrontations · proba 81 %",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 1 tirs (0 cadrés) | absent",
      "evo": "repris",
      "lg": "eng.1",
      "espn": {
@@ -1776,8 +1772,8 @@
      },
      "kind": "vn",
      "why": "Monza 14e vs Venezia 18e · forme 9/15 vs 8/15 · écart moyen en défaite 1.92 · 2 confrontations · proba 62 % · historique compatible : Monza 6/15, Venezia 12/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-2",
      "evo": "modifié",
      "prev": "Monza ne perd pas ou perd de 1 but ou moins",
      "lg": "ita.1",
@@ -1786,8 +1782,7 @@
       "id": "401875118",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-2 · 84'"
+     }
     },
     {
      "event_id": "bc-1300879932157952",
@@ -1810,8 +1805,8 @@
      },
      "kind": "small_cap",
      "why": "Torino 13e vs Cagliari 12e · forme 3/15 vs 4/15 · écart moyen en défaite 1.82 · 2 confrontations · proba 77 % · historique compatible : Cagliari 10/15, Torino 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "repris",
      "lg": "ita.1",
      "espn": {
@@ -1819,8 +1814,7 @@
       "id": "401874785",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-0 · 82'"
+     }
     },
     {
      "event_id": "bc-1300880057991168",
@@ -1890,7 +1884,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-0 · 26'"
+     "live": "0-0 · 62'"
     },
     {
      "event_id": "bc-1306997919076352",
@@ -1922,7 +1916,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-1 · 11'"
+     "live": "0-1 · HT"
     },
     {
      "event_id": "bc-1301390877011968",
@@ -1952,7 +1946,8 @@
       "id": "401875507",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · HT"
     },
     {
      "event_id": "bc-1307012541452289",
@@ -2018,7 +2013,8 @@
       "id": "401879204",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 5'"
     },
     {
      "event_id": "bc-1300880458547200",
@@ -32727,186 +32723,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1295067654414338",
-   "sport": "football",
-   "competition": "Turquie Super Lig • J16",
-   "start": "2026-12-19T10:30:00.000Z",
-   "home": "Konyaspor",
-   "away": "Eyupspor",
-   "lg": "tur.1",
-   "why": "Konyaspor 14e vs Eyupspor 18e · forme 6/15 vs 1/15 · Eyupspor : 1 défaites de suite · écart moyen en défaite 2.82 · 2 confrontations",
-   "n_markets": 86,
-   "safe": {
-    "label": "Eyupspor ne perd pas ou perd de 4 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Eyupspor ne perd pas ou perd de 4 buts ou -",
-    "odds": 1.02,
-    "p": 0.9625,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -4,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Eyupspor ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Eyupspor ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.02,
-     "p": 0.9625,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.9127,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Eyupspor ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Eyupspor ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.08,
-     "p": 0.8482,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Eyupspor ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Eyupspor ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.28,
-     "p": 0.7753,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Konyaspor ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Konyaspor ou Nul",
-     "odds": 1.06,
-     "p": 0.7578,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "D. Turuc ou M. Mohamed buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "D. Turuc / M. Mohamed",
-     "odds": 1.24,
-     "p": 0.7481,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "D. Turuc",
-       "M. Mohamed"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.24,
-     "p": 0.7222,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Bars ou M. Mohamed buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Bars / M. Mohamed",
-     "odds": 1.25,
-     "p": 0.6928,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Bars",
-       "M. Mohamed"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1299816728526848",
    "sport": "football",
    "competition": "Angl. Premier League • J16",
@@ -44116,21 +43932,21 @@
  ],
  "stats": {
   "safe": {
-   "played": 16,
+   "played": 17,
    "won": 6,
-   "rate": 38,
-   "legs": 265,
-   "legs_won": 244,
+   "rate": 35,
+   "legs": 270,
+   "legs_won": 248,
    "legs_rate": 92,
-   "roi": -32,
-   "pending": 1
+   "roi": -36,
+   "pending": 0
   },
   "semi": {
    "played": 17,
    "won": 3,
    "rate": 18,
-   "legs": 274,
-   "legs_won": 218,
+   "legs": 279,
+   "legs_won": 222,
    "legs_rate": 80,
    "roi": -75,
    "pending": 0
@@ -44139,8 +43955,8 @@
    "played": 17,
    "won": 1,
    "rate": 6,
-   "legs": 277,
-   "legs_won": 177,
+   "legs": 282,
+   "legs_won": 180,
    "legs_rate": 64,
    "roi": -84,
    "pending": 0
@@ -44164,17 +43980,16 @@
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 38,
-  "analysed": 38,
-  "with_stats": 36,
-  "stats_calls": 51,
-  "stats_errors": 38,
-  "settled": 3,
+  "events_upcoming": 33,
+  "analysed": 33,
+  "with_stats": 32,
+  "stats_calls": 46,
+  "stats_errors": 37,
+  "settled": 15,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
  "log": [
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
@@ -44188,6 +44003,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request"
  ]
 }
