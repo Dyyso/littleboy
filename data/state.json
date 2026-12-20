@@ -30659,8 +30659,8 @@
      },
      "kind": "player",
      "why": "Alaves 10e vs Elche 19e · forme 9/15 vs 2/15 · écart moyen en défaite 1.75 · proba 57 % · cote sous-estimée (Betclic 49 %) · Toni Martínez : 5 but(s)/passe(s) déc. sur 10 matchs joués (5 derniers : 5)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 0 passe(s), 3 tirs (2 cadrés)",
      "surprise": true,
      "lg": "esp.1",
      "espn": {
@@ -30671,7 +30671,7 @@
      }
     }
    ],
-   "status": "pending",
+   "status": "done",
    "created": "2026-12-20T10:26:40.904830+00:00",
    "single": true
   },
@@ -31226,16 +31226,15 @@
      },
      "kind": "small_cap",
      "why": "Alaves 10e vs Elche 19e · forme 9/15 vs 2/15 · écart moyen en défaite 1.75 · proba 90 % · historique compatible : Elche 14/15, Alavés 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882766",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-0 · 67'"
+     }
     },
     {
      "event_id": "bc-1300879805272064",
@@ -31258,16 +31257,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 1/15 · Getafe : 2 défaites de suite · écart moyen en défaite 2.33 · proba 99 % · cote sous-estimée (Betclic 94 %) · historique compatible : Levante 15/15, Getafe 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "lg": "esp.1",
      "espn": {
       "lg": "esp.1",
       "id": "401882761",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-0 · 63'"
+     }
     },
     {
      "event_id": "bc-1307080720928768",
@@ -31290,16 +31288,15 @@
      },
      "kind": "small_cap",
      "why": "Sporting Gijon 13e vs Leganes 17e · forme 3/15 vs 8/15 · écart moyen en défaite 2.12 · proba 93 % · historique compatible : Leganés 13/15, Sporting Gijón 15/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-0",
      "lg": "esp.2",
      "espn": {
       "lg": "esp.2",
       "id": "401883081",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "2-0 · 66'"
+     }
     }
    ],
    "odds": 2.9,
@@ -31892,8 +31889,8 @@
      },
      "kind": "other",
      "why": "Alaves 10e vs Elche 19e · forme 9/15 vs 2/15 · écart moyen en défaite 1.75 · proba 80 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "evo": "repris",
      "lg": "esp.1",
      "espn": {
@@ -31901,8 +31898,7 @@
       "id": "401882766",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-0 · 67'"
+     }
     },
     {
      "event_id": "bc-1300879805272064",
@@ -31925,8 +31921,8 @@
      },
      "kind": "vn",
      "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 1/15 · Getafe : 2 défaites de suite · écart moyen en défaite 2.33 · proba 70 % · cote sous-estimée (Betclic 61 %) · historique compatible : Levante 9/15, Getafe 12/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "1-0",
      "evo": "modifié",
      "prev": "Levante ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.1",
@@ -31935,8 +31931,7 @@
       "id": "401882761",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-0 · 63'"
+     }
     },
     {
      "event_id": "bc-1307080720928768",
@@ -31957,8 +31952,8 @@
      },
      "kind": "other",
      "why": "Sporting Gijon 13e vs Leganes 17e · forme 3/15 vs 8/15 · écart moyen en défaite 2.12 · proba 60 % · cote sous-estimée (Betclic 54 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-0",
      "evo": "modifié",
      "prev": "Leganes ne perd pas ou perd de 1 but ou moins",
      "lg": "esp.2",
@@ -31967,8 +31962,7 @@
       "id": "401883081",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "2-0 · 66'"
+     }
     }
    ],
    "odds": 1197.36,
@@ -32556,8 +32550,8 @@
      },
      "kind": "other",
      "why": "Alaves 10e vs Elche 19e · forme 9/15 vs 2/15 · écart moyen en défaite 1.75 · proba 80 %",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "2-0",
      "evo": "modifié",
      "prev": "Elche ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.1",
@@ -32566,8 +32560,7 @@
       "id": "401882766",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "1-0 · 67'"
+     }
     },
     {
      "event_id": "bc-1300879805272064",
@@ -32590,8 +32583,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Levante 17e vs Getafe 18e · forme 3/15 vs 1/15 · Getafe : 2 défaites de suite · écart moyen en défaite 2.33 · proba 99 % · cote sous-estimée (Betclic 94 %) · historique compatible : Levante 15/15, Getafe 15/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1-0",
      "evo": "repris",
      "lg": "esp.1",
      "espn": {
@@ -32599,8 +32592,7 @@
       "id": "401882761",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-0 · 63'"
+     }
     },
     {
      "event_id": "bc-1307080720928768",
@@ -32623,8 +32615,8 @@
      },
      "kind": "small_cap",
      "why": "Sporting Gijon 13e vs Leganes 17e · forme 3/15 vs 8/15 · écart moyen en défaite 2.12 · proba 75 % · historique compatible : Leganés 9/15, Sporting Gijón 13/15",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "3-0",
      "evo": "modifié",
      "prev": "Leganes ne perd pas ou perd de 2 buts ou moins",
      "lg": "esp.2",
@@ -32633,8 +32625,7 @@
       "id": "401883081",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "2-0 · 66'"
+     }
     }
    ],
    "odds": 25.52,
@@ -32708,372 +32699,8 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-20T18:54:12.293452+00:00",
+ "last_run": "2026-12-20T19:34:31.333461+00:00",
  "analysed": {
-  "bc-1300878905593856": {
-   "id": "bc-1300878905593856",
-   "sport": "football",
-   "competition": "Espagne LaLiga • J17",
-   "start": "2026-12-19T13:00:00.000Z",
-   "home": "Séville",
-   "away": "Racing Santander",
-   "lg": "esp.1",
-   "why": "Séville 5e vs Racing Santander 10e · forme 9/15 vs 10/15 · écart moyen en défaite 2.57",
-   "n_markets": 53,
-   "safe": {
-    "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.09,
-    "p": 0.8821,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Racing Santander ne perd pas ou perd de 4 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Racing Santander ne perd pas ou perd de 4 buts ou -",
-     "odds": 1.02,
-     "p": 0.9097,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -4,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.1,
-     "p": 0.9087,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Racing Santander ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Racing Santander ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.09,
-     "p": 0.8821,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Racing Santander ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Racing Santander ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.27,
-     "p": 0.8137,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "R. Vargas ou F. Correia buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "R. Vargas / F. Correia",
-     "odds": 1.25,
-     "p": 0.7624,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "R. Vargas",
-       "F. Correia"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 2,5",
-     "odds": 1.38,
-     "p": 0.7594,
-     "cond": {
-      "k": "total",
-      "over": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Stassin ou R. Vargas buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Stassin / R. Vargas",
-     "odds": 1.15,
-     "p": 0.7587,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "L. Stassin",
-       "R. Vargas"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "L. Stassin ou F. Correia buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "L. Stassin / F. Correia",
-     "odds": 1.17,
-     "p": 0.7443,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "L. Stassin",
-       "F. Correia"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1295067416383488": {
-   "id": "bc-1295067416383488",
-   "sport": "football",
-   "competition": "Turquie Super Lig • J16",
-   "start": "2026-12-19T13:00:00.000Z",
-   "home": "Istanbul Basaksehir",
-   "away": "BB Erzurumspor",
-   "lg": "tur.1",
-   "why": "Istanbul Basaksehir 8e vs BB Erzurumspor 13e · forme 10/15 vs 1/15 · BB Erzurumspor : 1 défaites de suite · écart moyen en défaite 2.25",
-   "n_markets": 86,
-   "safe": {
-    "label": "BB Erzurumspor ne perd pas ou perd de 3 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "BB Erzurumspor ne perd pas ou perd de 3 buts ou -",
-    "odds": 1.05,
-    "p": 0.8846,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -3,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.02,
-     "p": 0.9592,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "BB Erzurumspor ne perd pas ou perd de 3 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "BB Erzurumspor ne perd pas ou perd de 3 buts ou -",
-     "odds": 1.05,
-     "p": 0.8846,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -3,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.15,
-     "p": 0.8561,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Shomurodov ou B. Yildirim buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Shomurodov / B. Yildirim",
-     "odds": 1.19,
-     "p": 0.7721,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Shomurodov",
-       "B. Yildirim"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Visca ou B. Yildirim buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Visca / B. Yildirim",
-     "odds": 1.28,
-     "p": 0.76,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Visca",
-       "B. Yildirim"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Istanbul Basaksehir ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Istanbul Basaksehir ou Nul",
-     "odds": 1.14,
-     "p": 0.7582,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "BB Erzurumspor ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "BB Erzurumspor ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.18,
-     "p": 0.7488,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "E. Shomurodov ou E. Visca buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "E. Shomurodov / E. Visca",
-     "odds": 1.21,
-     "p": 0.7483,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "E. Shomurodov",
-       "E. Visca"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1300879077572608": {
    "id": "bc-1300879077572608",
    "sport": "football",
@@ -39396,186 +39023,6 @@
     }
    ]
   },
-  "bc-1305999201816576": {
-   "id": "bc-1305999201816576",
-   "sport": "football",
-   "competition": "Espagne LaLiga 2 • J19",
-   "start": "2026-12-19T13:00:00.000Z",
-   "home": "Sabadell",
-   "away": "Las Palmas",
-   "lg": "esp.2",
-   "why": "Sabadell 14e vs Las Palmas 9e · forme 4/15 vs 7/15 · écart moyen en défaite 2.0",
-   "n_markets": 89,
-   "safe": {
-    "label": "Las Palmas ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Las Palmas ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.06,
-    "p": 0.9282,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Las Palmas ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Las Palmas ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.06,
-     "p": 0.9282,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.03,
-     "p": 0.8815,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Las Palmas ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Las Palmas ne perd pas ou perd de 1 but exactement",
-     "odds": 1.25,
-     "p": 0.839,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Sabadell ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Sabadell ou Nul",
-     "odds": 1.22,
-     "p": 0.693,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.26,
-     "p": 0.6657,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "N. Obolskiy ou G. Valles buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "N. Obolskiy / G. Valles",
-     "odds": 1.42,
-     "p": 0.6521,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "N. Obolskiy",
-       "G. Valles"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Las Palmas ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou Las Palmas",
-     "odds": 1.78,
-     "p": 0.6515,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "A. Baena ou N. Obolskiy buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "A. Baena / N. Obolskiy",
-     "odds": 1.43,
-     "p": 0.6475,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "A. Baena",
-       "N. Obolskiy"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ]
-  },
   "bc-1306089854357504": {
    "id": "bc-1306089854357504",
    "sport": "football",
@@ -41628,348 +41075,6 @@
      },
      "kind": "other",
      "cats": []
-    }
-   ]
-  },
-  "bc-1309617236758528": {
-   "id": "bc-1309617236758528",
-   "sport": "football",
-   "competition": "Algérie Ligue 1 • J13",
-   "start": "2026-12-19T13:00:00.000Z",
-   "home": "JS El Biar",
-   "away": "US Biskra",
-   "lg": "alg.1",
-   "why": "JS El Biar 8e vs US Biskra 16e · forme 0/15 vs 0/15",
-   "n_markets": 39,
-   "safe": {
-    "label": "US Biskra ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "US Biskra ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.06,
-    "p": 0.8785,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Moins de 4.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 4,5",
-     "odds": 1.02,
-     "p": 0.9359,
-     "cond": {
-      "k": "total",
-      "under": 4.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "US Biskra ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "US Biskra ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.06,
-     "p": 0.8785,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.08,
-     "p": 0.8709,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "JS El Biar ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "JS El Biar ou Nul",
-     "odds": 1.12,
-     "p": 0.8486,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 3.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 3,5",
-     "odds": 1.11,
-     "p": 0.8348,
-     "cond": {
-      "k": "total",
-      "under": 3.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "US Biskra ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "US Biskra ne perd pas ou perd de 1 but exactement",
-     "odds": 1.28,
-     "p": 0.7003,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.4,
-     "p": 0.6442,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.45,
-     "p": 0.6346,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1309617239904256": {
-   "id": "bc-1309617239904256",
-   "sport": "football",
-   "competition": "Algérie Ligue 1 • J13",
-   "start": "2026-12-19T13:00:00.000Z",
-   "home": "USM Khenchela",
-   "away": "MB Rouissat",
-   "lg": "alg.1",
-   "why": "USM Khenchela 15e vs MB Rouissat 6e · forme 0/15 vs 0/15",
-   "n_markets": 12,
-   "safe": {
-    "label": "MB Rouissat ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "MB Rouissat ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.03,
-    "p": 0.9274,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "MB Rouissat ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "MB Rouissat ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.03,
-     "p": 0.9274,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.1,
-     "p": 0.8404,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "USM Khenchela ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "USM Khenchela ou Nul",
-     "odds": 1.18,
-     "p": 0.7942,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "MB Rouissat ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "MB Rouissat ne perd pas ou perd de 1 but exactement",
-     "odds": 1.16,
-     "p": 0.7862,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.29,
-     "p": 0.7037,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Les deux équipes ne marquent pas toutes les deux",
-     "market": "Les 2 équipes marquent (t. rég)",
-     "sel": "Non",
-     "odds": 1.43,
-     "p": 0.6382,
-     "cond": {
-      "k": "btts",
-      "yes": false
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.58,
-     "p": 0.5763,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "MB Rouissat ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Nul ou MB Rouissat",
-     "odds": 1.61,
-     "p": 0.5301,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 0,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
     }
    ]
   },
