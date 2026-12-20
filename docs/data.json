@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:30:51.601252+00:00",
+ "generated": "2026-12-20T18:10:55.363155+00:00",
  "today": "2026-12-20",
  "coupons": [
   {
@@ -96,8 +96,8 @@
      },
      "kind": "player",
      "why": "Besiktas 4e vs Caykur Rizespor 9e · forme 13/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 59 % · cote sous-estimée (Betclic 51 %) · Oh Hyeon-Gyu : 5 but(s) sur 7 matchs joués (5 derniers : 5)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0 but(s), 0 passe(s), 1 tirs (1 cadrés)",
      "surprise": true,
      "lg": "tur.1",
      "espn": {
@@ -620,8 +620,8 @@
      },
      "kind": "other",
      "why": "Ajax Amsterdam 2e vs Go Ahead Eagles 10e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 69 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "evo": "modifié",
      "prev": "Ajax Amsterdam ne perd pas ou perd de 1 but ou moins",
      "lg": "ned.1",
@@ -630,8 +630,7 @@
       "id": "401875507",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-0 · 87'"
+     }
     },
     {
      "event_id": "bc-1307012541452289",
@@ -657,8 +656,8 @@
      },
      "kind": "player",
      "why": "Besiktas 4e vs Caykur Rizespor 9e · forme 13/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 81 % · cote sous-estimée (Betclic 75 %) · Oh Hyeon-Gyu : 5 but(s) sur 7 matchs joués (5 derniers : 5) · Dusan Vlahovic : 10 but(s) sur 10 matchs joués (5 derniers : 7)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0 but(s), 0 passe(s), 1 tirs (1 cadrés) | 1 but(s), 1 passe(s), 4 tirs (1 cadrés)",
      "evo": "modifié",
      "prev": "Caykur Rizespor ne perd pas ou perd de 3 buts ou moins",
      "lg": "tur.1",
@@ -701,7 +700,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "2-1 · HT"
+     "live": "3-2 · 82'"
     },
     {
      "event_id": "bc-1300880458547200",
@@ -734,7 +733,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-3 · HT"
+     "live": "1-4 · 82'"
     },
     {
      "event_id": "bc-1300879493824512",
@@ -765,7 +764,8 @@
       "id": "401882766",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 40'"
     },
     {
      "event_id": "bc-1300879805272064",
@@ -797,7 +797,8 @@
       "id": "401882761",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 39'"
     },
     {
      "event_id": "bc-1307080720928768",
@@ -830,7 +831,8 @@
       "id": "401883081",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "2-0 · 41'"
     }
    ],
    "odds": 25.52,
@@ -1269,16 +1271,15 @@
      },
      "kind": "big_not_lose_by",
      "why": "Ajax Amsterdam 2e vs Go Ahead Eagles 10e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations · proba 94 % · historique compatible : Ajax Amsterdam 14/15, Go Ahead Eagles 14/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "0-0",
      "lg": "ned.1",
      "espn": {
       "lg": "ned.1",
       "id": "401875507",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-0 · 87'"
+     }
     },
     {
      "event_id": "bc-1307012541452289",
@@ -1301,16 +1302,15 @@
      },
      "kind": "small_cap",
      "why": "Besiktas 4e vs Caykur Rizespor 9e · forme 13/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 91 % · cote sous-estimée (Betclic 87 %) · historique compatible : Caykur Rizespor 15/15, Besiktas 13/15",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "3-0",
      "lg": "tur.1",
      "espn": {
       "lg": "tur.1",
       "id": "401888215",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "2-0 · 73'"
+     }
     },
     {
      "event_id": "bc-1299816417095680",
@@ -1342,7 +1342,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "2-1 · HT"
+     "live": "3-2 · 82'"
     },
     {
      "event_id": "bc-1300880458547200",
@@ -1374,7 +1374,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "0-3 · HT"
+     "live": "1-4 · 82'"
     },
     {
      "event_id": "bc-1300879493824512",
@@ -1405,7 +1405,8 @@
       "id": "401882766",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 40'"
     },
     {
      "event_id": "bc-1300879805272064",
@@ -1436,7 +1437,8 @@
       "id": "401882761",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 39'"
     },
     {
      "event_id": "bc-1307080720928768",
@@ -1467,7 +1469,8 @@
       "id": "401883081",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "2-0 · 41'"
     }
    ],
    "odds": 2.9,
@@ -1929,8 +1932,8 @@
      },
      "kind": "other",
      "why": "Ajax Amsterdam 2e vs Go Ahead Eagles 10e · forme 11/15 vs 6/15 · Go Ahead Eagles : 1 défaites de suite · écart moyen en défaite 2.88 · 2 confrontations · proba 79 % · cote sous-estimée (Betclic 69 %)",
-     "result": null,
-     "score": "",
+     "result": false,
+     "score": "0-0",
      "evo": "repris",
      "lg": "ned.1",
      "espn": {
@@ -1938,8 +1941,7 @@
       "id": "401875507",
       "swap": false,
       "day": "20261220"
-     },
-     "live": "0-0 · 87'"
+     }
     },
     {
      "event_id": "bc-1307012541452289",
@@ -1963,8 +1965,8 @@
      },
      "kind": "player",
      "why": "Besiktas 4e vs Caykur Rizespor 9e · forme 13/15 vs 12/15 · écart moyen en défaite 1.43 · 2 confrontations · proba 64 % · cote sous-estimée (Betclic 55 %) · Dusan Vlahovic : 10 but(s) sur 10 matchs joués (5 derniers : 7)",
-     "result": null,
-     "score": "",
+     "result": true,
+     "score": "1 but(s), 1 passe(s), 4 tirs (1 cadrés)",
      "evo": "modifié",
      "prev": "O. Hyeon-gyu ou D. Vlahović marque (au moins un)",
      "lg": "tur.1",
@@ -2006,7 +2008,7 @@
       "swap": false,
       "day": "20261220"
      },
-     "live": "2-1 · HT"
+     "live": "3-2 · 82'"
     },
     {
      "event_id": "bc-1300880458547200",
@@ -2072,7 +2074,8 @@
       "id": "401882766",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 40'"
     },
     {
      "event_id": "bc-1300879805272064",
@@ -2105,7 +2108,8 @@
       "id": "401882761",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "0-0 · 39'"
     },
     {
      "event_id": "bc-1307080720928768",
@@ -2136,7 +2140,8 @@
       "id": "401883081",
       "swap": false,
       "day": "20261220"
-     }
+     },
+     "live": "2-0 · 41'"
     }
    ],
    "odds": 1197.36,
@@ -43912,8 +43917,8 @@
    "played": 17,
    "won": 6,
    "rate": 35,
-   "legs": 273,
-   "legs_won": 251,
+   "legs": 275,
+   "legs_won": 253,
    "legs_rate": 92,
    "roi": -36,
    "pending": 0
@@ -43922,8 +43927,8 @@
    "played": 17,
    "won": 3,
    "rate": 18,
-   "legs": 282,
-   "legs_won": 225,
+   "legs": 284,
+   "legs_won": 226,
    "legs_rate": 80,
    "roi": -75,
    "pending": 0
@@ -43932,8 +43937,8 @@
    "played": 17,
    "won": 1,
    "rate": 6,
-   "legs": 285,
-   "legs_won": 183,
+   "legs": 287,
+   "legs_won": 184,
    "legs_rate": 64,
    "roi": -84,
    "pending": 0
@@ -43949,25 +43954,24 @@
    "pending": 0
   },
   "shot": {
-   "played": 44,
+   "played": 45,
    "won": 19,
-   "rate": 43,
-   "pending": 2
+   "rate": 42,
+   "pending": 1
   }
  },
  "diag": {
   "events_received": 529,
-  "events_upcoming": 28,
-  "analysed": 28,
-  "with_stats": 27,
-  "stats_calls": 85,
-  "stats_errors": 37,
-  "settled": 9,
+  "events_upcoming": 26,
+  "analysed": 26,
+  "with_stats": 26,
+  "stats_calls": 43,
+  "stats_errors": 36,
+  "settled": 7,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
  },
  "log": [
-  "ESPN /v2/sports/soccer/mar.1/standings : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
@@ -43981,6 +43985,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261219 : HTTP Error 400: Bad Request",
-  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request"
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
+  "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request"
  ]
 }
