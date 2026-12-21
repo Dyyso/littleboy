@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T02:15:31.318070+00:00",
+ "generated": "2026-12-21T03:09:48.536780+00:00",
  "today": "2026-12-21",
  "coupons": [
   {
@@ -32706,184 +32706,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1306276709531655",
-   "sport": "football",
-   "competition": "Liga Betclic • J15",
-   "start": "2026-12-19T20:30:00.000Z",
-   "home": "Arouca",
-   "away": "Casa Pia Atletico",
-   "lg": "por.1",
-   "why": "Arouca 5e vs Casa Pia Atletico 16e · forme 5/15 vs 3/15 · Casa Pia Atletico : 1 défaites de suite · écart moyen en défaite 2.0 · 2 confrontations",
-   "n_markets": 52,
-   "safe": {
-    "label": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou moins",
-    "market": "Écart de buts (t. rég)",
-    "sel": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou -",
-    "odds": 1.07,
-    "p": 0.8711,
-    "cond": {
-     "k": "diff",
-     "side": "away",
-     "min": -2,
-     "max": null
-    },
-    "kind": "small_cap",
-    "cats": [
-     "safe",
-     "semi",
-     "hard"
-    ],
-    "ok": true
-   },
-   "reason": "Retenu pour le Safe",
-   "picks": [
-    {
-     "label": "Plus de 0.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 0,5",
-     "odds": 1.05,
-     "p": 0.8788,
-     "cond": {
-      "k": "total",
-      "over": 0.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Casa Pia Atletico ne perd pas ou perd de 2 buts ou -",
-     "odds": 1.07,
-     "p": 0.8711,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -2,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "safe",
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Arouca ou nul (VN)",
-     "market": "Double chance (t. rég)",
-     "sel": "Arouca ou Nul",
-     "odds": 1.19,
-     "p": 0.8106,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": null
-     },
-     "kind": "vn",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Casa Pia Atletico ne perd pas ou perd de 1 but ou moins",
-     "market": "Écart de buts (t. rég)",
-     "sel": "Casa Pia Atletico ne perd pas ou perd de 1 but exactement",
-     "odds": 1.26,
-     "p": 0.7687,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": -1,
-      "max": null
-     },
-     "kind": "small_cap",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Plus de 1.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "+ de 1,5",
-     "odds": 1.34,
-     "p": 0.6551,
-     "cond": {
-      "k": "total",
-      "over": 1.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "I. Barbero ou H. Araujo buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Barbero / H. Araujo",
-     "odds": 1.46,
-     "p": 0.6342,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "I. Barbero",
-       "H. Araujo"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    },
-    {
-     "label": "Moins de 2.5 buts",
-     "market": "Nombre total de buts (t. rég)",
-     "sel": "- de 2,5",
-     "odds": 1.68,
-     "p": 0.6177,
-     "cond": {
-      "k": "total",
-      "under": 2.5
-     },
-     "kind": "other",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "I. Barbero ou N. Djouahra buteur ou passeur décisif (au moins un)",
-     "market": "Double chance décisif (Buteur ou passeur décisif dans le t. rég)",
-     "sel": "I. Barbero / N. Djouahra",
-     "odds": 1.41,
-     "p": 0.6174,
-     "cond": {
-      "k": "players_any",
-      "stat": "ga",
-      "players": [
-       "I. Barbero",
-       "N. Djouahra"
-      ],
-      "min": 1
-     },
-     "kind": "player",
-     "cats": [
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1295067949060096",
    "sport": "football",
    "competition": "Turquie Super Lig • J16",
@@ -38745,7 +38567,7 @@
   "events_upcoming": 20,
   "analysed": 20,
   "with_stats": 20,
-  "stats_calls": 63,
+  "stats_calls": 38,
   "stats_errors": 36,
   "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
