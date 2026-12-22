@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:33:33.229263+00:00",
+ "generated": "2026-12-22T23:13:05.170519+00:00",
  "today": "2026-12-22",
  "coupons": [
   {
@@ -32705,89 +32705,6 @@
   }
  ],
  "matches": [
-  {
-   "id": "bc-1307759867854848",
-   "sport": "football",
-   "competition": "Turquie Super Lig",
-   "start": "2026-12-21T17:00:00.000Z",
-   "home": "Trabzonspor",
-   "away": "Kocaelispor",
-   "lg": "tur.1",
-   "why": "Trabzonspor 3e vs Kocaelispor 7e · forme 12/15 vs 11/15 · écart moyen en défaite 1.25",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Trabzonspor",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Trabzonspor",
-     "odds": 1.4,
-     "p": 0.5422,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1310607545466880",
-   "sport": "football",
-   "competition": "Arabie Saoudite PL",
-   "start": "2026-12-21T17:00:00.000Z",
-   "home": "Al-Ittihad",
-   "away": "Al-Shabab",
-   "lg": "ksa.1",
-   "why": "Al-Ittihad 5e vs Al-Shabab 6e · forme 9/15 vs 12/15 · écart moyen en défaite 1.5 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Al-Ittihad",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Al-Ittihad",
-     "odds": 2.05,
-     "p": 0.4486,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.63,
-     "p": 0.3052,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    }
-   ],
-   "in": []
-  },
   {
    "id": "bc-1307770008633344",
    "sport": "football",
