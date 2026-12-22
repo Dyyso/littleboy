@@ -32699,7 +32699,7 @@
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261220 : HTTP Error 400: Bad Request",
   "ESPN /site/v2/sports/soccer/alg.1/scoreboard?dates=20261218 : HTTP Error 400: Bad Request"
  ],
- "last_run": "2026-12-22T00:21:03.060905+00:00",
+ "last_run": "2026-12-22T01:30:41.948433+00:00",
  "analysed": {
   "bc-1300880735358976": {
    "id": "bc-1300880735358976",
@@ -32723,39 +32723,6 @@
      "cond": {
       "k": "diff",
       "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1300880660889600": {
-   "id": "bc-1300880660889600",
-   "sport": "football",
-   "competition": "Allemagne Bundesliga",
-   "start": "2026-12-20T18:30:00.000Z",
-   "home": "Schalke 04",
-   "away": "Borussia M'gladbach",
-   "lg": "ger.1",
-   "why": "Schalke 04 16e vs Borussia M'gladbach 18e · forme 4/15 vs 2/15 · écart moyen en défaite 1.64",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Schalke 04",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Schalke 04",
-     "odds": 2.1,
-     "p": 0.4481,
-     "cond": {
-      "k": "diff",
-      "side": "home",
       "min": 1,
       "max": null
      },
@@ -32811,39 +32778,6 @@
       "max": null
      },
      "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ]
-  },
-  "bc-1301390738604062": {
-   "id": "bc-1301390738604062",
-   "sport": "football",
-   "competition": "Pays-Bas Eredivisie",
-   "start": "2026-12-20T19:00:00.000Z",
-   "home": "PSV Eindhoven",
-   "away": "Zwolle",
-   "lg": "ned.1",
-   "why": "PSV Eindhoven 1e vs Zwolle 14e · forme 15/15 vs 6/15 · Zwolle : 1 défaites de suite · écart moyen en défaite 2.71 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire PSV Eindhoven",
-     "market": "Résultat du match (t. rég)",
-     "sel": "PSV Eindhoven",
-     "odds": 1.11,
-     "p": 0.6981,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
      "cats": [
       "semi",
       "hard"
