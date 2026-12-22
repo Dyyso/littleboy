@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:30:41.948433+00:00",
+ "generated": "2026-12-22T02:24:28.438774+00:00",
  "today": "2026-12-22",
  "coupons": [
   {
@@ -32706,126 +32706,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1300880583327744",
-   "sport": "football",
-   "competition": "Italie Serie A",
-   "start": "2026-12-20T19:45:00.000Z",
-   "home": "Atalanta",
-   "away": "Naples",
-   "lg": "ita.1",
-   "why": "Atalanta 9e vs Naples 10e · forme 11/15 vs 6/15 · écart moyen en défaite 1.2 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Atalanta",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Atalanta",
-     "odds": 2.4,
-     "p": 0.385,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Victoire Naples",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Naples",
-     "odds": 2.53,
-     "p": 0.3333,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1300880735358976",
-   "sport": "football",
-   "competition": "Espagne LaLiga",
-   "start": "2026-12-20T20:00:00.000Z",
-   "home": "Deportivo La Corogne",
-   "away": "Real Madrid",
-   "lg": "esp.1",
-   "why": "Real Madrid 2e vs Deportivo La Corogne 13e · forme 10/15 vs 5/15 · écart moyen en défaite 1.8",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Real Madrid",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Real Madrid",
-     "odds": 1.19,
-     "p": 0.6076,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
-   "id": "bc-1307166977822720",
-   "sport": "football",
-   "competition": "Espagne LaLiga 2",
-   "start": "2026-12-20T20:00:00.000Z",
-   "home": "CD Castellon",
-   "away": "Grenade",
-   "lg": "esp.2",
-   "why": "CD Castellon 1e vs Grenade 6e · forme 13/15 vs 6/15 · écart moyen en défaite 1.6 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire CD Castellon",
-     "market": "Résultat du match (t. rég)",
-     "sel": "CD Castellon",
-     "odds": 1.33,
-     "p": 0.559,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1307190697660416",
    "sport": "football",
    "competition": "Liga Betclic",
@@ -33848,7 +33728,7 @@
   "events_upcoming": 12,
   "analysed": 12,
   "with_stats": 12,
-  "stats_calls": 39,
+  "stats_calls": 36,
   "stats_errors": 36,
   "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
