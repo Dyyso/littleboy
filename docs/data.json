@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T02:24:28.438774+00:00",
+ "generated": "2026-12-22T03:17:50.369478+00:00",
  "today": "2026-12-22",
  "coupons": [
   {
@@ -32706,55 +32706,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1307190697660416",
-   "sport": "football",
-   "competition": "Liga Betclic",
-   "start": "2026-12-20T20:30:00.000Z",
-   "home": "Santa Clara",
-   "away": "Vitoria Guimaraes",
-   "lg": "por.1",
-   "why": "Santa Clara 4e vs Vitoria Guimaraes 13e · forme 7/15 vs 6/15 · écart moyen en défaite 1.44 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Santa Clara",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Santa Clara",
-     "odds": 2.32,
-     "p": 0.4744,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    },
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.27,
-     "p": 0.3034,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1310644726923317",
    "sport": "football",
    "competition": "Arabie Saoudite PL",
@@ -33186,7 +33137,7 @@
    "home": "Aston Villa",
    "away": "Leeds",
    "lg": "eng.1",
-   "why": "Leeds 5e vs Aston Villa 11e · forme 10/15 vs 9/15 · écart moyen en défaite 1.8",
+   "why": "Aston Villa 7e vs Leeds 5e · forme 11/15 vs 10/15 · écart moyen en défaite 1.67",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -33196,28 +33147,25 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Nul",
      "odds": 3.33,
-     "p": 0.3812,
+     "p": 0.3822,
      "cond": {
       "k": "diff",
       "side": "home",
       "min": 0,
       "max": 0
      },
-     "kind": "small_bet",
-     "cats": [
-      "semi",
-      "hard"
-     ]
+     "kind": "other",
+     "cats": []
     },
     {
-     "label": "Victoire Leeds",
+     "label": "Victoire Aston Villa",
      "market": "Résultat du match (t. rég)",
-     "sel": "Leeds",
-     "odds": 2.93,
-     "p": 0.3206,
+     "sel": "Aston Villa",
+     "odds": 2.18,
+     "p": 0.3252,
      "cond": {
       "k": "diff",
-      "side": "away",
+      "side": "home",
       "min": 1,
       "max": null
      },
@@ -33339,7 +33287,7 @@
    "home": "Tottenham",
    "away": "Bournemouth",
    "lg": "eng.1",
-   "why": "Tottenham 12e vs Bournemouth 10e · forme 5/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "why": "Tottenham 12e vs Bournemouth 11e · forme 5/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -33440,7 +33388,7 @@
    "home": "Hull",
    "away": "Liverpool",
    "lg": "eng.1",
-   "why": "Liverpool 4e vs Hull 8e · forme 8/15 vs 10/15 · Hull : 1 défaites de suite · écart moyen en défaite 1.0",
+   "why": "Liverpool 4e vs Hull 9e · forme 8/15 vs 10/15 · Hull : 1 défaites de suite · écart moyen en défaite 1.0",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -33492,7 +33440,7 @@
    "home": "Newcastle",
    "away": "Manchester City",
    "lg": "eng.1",
-   "why": "Manchester City 2e vs Newcastle 7e · forme 9/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations",
+   "why": "Manchester City 2e vs Newcastle 8e · forme 9/15 vs 12/15 · écart moyen en défaite 1.57 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -33544,7 +33492,7 @@
    "home": "Coventry",
    "away": "Chelsea",
    "lg": "eng.1",
-   "why": "Chelsea 9e vs Coventry 15e · forme 7/15 vs 4/15 · écart moyen en défaite 2.6",
+   "why": "Chelsea 10e vs Coventry 15e · forme 7/15 vs 4/15 · écart moyen en défaite 2.6",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -33554,7 +33502,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Chelsea",
      "odds": 1.61,
-     "p": 0.5525,
+     "p": 0.5262,
      "cond": {
       "k": "diff",
       "side": "away",
@@ -33572,7 +33520,7 @@
      "market": "Résultat du match (t. rég)",
      "sel": "Coventry",
      "odds": 4.15,
-     "p": 0.3123,
+     "p": 0.3371,
      "cond": {
       "k": "diff",
       "side": "home",
@@ -33728,7 +33676,7 @@
   "events_upcoming": 12,
   "analysed": 12,
   "with_stats": 12,
-  "stats_calls": 36,
+  "stats_calls": 56,
   "stats_errors": 36,
   "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
