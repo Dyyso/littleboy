@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:19:12.344741+00:00",
+ "generated": "2026-12-23T01:29:24.771022+00:00",
  "today": "2026-12-23",
  "coupons": [
   {
@@ -32705,40 +32705,6 @@
   }
  ],
  "matches": [
-  {
-   "id": "bc-1307770008633344",
-   "sport": "football",
-   "competition": "Liga Betclic",
-   "start": "2026-12-21T18:45:00.000Z",
-   "home": "Rio Ave FC",
-   "away": "Benfica",
-   "lg": "por.1",
-   "why": "Benfica 2e vs Rio Ave FC 15e · forme 15/15 vs 5/15 · écart moyen en défaite 2.33 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Benfica",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Benfica",
-     "odds": 1.1,
-     "p": 0.7378,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
   {
    "id": "bc-1307684101963776",
    "sport": "football",
