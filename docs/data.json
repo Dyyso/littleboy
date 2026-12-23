@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:18:01.392790+00:00",
+ "generated": "2026-12-23T16:06:00.543582+00:00",
  "today": "2026-12-23",
  "coupons": [
   {
@@ -2519,8 +2519,8 @@
      },
      "kind": "other",
      "why": "Ittihad Tanger 6e vs Union Touarga 12e · forme 0/15 vs 0/15 · proba 82 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Ittihad Tanger ne perd pas ou perd de 1 but ou moins",
      "lg": "mar.1",
@@ -2835,8 +2835,8 @@
      },
      "kind": "big_not_lose_by",
      "why": "Ittihad Tanger 6e vs Union Touarga 12e · forme 0/15 vs 0/15 · proba 89 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "lg": "mar.1",
      "warned": true
     },
@@ -3181,8 +3181,8 @@
      },
      "kind": "other",
      "why": "Ittihad Tanger 6e vs Union Touarga 12e · forme 0/15 vs 0/15 · proba 65 %",
-     "result": null,
-     "score": "",
+     "result": "void",
+     "score": "résultat introuvable",
      "evo": "modifié",
      "prev": "Moins de 3.5 buts",
      "lg": "mar.1",
@@ -33320,8 +33320,8 @@
   "events_upcoming": 10,
   "analysed": 10,
   "with_stats": 10,
-  "stats_calls": 12,
-  "stats_errors": 12,
+  "stats_calls": 9,
+  "stats_errors": 9,
   "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
   "skipped": []
