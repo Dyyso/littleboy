@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:24:28.435983+00:00",
+ "generated": "2026-12-24T01:38:55.888469+00:00",
  "today": "2026-12-24",
  "coupons": [
   {
@@ -32705,40 +32705,6 @@
   }
  ],
  "matches": [
-  {
-   "id": "bc-1307769926848512",
-   "sport": "football",
-   "competition": "Liga Betclic",
-   "start": "2026-12-22T18:45:00.000Z",
-   "home": "Sporting Braga",
-   "away": "Académico Viseu",
-   "lg": "por.1",
-   "why": "Sporting Braga 3e vs Académico Viseu 8e · forme 12/15 vs 4/15 · écart moyen en défaite 1.6 · 1 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Sporting Braga",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Sporting Braga",
-     "odds": 1.38,
-     "p": 0.5742,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
   {
    "id": "bc-1307770037997568",
    "sport": "football",
