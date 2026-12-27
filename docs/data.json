@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:59:29.614074+00:00",
+ "generated": "2026-12-27T18:34:48.941136+00:00",
  "today": "2026-12-27",
  "coupons": [
   {
@@ -32706,55 +32706,6 @@
  ],
  "matches": [
   {
-   "id": "bc-1306147117072384",
-   "sport": "football",
-   "competition": "Angl. Premier League",
-   "start": "2026-12-26T12:30:00.000Z",
-   "home": "Aston Villa",
-   "away": "Leeds",
-   "lg": "eng.1",
-   "why": "Aston Villa 7e vs Leeds 5e · forme 11/15 vs 10/15 · écart moyen en défaite 1.67",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Match nul",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Nul",
-     "odds": 3.33,
-     "p": 0.3822,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 0,
-      "max": 0
-     },
-     "kind": "other",
-     "cats": []
-    },
-    {
-     "label": "Victoire Aston Villa",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Aston Villa",
-     "odds": 2.18,
-     "p": 0.3252,
-     "cond": {
-      "k": "diff",
-      "side": "home",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  },
-  {
    "id": "bc-1306146773139460",
    "sport": "football",
    "competition": "Angl. Premier League",
@@ -33172,7 +33123,7 @@
    "home": "Crystal Palace",
    "away": "Arsenal",
    "lg": "eng.1",
-   "why": "Arsenal 1e vs Crystal Palace 19e · forme 9/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations",
+   "why": "Arsenal 1e vs Crystal Palace 20e · forme 9/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations",
    "n_markets": 1,
    "safe": null,
    "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
@@ -33252,7 +33203,7 @@
   "events_upcoming": 1,
   "analysed": 1,
   "with_stats": 1,
-  "stats_calls": 0,
+  "stats_calls": 3,
   "stats_errors": 0,
   "settled": 0,
   "last_odds": "2026-12-19T08:15:44.196Z",
