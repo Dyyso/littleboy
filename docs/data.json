@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T00:05:10.818780+00:00",
+ "generated": "2026-12-29T01:51:47.777024+00:00",
  "today": "2026-12-29",
  "coupons": [
   {
@@ -32704,42 +32704,7 @@
    "name": "Long safe"
   }
  ],
- "matches": [
-  {
-   "id": "bc-1306148645900292",
-   "sport": "football",
-   "competition": "Angl. Premier League",
-   "start": "2026-12-27T19:00:00.000Z",
-   "home": "Crystal Palace",
-   "away": "Arsenal",
-   "lg": "eng.1",
-   "why": "Arsenal 1e vs Crystal Palace 20e · forme 9/15 vs 5/15 · écart moyen en défaite 2.0 · 2 confrontations",
-   "n_markets": 1,
-   "safe": null,
-   "reason": "Aucun pari du type Safe (écart plafonné, VN, au moins un set…) dans les marchés collectés",
-   "picks": [
-    {
-     "label": "Victoire Arsenal",
-     "market": "Résultat du match (t. rég)",
-     "sel": "Arsenal",
-     "odds": 1.38,
-     "p": 0.6551,
-     "cond": {
-      "k": "diff",
-      "side": "away",
-      "min": 1,
-      "max": null
-     },
-     "kind": "big_win",
-     "cats": [
-      "semi",
-      "hard"
-     ]
-    }
-   ],
-   "in": []
-  }
- ],
+ "matches": [],
  "stats": {
   "safe": {
    "played": 17,
